@@ -1,0 +1,812 @@
+{
+  "duration": 53.697,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 3.9,
+      "text": "Fra la teoria e una rete che impara davvero ci sono cinque malanni.",
+      "words": [
+        {
+          "text": "Fra",
+          "start": 0.06,
+          "end": 0.18
+        },
+        {
+          "text": "la",
+          "start": 0.28,
+          "end": 0.36
+        },
+        {
+          "text": "teoria",
+          "start": 0.42,
+          "end": 0.9
+        },
+        {
+          "text": "e",
+          "start": 1.18,
+          "end": 1.22
+        },
+        {
+          "text": "una",
+          "start": 1.28,
+          "end": 1.4
+        },
+        {
+          "text": "rete",
+          "start": 1.44,
+          "end": 1.62
+        },
+        {
+          "text": "che",
+          "start": 1.66,
+          "end": 1.74
+        },
+        {
+          "text": "impara",
+          "start": 1.78,
+          "end": 2.06
+        },
+        {
+          "text": "davvero",
+          "start": 2.1,
+          "end": 2.5
+        },
+        {
+          "text": "ci",
+          "start": 2.74,
+          "end": 2.82
+        },
+        {
+          "text": "sono",
+          "start": 2.88,
+          "end": 3.06
+        },
+        {
+          "text": "cinque",
+          "start": 3.16,
+          "end": 3.48
+        },
+        {
+          "text": "malanni.",
+          "start": 3.52,
+          "end": 3.9
+        }
+      ]
+    },
+    {
+      "start": 4.68,
+      "end": 5.901,
+      "text": "Il gradiente va a zig-zag:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 4.68,
+          "end": 4.74
+        },
+        {
+          "text": "gradiente",
+          "start": 4.78,
+          "end": 5.22
+        },
+        {
+          "text": "va",
+          "start": 5.3,
+          "end": 5.36
+        },
+        {
+          "text": "a",
+          "start": 5.421,
+          "end": 5.461
+        },
+        {
+          "text": "zig-zag:",
+          "start": 5.481,
+          "end": 5.901
+        }
+      ]
+    },
+    {
+      "start": 6.501,
+      "end": 8.861,
+      "text": "il momento fa la media delle direzioni recenti,",
+      "words": [
+        {
+          "text": "il",
+          "start": 6.501,
+          "end": 6.581
+        },
+        {
+          "text": "momento",
+          "start": 6.621,
+          "end": 7.001
+        },
+        {
+          "text": "fa",
+          "start": 7.161,
+          "end": 7.241
+        },
+        {
+          "text": "la",
+          "start": 7.301,
+          "end": 7.341
+        },
+        {
+          "text": "media",
+          "start": 7.381,
+          "end": 7.641
+        },
+        {
+          "text": "delle",
+          "start": 7.681,
+          "end": 7.861
+        },
+        {
+          "text": "direzioni",
+          "start": 7.901,
+          "end": 8.361
+        },
+        {
+          "text": "recenti,",
+          "start": 8.421,
+          "end": 8.861
+        }
+      ]
+    },
+    {
+      "start": 9.441,
+      "end": 11.861,
+      "text": "e Adam dà a ogni parametro il suo passo.",
+      "words": [
+        {
+          "text": "e",
+          "start": 9.441,
+          "end": 9.481
+        },
+        {
+          "text": "Adam",
+          "start": 9.661,
+          "end": 9.901
+        },
+        {
+          "text": "dà",
+          "start": 10.101,
+          "end": 10.201
+        },
+        {
+          "text": "a",
+          "start": 10.261,
+          "end": 10.301
+        },
+        {
+          "text": "ogni",
+          "start": 10.361,
+          "end": 10.541
+        },
+        {
+          "text": "parametro",
+          "start": 10.601,
+          "end": 11.061
+        },
+        {
+          "text": "il",
+          "start": 11.201,
+          "end": 11.301
+        },
+        {
+          "text": "suo",
+          "start": 11.361,
+          "end": 11.481
+        },
+        {
+          "text": "passo.",
+          "start": 11.541,
+          "end": 11.861
+        }
+      ]
+    },
+    {
+      "start": 12.521,
+      "end": 15.001,
+      "text": "Il passo giusto cambia nel tempo: si parte piano,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 12.521,
+          "end": 12.601
+        },
+        {
+          "text": "passo",
+          "start": 12.641,
+          "end": 12.841
+        },
+        {
+          "text": "giusto",
+          "start": 12.881,
+          "end": 13.121
+        },
+        {
+          "text": "cambia",
+          "start": 13.161,
+          "end": 13.401
+        },
+        {
+          "text": "nel",
+          "start": 13.441,
+          "end": 13.541
+        },
+        {
+          "text": "tempo:",
+          "start": 13.581,
+          "end": 13.881
+        },
+        {
+          "text": "si",
+          "start": 14.281,
+          "end": 14.341
+        },
+        {
+          "text": "parte",
+          "start": 14.381,
+          "end": 14.621
+        },
+        {
+          "text": "piano,",
+          "start": 14.661,
+          "end": 15.001
+        }
+      ]
+    },
+    {
+      "start": 15.261,
+      "end": 16.802,
+      "text": "si accelera, poi si rallenta.",
+      "words": [
+        {
+          "text": "si",
+          "start": 15.261,
+          "end": 15.321
+        },
+        {
+          "text": "accelera,",
+          "start": 15.361,
+          "end": 15.901
+        },
+        {
+          "text": "poi",
+          "start": 16.101,
+          "end": 16.242
+        },
+        {
+          "text": "si",
+          "start": 16.262,
+          "end": 16.322
+        },
+        {
+          "text": "rallenta.",
+          "start": 16.382,
+          "end": 16.802
+        }
+      ]
+    },
+    {
+      "start": 17.842,
+      "end": 18.882,
+      "text": "La rete impara a memoria.",
+      "words": [
+        {
+          "text": "La",
+          "start": 17.842,
+          "end": 17.902
+        },
+        {
+          "text": "rete",
+          "start": 17.962,
+          "end": 18.142
+        },
+        {
+          "text": "impara",
+          "start": 18.202,
+          "end": 18.462
+        },
+        {
+          "text": "a",
+          "start": 18.502,
+          "end": 18.542
+        },
+        {
+          "text": "memoria.",
+          "start": 18.522,
+          "end": 18.882
+        }
+      ]
+    },
+    {
+      "start": 19.502,
+      "end": 23.342,
+      "text": "Il weight decay rimpicciolisce i pesi di un pelo a ogni passo,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 19.502,
+          "end": 19.602
+        },
+        {
+          "text": "weight",
+          "start": 19.722,
+          "end": 19.982
+        },
+        {
+          "text": "decay",
+          "start": 20.102,
+          "end": 20.542
+        },
+        {
+          "text": "rimpicciolisce",
+          "start": 20.902,
+          "end": 21.582
+        },
+        {
+          "text": "i",
+          "start": 21.642,
+          "end": 21.682
+        },
+        {
+          "text": "pesi",
+          "start": 21.682,
+          "end": 21.922
+        },
+        {
+          "text": "di",
+          "start": 21.962,
+          "end": 22.022
+        },
+        {
+          "text": "un",
+          "start": 22.062,
+          "end": 22.142
+        },
+        {
+          "text": "pelo",
+          "start": 22.262,
+          "end": 22.542
+        },
+        {
+          "text": "a",
+          "start": 22.682,
+          "end": 22.722
+        },
+        {
+          "text": "ogni",
+          "start": 22.782,
+          "end": 22.962
+        },
+        {
+          "text": "passo,",
+          "start": 23.022,
+          "end": 23.342
+        }
+      ]
+    },
+    {
+      "start": 23.902,
+      "end": 28.563,
+      "text": "e il dropout spegne unità a caso, così nessuna può contare su una compagna fissa.",
+      "words": [
+        {
+          "text": "e",
+          "start": 23.902,
+          "end": 23.942
+        },
+        {
+          "text": "il",
+          "start": 24.042,
+          "end": 24.142
+        },
+        {
+          "text": "dropout",
+          "start": 24.182,
+          "end": 24.642
+        },
+        {
+          "text": "spegne",
+          "start": 24.882,
+          "end": 25.202
+        },
+        {
+          "text": "unità",
+          "start": 25.262,
+          "end": 25.502
+        },
+        {
+          "text": "a",
+          "start": 25.562,
+          "end": 25.602
+        },
+        {
+          "text": "caso,",
+          "start": 25.662,
+          "end": 25.942
+        },
+        {
+          "text": "così",
+          "start": 26.402,
+          "end": 26.582
+        },
+        {
+          "text": "nessuna",
+          "start": 26.662,
+          "end": 27.063
+        },
+        {
+          "text": "può",
+          "start": 27.123,
+          "end": 27.203
+        },
+        {
+          "text": "contare",
+          "start": 27.263,
+          "end": 27.583
+        },
+        {
+          "text": "su",
+          "start": 27.603,
+          "end": 27.663
+        },
+        {
+          "text": "una",
+          "start": 27.703,
+          "end": 27.783
+        },
+        {
+          "text": "compagna",
+          "start": 27.823,
+          "end": 28.183
+        },
+        {
+          "text": "fissa.",
+          "start": 28.243,
+          "end": 28.563
+        }
+      ]
+    },
+    {
+      "start": 29.403,
+      "end": 32.283,
+      "text": "I valori crescono o svaniscono strato dopo strato.",
+      "words": [
+        {
+          "text": "I",
+          "start": 29.403,
+          "end": 29.443
+        },
+        {
+          "text": "valori",
+          "start": 29.483,
+          "end": 29.743
+        },
+        {
+          "text": "crescono",
+          "start": 29.803,
+          "end": 30.283
+        },
+        {
+          "text": "o",
+          "start": 30.423,
+          "end": 30.463
+        },
+        {
+          "text": "svaniscono",
+          "start": 30.503,
+          "end": 31.163
+        },
+        {
+          "text": "strato",
+          "start": 31.343,
+          "end": 31.663
+        },
+        {
+          "text": "dopo",
+          "start": 31.703,
+          "end": 31.863
+        },
+        {
+          "text": "strato.",
+          "start": 31.923,
+          "end": 32.283
+        }
+      ]
+    },
+    {
+      "start": 33.143,
+      "end": 36.563,
+      "text": "Si parte con pesi casuali di scala giusta: mai tutti zero,",
+      "words": [
+        {
+          "text": "Si",
+          "start": 33.143,
+          "end": 33.203
+        },
+        {
+          "text": "parte",
+          "start": 33.243,
+          "end": 33.523
+        },
+        {
+          "text": "con",
+          "start": 33.563,
+          "end": 33.703
+        },
+        {
+          "text": "pesi",
+          "start": 33.743,
+          "end": 33.963
+        },
+        {
+          "text": "casuali",
+          "start": 34.023,
+          "end": 34.443
+        },
+        {
+          "text": "di",
+          "start": 34.483,
+          "end": 34.543
+        },
+        {
+          "text": "scala",
+          "start": 34.583,
+          "end": 34.823
+        },
+        {
+          "text": "giusta:",
+          "start": 34.863,
+          "end": 35.203
+        },
+        {
+          "text": "mai",
+          "start": 35.683,
+          "end": 35.883
+        },
+        {
+          "text": "tutti",
+          "start": 35.943,
+          "end": 36.183
+        },
+        {
+          "text": "zero,",
+          "start": 36.283,
+          "end": 36.563
+        }
+      ]
+    },
+    {
+      "start": 36.863,
+      "end": 38.884,
+      "text": "o le unità resterebbero gemelle per sempre.",
+      "words": [
+        {
+          "text": "o",
+          "start": 36.863,
+          "end": 36.903
+        },
+        {
+          "text": "le",
+          "start": 36.963,
+          "end": 37.043
+        },
+        {
+          "text": "unità",
+          "start": 37.083,
+          "end": 37.283
+        },
+        {
+          "text": "resterebbero",
+          "start": 37.343,
+          "end": 37.824
+        },
+        {
+          "text": "gemelle",
+          "start": 37.884,
+          "end": 38.284
+        },
+        {
+          "text": "per",
+          "start": 38.324,
+          "end": 38.444
+        },
+        {
+          "text": "sempre.",
+          "start": 38.504,
+          "end": 38.884
+        }
+      ]
+    },
+    {
+      "start": 39.584,
+      "end": 42.444,
+      "text": "E la LayerNorm ricentra e riscala ogni esempio.",
+      "words": [
+        {
+          "text": "E",
+          "start": 39.584,
+          "end": 39.624
+        },
+        {
+          "text": "la",
+          "start": 39.664,
+          "end": 39.724
+        },
+        {
+          "text": "LayerNorm",
+          "start": 39.784,
+          "end": 40.344
+        },
+        {
+          "text": "ricentra",
+          "start": 40.664,
+          "end": 41.224
+        },
+        {
+          "text": "e",
+          "start": 41.424,
+          "end": 41.464
+        },
+        {
+          "text": "riscala",
+          "start": 41.504,
+          "end": 41.884
+        },
+        {
+          "text": "ogni",
+          "start": 41.924,
+          "end": 42.024
+        },
+        {
+          "text": "esempio.",
+          "start": 42.064,
+          "end": 42.444
+        }
+      ]
+    },
+    {
+      "start": 43.304,
+      "end": 44.884,
+      "text": "Infine le reti molto profonde.",
+      "words": [
+        {
+          "text": "Infine",
+          "start": 43.304,
+          "end": 43.584
+        },
+        {
+          "text": "le",
+          "start": 43.744,
+          "end": 43.804
+        },
+        {
+          "text": "reti",
+          "start": 43.844,
+          "end": 44.024
+        },
+        {
+          "text": "molto",
+          "start": 44.124,
+          "end": 44.384
+        },
+        {
+          "text": "profonde.",
+          "start": 44.424,
+          "end": 44.884
+        }
+      ]
+    },
+    {
+      "start": 45.564,
+      "end": 48.585,
+      "text": "La connessione residua somma l'ingresso all'uscita:",
+      "words": [
+        {
+          "text": "La",
+          "start": 45.564,
+          "end": 45.644
+        },
+        {
+          "text": "connessione",
+          "start": 45.684,
+          "end": 46.204
+        },
+        {
+          "text": "residua",
+          "start": 46.244,
+          "end": 46.704
+        },
+        {
+          "text": "somma",
+          "start": 47.004,
+          "end": 47.244
+        },
+        {
+          "text": "l'ingresso",
+          "start": 47.304,
+          "end": 47.884
+        },
+        {
+          "text": "all'uscita:",
+          "start": 48.024,
+          "end": 48.585
+        }
+      ]
+    },
+    {
+      "start": 49.165,
+      "end": 53.045,
+      "text": "lo strato impara solo una correzione, e il gradiente ha una corsia diretta.",
+      "words": [
+        {
+          "text": "lo",
+          "start": 49.165,
+          "end": 49.225
+        },
+        {
+          "text": "strato",
+          "start": 49.265,
+          "end": 49.525
+        },
+        {
+          "text": "impara",
+          "start": 49.545,
+          "end": 49.785
+        },
+        {
+          "text": "solo",
+          "start": 49.845,
+          "end": 50.005
+        },
+        {
+          "text": "una",
+          "start": 50.045,
+          "end": 50.145
+        },
+        {
+          "text": "correzione,",
+          "start": 50.185,
+          "end": 50.785
+        },
+        {
+          "text": "e",
+          "start": 51.165,
+          "end": 51.205
+        },
+        {
+          "text": "il",
+          "start": 51.285,
+          "end": 51.345
+        },
+        {
+          "text": "gradiente",
+          "start": 51.385,
+          "end": 51.965
+        },
+        {
+          "text": "ha",
+          "start": 52.105,
+          "end": 52.145
+        },
+        {
+          "text": "una",
+          "start": 52.225,
+          "end": 52.325
+        },
+        {
+          "text": "corsia",
+          "start": 52.365,
+          "end": 52.645
+        },
+        {
+          "text": "diretta.",
+          "start": 52.665,
+          "end": 53.045
+        }
+      ]
+    }
+  ]
+}

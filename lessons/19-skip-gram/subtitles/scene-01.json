@@ -1,0 +1,794 @@
+{
+  "duration": 49.23,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 2.06,
+      "text": "Word2vec parte da un'idea furba.",
+      "words": [
+        {
+          "text": "Word2vec",
+          "start": 0.04,
+          "end": 0.7
+        },
+        {
+          "text": "parte",
+          "start": 0.96,
+          "end": 1.22
+        },
+        {
+          "text": "da",
+          "start": 1.26,
+          "end": 1.32
+        },
+        {
+          "text": "un'idea",
+          "start": 1.36,
+          "end": 1.66
+        },
+        {
+          "text": "furba.",
+          "start": 1.7,
+          "end": 2.06
+        }
+      ]
+    },
+    {
+      "start": 2.661,
+      "end": 5.781,
+      "text": "Invece di contare quante volte jam sta vicino ad apricot,",
+      "words": [
+        {
+          "text": "Invece",
+          "start": 2.661,
+          "end": 2.961
+        },
+        {
+          "text": "di",
+          "start": 3.001,
+          "end": 3.061
+        },
+        {
+          "text": "contare",
+          "start": 3.121,
+          "end": 3.461
+        },
+        {
+          "text": "quante",
+          "start": 3.541,
+          "end": 3.921
+        },
+        {
+          "text": "volte",
+          "start": 3.981,
+          "end": 4.341
+        },
+        {
+          "text": "jam",
+          "start": 4.421,
+          "end": 4.641
+        },
+        {
+          "text": "sta",
+          "start": 4.781,
+          "end": 4.881
+        },
+        {
+          "text": "vicino",
+          "start": 4.941,
+          "end": 5.201
+        },
+        {
+          "text": "ad",
+          "start": 5.221,
+          "end": 5.301
+        },
+        {
+          "text": "apricot,",
+          "start": 5.341,
+          "end": 5.781
+        }
+      ]
+    },
+    {
+      "start": 6.241,
+      "end": 7.121,
+      "text": "fai una domanda sì o no:",
+      "words": [
+        {
+          "text": "fai",
+          "start": 6.241,
+          "end": 6.361
+        },
+        {
+          "text": "una",
+          "start": 6.401,
+          "end": 6.481
+        },
+        {
+          "text": "domanda",
+          "start": 6.521,
+          "end": 6.781
+        },
+        {
+          "text": "sì",
+          "start": 6.821,
+          "end": 6.881
+        },
+        {
+          "text": "o",
+          "start": 6.941,
+          "end": 6.981
+        },
+        {
+          "text": "no:",
+          "start": 7.041,
+          "end": 7.121
+        }
+      ]
+    },
+    {
+      "start": 7.741,
+      "end": 9.902,
+      "text": "jam è un vero vicino di apricot?",
+      "words": [
+        {
+          "text": "jam",
+          "start": 7.741,
+          "end": 7.942
+        },
+        {
+          "text": "è",
+          "start": 8.202,
+          "end": 8.242
+        },
+        {
+          "text": "un",
+          "start": 8.382,
+          "end": 8.462
+        },
+        {
+          "text": "vero",
+          "start": 8.582,
+          "end": 8.862
+        },
+        {
+          "text": "vicino",
+          "start": 8.922,
+          "end": 9.322
+        },
+        {
+          "text": "di",
+          "start": 9.362,
+          "end": 9.422
+        },
+        {
+          "text": "apricot?",
+          "start": 9.502,
+          "end": 9.902
+        }
+      ]
+    },
+    {
+      "start": 10.482,
+      "end": 12.302,
+      "text": "E addestri un classificatore a rispondere.",
+      "words": [
+        {
+          "text": "E",
+          "start": 10.482,
+          "end": 10.522
+        },
+        {
+          "text": "addestri",
+          "start": 10.582,
+          "end": 10.962
+        },
+        {
+          "text": "un",
+          "start": 11.002,
+          "end": 11.062
+        },
+        {
+          "text": "classificatore",
+          "start": 11.102,
+          "end": 11.722
+        },
+        {
+          "text": "a",
+          "start": 11.762,
+          "end": 11.802
+        },
+        {
+          "text": "rispondere.",
+          "start": 11.822,
+          "end": 12.302
+        }
+      ]
+    },
+    {
+      "start": 13.083,
+      "end": 16.363,
+      "text": "In cambio ottieni vettori di trecento numeri, al posto di cinquantamila.",
+      "words": [
+        {
+          "text": "In",
+          "start": 13.083,
+          "end": 13.163
+        },
+        {
+          "text": "cambio",
+          "start": 13.183,
+          "end": 13.443
+        },
+        {
+          "text": "ottieni",
+          "start": 13.463,
+          "end": 13.743
+        },
+        {
+          "text": "vettori",
+          "start": 13.763,
+          "end": 14.063
+        },
+        {
+          "text": "di",
+          "start": 14.103,
+          "end": 14.163
+        },
+        {
+          "text": "trecento",
+          "start": 14.203,
+          "end": 14.603
+        },
+        {
+          "text": "numeri,",
+          "start": 14.643,
+          "end": 14.943
+        },
+        {
+          "text": "al",
+          "start": 15.163,
+          "end": 15.243
+        },
+        {
+          "text": "posto",
+          "start": 15.283,
+          "end": 15.503
+        },
+        {
+          "text": "di",
+          "start": 15.523,
+          "end": 15.583
+        },
+        {
+          "text": "cinquantamila.",
+          "start": 15.623,
+          "end": 16.363
+        }
+      ]
+    },
+    {
+      "start": 16.963,
+      "end": 19.744,
+      "text": "Più corti significa meno parametri per chi li usa dopo.",
+      "words": [
+        {
+          "text": "Più",
+          "start": 16.963,
+          "end": 17.063
+        },
+        {
+          "text": "corti",
+          "start": 17.123,
+          "end": 17.363
+        },
+        {
+          "text": "significa",
+          "start": 17.403,
+          "end": 17.863
+        },
+        {
+          "text": "meno",
+          "start": 18.103,
+          "end": 18.344
+        },
+        {
+          "text": "parametri",
+          "start": 18.404,
+          "end": 18.904
+        },
+        {
+          "text": "per",
+          "start": 18.924,
+          "end": 19.044
+        },
+        {
+          "text": "chi",
+          "start": 19.084,
+          "end": 19.164
+        },
+        {
+          "text": "li",
+          "start": 19.204,
+          "end": 19.264
+        },
+        {
+          "text": "usa",
+          "start": 19.324,
+          "end": 19.464
+        },
+        {
+          "text": "dopo.",
+          "start": 19.504,
+          "end": 19.744
+        }
+      ]
+    },
+    {
+      "start": 20.324,
+      "end": 24.365,
+      "text": "E in un vettore di conteggi car e automobile occupano due colonne che non si",
+      "words": [
+        {
+          "text": "E",
+          "start": 20.324,
+          "end": 20.364
+        },
+        {
+          "text": "in",
+          "start": 20.484,
+          "end": 20.564
+        },
+        {
+          "text": "un",
+          "start": 20.584,
+          "end": 20.664
+        },
+        {
+          "text": "vettore",
+          "start": 20.684,
+          "end": 20.984
+        },
+        {
+          "text": "di",
+          "start": 21.004,
+          "end": 21.064
+        },
+        {
+          "text": "conteggi",
+          "start": 21.104,
+          "end": 21.624
+        },
+        {
+          "text": "car",
+          "start": 21.824,
+          "end": 22.064
+        },
+        {
+          "text": "e",
+          "start": 22.184,
+          "end": 22.224
+        },
+        {
+          "text": "automobile",
+          "start": 22.284,
+          "end": 22.844
+        },
+        {
+          "text": "occupano",
+          "start": 22.964,
+          "end": 23.345
+        },
+        {
+          "text": "due",
+          "start": 23.465,
+          "end": 23.625
+        },
+        {
+          "text": "colonne",
+          "start": 23.685,
+          "end": 24.025
+        },
+        {
+          "text": "che",
+          "start": 24.065,
+          "end": 24.145
+        },
+        {
+          "text": "non",
+          "start": 24.165,
+          "end": 24.265
+        },
+        {
+          "text": "si",
+          "start": 24.305,
+          "end": 24.365
+        }
+      ]
+    },
+    {
+      "start": 24.405,
+      "end": 26.885,
+      "text": "parlano; in uno denso possono avvicinarsi.",
+      "words": [
+        {
+          "text": "parlano;",
+          "start": 24.405,
+          "end": 24.825
+        },
+        {
+          "text": "in",
+          "start": 25.325,
+          "end": 25.405
+        },
+        {
+          "text": "uno",
+          "start": 25.445,
+          "end": 25.565
+        },
+        {
+          "text": "denso",
+          "start": 25.605,
+          "end": 25.945
+        },
+        {
+          "text": "possono",
+          "start": 26.005,
+          "end": 26.285
+        },
+        {
+          "text": "avvicinarsi.",
+          "start": 26.305,
+          "end": 26.885
+        }
+      ]
+    },
+    {
+      "start": 27.865,
+      "end": 28.906,
+      "text": "Chi dà le risposte giuste?",
+      "words": [
+        {
+          "text": "Chi",
+          "start": 27.865,
+          "end": 27.965
+        },
+        {
+          "text": "dà",
+          "start": 28.045,
+          "end": 28.105
+        },
+        {
+          "text": "le",
+          "start": 28.185,
+          "end": 28.245
+        },
+        {
+          "text": "risposte",
+          "start": 28.285,
+          "end": 28.586
+        },
+        {
+          "text": "giuste?",
+          "start": 28.646,
+          "end": 28.906
+        }
+      ]
+    },
+    {
+      "start": 29.486,
+      "end": 30.146,
+      "text": "Il testo stesso.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 29.486,
+          "end": 29.566
+        },
+        {
+          "text": "testo",
+          "start": 29.586,
+          "end": 29.806
+        },
+        {
+          "text": "stesso.",
+          "start": 29.846,
+          "end": 30.146
+        }
+      ]
+    },
+    {
+      "start": 30.746,
+      "end": 33.466,
+      "text": "Se jam compare accanto ad apricot, la risposta è sì.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 30.746,
+          "end": 30.826
+        },
+        {
+          "text": "jam",
+          "start": 30.926,
+          "end": 31.106
+        },
+        {
+          "text": "compare",
+          "start": 31.186,
+          "end": 31.546
+        },
+        {
+          "text": "accanto",
+          "start": 31.586,
+          "end": 31.886
+        },
+        {
+          "text": "ad",
+          "start": 31.906,
+          "end": 31.986
+        },
+        {
+          "text": "apricot,",
+          "start": 32.026,
+          "end": 32.446
+        },
+        {
+          "text": "la",
+          "start": 32.746,
+          "end": 32.806
+        },
+        {
+          "text": "risposta",
+          "start": 32.846,
+          "end": 33.186
+        },
+        {
+          "text": "è",
+          "start": 33.266,
+          "end": 33.306
+        },
+        {
+          "text": "sì.",
+          "start": 33.366,
+          "end": 33.466
+        }
+      ]
+    },
+    {
+      "start": 33.927,
+      "end": 37.787,
+      "text": "Si chiama autosupervisione, ed è la stessa che addestrerà i grandi modelli.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 33.927,
+          "end": 33.987
+        },
+        {
+          "text": "chiama",
+          "start": 34.027,
+          "end": 34.227
+        },
+        {
+          "text": "autosupervisione,",
+          "start": 34.387,
+          "end": 35.447
+        },
+        {
+          "text": "ed",
+          "start": 35.867,
+          "end": 35.947
+        },
+        {
+          "text": "è",
+          "start": 35.967,
+          "end": 36.007
+        },
+        {
+          "text": "la",
+          "start": 36.047,
+          "end": 36.107
+        },
+        {
+          "text": "stessa",
+          "start": 36.167,
+          "end": 36.467
+        },
+        {
+          "text": "che",
+          "start": 36.507,
+          "end": 36.587
+        },
+        {
+          "text": "addestrerà",
+          "start": 36.607,
+          "end": 37.027
+        },
+        {
+          "text": "i",
+          "start": 37.087,
+          "end": 37.127
+        },
+        {
+          "text": "grandi",
+          "start": 37.107,
+          "end": 37.347
+        },
+        {
+          "text": "modelli.",
+          "start": 37.387,
+          "end": 37.787
+        }
+      ]
+    },
+    {
+      "start": 38.507,
+      "end": 39.348,
+      "text": "E adesso il trucco:",
+      "words": [
+        {
+          "text": "E",
+          "start": 38.507,
+          "end": 38.547
+        },
+        {
+          "text": "adesso",
+          "start": 38.607,
+          "end": 38.847
+        },
+        {
+          "text": "il",
+          "start": 38.888,
+          "end": 38.968
+        },
+        {
+          "text": "trucco:",
+          "start": 39.008,
+          "end": 39.348
+        }
+      ]
+    },
+    {
+      "start": 40.148,
+      "end": 42.648,
+      "text": "del classificatore, a noi, non importa niente.",
+      "words": [
+        {
+          "text": "del",
+          "start": 40.148,
+          "end": 40.268
+        },
+        {
+          "text": "classificatore,",
+          "start": 40.308,
+          "end": 41.048
+        },
+        {
+          "text": "a",
+          "start": 41.088,
+          "end": 41.128
+        },
+        {
+          "text": "noi,",
+          "start": 41.208,
+          "end": 41.428
+        },
+        {
+          "text": "non",
+          "start": 41.628,
+          "end": 41.768
+        },
+        {
+          "text": "importa",
+          "start": 41.788,
+          "end": 42.128
+        },
+        {
+          "text": "niente.",
+          "start": 42.188,
+          "end": 42.648
+        }
+      ]
+    },
+    {
+      "start": 43.108,
+      "end": 46.189,
+      "text": "Quando ha finito di imparare lo buttiamo, e ci teniamo i suoi pesi.",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 43.108,
+          "end": 43.328
+        },
+        {
+          "text": "ha",
+          "start": 43.328,
+          "end": 43.388
+        },
+        {
+          "text": "finito",
+          "start": 43.448,
+          "end": 43.728
+        },
+        {
+          "text": "di",
+          "start": 43.768,
+          "end": 43.808
+        },
+        {
+          "text": "imparare",
+          "start": 43.848,
+          "end": 44.229
+        },
+        {
+          "text": "lo",
+          "start": 44.269,
+          "end": 44.349
+        },
+        {
+          "text": "buttiamo,",
+          "start": 44.409,
+          "end": 44.929
+        },
+        {
+          "text": "e",
+          "start": 45.229,
+          "end": 45.269
+        },
+        {
+          "text": "ci",
+          "start": 45.309,
+          "end": 45.389
+        },
+        {
+          "text": "teniamo",
+          "start": 45.429,
+          "end": 45.669
+        },
+        {
+          "text": "i",
+          "start": 45.709,
+          "end": 45.749
+        },
+        {
+          "text": "suoi",
+          "start": 45.749,
+          "end": 45.889
+        },
+        {
+          "text": "pesi.",
+          "start": 45.909,
+          "end": 46.189
+        }
+      ]
+    },
+    {
+      "start": 46.709,
+      "end": 48.109,
+      "text": "Quelli sono gli embedding.",
+      "words": [
+        {
+          "text": "Quelli",
+          "start": 46.709,
+          "end": 47.089
+        },
+        {
+          "text": "sono",
+          "start": 47.289,
+          "end": 47.489
+        },
+        {
+          "text": "gli",
+          "start": 47.509,
+          "end": 47.609
+        },
+        {
+          "text": "embedding.",
+          "start": 47.649,
+          "end": 48.109
+        }
+      ]
+    }
+  ]
+}

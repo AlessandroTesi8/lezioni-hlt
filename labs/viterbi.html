@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Viterbi</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Viterbi</h1><p>Lezione 8 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Il reticolo, passo per passo</h2>
+<p class="lead">Modifica le tabelle o la frase. Le parole disponibili sono the, fans, watch, race.</p>
+<input type="text" id="vs" value="the fans watch the race" aria-label="Frase">
+<div class="row" style="margin-top:10px"><div class="col"><b>A · transizioni</b><div id="va"></div></div><div class="col"><b>B · emissioni</b><div id="vb"></div></div></div>
+<div class="btns"><button id="vn">Colonna successiva</button><button id="vf">Fino in fondo</button><button id="v0">Da capo</button></div>
+<div class="scroll"><canvas id="vc" width="860" height="270"></canvas></div>
+<div class="calc" id="vo"></div>
+</section>
+</main>
+<script>
+const T = ["DT", "NN", "VB"], W = ["the", "fans", "watch", "race"];
+const A0 = [[1, 0, 0], [0, 0.9, 0.1], [0, 0.5, 0.5], [0.5, 0.5, 0]], B0 = [[0.2, 0, 0, 0], [0, 0.1, 0.3, 0.1], [0, 0.2, 0.15, 0.3]];
+const inp = (v, k) => `<input type="number" step="0.05" min="0" max="1" value="${v}" data-k="${k}" style="width:64px">`;
+table($("#va"), ["da \\ a", ...T], A0.map((r, i) => [["&lt;s&gt;", ...T][i], ...r.map((v, j) => inp(v, `a${i}${j}`))]));
+table($("#vb"), ["", ...W], B0.map((r, i) => [T[i], ...r.map((v, j) => inp(v, `b${i}${j}`))]));
+const g = (k) => Number($(`[data-k=${k}]`).value) || 0;
+let step = 1;
+const fmt = (v) => (v === 0 ? "0" : v >= 0.001 ? +v.toPrecision(3) + "" : v.toExponential(2));
+const draw = () => {
+  const s = $("#vs").value.toLowerCase().split(/\s+/).filter((w) => W.includes(w)).slice(0, 8), L = s.length;
+  if (!L) return;
+  step = Math.min(step, L);
+  const v = [], bp = [];
+  s.forEach((w, t) => { v.push([]); bp.push([]); T.forEach((_, j) => { const b = g(`b${j}${W.indexOf(w)}`); if (!t) { v[0][j] = g(`a0${j}`) * b; bp[0][j] = -1; } else { const c = T.map((_, i) => v[t - 1][i] * g(`a${i + 1}${j}`)); const m = Math.max(...c); v[t][j] = m * b; bp[t][j] = c.indexOf(m); } }); });
+  const best = []; if (step === L) { let j = v[L - 1].indexOf(Math.max(...v[L - 1])); for (let t = L - 1; t >= 0; t--) { best[t] = j; j = bp[t][j]; } }
+  const c = $("#vc").getContext("2d"), X = (t) => 100 + (t * 720) / Math.max(1, L - 1) * (L > 1 ? 0.97 : 0), Y = (j) => 70 + j * 75;
+  c.fillStyle = "#fff"; c.fillRect(0, 0, 860, 270); c.textAlign = "center";
+  for (let t = 1; t < step; t++) T.forEach((_, j) => T.forEach((_, i) => { const p = v[t - 1][i] * g(`a${i + 1}${j}`) * (v[t][j] > 0); if (!p) return; const k = bp[t][j] === i, w = best[t] === j && best[t - 1] === i; c.strokeStyle = w ? "#c24f1c" : k ? "#2a6fdb" : "#d8dbe0"; c.lineWidth = w ? 4 : k ? 2 : 1; c.beginPath(); c.moveTo(X(t - 1) + 34, Y(i)); c.lineTo(X(t) - 34, Y(j)); c.stroke(); }));
+  s.forEach((w, t) => { c.fillStyle = "#1f2328"; c.font = "600 15px sans-serif"; c.fillText(w, X(t), 26); if (t >= step) return; T.forEach((n, j) => { const z = v[t][j] === 0; c.fillStyle = best[t] === j ? "#fbe3d8" : z ? "#f2f3f4" : "#e6eefb"; c.strokeStyle = best[t] === j ? "#c24f1c" : "#c9ccd1"; c.lineWidth = best[t] === j ? 2.5 : 1; c.beginPath(); c.roundRect(X(t) - 36, Y(j) - 20, 72, 40, 8); c.fill(); c.stroke(); c.fillStyle = z ? "#8a9097" : "#1f2328"; c.font = "600 12px sans-serif"; c.fillText(n, X(t), Y(j) - 5); c.font = "12px monospace"; c.fillText(fmt(v[t][j]), X(t), Y(j) + 12); }); });
+  const t = step - 1, w = s[t];
+  let o = T.map((n, j) => { const b = g(`b${j}${W.indexOf(w)}`); if (!t) return `v(${n}) = π ${g(`a0${j}`)} × B ${b} = ${fmt(v[0][j])}`; return `v(${n}) = max(${T.map((m, i) => `${m}: ${fmt(v[t - 1][i])}×${g(`a${i + 1}${j}`)}`).join(", ")}) × B ${b} = <b>${fmt(v[t][j])}</b>`; }).join("\n");
+  if (step === L) o += `\n\n<b>Percorso: ${best.map((j) => T[j]).join(" ")}</b>\nScegliendo parola per parola solo con B: ${s.map((x) => T[[0, 1, 2].sort((p, q) => g(`b${q}${W.indexOf(x)}`) - g(`b${p}${W.indexOf(x)}`))[0]]).join(" ")}`;
+  $("#vo").innerHTML = `parola ${step}: ${w}\n${o}`;
+};
+$("#vn").onclick = () => { step++; draw(); }; $("#vf").onclick = () => { step = 99; draw(); }; $("#v0").onclick = () => { step = 1; draw(); };
+$$("input").forEach((e) => e.addEventListener("input", draw)); draw();
+</script>
+</body></html>

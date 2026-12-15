@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="studio">
+<head>
+  <meta charset="UTF-8" /><meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F6F6F3" />
+  <title>Ripasso</title>
+  <script>/* tema prima del primo disegno: niente lampo chiaro */
+    try { for (const k in localStorage) if (k.endsWith("_theme_v1")) document.documentElement.dataset.theme = localStorage[k]; } catch {}
+  </script>
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-lia.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/themes.css" />
+  <link rel="stylesheet" href="css/study.css" />
+</head>
+<body>
+  <main class="rp">
+    <div class="rp-top"><a href="index.html">← Capitoli</a><div id="rp-theme" class="player-theme-compact"></div></div>
+    <h1>Ripasso</h1>
+    <div id="rp-tabs" class="rp-tabs" role="tablist" aria-label="Modalità di studio"></div>
+    <div id="rp-view"></div>
+  </main>
+  <footer class="credit">
+    Realizzato con <a href="https://github.com/fabiopsh/lectio-framework" target="_blank" rel="noopener">Lectio</a>,
+    il framework per videolezioni di Fabio Piscitelli. Esperimenti, quiz e ripasso aggiunti da Alessandro Tesi.
+    Appunti personali di studio basati sul corso di Antonio Carta, non sono materiale ufficiale.
+  </footer>
+  <script type="module" src="js/ripasso.js"></script>
+</body>
+</html>

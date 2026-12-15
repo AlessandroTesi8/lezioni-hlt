@@ -1,0 +1,816 @@
+{
+  "duration": 52.253,
+  "segments": [
+    {
+      "start": 0.244,
+      "end": 1.224,
+      "text": "Passiamo al discriminativo.",
+      "words": [
+        {
+          "text": "Passiamo",
+          "start": 0.244,
+          "end": 0.504
+        },
+        {
+          "text": "al",
+          "start": 0.524,
+          "end": 0.584
+        },
+        {
+          "text": "discriminativo.",
+          "start": 0.604,
+          "end": 1.224
+        }
+      ]
+    },
+    {
+      "start": 2.145,
+      "end": 3.365,
+      "text": "Ogni feature ha un peso.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 2.145,
+          "end": 2.305
+        },
+        {
+          "text": "feature",
+          "start": 2.385,
+          "end": 2.725
+        },
+        {
+          "text": "ha",
+          "start": 2.865,
+          "end": 2.925
+        },
+        {
+          "text": "un",
+          "start": 3.005,
+          "end": 3.065
+        },
+        {
+          "text": "peso.",
+          "start": 3.105,
+          "end": 3.365
+        }
+      ]
+    },
+    {
+      "start": 3.925,
+      "end": 5.705,
+      "text": "Awesome avrà un peso molto positivo,",
+      "words": [
+        {
+          "text": "Awesome",
+          "start": 3.925,
+          "end": 4.245
+        },
+        {
+          "text": "avrà",
+          "start": 4.365,
+          "end": 4.505
+        },
+        {
+          "text": "un",
+          "start": 4.565,
+          "end": 4.625
+        },
+        {
+          "text": "peso",
+          "start": 4.645,
+          "end": 4.865
+        },
+        {
+          "text": "molto",
+          "start": 4.985,
+          "end": 5.225
+        },
+        {
+          "text": "positivo,",
+          "start": 5.265,
+          "end": 5.705
+        }
+      ]
+    },
+    {
+      "start": 6.345,
+      "end": 7.646,
+      "text": "abysmal molto negativo.",
+      "words": [
+        {
+          "text": "abysmal",
+          "start": 6.345,
+          "end": 6.785
+        },
+        {
+          "text": "molto",
+          "start": 6.965,
+          "end": 7.205
+        },
+        {
+          "text": "negativo.",
+          "start": 7.245,
+          "end": 7.646
+        }
+      ]
+    },
+    {
+      "start": 8.446,
+      "end": 11.806,
+      "text": "Moltiplichi, sommi, aggiungi il bias, e ottieni z:",
+      "words": [
+        {
+          "text": "Moltiplichi,",
+          "start": 8.446,
+          "end": 9.026
+        },
+        {
+          "text": "sommi,",
+          "start": 9.306,
+          "end": 9.646
+        },
+        {
+          "text": "aggiungi",
+          "start": 10.026,
+          "end": 10.386
+        },
+        {
+          "text": "il",
+          "start": 10.426,
+          "end": 10.486
+        },
+        {
+          "text": "bias,",
+          "start": 10.526,
+          "end": 10.986
+        },
+        {
+          "text": "e",
+          "start": 11.226,
+          "end": 11.266
+        },
+        {
+          "text": "ottieni",
+          "start": 11.306,
+          "end": 11.646
+        },
+        {
+          "text": "z:",
+          "start": 11.766,
+          "end": 11.806
+        }
+      ]
+    },
+    {
+      "start": 12.586,
+      "end": 14.947,
+      "text": "il totale delle prove a favore della classe positiva.",
+      "words": [
+        {
+          "text": "il",
+          "start": 12.586,
+          "end": 12.666
+        },
+        {
+          "text": "totale",
+          "start": 12.746,
+          "end": 13.126
+        },
+        {
+          "text": "delle",
+          "start": 13.226,
+          "end": 13.406
+        },
+        {
+          "text": "prove",
+          "start": 13.427,
+          "end": 13.647
+        },
+        {
+          "text": "a",
+          "start": 13.687,
+          "end": 13.727
+        },
+        {
+          "text": "favore",
+          "start": 13.767,
+          "end": 14.027
+        },
+        {
+          "text": "della",
+          "start": 14.067,
+          "end": 14.207
+        },
+        {
+          "text": "classe",
+          "start": 14.227,
+          "end": 14.487
+        },
+        {
+          "text": "positiva.",
+          "start": 14.527,
+          "end": 14.947
+        }
+      ]
+    },
+    {
+      "start": 15.687,
+      "end": 19.568,
+      "text": "Ma z può essere meno cinquanta, o tremila, e noi vogliamo una probabilità.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 15.687,
+          "end": 15.747
+        },
+        {
+          "text": "z",
+          "start": 15.827,
+          "end": 15.867
+        },
+        {
+          "text": "può",
+          "start": 16.047,
+          "end": 16.127
+        },
+        {
+          "text": "essere",
+          "start": 16.187,
+          "end": 16.467
+        },
+        {
+          "text": "meno",
+          "start": 16.567,
+          "end": 16.747
+        },
+        {
+          "text": "cinquanta,",
+          "start": 16.787,
+          "end": 17.327
+        },
+        {
+          "text": "o",
+          "start": 17.387,
+          "end": 17.427
+        },
+        {
+          "text": "tremila,",
+          "start": 17.467,
+          "end": 17.867
+        },
+        {
+          "text": "e",
+          "start": 18.347,
+          "end": 18.387
+        },
+        {
+          "text": "noi",
+          "start": 18.447,
+          "end": 18.567
+        },
+        {
+          "text": "vogliamo",
+          "start": 18.607,
+          "end": 18.887
+        },
+        {
+          "text": "una",
+          "start": 18.907,
+          "end": 19.027
+        },
+        {
+          "text": "probabilità.",
+          "start": 19.067,
+          "end": 19.568
+        }
+      ]
+    },
+    {
+      "start": 20.368,
+      "end": 22.188,
+      "text": "La sigmoide la schiaccia fra zero e uno.",
+      "words": [
+        {
+          "text": "La",
+          "start": 20.368,
+          "end": 20.428
+        },
+        {
+          "text": "sigmoide",
+          "start": 20.488,
+          "end": 20.948
+        },
+        {
+          "text": "la",
+          "start": 21.108,
+          "end": 21.168
+        },
+        {
+          "text": "schiaccia",
+          "start": 21.208,
+          "end": 21.488
+        },
+        {
+          "text": "fra",
+          "start": 21.528,
+          "end": 21.608
+        },
+        {
+          "text": "zero",
+          "start": 21.708,
+          "end": 21.888
+        },
+        {
+          "text": "e",
+          "start": 21.928,
+          "end": 21.968
+        },
+        {
+          "text": "uno.",
+          "start": 22.028,
+          "end": 22.188
+        }
+      ]
+    },
+    {
+      "start": 22.848,
+      "end": 25.909,
+      "text": "Vicino allo zero è quasi una retta, agli estremi si appiattisce:",
+      "words": [
+        {
+          "text": "Vicino",
+          "start": 22.848,
+          "end": 23.088
+        },
+        {
+          "text": "allo",
+          "start": 23.108,
+          "end": 23.228
+        },
+        {
+          "text": "zero",
+          "start": 23.288,
+          "end": 23.488
+        },
+        {
+          "text": "è",
+          "start": 23.548,
+          "end": 23.588
+        },
+        {
+          "text": "quasi",
+          "start": 23.648,
+          "end": 23.888
+        },
+        {
+          "text": "una",
+          "start": 23.928,
+          "end": 24.028
+        },
+        {
+          "text": "retta,",
+          "start": 24.068,
+          "end": 24.368
+        },
+        {
+          "text": "agli",
+          "start": 24.788,
+          "end": 24.928
+        },
+        {
+          "text": "estremi",
+          "start": 24.948,
+          "end": 25.228
+        },
+        {
+          "text": "si",
+          "start": 25.269,
+          "end": 25.329
+        },
+        {
+          "text": "appiattisce:",
+          "start": 25.369,
+          "end": 25.909
+        }
+      ]
+    },
+    {
+      "start": 26.489,
+      "end": 27.829,
+      "text": "le prove in più contano sempre meno.",
+      "words": [
+        {
+          "text": "le",
+          "start": 26.489,
+          "end": 26.569
+        },
+        {
+          "text": "prove",
+          "start": 26.589,
+          "end": 26.749
+        },
+        {
+          "text": "in",
+          "start": 26.769,
+          "end": 26.829
+        },
+        {
+          "text": "più",
+          "start": 26.829,
+          "end": 26.929
+        },
+        {
+          "text": "contano",
+          "start": 26.989,
+          "end": 27.289
+        },
+        {
+          "text": "sempre",
+          "start": 27.349,
+          "end": 27.589
+        },
+        {
+          "text": "meno.",
+          "start": 27.629,
+          "end": 27.829
+        }
+      ]
+    },
+    {
+      "start": 28.669,
+      "end": 30.069,
+      "text": "Tre proprietà da avere in tasca.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 28.669,
+          "end": 28.769
+        },
+        {
+          "text": "proprietà",
+          "start": 28.829,
+          "end": 29.169
+        },
+        {
+          "text": "da",
+          "start": 29.389,
+          "end": 29.449
+        },
+        {
+          "text": "avere",
+          "start": 29.469,
+          "end": 29.629
+        },
+        {
+          "text": "in",
+          "start": 29.669,
+          "end": 29.729
+        },
+        {
+          "text": "tasca.",
+          "start": 29.749,
+          "end": 30.069
+        }
+      ]
+    },
+    {
+      "start": 31.129,
+      "end": 33.87,
+      "text": "La probabilità dell'altra classe è sigma di meno z.",
+      "words": [
+        {
+          "text": "La",
+          "start": 31.129,
+          "end": 31.21
+        },
+        {
+          "text": "probabilità",
+          "start": 31.25,
+          "end": 31.73
+        },
+        {
+          "text": "dell'altra",
+          "start": 31.89,
+          "end": 32.25
+        },
+        {
+          "text": "classe",
+          "start": 32.29,
+          "end": 32.69
+        },
+        {
+          "text": "è",
+          "start": 32.87,
+          "end": 32.91
+        },
+        {
+          "text": "sigma",
+          "start": 33.07,
+          "end": 33.35
+        },
+        {
+          "text": "di",
+          "start": 33.43,
+          "end": 33.49
+        },
+        {
+          "text": "meno",
+          "start": 33.57,
+          "end": 33.75
+        },
+        {
+          "text": "z.",
+          "start": 33.83,
+          "end": 33.87
+        }
+      ]
+    },
+    {
+      "start": 34.93,
+      "end": 36.83,
+      "text": "Invertendo la sigmoide ottieni il logit:",
+      "words": [
+        {
+          "text": "Invertendo",
+          "start": 34.93,
+          "end": 35.37
+        },
+        {
+          "text": "la",
+          "start": 35.41,
+          "end": 35.47
+        },
+        {
+          "text": "sigmoide",
+          "start": 35.51,
+          "end": 35.95
+        },
+        {
+          "text": "ottieni",
+          "start": 35.99,
+          "end": 36.29
+        },
+        {
+          "text": "il",
+          "start": 36.35,
+          "end": 36.41
+        },
+        {
+          "text": "logit:",
+          "start": 36.45,
+          "end": 36.83
+        }
+      ]
+    },
+    {
+      "start": 37.511,
+      "end": 40.271,
+      "text": "z è il logaritmo del rapporto fra le due probabilità.",
+      "words": [
+        {
+          "text": "z",
+          "start": 37.511,
+          "end": 37.551
+        },
+        {
+          "text": "è",
+          "start": 37.951,
+          "end": 37.991
+        },
+        {
+          "text": "il",
+          "start": 38.031,
+          "end": 38.091
+        },
+        {
+          "text": "logaritmo",
+          "start": 38.131,
+          "end": 38.631
+        },
+        {
+          "text": "del",
+          "start": 38.691,
+          "end": 38.811
+        },
+        {
+          "text": "rapporto",
+          "start": 38.851,
+          "end": 39.311
+        },
+        {
+          "text": "fra",
+          "start": 39.331,
+          "end": 39.451
+        },
+        {
+          "text": "le",
+          "start": 39.531,
+          "end": 39.571
+        },
+        {
+          "text": "due",
+          "start": 39.611,
+          "end": 39.731
+        },
+        {
+          "text": "probabilità.",
+          "start": 39.771,
+          "end": 40.271
+        }
+      ]
+    },
+    {
+      "start": 41.131,
+      "end": 43.712,
+      "text": "Ogni unità in più moltiplica quel rapporto per e.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 41.131,
+          "end": 41.331
+        },
+        {
+          "text": "unità",
+          "start": 41.391,
+          "end": 41.611
+        },
+        {
+          "text": "in",
+          "start": 41.711,
+          "end": 41.771
+        },
+        {
+          "text": "più",
+          "start": 41.831,
+          "end": 41.971
+        },
+        {
+          "text": "moltiplica",
+          "start": 42.251,
+          "end": 42.751
+        },
+        {
+          "text": "quel",
+          "start": 42.791,
+          "end": 42.931
+        },
+        {
+          "text": "rapporto",
+          "start": 42.951,
+          "end": 43.312
+        },
+        {
+          "text": "per",
+          "start": 43.352,
+          "end": 43.512
+        },
+        {
+          "text": "e.",
+          "start": 43.672,
+          "end": 43.712
+        }
+      ]
+    },
+    {
+      "start": 44.592,
+      "end": 47.392,
+      "text": "E il confine di decisione sta dove z vale zero:",
+      "words": [
+        {
+          "text": "E",
+          "start": 44.592,
+          "end": 44.632
+        },
+        {
+          "text": "il",
+          "start": 44.692,
+          "end": 44.772
+        },
+        {
+          "text": "confine",
+          "start": 44.832,
+          "end": 45.332
+        },
+        {
+          "text": "di",
+          "start": 45.372,
+          "end": 45.432
+        },
+        {
+          "text": "decisione",
+          "start": 45.472,
+          "end": 46.032
+        },
+        {
+          "text": "sta",
+          "start": 46.192,
+          "end": 46.312
+        },
+        {
+          "text": "dove",
+          "start": 46.412,
+          "end": 46.552
+        },
+        {
+          "text": "z",
+          "start": 46.632,
+          "end": 46.672
+        },
+        {
+          "text": "vale",
+          "start": 46.892,
+          "end": 47.052
+        },
+        {
+          "text": "zero:",
+          "start": 47.132,
+          "end": 47.392
+        }
+      ]
+    },
+    {
+      "start": 47.732,
+      "end": 48.332,
+      "text": "un iperpiano.",
+      "words": [
+        {
+          "text": "un",
+          "start": 47.732,
+          "end": 47.812
+        },
+        {
+          "text": "iperpiano.",
+          "start": 47.832,
+          "end": 48.332
+        }
+      ]
+    },
+    {
+      "start": 48.852,
+      "end": 51.753,
+      "text": "Per questo si dice lineare, anche se la sigmoide è una curva.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 48.852,
+          "end": 48.953
+        },
+        {
+          "text": "questo",
+          "start": 48.973,
+          "end": 49.173
+        },
+        {
+          "text": "si",
+          "start": 49.213,
+          "end": 49.273
+        },
+        {
+          "text": "dice",
+          "start": 49.313,
+          "end": 49.473
+        },
+        {
+          "text": "lineare,",
+          "start": 49.533,
+          "end": 49.953
+        },
+        {
+          "text": "anche",
+          "start": 50.273,
+          "end": 50.453
+        },
+        {
+          "text": "se",
+          "start": 50.493,
+          "end": 50.573
+        },
+        {
+          "text": "la",
+          "start": 50.613,
+          "end": 50.653
+        },
+        {
+          "text": "sigmoide",
+          "start": 50.693,
+          "end": 51.153
+        },
+        {
+          "text": "è",
+          "start": 51.273,
+          "end": 51.313
+        },
+        {
+          "text": "una",
+          "start": 51.353,
+          "end": 51.453
+        },
+        {
+          "text": "curva.",
+          "start": 51.493,
+          "end": 51.753
+        }
+      ]
+    }
+  ]
+}

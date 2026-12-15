@@ -1,0 +1,886 @@
+{
+  "duration": 61.985,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 2.52,
+      "text": "Nel tagging ogni parola ha un'etichetta.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 0.08,
+          "end": 0.24
+        },
+        {
+          "text": "tagging",
+          "start": 0.3,
+          "end": 0.74
+        },
+        {
+          "text": "ogni",
+          "start": 0.98,
+          "end": 1.24
+        },
+        {
+          "text": "parola",
+          "start": 1.3,
+          "end": 1.66
+        },
+        {
+          "text": "ha",
+          "start": 1.78,
+          "end": 1.84
+        },
+        {
+          "text": "un'etichetta.",
+          "start": 1.92,
+          "end": 2.52
+        }
+      ]
+    },
+    {
+      "start": 3.28,
+      "end": 6.321,
+      "text": "Nelle entità no: una può essere lunga tre parole,",
+      "words": [
+        {
+          "text": "Nelle",
+          "start": 3.28,
+          "end": 3.48
+        },
+        {
+          "text": "entità",
+          "start": 3.52,
+          "end": 3.82
+        },
+        {
+          "text": "no:",
+          "start": 4.08,
+          "end": 4.16
+        },
+        {
+          "text": "una",
+          "start": 4.88,
+          "end": 5.04
+        },
+        {
+          "text": "può",
+          "start": 5.16,
+          "end": 5.24
+        },
+        {
+          "text": "essere",
+          "start": 5.28,
+          "end": 5.54
+        },
+        {
+          "text": "lunga",
+          "start": 5.58,
+          "end": 5.82
+        },
+        {
+          "text": "tre",
+          "start": 5.86,
+          "end": 5.96
+        },
+        {
+          "text": "parole,",
+          "start": 6.02,
+          "end": 6.321
+        }
+      ]
+    },
+    {
+      "start": 6.961,
+      "end": 9.601,
+      "text": "e quasi tutte le parole del testo non ne fanno parte.",
+      "words": [
+        {
+          "text": "e",
+          "start": 6.961,
+          "end": 7.001
+        },
+        {
+          "text": "quasi",
+          "start": 7.121,
+          "end": 7.421
+        },
+        {
+          "text": "tutte",
+          "start": 7.461,
+          "end": 7.681
+        },
+        {
+          "text": "le",
+          "start": 7.721,
+          "end": 7.781
+        },
+        {
+          "text": "parole",
+          "start": 7.801,
+          "end": 8.061
+        },
+        {
+          "text": "del",
+          "start": 8.101,
+          "end": 8.221
+        },
+        {
+          "text": "testo",
+          "start": 8.281,
+          "end": 8.601
+        },
+        {
+          "text": "non",
+          "start": 8.741,
+          "end": 8.861
+        },
+        {
+          "text": "ne",
+          "start": 8.901,
+          "end": 8.961
+        },
+        {
+          "text": "fanno",
+          "start": 9.021,
+          "end": 9.241
+        },
+        {
+          "text": "parte.",
+          "start": 9.281,
+          "end": 9.601
+        }
+      ]
+    },
+    {
+      "start": 10.421,
+      "end": 11.521,
+      "text": "Devi trovare dove inizia,",
+      "words": [
+        {
+          "text": "Devi",
+          "start": 10.421,
+          "end": 10.581
+        },
+        {
+          "text": "trovare",
+          "start": 10.621,
+          "end": 10.921
+        },
+        {
+          "text": "dove",
+          "start": 10.981,
+          "end": 11.141
+        },
+        {
+          "text": "inizia,",
+          "start": 11.181,
+          "end": 11.521
+        }
+      ]
+    },
+    {
+      "start": 12.161,
+      "end": 14.001,
+      "text": "dove finisce, e di che tipo è.",
+      "words": [
+        {
+          "text": "dove",
+          "start": 12.161,
+          "end": 12.321
+        },
+        {
+          "text": "finisce,",
+          "start": 12.361,
+          "end": 12.741
+        },
+        {
+          "text": "e",
+          "start": 13.301,
+          "end": 13.341
+        },
+        {
+          "text": "di",
+          "start": 13.441,
+          "end": 13.501
+        },
+        {
+          "text": "che",
+          "start": 13.541,
+          "end": 13.621
+        },
+        {
+          "text": "tipo",
+          "start": 13.681,
+          "end": 13.881
+        },
+        {
+          "text": "è.",
+          "start": 13.961,
+          "end": 14.001
+        }
+      ]
+    },
+    {
+      "start": 14.841,
+      "end": 16.281,
+      "text": "E lo stesso nome cambia tipo:",
+      "words": [
+        {
+          "text": "E",
+          "start": 14.841,
+          "end": 14.881
+        },
+        {
+          "text": "lo",
+          "start": 14.981,
+          "end": 15.081
+        },
+        {
+          "text": "stesso",
+          "start": 15.161,
+          "end": 15.521
+        },
+        {
+          "text": "nome",
+          "start": 15.561,
+          "end": 15.721
+        },
+        {
+          "text": "cambia",
+          "start": 15.781,
+          "end": 16.021
+        },
+        {
+          "text": "tipo:",
+          "start": 16.061,
+          "end": 16.281
+        }
+      ]
+    },
+    {
+      "start": 17.021,
+      "end": 20.602,
+      "text": "JFK è una persona, un aeroporto, o una scuola.",
+      "words": [
+        {
+          "text": "JFK",
+          "start": 17.021,
+          "end": 17.361
+        },
+        {
+          "text": "è",
+          "start": 17.721,
+          "end": 17.761
+        },
+        {
+          "text": "una",
+          "start": 17.821,
+          "end": 17.941
+        },
+        {
+          "text": "persona,",
+          "start": 17.981,
+          "end": 18.461
+        },
+        {
+          "text": "un",
+          "start": 18.922,
+          "end": 19.022
+        },
+        {
+          "text": "aeroporto,",
+          "start": 19.062,
+          "end": 19.682
+        },
+        {
+          "text": "o",
+          "start": 20.082,
+          "end": 20.122
+        },
+        {
+          "text": "una",
+          "start": 20.162,
+          "end": 20.262
+        },
+        {
+          "text": "scuola.",
+          "start": 20.322,
+          "end": 20.602
+        }
+      ]
+    },
+    {
+      "start": 21.902,
+      "end": 26.662,
+      "text": "Il trucco è lo schema BIO, che trasforma il problema in etichettatura parola per parola.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 21.902,
+          "end": 21.982
+        },
+        {
+          "text": "trucco",
+          "start": 22.002,
+          "end": 22.282
+        },
+        {
+          "text": "è",
+          "start": 22.422,
+          "end": 22.462
+        },
+        {
+          "text": "lo",
+          "start": 22.542,
+          "end": 22.622
+        },
+        {
+          "text": "schema",
+          "start": 22.642,
+          "end": 22.942
+        },
+        {
+          "text": "BIO,",
+          "start": 23.202,
+          "end": 23.422
+        },
+        {
+          "text": "che",
+          "start": 23.882,
+          "end": 23.942
+        },
+        {
+          "text": "trasforma",
+          "start": 23.982,
+          "end": 24.362
+        },
+        {
+          "text": "il",
+          "start": 24.402,
+          "end": 24.462
+        },
+        {
+          "text": "problema",
+          "start": 24.502,
+          "end": 24.862
+        },
+        {
+          "text": "in",
+          "start": 25.002,
+          "end": 25.082
+        },
+        {
+          "text": "etichettatura",
+          "start": 25.122,
+          "end": 25.782
+        },
+        {
+          "text": "parola",
+          "start": 25.902,
+          "end": 26.162
+        },
+        {
+          "text": "per",
+          "start": 26.202,
+          "end": 26.302
+        },
+        {
+          "text": "parola.",
+          "start": 26.362,
+          "end": 26.662
+        }
+      ]
+    },
+    {
+      "start": 27.602,
+      "end": 30.682,
+      "text": "B segna l'inizio, I la continuazione,",
+      "words": [
+        {
+          "text": "B",
+          "start": 27.602,
+          "end": 27.642
+        },
+        {
+          "text": "segna",
+          "start": 28.002,
+          "end": 28.242
+        },
+        {
+          "text": "l'inizio,",
+          "start": 28.262,
+          "end": 28.722
+        },
+        {
+          "text": "I",
+          "start": 29.462,
+          "end": 29.502
+        },
+        {
+          "text": "la",
+          "start": 29.822,
+          "end": 29.902
+        },
+        {
+          "text": "continuazione,",
+          "start": 29.962,
+          "end": 30.682
+        }
+      ]
+    },
+    {
+      "start": 31.242,
+      "end": 32.223,
+      "text": "O tutto il resto.",
+      "words": [
+        {
+          "text": "O",
+          "start": 31.242,
+          "end": 31.282
+        },
+        {
+          "text": "tutto",
+          "start": 31.563,
+          "end": 31.783
+        },
+        {
+          "text": "il",
+          "start": 31.823,
+          "end": 31.883
+        },
+        {
+          "text": "resto.",
+          "start": 31.943,
+          "end": 32.223
+        }
+      ]
+    },
+    {
+      "start": 33.363,
+      "end": 35.963,
+      "text": "La B serve quando due entità dello stesso tipo si toccano:",
+      "words": [
+        {
+          "text": "La",
+          "start": 33.363,
+          "end": 33.443
+        },
+        {
+          "text": "B",
+          "start": 33.503,
+          "end": 33.543
+        },
+        {
+          "text": "serve",
+          "start": 33.703,
+          "end": 33.943
+        },
+        {
+          "text": "quando",
+          "start": 33.983,
+          "end": 34.203
+        },
+        {
+          "text": "due",
+          "start": 34.283,
+          "end": 34.423
+        },
+        {
+          "text": "entità",
+          "start": 34.463,
+          "end": 34.723
+        },
+        {
+          "text": "dello",
+          "start": 34.783,
+          "end": 34.943
+        },
+        {
+          "text": "stesso",
+          "start": 34.983,
+          "end": 35.223
+        },
+        {
+          "text": "tipo",
+          "start": 35.263,
+          "end": 35.423
+        },
+        {
+          "text": "si",
+          "start": 35.483,
+          "end": 35.563
+        },
+        {
+          "text": "toccano:",
+          "start": 35.603,
+          "end": 35.963
+        }
+      ]
+    },
+    {
+      "start": 36.463,
+      "end": 37.623,
+      "text": "senza, le incolleresti.",
+      "words": [
+        {
+          "text": "senza,",
+          "start": 36.463,
+          "end": 36.723
+        },
+        {
+          "text": "le",
+          "start": 36.903,
+          "end": 36.983
+        },
+        {
+          "text": "incolleresti.",
+          "start": 37.023,
+          "end": 37.623
+        }
+      ]
+    },
+    {
+      "start": 38.383,
+      "end": 41.383,
+      "text": "Con n tipi hai due n più uno etichette.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 38.383,
+          "end": 38.603
+        },
+        {
+          "text": "n",
+          "start": 39.023,
+          "end": 39.063
+        },
+        {
+          "text": "tipi",
+          "start": 39.163,
+          "end": 39.423
+        },
+        {
+          "text": "hai",
+          "start": 39.603,
+          "end": 39.803
+        },
+        {
+          "text": "due",
+          "start": 39.943,
+          "end": 40.123
+        },
+        {
+          "text": "n",
+          "start": 40.343,
+          "end": 40.383
+        },
+        {
+          "text": "più",
+          "start": 40.483,
+          "end": 40.583
+        },
+        {
+          "text": "uno",
+          "start": 40.683,
+          "end": 40.823
+        },
+        {
+          "text": "etichette.",
+          "start": 40.903,
+          "end": 41.383
+        }
+      ]
+    },
+    {
+      "start": 42.243,
+      "end": 44.464,
+      "text": "Ci sono varianti più povere e più ricche.",
+      "words": [
+        {
+          "text": "Ci",
+          "start": 42.243,
+          "end": 42.323
+        },
+        {
+          "text": "sono",
+          "start": 42.383,
+          "end": 42.543
+        },
+        {
+          "text": "varianti",
+          "start": 42.583,
+          "end": 42.983
+        },
+        {
+          "text": "più",
+          "start": 43.163,
+          "end": 43.263
+        },
+        {
+          "text": "povere",
+          "start": 43.343,
+          "end": 43.683
+        },
+        {
+          "text": "e",
+          "start": 43.984,
+          "end": 44.024
+        },
+        {
+          "text": "più",
+          "start": 44.044,
+          "end": 44.144
+        },
+        {
+          "text": "ricche.",
+          "start": 44.224,
+          "end": 44.464
+        }
+      ]
+    },
+    {
+      "start": 45.424,
+      "end": 47.284,
+      "text": "Alla valutazione si guarda l'entità intera.",
+      "words": [
+        {
+          "text": "Alla",
+          "start": 45.424,
+          "end": 45.584
+        },
+        {
+          "text": "valutazione",
+          "start": 45.624,
+          "end": 46.164
+        },
+        {
+          "text": "si",
+          "start": 46.244,
+          "end": 46.304
+        },
+        {
+          "text": "guarda",
+          "start": 46.344,
+          "end": 46.584
+        },
+        {
+          "text": "l'entità",
+          "start": 46.624,
+          "end": 46.904
+        },
+        {
+          "text": "intera.",
+          "start": 46.964,
+          "end": 47.284
+        }
+      ]
+    },
+    {
+      "start": 47.704,
+      "end": 52.384,
+      "text": "Se trovi Jane invece di Jane Villanueva, hai segnalato una cosa sbagliata e ne hai",
+      "words": [
+        {
+          "text": "Se",
+          "start": 47.704,
+          "end": 47.764
+        },
+        {
+          "text": "trovi",
+          "start": 47.804,
+          "end": 48.024
+        },
+        {
+          "text": "Jane",
+          "start": 48.244,
+          "end": 48.604
+        },
+        {
+          "text": "invece",
+          "start": 48.844,
+          "end": 49.144
+        },
+        {
+          "text": "di",
+          "start": 49.184,
+          "end": 49.264
+        },
+        {
+          "text": "Jane",
+          "start": 49.344,
+          "end": 49.564
+        },
+        {
+          "text": "Villanueva,",
+          "start": 49.584,
+          "end": 50.084
+        },
+        {
+          "text": "hai",
+          "start": 50.484,
+          "end": 50.604
+        },
+        {
+          "text": "segnalato",
+          "start": 50.664,
+          "end": 51.024
+        },
+        {
+          "text": "una",
+          "start": 51.064,
+          "end": 51.164
+        },
+        {
+          "text": "cosa",
+          "start": 51.184,
+          "end": 51.364
+        },
+        {
+          "text": "sbagliata",
+          "start": 51.424,
+          "end": 51.924
+        },
+        {
+          "text": "e",
+          "start": 52.104,
+          "end": 52.144
+        },
+        {
+          "text": "ne",
+          "start": 52.184,
+          "end": 52.264
+        },
+        {
+          "text": "hai",
+          "start": 52.284,
+          "end": 52.384
+        }
+      ]
+    },
+    {
+      "start": 52.424,
+      "end": 56.164,
+      "text": "persa una giusta: un falso positivo e un falso negativo insieme.",
+      "words": [
+        {
+          "text": "persa",
+          "start": 52.424,
+          "end": 52.664
+        },
+        {
+          "text": "una",
+          "start": 52.704,
+          "end": 52.804
+        },
+        {
+          "text": "giusta:",
+          "start": 52.864,
+          "end": 53.164
+        },
+        {
+          "text": "un",
+          "start": 53.704,
+          "end": 53.784
+        },
+        {
+          "text": "falso",
+          "start": 53.824,
+          "end": 54.084
+        },
+        {
+          "text": "positivo",
+          "start": 54.124,
+          "end": 54.564
+        },
+        {
+          "text": "e",
+          "start": 54.784,
+          "end": 54.824
+        },
+        {
+          "text": "un",
+          "start": 54.924,
+          "end": 55.004
+        },
+        {
+          "text": "falso",
+          "start": 55.044,
+          "end": 55.304
+        },
+        {
+          "text": "negativo",
+          "start": 55.344,
+          "end": 55.704
+        },
+        {
+          "text": "insieme.",
+          "start": 55.764,
+          "end": 56.164
+        }
+      ]
+    },
+    {
+      "start": 57.245,
+      "end": 61.485,
+      "text": "L'accuratezza parola per parola, piena di O, sarebbe lusinghiera e inutile.",
+      "words": [
+        {
+          "text": "L'accuratezza",
+          "start": 57.245,
+          "end": 57.785
+        },
+        {
+          "text": "parola",
+          "start": 57.845,
+          "end": 58.105
+        },
+        {
+          "text": "per",
+          "start": 58.145,
+          "end": 58.245
+        },
+        {
+          "text": "parola,",
+          "start": 58.305,
+          "end": 58.645
+        },
+        {
+          "text": "piena",
+          "start": 58.825,
+          "end": 59.025
+        },
+        {
+          "text": "di",
+          "start": 59.085,
+          "end": 59.165
+        },
+        {
+          "text": "O,",
+          "start": 59.285,
+          "end": 59.325
+        },
+        {
+          "text": "sarebbe",
+          "start": 59.785,
+          "end": 60.065
+        },
+        {
+          "text": "lusinghiera",
+          "start": 60.145,
+          "end": 60.725
+        },
+        {
+          "text": "e",
+          "start": 61.005,
+          "end": 61.045
+        },
+        {
+          "text": "inutile.",
+          "start": 61.105,
+          "end": 61.485
+        }
+      ]
+    }
+  ]
+}

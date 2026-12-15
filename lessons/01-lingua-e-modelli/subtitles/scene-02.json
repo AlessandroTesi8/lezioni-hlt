@@ -1,0 +1,887 @@
+{
+  "duration": 53.021,
+  "segments": [
+    {
+      "start": 0.232,
+      "end": 2.492,
+      "text": "Perché non basta un bel programma con un po' di regole?",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 0.232,
+          "end": 0.452
+        },
+        {
+          "text": "non",
+          "start": 0.492,
+          "end": 0.592
+        },
+        {
+          "text": "basta",
+          "start": 0.632,
+          "end": 0.892
+        },
+        {
+          "text": "un",
+          "start": 0.932,
+          "end": 0.992
+        },
+        {
+          "text": "bel",
+          "start": 1.052,
+          "end": 1.192
+        },
+        {
+          "text": "programma",
+          "start": 1.252,
+          "end": 1.672
+        },
+        {
+          "text": "con",
+          "start": 1.732,
+          "end": 1.832
+        },
+        {
+          "text": "un",
+          "start": 1.852,
+          "end": 1.912
+        },
+        {
+          "text": "po'",
+          "start": 1.952,
+          "end": 2.012
+        },
+        {
+          "text": "di",
+          "start": 2.052,
+          "end": 2.132
+        },
+        {
+          "text": "regole?",
+          "start": 2.172,
+          "end": 2.492
+        }
+      ]
+    },
+    {
+      "start": 3.272,
+      "end": 4.653,
+      "text": "Prendi la parola inglese bank.",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 3.272,
+          "end": 3.512
+        },
+        {
+          "text": "la",
+          "start": 3.572,
+          "end": 3.612
+        },
+        {
+          "text": "parola",
+          "start": 3.632,
+          "end": 3.852
+        },
+        {
+          "text": "inglese",
+          "start": 3.872,
+          "end": 4.193
+        },
+        {
+          "text": "bank.",
+          "start": 4.373,
+          "end": 4.653
+        }
+      ]
+    },
+    {
+      "start": 5.373,
+      "end": 7.393,
+      "text": "Se ci depositi dei contanti è una banca.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 5.373,
+          "end": 5.433
+        },
+        {
+          "text": "ci",
+          "start": 5.493,
+          "end": 5.573
+        },
+        {
+          "text": "depositi",
+          "start": 5.613,
+          "end": 5.973
+        },
+        {
+          "text": "dei",
+          "start": 6.013,
+          "end": 6.113
+        },
+        {
+          "text": "contanti",
+          "start": 6.133,
+          "end": 6.633
+        },
+        {
+          "text": "è",
+          "start": 6.893,
+          "end": 6.933
+        },
+        {
+          "text": "una",
+          "start": 6.973,
+          "end": 7.073
+        },
+        {
+          "text": "banca.",
+          "start": 7.113,
+          "end": 7.393
+        }
+      ]
+    },
+    {
+      "start": 7.933,
+      "end": 10.454,
+      "text": "Se ti ci siedi, e c'è un fiume, è la riva.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 7.933,
+          "end": 8.013
+        },
+        {
+          "text": "ti",
+          "start": 8.093,
+          "end": 8.153
+        },
+        {
+          "text": "ci",
+          "start": 8.213,
+          "end": 8.293
+        },
+        {
+          "text": "siedi,",
+          "start": 8.373,
+          "end": 8.753
+        },
+        {
+          "text": "e",
+          "start": 9.013,
+          "end": 9.053
+        },
+        {
+          "text": "c'è",
+          "start": 9.093,
+          "end": 9.193
+        },
+        {
+          "text": "un",
+          "start": 9.213,
+          "end": 9.293
+        },
+        {
+          "text": "fiume,",
+          "start": 9.333,
+          "end": 9.634
+        },
+        {
+          "text": "è",
+          "start": 10.094,
+          "end": 10.134
+        },
+        {
+          "text": "la",
+          "start": 10.174,
+          "end": 10.254
+        },
+        {
+          "text": "riva.",
+          "start": 10.294,
+          "end": 10.454
+        }
+      ]
+    },
+    {
+      "start": 11.134,
+      "end": 13.974,
+      "text": "La parola è identica, cambia solo ciò che le sta intorno.",
+      "words": [
+        {
+          "text": "La",
+          "start": 11.134,
+          "end": 11.194
+        },
+        {
+          "text": "parola",
+          "start": 11.234,
+          "end": 11.454
+        },
+        {
+          "text": "è",
+          "start": 11.514,
+          "end": 11.554
+        },
+        {
+          "text": "identica,",
+          "start": 11.574,
+          "end": 12.054
+        },
+        {
+          "text": "cambia",
+          "start": 12.394,
+          "end": 12.694
+        },
+        {
+          "text": "solo",
+          "start": 12.814,
+          "end": 13.054
+        },
+        {
+          "text": "ciò",
+          "start": 13.114,
+          "end": 13.214
+        },
+        {
+          "text": "che",
+          "start": 13.274,
+          "end": 13.354
+        },
+        {
+          "text": "le",
+          "start": 13.394,
+          "end": 13.454
+        },
+        {
+          "text": "sta",
+          "start": 13.474,
+          "end": 13.574
+        },
+        {
+          "text": "intorno.",
+          "start": 13.614,
+          "end": 13.974
+        }
+      ]
+    },
+    {
+      "start": 14.714,
+      "end": 15.915,
+      "text": "E non succede solo alle parole.",
+      "words": [
+        {
+          "text": "E",
+          "start": 14.714,
+          "end": 14.754
+        },
+        {
+          "text": "non",
+          "start": 14.814,
+          "end": 14.914
+        },
+        {
+          "text": "succede",
+          "start": 14.934,
+          "end": 15.254
+        },
+        {
+          "text": "solo",
+          "start": 15.314,
+          "end": 15.455
+        },
+        {
+          "text": "alle",
+          "start": 15.475,
+          "end": 15.595
+        },
+        {
+          "text": "parole.",
+          "start": 15.615,
+          "end": 15.915
+        }
+      ]
+    },
+    {
+      "start": 16.755,
+      "end": 18.515,
+      "text": "Ho visto lo studente con il telescopio.",
+      "words": [
+        {
+          "text": "Ho",
+          "start": 16.755,
+          "end": 16.795
+        },
+        {
+          "text": "visto",
+          "start": 16.895,
+          "end": 17.135
+        },
+        {
+          "text": "lo",
+          "start": 17.175,
+          "end": 17.235
+        },
+        {
+          "text": "studente",
+          "start": 17.275,
+          "end": 17.695
+        },
+        {
+          "text": "con",
+          "start": 17.735,
+          "end": 17.855
+        },
+        {
+          "text": "il",
+          "start": 17.875,
+          "end": 17.955
+        },
+        {
+          "text": "telescopio.",
+          "start": 17.975,
+          "end": 18.515
+        }
+      ]
+    },
+    {
+      "start": 19.255,
+      "end": 23.096,
+      "text": "Ero io che guardavo con il telescopio, oppure era lo studente ad averlo in mano?",
+      "words": [
+        {
+          "text": "Ero",
+          "start": 19.255,
+          "end": 19.395
+        },
+        {
+          "text": "io",
+          "start": 19.475,
+          "end": 19.635
+        },
+        {
+          "text": "che",
+          "start": 19.735,
+          "end": 19.795
+        },
+        {
+          "text": "guardavo",
+          "start": 19.835,
+          "end": 20.175
+        },
+        {
+          "text": "con",
+          "start": 20.215,
+          "end": 20.315
+        },
+        {
+          "text": "il",
+          "start": 20.335,
+          "end": 20.395
+        },
+        {
+          "text": "telescopio,",
+          "start": 20.415,
+          "end": 20.955
+        },
+        {
+          "text": "oppure",
+          "start": 21.436,
+          "end": 21.676
+        },
+        {
+          "text": "era",
+          "start": 21.716,
+          "end": 21.816
+        },
+        {
+          "text": "lo",
+          "start": 21.876,
+          "end": 21.936
+        },
+        {
+          "text": "studente",
+          "start": 21.996,
+          "end": 22.416
+        },
+        {
+          "text": "ad",
+          "start": 22.436,
+          "end": 22.496
+        },
+        {
+          "text": "averlo",
+          "start": 22.516,
+          "end": 22.756
+        },
+        {
+          "text": "in",
+          "start": 22.796,
+          "end": 22.836
+        },
+        {
+          "text": "mano?",
+          "start": 22.876,
+          "end": 23.096
+        }
+      ]
+    },
+    {
+      "start": 24.156,
+      "end": 27.597,
+      "text": "Qui tutte le parole sono chiare: è la struttura della frase a essere doppia.",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 24.156,
+          "end": 24.276
+        },
+        {
+          "text": "tutte",
+          "start": 24.356,
+          "end": 24.576
+        },
+        {
+          "text": "le",
+          "start": 24.616,
+          "end": 24.676
+        },
+        {
+          "text": "parole",
+          "start": 24.696,
+          "end": 24.916
+        },
+        {
+          "text": "sono",
+          "start": 24.956,
+          "end": 25.096
+        },
+        {
+          "text": "chiare:",
+          "start": 25.136,
+          "end": 25.396
+        },
+        {
+          "text": "è",
+          "start": 25.796,
+          "end": 25.836
+        },
+        {
+          "text": "la",
+          "start": 25.876,
+          "end": 25.936
+        },
+        {
+          "text": "struttura",
+          "start": 25.996,
+          "end": 26.436
+        },
+        {
+          "text": "della",
+          "start": 26.476,
+          "end": 26.636
+        },
+        {
+          "text": "frase",
+          "start": 26.676,
+          "end": 26.957
+        },
+        {
+          "text": "a",
+          "start": 26.997,
+          "end": 27.037
+        },
+        {
+          "text": "essere",
+          "start": 27.057,
+          "end": 27.297
+        },
+        {
+          "text": "doppia.",
+          "start": 27.317,
+          "end": 27.597
+        }
+      ]
+    },
+    {
+      "start": 28.457,
+      "end": 32.257,
+      "text": "In un database ogni valore sta nel suo campo e sai già che cosa significa.",
+      "words": [
+        {
+          "text": "In",
+          "start": 28.457,
+          "end": 28.557
+        },
+        {
+          "text": "un",
+          "start": 28.577,
+          "end": 28.637
+        },
+        {
+          "text": "database",
+          "start": 28.657,
+          "end": 29.177
+        },
+        {
+          "text": "ogni",
+          "start": 29.277,
+          "end": 29.437
+        },
+        {
+          "text": "valore",
+          "start": 29.477,
+          "end": 29.737
+        },
+        {
+          "text": "sta",
+          "start": 29.777,
+          "end": 29.857
+        },
+        {
+          "text": "nel",
+          "start": 29.917,
+          "end": 30.017
+        },
+        {
+          "text": "suo",
+          "start": 30.037,
+          "end": 30.157
+        },
+        {
+          "text": "campo",
+          "start": 30.177,
+          "end": 30.477
+        },
+        {
+          "text": "e",
+          "start": 30.817,
+          "end": 30.857
+        },
+        {
+          "text": "sai",
+          "start": 30.997,
+          "end": 31.137
+        },
+        {
+          "text": "già",
+          "start": 31.177,
+          "end": 31.257
+        },
+        {
+          "text": "che",
+          "start": 31.457,
+          "end": 31.537
+        },
+        {
+          "text": "cosa",
+          "start": 31.597,
+          "end": 31.757
+        },
+        {
+          "text": "significa.",
+          "start": 31.817,
+          "end": 32.257
+        }
+      ]
+    },
+    {
+      "start": 33.018,
+      "end": 36.178,
+      "text": "Nella lingua la struttura esiste, ma nessuno te la scrive:",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 33.018,
+          "end": 33.218
+        },
+        {
+          "text": "lingua",
+          "start": 33.258,
+          "end": 33.558
+        },
+        {
+          "text": "la",
+          "start": 33.738,
+          "end": 33.798
+        },
+        {
+          "text": "struttura",
+          "start": 33.838,
+          "end": 34.198
+        },
+        {
+          "text": "esiste,",
+          "start": 34.358,
+          "end": 34.798
+        },
+        {
+          "text": "ma",
+          "start": 35.258,
+          "end": 35.318
+        },
+        {
+          "text": "nessuno",
+          "start": 35.398,
+          "end": 35.698
+        },
+        {
+          "text": "te",
+          "start": 35.718,
+          "end": 35.778
+        },
+        {
+          "text": "la",
+          "start": 35.818,
+          "end": 35.858
+        },
+        {
+          "text": "scrive:",
+          "start": 35.898,
+          "end": 36.178
+        }
+      ]
+    },
+    {
+      "start": 36.518,
+      "end": 37.218,
+      "text": "va ricostruita.",
+      "words": [
+        {
+          "text": "va",
+          "start": 36.518,
+          "end": 36.578
+        },
+        {
+          "text": "ricostruita.",
+          "start": 36.638,
+          "end": 37.218
+        }
+      ]
+    },
+    {
+      "start": 38.178,
+      "end": 40.739,
+      "text": "Per questo ogni sistema del corso segue lo stesso schema.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 38.178,
+          "end": 38.279
+        },
+        {
+          "text": "questo",
+          "start": 38.299,
+          "end": 38.559
+        },
+        {
+          "text": "ogni",
+          "start": 38.679,
+          "end": 38.839
+        },
+        {
+          "text": "sistema",
+          "start": 38.879,
+          "end": 39.179
+        },
+        {
+          "text": "del",
+          "start": 39.219,
+          "end": 39.319
+        },
+        {
+          "text": "corso",
+          "start": 39.379,
+          "end": 39.679
+        },
+        {
+          "text": "segue",
+          "start": 39.779,
+          "end": 39.979
+        },
+        {
+          "text": "lo",
+          "start": 40.019,
+          "end": 40.079
+        },
+        {
+          "text": "stesso",
+          "start": 40.119,
+          "end": 40.399
+        },
+        {
+          "text": "schema.",
+          "start": 40.459,
+          "end": 40.739
+        }
+      ]
+    },
+    {
+      "start": 41.299,
+      "end": 44.46,
+      "text": "Rappresenta il testo, impara una funzione dai dati,",
+      "words": [
+        {
+          "text": "Rappresenta",
+          "start": 41.299,
+          "end": 41.839
+        },
+        {
+          "text": "il",
+          "start": 41.899,
+          "end": 41.959
+        },
+        {
+          "text": "testo,",
+          "start": 41.999,
+          "end": 42.319
+        },
+        {
+          "text": "impara",
+          "start": 42.879,
+          "end": 43.299
+        },
+        {
+          "text": "una",
+          "start": 43.359,
+          "end": 43.479
+        },
+        {
+          "text": "funzione",
+          "start": 43.519,
+          "end": 43.919
+        },
+        {
+          "text": "dai",
+          "start": 43.979,
+          "end": 44.12
+        },
+        {
+          "text": "dati,",
+          "start": 44.18,
+          "end": 44.46
+        }
+      ]
+    },
+    {
+      "start": 45.08,
+      "end": 48.2,
+      "text": "produce una risposta, e viene valutato contro un riferimento.",
+      "words": [
+        {
+          "text": "produce",
+          "start": 45.08,
+          "end": 45.46
+        },
+        {
+          "text": "una",
+          "start": 45.5,
+          "end": 45.6
+        },
+        {
+          "text": "risposta,",
+          "start": 45.64,
+          "end": 46.1
+        },
+        {
+          "text": "e",
+          "start": 46.62,
+          "end": 46.66
+        },
+        {
+          "text": "viene",
+          "start": 46.7,
+          "end": 46.86
+        },
+        {
+          "text": "valutato",
+          "start": 46.9,
+          "end": 47.28
+        },
+        {
+          "text": "contro",
+          "start": 47.34,
+          "end": 47.56
+        },
+        {
+          "text": "un",
+          "start": 47.6,
+          "end": 47.64
+        },
+        {
+          "text": "riferimento.",
+          "start": 47.68,
+          "end": 48.2
+        }
+      ]
+    },
+    {
+      "start": 48.92,
+      "end": 52.521,
+      "text": "Ogni freccia nasconde una scelta di progetto, e ogni freccia può rompersi.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 48.92,
+          "end": 49.08
+        },
+        {
+          "text": "freccia",
+          "start": 49.1,
+          "end": 49.36
+        },
+        {
+          "text": "nasconde",
+          "start": 49.4,
+          "end": 49.72
+        },
+        {
+          "text": "una",
+          "start": 49.761,
+          "end": 49.841
+        },
+        {
+          "text": "scelta",
+          "start": 49.861,
+          "end": 50.101
+        },
+        {
+          "text": "di",
+          "start": 50.141,
+          "end": 50.201
+        },
+        {
+          "text": "progetto,",
+          "start": 50.221,
+          "end": 50.681
+        },
+        {
+          "text": "e",
+          "start": 51.061,
+          "end": 51.101
+        },
+        {
+          "text": "ogni",
+          "start": 51.201,
+          "end": 51.361
+        },
+        {
+          "text": "freccia",
+          "start": 51.381,
+          "end": 51.721
+        },
+        {
+          "text": "può",
+          "start": 51.941,
+          "end": 52.041
+        },
+        {
+          "text": "rompersi.",
+          "start": 52.141,
+          "end": 52.521
+        }
+      ]
+    }
+  ]
+}

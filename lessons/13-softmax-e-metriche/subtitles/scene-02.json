@@ -1,0 +1,792 @@
+{
+  "duration": 52.992,
+  "segments": [
+    {
+      "start": 0.803,
+      "end": 3.103,
+      "text": "Nel caso binario avevi un vettore di pesi.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 0.803,
+          "end": 0.923
+        },
+        {
+          "text": "caso",
+          "start": 0.943,
+          "end": 1.123
+        },
+        {
+          "text": "binario",
+          "start": 1.163,
+          "end": 1.583
+        },
+        {
+          "text": "avevi",
+          "start": 1.803,
+          "end": 2.043
+        },
+        {
+          "text": "un",
+          "start": 2.103,
+          "end": 2.183
+        },
+        {
+          "text": "vettore",
+          "start": 2.243,
+          "end": 2.583
+        },
+        {
+          "text": "di",
+          "start": 2.623,
+          "end": 2.703
+        },
+        {
+          "text": "pesi.",
+          "start": 2.763,
+          "end": 3.103
+        }
+      ]
+    },
+    {
+      "start": 3.803,
+      "end": 7.384,
+      "text": "Con K classi ne hai uno per classe, impilati in una matrice:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 3.803,
+          "end": 3.963
+        },
+        {
+          "text": "K",
+          "start": 4.023,
+          "end": 4.063
+        },
+        {
+          "text": "classi",
+          "start": 4.303,
+          "end": 4.723
+        },
+        {
+          "text": "ne",
+          "start": 4.783,
+          "end": 4.863
+        },
+        {
+          "text": "hai",
+          "start": 4.883,
+          "end": 5.023
+        },
+        {
+          "text": "uno",
+          "start": 5.103,
+          "end": 5.263
+        },
+        {
+          "text": "per",
+          "start": 5.323,
+          "end": 5.443
+        },
+        {
+          "text": "classe,",
+          "start": 5.483,
+          "end": 5.883
+        },
+        {
+          "text": "impilati",
+          "start": 6.364,
+          "end": 6.724
+        },
+        {
+          "text": "in",
+          "start": 6.764,
+          "end": 6.824
+        },
+        {
+          "text": "una",
+          "start": 6.844,
+          "end": 6.964
+        },
+        {
+          "text": "matrice:",
+          "start": 6.984,
+          "end": 7.384
+        }
+      ]
+    },
+    {
+      "start": 7.804,
+      "end": 9.864,
+      "text": "una riga per classe, una colonna per feature.",
+      "words": [
+        {
+          "text": "una",
+          "start": 7.804,
+          "end": 7.904
+        },
+        {
+          "text": "riga",
+          "start": 7.944,
+          "end": 8.084
+        },
+        {
+          "text": "per",
+          "start": 8.124,
+          "end": 8.224
+        },
+        {
+          "text": "classe,",
+          "start": 8.264,
+          "end": 8.704
+        },
+        {
+          "text": "una",
+          "start": 8.904,
+          "end": 9.004
+        },
+        {
+          "text": "colonna",
+          "start": 9.044,
+          "end": 9.304
+        },
+        {
+          "text": "per",
+          "start": 9.344,
+          "end": 9.444
+        },
+        {
+          "text": "feature.",
+          "start": 9.504,
+          "end": 9.864
+        }
+      ]
+    },
+    {
+      "start": 10.484,
+      "end": 13.725,
+      "text": "Così una feature può dire cose diverse a classi diverse.",
+      "words": [
+        {
+          "text": "Così",
+          "start": 10.484,
+          "end": 10.684
+        },
+        {
+          "text": "una",
+          "start": 10.824,
+          "end": 10.944
+        },
+        {
+          "text": "feature",
+          "start": 10.984,
+          "end": 11.364
+        },
+        {
+          "text": "può",
+          "start": 11.524,
+          "end": 11.625
+        },
+        {
+          "text": "dire",
+          "start": 11.665,
+          "end": 11.825
+        },
+        {
+          "text": "cose",
+          "start": 11.945,
+          "end": 12.205
+        },
+        {
+          "text": "diverse",
+          "start": 12.245,
+          "end": 12.785
+        },
+        {
+          "text": "a",
+          "start": 12.865,
+          "end": 12.905
+        },
+        {
+          "text": "classi",
+          "start": 12.985,
+          "end": 13.245
+        },
+        {
+          "text": "diverse.",
+          "start": 13.285,
+          "end": 13.725
+        }
+      ]
+    },
+    {
+      "start": 14.405,
+      "end": 18.186,
+      "text": "Il punto esclamativo spinge verso positivo, ma anche verso negativo,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 14.405,
+          "end": 14.465
+        },
+        {
+          "text": "punto",
+          "start": 14.505,
+          "end": 14.705
+        },
+        {
+          "text": "esclamativo",
+          "start": 14.745,
+          "end": 15.265
+        },
+        {
+          "text": "spinge",
+          "start": 15.345,
+          "end": 15.645
+        },
+        {
+          "text": "verso",
+          "start": 15.685,
+          "end": 15.905
+        },
+        {
+          "text": "positivo,",
+          "start": 15.965,
+          "end": 16.465
+        },
+        {
+          "text": "ma",
+          "start": 16.845,
+          "end": 16.905
+        },
+        {
+          "text": "anche",
+          "start": 17.005,
+          "end": 17.206
+        },
+        {
+          "text": "verso",
+          "start": 17.246,
+          "end": 17.526
+        },
+        {
+          "text": "negativo,",
+          "start": 17.606,
+          "end": 18.186
+        }
+      ]
+    },
+    {
+      "start": 18.546,
+      "end": 20.026,
+      "text": "e lontanissimo dal neutro.",
+      "words": [
+        {
+          "text": "e",
+          "start": 18.546,
+          "end": 18.586
+        },
+        {
+          "text": "lontanissimo",
+          "start": 18.746,
+          "end": 19.426
+        },
+        {
+          "text": "dal",
+          "start": 19.466,
+          "end": 19.586
+        },
+        {
+          "text": "neutro.",
+          "start": 19.626,
+          "end": 20.026
+        }
+      ]
+    },
+    {
+      "start": 20.846,
+      "end": 22.146,
+      "text": "Chi è tiepido non grida.",
+      "words": [
+        {
+          "text": "Chi",
+          "start": 20.846,
+          "end": 20.946
+        },
+        {
+          "text": "è",
+          "start": 20.986,
+          "end": 21.026
+        },
+        {
+          "text": "tiepido",
+          "start": 21.086,
+          "end": 21.486
+        },
+        {
+          "text": "non",
+          "start": 21.666,
+          "end": 21.806
+        },
+        {
+          "text": "grida.",
+          "start": 21.846,
+          "end": 22.146
+        }
+      ]
+    },
+    {
+      "start": 22.967,
+      "end": 24.707,
+      "text": "Con un peso solo non potresti esprimerlo.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 22.967,
+          "end": 23.067
+        },
+        {
+          "text": "un",
+          "start": 23.107,
+          "end": 23.167
+        },
+        {
+          "text": "peso",
+          "start": 23.187,
+          "end": 23.367
+        },
+        {
+          "text": "solo",
+          "start": 23.427,
+          "end": 23.647
+        },
+        {
+          "text": "non",
+          "start": 23.727,
+          "end": 23.847
+        },
+        {
+          "text": "potresti",
+          "start": 23.867,
+          "end": 24.187
+        },
+        {
+          "text": "esprimerlo.",
+          "start": 24.227,
+          "end": 24.707
+        }
+      ]
+    },
+    {
+      "start": 25.727,
+      "end": 30.448,
+      "text": "Puoi vedere ogni riga come un prototipo: l'ingresso va alla classe a cui somiglia di",
+      "words": [
+        {
+          "text": "Puoi",
+          "start": 25.727,
+          "end": 25.867
+        },
+        {
+          "text": "vedere",
+          "start": 25.887,
+          "end": 26.147
+        },
+        {
+          "text": "ogni",
+          "start": 26.307,
+          "end": 26.527
+        },
+        {
+          "text": "riga",
+          "start": 26.607,
+          "end": 26.867
+        },
+        {
+          "text": "come",
+          "start": 26.947,
+          "end": 27.107
+        },
+        {
+          "text": "un",
+          "start": 27.147,
+          "end": 27.227
+        },
+        {
+          "text": "prototipo:",
+          "start": 27.287,
+          "end": 27.907
+        },
+        {
+          "text": "l'ingresso",
+          "start": 28.388,
+          "end": 28.808
+        },
+        {
+          "text": "va",
+          "start": 28.848,
+          "end": 28.908
+        },
+        {
+          "text": "alla",
+          "start": 28.968,
+          "end": 29.108
+        },
+        {
+          "text": "classe",
+          "start": 29.168,
+          "end": 29.608
+        },
+        {
+          "text": "a",
+          "start": 29.648,
+          "end": 29.688
+        },
+        {
+          "text": "cui",
+          "start": 29.748,
+          "end": 29.868
+        },
+        {
+          "text": "somiglia",
+          "start": 29.928,
+          "end": 30.328
+        },
+        {
+          "text": "di",
+          "start": 30.368,
+          "end": 30.448
+        }
+      ]
+    },
+    {
+      "start": 30.568,
+      "end": 30.688,
+      "text": "più.",
+      "words": [
+        {
+          "text": "più.",
+          "start": 30.568,
+          "end": 30.688
+        }
+      ]
+    },
+    {
+      "start": 31.568,
+      "end": 35.249,
+      "text": "La loss è ancora meno il logaritmo della probabilità data alla classe vera.",
+      "words": [
+        {
+          "text": "La",
+          "start": 31.568,
+          "end": 31.628
+        },
+        {
+          "text": "loss",
+          "start": 31.668,
+          "end": 31.868
+        },
+        {
+          "text": "è",
+          "start": 32.108,
+          "end": 32.148
+        },
+        {
+          "text": "ancora",
+          "start": 32.168,
+          "end": 32.408
+        },
+        {
+          "text": "meno",
+          "start": 32.588,
+          "end": 32.768
+        },
+        {
+          "text": "il",
+          "start": 32.828,
+          "end": 32.888
+        },
+        {
+          "text": "logaritmo",
+          "start": 32.928,
+          "end": 33.429
+        },
+        {
+          "text": "della",
+          "start": 33.469,
+          "end": 33.649
+        },
+        {
+          "text": "probabilità",
+          "start": 33.709,
+          "end": 34.209
+        },
+        {
+          "text": "data",
+          "start": 34.329,
+          "end": 34.509
+        },
+        {
+          "text": "alla",
+          "start": 34.549,
+          "end": 34.689
+        },
+        {
+          "text": "classe",
+          "start": 34.709,
+          "end": 34.989
+        },
+        {
+          "text": "vera.",
+          "start": 35.029,
+          "end": 35.249
+        }
+      ]
+    },
+    {
+      "start": 35.969,
+      "end": 37.069,
+      "text": "E il gradiente, lo riconosci?",
+      "words": [
+        {
+          "text": "E",
+          "start": 35.969,
+          "end": 36.009
+        },
+        {
+          "text": "il",
+          "start": 36.049,
+          "end": 36.089
+        },
+        {
+          "text": "gradiente,",
+          "start": 36.129,
+          "end": 36.509
+        },
+        {
+          "text": "lo",
+          "start": 36.549,
+          "end": 36.609
+        },
+        {
+          "text": "riconosci?",
+          "start": 36.649,
+          "end": 37.069
+        }
+      ]
+    },
+    {
+      "start": 37.969,
+      "end": 40.11,
+      "text": "Predetto meno vero, per ingresso.",
+      "words": [
+        {
+          "text": "Predetto",
+          "start": 37.969,
+          "end": 38.589
+        },
+        {
+          "text": "meno",
+          "start": 38.689,
+          "end": 38.89
+        },
+        {
+          "text": "vero,",
+          "start": 38.93,
+          "end": 39.23
+        },
+        {
+          "text": "per",
+          "start": 39.43,
+          "end": 39.55
+        },
+        {
+          "text": "ingresso.",
+          "start": 39.59,
+          "end": 40.11
+        }
+      ]
+    },
+    {
+      "start": 40.59,
+      "end": 42.53,
+      "text": "Uguale identico, classe per classe.",
+      "words": [
+        {
+          "text": "Uguale",
+          "start": 40.59,
+          "end": 40.95
+        },
+        {
+          "text": "identico,",
+          "start": 40.99,
+          "end": 41.53
+        },
+        {
+          "text": "classe",
+          "start": 41.63,
+          "end": 41.97
+        },
+        {
+          "text": "per",
+          "start": 41.99,
+          "end": 42.11
+        },
+        {
+          "text": "classe.",
+          "start": 42.15,
+          "end": 42.53
+        }
+      ]
+    },
+    {
+      "start": 43.49,
+      "end": 47.531,
+      "text": "La classe vera ha un errore negativo, e i suoi pesi salgono verso l'esempio.",
+      "words": [
+        {
+          "text": "La",
+          "start": 43.49,
+          "end": 43.55
+        },
+        {
+          "text": "classe",
+          "start": 43.59,
+          "end": 43.83
+        },
+        {
+          "text": "vera",
+          "start": 43.85,
+          "end": 44.01
+        },
+        {
+          "text": "ha",
+          "start": 44.11,
+          "end": 44.17
+        },
+        {
+          "text": "un",
+          "start": 44.23,
+          "end": 44.29
+        },
+        {
+          "text": "errore",
+          "start": 44.33,
+          "end": 44.591
+        },
+        {
+          "text": "negativo,",
+          "start": 44.711,
+          "end": 45.251
+        },
+        {
+          "text": "e",
+          "start": 45.671,
+          "end": 45.711
+        },
+        {
+          "text": "i",
+          "start": 45.751,
+          "end": 45.791
+        },
+        {
+          "text": "suoi",
+          "start": 45.791,
+          "end": 45.931
+        },
+        {
+          "text": "pesi",
+          "start": 45.971,
+          "end": 46.211
+        },
+        {
+          "text": "salgono",
+          "start": 46.351,
+          "end": 46.771
+        },
+        {
+          "text": "verso",
+          "start": 46.811,
+          "end": 47.031
+        },
+        {
+          "text": "l'esempio.",
+          "start": 47.051,
+          "end": 47.531
+        }
+      ]
+    },
+    {
+      "start": 48.011,
+      "end": 52.492,
+      "text": "Le altre scendono, tanto più quanto si erano prese probabilità che non meritavano.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 48.011,
+          "end": 48.091
+        },
+        {
+          "text": "altre",
+          "start": 48.131,
+          "end": 48.371
+        },
+        {
+          "text": "scendono,",
+          "start": 48.451,
+          "end": 49.011
+        },
+        {
+          "text": "tanto",
+          "start": 49.411,
+          "end": 49.731
+        },
+        {
+          "text": "più",
+          "start": 49.832,
+          "end": 49.952
+        },
+        {
+          "text": "quanto",
+          "start": 50.052,
+          "end": 50.292
+        },
+        {
+          "text": "si",
+          "start": 50.352,
+          "end": 50.412
+        },
+        {
+          "text": "erano",
+          "start": 50.452,
+          "end": 50.652
+        },
+        {
+          "text": "prese",
+          "start": 50.712,
+          "end": 50.952
+        },
+        {
+          "text": "probabilità",
+          "start": 51.052,
+          "end": 51.572
+        },
+        {
+          "text": "che",
+          "start": 51.732,
+          "end": 51.812
+        },
+        {
+          "text": "non",
+          "start": 51.872,
+          "end": 51.992
+        },
+        {
+          "text": "meritavano.",
+          "start": 52.012,
+          "end": 52.492
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,787 @@
+{
+  "duration": 51.124,
+  "segments": [
+    {
+      "start": 0.234,
+      "end": 4.155,
+      "text": "L'idea è semplice: il modello migliore è quello meno sorpreso dal testo vero.",
+      "words": [
+        {
+          "text": "L'idea",
+          "start": 0.234,
+          "end": 0.494
+        },
+        {
+          "text": "è",
+          "start": 0.535,
+          "end": 0.5750000000000001
+        },
+        {
+          "text": "semplice:",
+          "start": 0.615,
+          "end": 1.035
+        },
+        {
+          "text": "il",
+          "start": 1.475,
+          "end": 1.535
+        },
+        {
+          "text": "modello",
+          "start": 1.575,
+          "end": 1.835
+        },
+        {
+          "text": "migliore",
+          "start": 1.855,
+          "end": 2.175
+        },
+        {
+          "text": "è",
+          "start": 2.295,
+          "end": 2.335
+        },
+        {
+          "text": "quello",
+          "start": 2.395,
+          "end": 2.635
+        },
+        {
+          "text": "meno",
+          "start": 2.735,
+          "end": 2.935
+        },
+        {
+          "text": "sorpreso",
+          "start": 2.995,
+          "end": 3.415
+        },
+        {
+          "text": "dal",
+          "start": 3.455,
+          "end": 3.575
+        },
+        {
+          "text": "testo",
+          "start": 3.635,
+          "end": 3.895
+        },
+        {
+          "text": "vero.",
+          "start": 3.915,
+          "end": 4.155
+        }
+      ]
+    },
+    {
+      "start": 4.555,
+      "end": 6.756,
+      "text": "Cioè quello che gli dà la probabilità più alta.",
+      "words": [
+        {
+          "text": "Cioè",
+          "start": 4.555,
+          "end": 4.675
+        },
+        {
+          "text": "quello",
+          "start": 4.975,
+          "end": 5.175
+        },
+        {
+          "text": "che",
+          "start": 5.215,
+          "end": 5.295
+        },
+        {
+          "text": "gli",
+          "start": 5.315,
+          "end": 5.435
+        },
+        {
+          "text": "dà",
+          "start": 5.475,
+          "end": 5.535
+        },
+        {
+          "text": "la",
+          "start": 5.635,
+          "end": 5.695
+        },
+        {
+          "text": "probabilità",
+          "start": 5.735,
+          "end": 6.256
+        },
+        {
+          "text": "più",
+          "start": 6.316,
+          "end": 6.416
+        },
+        {
+          "text": "alta.",
+          "start": 6.496,
+          "end": 6.756
+        }
+      ]
+    },
+    {
+      "start": 7.296,
+      "end": 11.617,
+      "text": "Ma la probabilità si rimpicciolisce con la lunghezza, e un romanzo avrebbe sempre torto.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 7.296,
+          "end": 7.356
+        },
+        {
+          "text": "la",
+          "start": 7.516,
+          "end": 7.576
+        },
+        {
+          "text": "probabilità",
+          "start": 7.616,
+          "end": 8.116
+        },
+        {
+          "text": "si",
+          "start": 8.336,
+          "end": 8.396
+        },
+        {
+          "text": "rimpicciolisce",
+          "start": 8.456,
+          "end": 9.096
+        },
+        {
+          "text": "con",
+          "start": 9.136,
+          "end": 9.236
+        },
+        {
+          "text": "la",
+          "start": 9.276,
+          "end": 9.336
+        },
+        {
+          "text": "lunghezza,",
+          "start": 9.376,
+          "end": 9.836
+        },
+        {
+          "text": "e",
+          "start": 10.256,
+          "end": 10.296
+        },
+        {
+          "text": "un",
+          "start": 10.356,
+          "end": 10.416
+        },
+        {
+          "text": "romanzo",
+          "start": 10.436,
+          "end": 10.716
+        },
+        {
+          "text": "avrebbe",
+          "start": 10.736,
+          "end": 10.976
+        },
+        {
+          "text": "sempre",
+          "start": 11.016,
+          "end": 11.257
+        },
+        {
+          "text": "torto.",
+          "start": 11.317,
+          "end": 11.617
+        }
+      ]
+    },
+    {
+      "start": 12.297,
+      "end": 13.977,
+      "text": "La perplexity aggiusta le due cose.",
+      "words": [
+        {
+          "text": "La",
+          "start": 12.297,
+          "end": 12.357
+        },
+        {
+          "text": "perplexity",
+          "start": 12.397,
+          "end": 12.937
+        },
+        {
+          "text": "aggiusta",
+          "start": 13.077,
+          "end": 13.457
+        },
+        {
+          "text": "le",
+          "start": 13.497,
+          "end": 13.557
+        },
+        {
+          "text": "due",
+          "start": 13.597,
+          "end": 13.697
+        },
+        {
+          "text": "cose.",
+          "start": 13.737,
+          "end": 13.977
+        }
+      ]
+    },
+    {
+      "start": 14.557,
+      "end": 17.818,
+      "text": "Prende l'inverso della probabilità, e ne fa la radice ennesima,",
+      "words": [
+        {
+          "text": "Prende",
+          "start": 14.557,
+          "end": 14.797
+        },
+        {
+          "text": "l'inverso",
+          "start": 14.877,
+          "end": 15.337
+        },
+        {
+          "text": "della",
+          "start": 15.377,
+          "end": 15.537
+        },
+        {
+          "text": "probabilità,",
+          "start": 15.577,
+          "end": 16.077
+        },
+        {
+          "text": "e",
+          "start": 16.518,
+          "end": 16.558
+        },
+        {
+          "text": "ne",
+          "start": 16.598,
+          "end": 16.658
+        },
+        {
+          "text": "fa",
+          "start": 16.698,
+          "end": 16.778
+        },
+        {
+          "text": "la",
+          "start": 16.838,
+          "end": 16.898
+        },
+        {
+          "text": "radice",
+          "start": 16.938,
+          "end": 17.258
+        },
+        {
+          "text": "ennesima,",
+          "start": 17.298,
+          "end": 17.818
+        }
+      ]
+    },
+    {
+      "start": 17.998,
+      "end": 19.458,
+      "text": "con N numero di parole.",
+      "words": [
+        {
+          "text": "con",
+          "start": 17.998,
+          "end": 18.138
+        },
+        {
+          "text": "N",
+          "start": 18.458,
+          "end": 18.498
+        },
+        {
+          "text": "numero",
+          "start": 18.718,
+          "end": 18.978
+        },
+        {
+          "text": "di",
+          "start": 19.018,
+          "end": 19.078
+        },
+        {
+          "text": "parole.",
+          "start": 19.118,
+          "end": 19.458
+        }
+      ]
+    },
+    {
+      "start": 20.058,
+      "end": 23.479,
+      "text": "Diventa una misura per parola, e puoi confrontare testi di lunghezza diversa.",
+      "words": [
+        {
+          "text": "Diventa",
+          "start": 20.058,
+          "end": 20.318
+        },
+        {
+          "text": "una",
+          "start": 20.378,
+          "end": 20.478
+        },
+        {
+          "text": "misura",
+          "start": 20.518,
+          "end": 20.778
+        },
+        {
+          "text": "per",
+          "start": 20.798,
+          "end": 20.918
+        },
+        {
+          "text": "parola,",
+          "start": 20.958,
+          "end": 21.318
+        },
+        {
+          "text": "e",
+          "start": 21.578,
+          "end": 21.618
+        },
+        {
+          "text": "puoi",
+          "start": 21.679,
+          "end": 21.799
+        },
+        {
+          "text": "confrontare",
+          "start": 21.819,
+          "end": 22.299
+        },
+        {
+          "text": "testi",
+          "start": 22.339,
+          "end": 22.559
+        },
+        {
+          "text": "di",
+          "start": 22.599,
+          "end": 22.659
+        },
+        {
+          "text": "lunghezza",
+          "start": 22.719,
+          "end": 23.039
+        },
+        {
+          "text": "diversa.",
+          "start": 23.079,
+          "end": 23.479
+        }
+      ]
+    },
+    {
+      "start": 24.079,
+      "end": 25.219,
+      "text": "Più è bassa, meglio è.",
+      "words": [
+        {
+          "text": "Più",
+          "start": 24.079,
+          "end": 24.199
+        },
+        {
+          "text": "è",
+          "start": 24.279,
+          "end": 24.319
+        },
+        {
+          "text": "bassa,",
+          "start": 24.359,
+          "end": 24.699
+        },
+        {
+          "text": "meglio",
+          "start": 24.859,
+          "end": 25.119
+        },
+        {
+          "text": "è.",
+          "start": 25.179,
+          "end": 25.219
+        }
+      ]
+    },
+    {
+      "start": 25.679,
+      "end": 28.48,
+      "text": "Attenzione, perché con le metriche verrebbe da pensare il contrario.",
+      "words": [
+        {
+          "text": "Attenzione,",
+          "start": 25.679,
+          "end": 26.079
+        },
+        {
+          "text": "perché",
+          "start": 26.099,
+          "end": 26.299
+        },
+        {
+          "text": "con",
+          "start": 26.419,
+          "end": 26.539
+        },
+        {
+          "text": "le",
+          "start": 26.579,
+          "end": 26.639
+        },
+        {
+          "text": "metriche",
+          "start": 26.679,
+          "end": 27.06
+        },
+        {
+          "text": "verrebbe",
+          "start": 27.18,
+          "end": 27.44
+        },
+        {
+          "text": "da",
+          "start": 27.46,
+          "end": 27.52
+        },
+        {
+          "text": "pensare",
+          "start": 27.56,
+          "end": 27.88
+        },
+        {
+          "text": "il",
+          "start": 27.9,
+          "end": 27.96
+        },
+        {
+          "text": "contrario.",
+          "start": 28.0,
+          "end": 28.48
+        }
+      ]
+    },
+    {
+      "start": 29.56,
+      "end": 33.821,
+      "text": "Sul Wall Street Journal, un unigramma ha perplexity novecentosessantadue,",
+      "words": [
+        {
+          "text": "Sul",
+          "start": 29.56,
+          "end": 29.72
+        },
+        {
+          "text": "Wall",
+          "start": 29.76,
+          "end": 29.9
+        },
+        {
+          "text": "Street",
+          "start": 29.94,
+          "end": 30.14
+        },
+        {
+          "text": "Journal,",
+          "start": 30.16,
+          "end": 30.64
+        },
+        {
+          "text": "un",
+          "start": 30.82,
+          "end": 30.9
+        },
+        {
+          "text": "unigramma",
+          "start": 30.96,
+          "end": 31.46
+        },
+        {
+          "text": "ha",
+          "start": 31.86,
+          "end": 31.92
+        },
+        {
+          "text": "perplexity",
+          "start": 32.08,
+          "end": 32.661
+        },
+        {
+          "text": "novecentosessantadue,",
+          "start": 32.721,
+          "end": 33.821
+        }
+      ]
+    },
+    {
+      "start": 34.361,
+      "end": 37.261,
+      "text": "un bigramma centosettanta, un trigramma centonove.",
+      "words": [
+        {
+          "text": "un",
+          "start": 34.361,
+          "end": 34.441
+        },
+        {
+          "text": "bigramma",
+          "start": 34.461,
+          "end": 34.801
+        },
+        {
+          "text": "centosettanta,",
+          "start": 34.901,
+          "end": 35.681
+        },
+        {
+          "text": "un",
+          "start": 36.081,
+          "end": 36.181
+        },
+        {
+          "text": "trigramma",
+          "start": 36.221,
+          "end": 36.641
+        },
+        {
+          "text": "centonove.",
+          "start": 36.701,
+          "end": 37.261
+        }
+      ]
+    },
+    {
+      "start": 37.762,
+      "end": 39.282,
+      "text": "Più contesto, meno sorpresa.",
+      "words": [
+        {
+          "text": "Più",
+          "start": 37.762,
+          "end": 37.862
+        },
+        {
+          "text": "contesto,",
+          "start": 37.922,
+          "end": 38.502
+        },
+        {
+          "text": "meno",
+          "start": 38.642,
+          "end": 38.802
+        },
+        {
+          "text": "sorpresa.",
+          "start": 38.862,
+          "end": 39.282
+        }
+      ]
+    },
+    {
+      "start": 40.222,
+      "end": 40.862,
+      "text": "Due condizioni.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 40.222,
+          "end": 40.342
+        },
+        {
+          "text": "condizioni.",
+          "start": 40.382,
+          "end": 40.862
+        }
+      ]
+    },
+    {
+      "start": 41.382,
+      "end": 43.423,
+      "text": "Il modello non deve aver visto il test.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 41.382,
+          "end": 41.482
+        },
+        {
+          "text": "modello",
+          "start": 41.522,
+          "end": 41.862
+        },
+        {
+          "text": "non",
+          "start": 42.042,
+          "end": 42.202
+        },
+        {
+          "text": "deve",
+          "start": 42.302,
+          "end": 42.522
+        },
+        {
+          "text": "aver",
+          "start": 42.582,
+          "end": 42.742
+        },
+        {
+          "text": "visto",
+          "start": 42.783,
+          "end": 43.003
+        },
+        {
+          "text": "il",
+          "start": 43.043,
+          "end": 43.103
+        },
+        {
+          "text": "test.",
+          "start": 43.143,
+          "end": 43.423
+        }
+      ]
+    },
+    {
+      "start": 44.263,
+      "end": 46.563,
+      "text": "E i due modelli devono avere lo stesso vocabolario:",
+      "words": [
+        {
+          "text": "E",
+          "start": 44.263,
+          "end": 44.303
+        },
+        {
+          "text": "i",
+          "start": 44.403,
+          "end": 44.443
+        },
+        {
+          "text": "due",
+          "start": 44.463,
+          "end": 44.583
+        },
+        {
+          "text": "modelli",
+          "start": 44.623,
+          "end": 44.983
+        },
+        {
+          "text": "devono",
+          "start": 45.103,
+          "end": 45.323
+        },
+        {
+          "text": "avere",
+          "start": 45.343,
+          "end": 45.503
+        },
+        {
+          "text": "lo",
+          "start": 45.563,
+          "end": 45.623
+        },
+        {
+          "text": "stesso",
+          "start": 45.663,
+          "end": 45.903
+        },
+        {
+          "text": "vocabolario:",
+          "start": 45.943,
+          "end": 46.563
+        }
+      ]
+    },
+    {
+      "start": 46.983,
+      "end": 50.624,
+      "text": "se uno trasforma metà delle parole in sconosciuto, gli è facile indovinare.",
+      "words": [
+        {
+          "text": "se",
+          "start": 46.983,
+          "end": 47.043
+        },
+        {
+          "text": "uno",
+          "start": 47.083,
+          "end": 47.183
+        },
+        {
+          "text": "trasforma",
+          "start": 47.223,
+          "end": 47.583
+        },
+        {
+          "text": "metà",
+          "start": 47.703,
+          "end": 47.923
+        },
+        {
+          "text": "delle",
+          "start": 47.983,
+          "end": 48.164
+        },
+        {
+          "text": "parole",
+          "start": 48.184,
+          "end": 48.484
+        },
+        {
+          "text": "in",
+          "start": 48.524,
+          "end": 48.584
+        },
+        {
+          "text": "sconosciuto,",
+          "start": 48.624,
+          "end": 49.384
+        },
+        {
+          "text": "gli",
+          "start": 49.604,
+          "end": 49.704
+        },
+        {
+          "text": "è",
+          "start": 49.724,
+          "end": 49.764
+        },
+        {
+          "text": "facile",
+          "start": 49.804,
+          "end": 50.144
+        },
+        {
+          "text": "indovinare.",
+          "start": 50.164,
+          "end": 50.624
+        }
+      ]
+    }
+  ]
+}

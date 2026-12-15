@@ -1,0 +1,891 @@
+{
+  "duration": 55.351,
+  "segments": [
+    {
+      "start": 1.226,
+      "end": 2.946,
+      "text": "Come si costruisce un assistente?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 1.226,
+          "end": 1.366
+        },
+        {
+          "text": "si",
+          "start": 1.406,
+          "end": 1.486
+        },
+        {
+          "text": "costruisce",
+          "start": 1.526,
+          "end": 2.206
+        },
+        {
+          "text": "un",
+          "start": 2.246,
+          "end": 2.306
+        },
+        {
+          "text": "assistente?",
+          "start": 2.326,
+          "end": 2.946
+        }
+      ]
+    },
+    {
+      "start": 3.286,
+      "end": 3.946,
+      "text": "In quattro stadi.",
+      "words": [
+        {
+          "text": "In",
+          "start": 3.286,
+          "end": 3.366
+        },
+        {
+          "text": "quattro",
+          "start": 3.386,
+          "end": 3.606
+        },
+        {
+          "text": "stadi.",
+          "start": 3.646,
+          "end": 3.946
+        }
+      ]
+    },
+    {
+      "start": 4.666,
+      "end": 7.467,
+      "text": "Il primo è il pretraining: predire il prossimo token,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 4.666,
+          "end": 4.726
+        },
+        {
+          "text": "primo",
+          "start": 4.766,
+          "end": 5.006
+        },
+        {
+          "text": "è",
+          "start": 5.126,
+          "end": 5.166
+        },
+        {
+          "text": "il",
+          "start": 5.206,
+          "end": 5.286
+        },
+        {
+          "text": "pretraining:",
+          "start": 5.326,
+          "end": 5.887
+        },
+        {
+          "text": "predire",
+          "start": 6.287,
+          "end": 6.627
+        },
+        {
+          "text": "il",
+          "start": 6.647,
+          "end": 6.707
+        },
+        {
+          "text": "prossimo",
+          "start": 6.727,
+          "end": 7.107
+        },
+        {
+          "text": "token,",
+          "start": 7.147,
+          "end": 7.467
+        }
+      ]
+    },
+    {
+      "start": 7.707,
+      "end": 9.507,
+      "text": "su miliardi di token presi dal web.",
+      "words": [
+        {
+          "text": "su",
+          "start": 7.707,
+          "end": 7.767
+        },
+        {
+          "text": "miliardi",
+          "start": 7.907,
+          "end": 8.427
+        },
+        {
+          "text": "di",
+          "start": 8.467,
+          "end": 8.527
+        },
+        {
+          "text": "token",
+          "start": 8.567,
+          "end": 8.847
+        },
+        {
+          "text": "presi",
+          "start": 8.887,
+          "end": 9.107
+        },
+        {
+          "text": "dal",
+          "start": 9.147,
+          "end": 9.267
+        },
+        {
+          "text": "web.",
+          "start": 9.307,
+          "end": 9.507
+        }
+      ]
+    },
+    {
+      "start": 10.167,
+      "end": 12.927,
+      "text": "Nessuno etichetta niente, perché la risposta giusta è già nel testo:",
+      "words": [
+        {
+          "text": "Nessuno",
+          "start": 10.167,
+          "end": 10.427
+        },
+        {
+          "text": "etichetta",
+          "start": 10.447,
+          "end": 10.787
+        },
+        {
+          "text": "niente,",
+          "start": 10.827,
+          "end": 11.127
+        },
+        {
+          "text": "perché",
+          "start": 11.367,
+          "end": 11.567
+        },
+        {
+          "text": "la",
+          "start": 11.587,
+          "end": 11.647
+        },
+        {
+          "text": "risposta",
+          "start": 11.687,
+          "end": 11.987
+        },
+        {
+          "text": "giusta",
+          "start": 12.027,
+          "end": 12.187
+        },
+        {
+          "text": "è",
+          "start": 12.227,
+          "end": 12.267
+        },
+        {
+          "text": "già",
+          "start": 12.267,
+          "end": 12.347
+        },
+        {
+          "text": "nel",
+          "start": 12.407,
+          "end": 12.527
+        },
+        {
+          "text": "testo:",
+          "start": 12.587,
+          "end": 12.927
+        }
+      ]
+    },
+    {
+      "start": 13.147,
+      "end": 14.167,
+      "text": "è la parola che viene dopo.",
+      "words": [
+        {
+          "text": "è",
+          "start": 13.147,
+          "end": 13.187
+        },
+        {
+          "text": "la",
+          "start": 13.267,
+          "end": 13.347
+        },
+        {
+          "text": "parola",
+          "start": 13.387,
+          "end": 13.627
+        },
+        {
+          "text": "che",
+          "start": 13.667,
+          "end": 13.727
+        },
+        {
+          "text": "viene",
+          "start": 13.767,
+          "end": 13.927
+        },
+        {
+          "text": "dopo.",
+          "start": 13.967,
+          "end": 14.167
+        }
+      ]
+    },
+    {
+      "start": 14.847,
+      "end": 17.788,
+      "text": "Alla fine hai un base model, che continua qualsiasi testo.",
+      "words": [
+        {
+          "text": "Alla",
+          "start": 14.847,
+          "end": 14.967
+        },
+        {
+          "text": "fine",
+          "start": 14.987,
+          "end": 15.147
+        },
+        {
+          "text": "hai",
+          "start": 15.187,
+          "end": 15.287
+        },
+        {
+          "text": "un",
+          "start": 15.347,
+          "end": 15.427
+        },
+        {
+          "text": "base",
+          "start": 15.507,
+          "end": 15.767
+        },
+        {
+          "text": "model,",
+          "start": 15.807,
+          "end": 16.127
+        },
+        {
+          "text": "che",
+          "start": 16.467,
+          "end": 16.567
+        },
+        {
+          "text": "continua",
+          "start": 16.648,
+          "end": 17.048
+        },
+        {
+          "text": "qualsiasi",
+          "start": 17.068,
+          "end": 17.448
+        },
+        {
+          "text": "testo.",
+          "start": 17.488,
+          "end": 17.788
+        }
+      ]
+    },
+    {
+      "start": 18.408,
+      "end": 20.528,
+      "text": "Ma continuare non è rispondere.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 18.408,
+          "end": 18.468
+        },
+        {
+          "text": "continuare",
+          "start": 18.608,
+          "end": 19.368
+        },
+        {
+          "text": "non",
+          "start": 19.588,
+          "end": 19.708
+        },
+        {
+          "text": "è",
+          "start": 19.748,
+          "end": 19.788
+        },
+        {
+          "text": "rispondere.",
+          "start": 19.888,
+          "end": 20.528
+        }
+      ]
+    },
+    {
+      "start": 21.188,
+      "end": 25.508,
+      "text": "Se scrivi qual è la capitale della Francia, un base model potrebbe continuare con qual",
+      "words": [
+        {
+          "text": "Se",
+          "start": 21.188,
+          "end": 21.248
+        },
+        {
+          "text": "scrivi",
+          "start": 21.288,
+          "end": 21.568
+        },
+        {
+          "text": "qual",
+          "start": 21.748,
+          "end": 21.908
+        },
+        {
+          "text": "è",
+          "start": 21.928,
+          "end": 21.968
+        },
+        {
+          "text": "la",
+          "start": 22.028,
+          "end": 22.088
+        },
+        {
+          "text": "capitale",
+          "start": 22.128,
+          "end": 22.508
+        },
+        {
+          "text": "della",
+          "start": 22.528,
+          "end": 22.668
+        },
+        {
+          "text": "Francia,",
+          "start": 22.688,
+          "end": 23.068
+        },
+        {
+          "text": "un",
+          "start": 23.548,
+          "end": 23.628
+        },
+        {
+          "text": "base",
+          "start": 23.648,
+          "end": 23.808
+        },
+        {
+          "text": "model",
+          "start": 23.828,
+          "end": 24.048
+        },
+        {
+          "text": "potrebbe",
+          "start": 24.068,
+          "end": 24.368
+        },
+        {
+          "text": "continuare",
+          "start": 24.388,
+          "end": 24.808
+        },
+        {
+          "text": "con",
+          "start": 24.848,
+          "end": 25.008
+        },
+        {
+          "text": "qual",
+          "start": 25.308,
+          "end": 25.508
+        }
+      ]
+    },
+    {
+      "start": 25.548,
+      "end": 28.049,
+      "text": "è la capitale della Spagna, come in un questionario.",
+      "words": [
+        {
+          "text": "è",
+          "start": 25.548,
+          "end": 25.588
+        },
+        {
+          "text": "la",
+          "start": 25.628,
+          "end": 25.708
+        },
+        {
+          "text": "capitale",
+          "start": 25.748,
+          "end": 26.148
+        },
+        {
+          "text": "della",
+          "start": 26.188,
+          "end": 26.368
+        },
+        {
+          "text": "Spagna,",
+          "start": 26.428,
+          "end": 26.908
+        },
+        {
+          "text": "come",
+          "start": 27.128,
+          "end": 27.268
+        },
+        {
+          "text": "in",
+          "start": 27.288,
+          "end": 27.348
+        },
+        {
+          "text": "un",
+          "start": 27.368,
+          "end": 27.448
+        },
+        {
+          "text": "questionario.",
+          "start": 27.468,
+          "end": 28.049
+        }
+      ]
+    },
+    {
+      "start": 28.709,
+      "end": 34.489,
+      "text": "Perciò il secondo stadio, l'instruction tuning: gli mostri istruzioni con la risposta desiderata.",
+      "words": [
+        {
+          "text": "Perciò",
+          "start": 28.709,
+          "end": 28.989
+        },
+        {
+          "text": "il",
+          "start": 29.049,
+          "end": 29.129
+        },
+        {
+          "text": "secondo",
+          "start": 29.209,
+          "end": 29.629
+        },
+        {
+          "text": "stadio,",
+          "start": 29.709,
+          "end": 30.129
+        },
+        {
+          "text": "l'instruction",
+          "start": 30.409,
+          "end": 31.089
+        },
+        {
+          "text": "tuning:",
+          "start": 31.149,
+          "end": 31.569
+        },
+        {
+          "text": "gli",
+          "start": 32.109,
+          "end": 32.229
+        },
+        {
+          "text": "mostri",
+          "start": 32.269,
+          "end": 32.509
+        },
+        {
+          "text": "istruzioni",
+          "start": 32.569,
+          "end": 33.269
+        },
+        {
+          "text": "con",
+          "start": 33.329,
+          "end": 33.409
+        },
+        {
+          "text": "la",
+          "start": 33.449,
+          "end": 33.509
+        },
+        {
+          "text": "risposta",
+          "start": 33.529,
+          "end": 33.909
+        },
+        {
+          "text": "desiderata.",
+          "start": 33.949,
+          "end": 34.489
+        }
+      ]
+    },
+    {
+      "start": 35.189,
+      "end": 37.889,
+      "text": "Nel terzo gli mostri due risposte alla stessa domanda,",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 35.189,
+          "end": 35.309
+        },
+        {
+          "text": "terzo",
+          "start": 35.329,
+          "end": 35.649
+        },
+        {
+          "text": "gli",
+          "start": 35.749,
+          "end": 35.869
+        },
+        {
+          "text": "mostri",
+          "start": 35.909,
+          "end": 36.229
+        },
+        {
+          "text": "due",
+          "start": 36.409,
+          "end": 36.649
+        },
+        {
+          "text": "risposte",
+          "start": 36.709,
+          "end": 37.089
+        },
+        {
+          "text": "alla",
+          "start": 37.129,
+          "end": 37.249
+        },
+        {
+          "text": "stessa",
+          "start": 37.269,
+          "end": 37.509
+        },
+        {
+          "text": "domanda,",
+          "start": 37.549,
+          "end": 37.889
+        }
+      ]
+    },
+    {
+      "start": 38.309,
+      "end": 41.65,
+      "text": "una preferita e una scartata, e lo addestri a produrre la prima.",
+      "words": [
+        {
+          "text": "una",
+          "start": 38.309,
+          "end": 38.429
+        },
+        {
+          "text": "preferita",
+          "start": 38.49,
+          "end": 38.97
+        },
+        {
+          "text": "e",
+          "start": 39.15,
+          "end": 39.19
+        },
+        {
+          "text": "una",
+          "start": 39.23,
+          "end": 39.35
+        },
+        {
+          "text": "scartata,",
+          "start": 39.39,
+          "end": 39.87
+        },
+        {
+          "text": "e",
+          "start": 40.25,
+          "end": 40.29
+        },
+        {
+          "text": "lo",
+          "start": 40.31,
+          "end": 40.35
+        },
+        {
+          "text": "addestri",
+          "start": 40.39,
+          "end": 40.73
+        },
+        {
+          "text": "a",
+          "start": 40.79,
+          "end": 40.83
+        },
+        {
+          "text": "produrre",
+          "start": 40.85,
+          "end": 41.17
+        },
+        {
+          "text": "la",
+          "start": 41.25,
+          "end": 41.31
+        },
+        {
+          "text": "prima.",
+          "start": 41.35,
+          "end": 41.65
+        }
+      ]
+    },
+    {
+      "start": 42.01,
+      "end": 42.97,
+      "text": "Qui entra la sicurezza.",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 42.01,
+          "end": 42.11
+        },
+        {
+          "text": "entra",
+          "start": 42.17,
+          "end": 42.35
+        },
+        {
+          "text": "la",
+          "start": 42.43,
+          "end": 42.49
+        },
+        {
+          "text": "sicurezza.",
+          "start": 42.51,
+          "end": 42.97
+        }
+      ]
+    },
+    {
+      "start": 43.81,
+      "end": 47.61,
+      "text": "Nel quarto, problemi con una soluzione controllabile: se il risultato è giusto,",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 43.81,
+          "end": 43.93
+        },
+        {
+          "text": "quarto,",
+          "start": 43.97,
+          "end": 44.29
+        },
+        {
+          "text": "problemi",
+          "start": 44.43,
+          "end": 44.87
+        },
+        {
+          "text": "con",
+          "start": 44.93,
+          "end": 45.03
+        },
+        {
+          "text": "una",
+          "start": 45.05,
+          "end": 45.17
+        },
+        {
+          "text": "soluzione",
+          "start": 45.21,
+          "end": 45.59
+        },
+        {
+          "text": "controllabile:",
+          "start": 45.65,
+          "end": 46.33
+        },
+        {
+          "text": "se",
+          "start": 46.71,
+          "end": 46.77
+        },
+        {
+          "text": "il",
+          "start": 46.81,
+          "end": 46.87
+        },
+        {
+          "text": "risultato",
+          "start": 46.89,
+          "end": 47.25
+        },
+        {
+          "text": "è",
+          "start": 47.27,
+          "end": 47.31
+        },
+        {
+          "text": "giusto,",
+          "start": 47.33,
+          "end": 47.61
+        }
+      ]
+    },
+    {
+      "start": 47.83,
+      "end": 48.13,
+      "text": "premio.",
+      "words": [
+        {
+          "text": "premio.",
+          "start": 47.83,
+          "end": 48.13
+        }
+      ]
+    },
+    {
+      "start": 48.73,
+      "end": 50.791,
+      "text": "È da qui che nascono le catene di ragionamento.",
+      "words": [
+        {
+          "text": "È",
+          "start": 48.73,
+          "end": 48.77
+        },
+        {
+          "text": "da",
+          "start": 48.79,
+          "end": 48.89
+        },
+        {
+          "text": "qui",
+          "start": 48.93,
+          "end": 49.01
+        },
+        {
+          "text": "che",
+          "start": 49.07,
+          "end": 49.15
+        },
+        {
+          "text": "nascono",
+          "start": 49.21,
+          "end": 49.571
+        },
+        {
+          "text": "le",
+          "start": 49.651,
+          "end": 49.711
+        },
+        {
+          "text": "catene",
+          "start": 49.751,
+          "end": 50.071
+        },
+        {
+          "text": "di",
+          "start": 50.111,
+          "end": 50.171
+        },
+        {
+          "text": "ragionamento.",
+          "start": 50.211,
+          "end": 50.791
+        }
+      ]
+    },
+    {
+      "start": 51.471,
+      "end": 54.851,
+      "text": "Tieni questa tabella come mappa: ogni riga diventerà una o più lezioni.",
+      "words": [
+        {
+          "text": "Tieni",
+          "start": 51.471,
+          "end": 51.651
+        },
+        {
+          "text": "questa",
+          "start": 51.691,
+          "end": 51.891
+        },
+        {
+          "text": "tabella",
+          "start": 51.931,
+          "end": 52.251
+        },
+        {
+          "text": "come",
+          "start": 52.311,
+          "end": 52.471
+        },
+        {
+          "text": "mappa:",
+          "start": 52.511,
+          "end": 52.771
+        },
+        {
+          "text": "ogni",
+          "start": 53.031,
+          "end": 53.191
+        },
+        {
+          "text": "riga",
+          "start": 53.251,
+          "end": 53.451
+        },
+        {
+          "text": "diventerà",
+          "start": 53.611,
+          "end": 53.991
+        },
+        {
+          "text": "una",
+          "start": 54.111,
+          "end": 54.251
+        },
+        {
+          "text": "o",
+          "start": 54.291,
+          "end": 54.331
+        },
+        {
+          "text": "più",
+          "start": 54.351,
+          "end": 54.431
+        },
+        {
+          "text": "lezioni.",
+          "start": 54.491,
+          "end": 54.851
+        }
+      ]
+    }
+  ]
+}

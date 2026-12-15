@@ -1,0 +1,854 @@
+{
+  "duration": 54.352,
+  "segments": [
+    {
+      "start": 1.047,
+      "end": 2.827,
+      "text": "Quanti esempi guardi prima di muoverti?",
+      "words": [
+        {
+          "text": "Quanti",
+          "start": 1.047,
+          "end": 1.267
+        },
+        {
+          "text": "esempi",
+          "start": 1.327,
+          "end": 1.587
+        },
+        {
+          "text": "guardi",
+          "start": 1.627,
+          "end": 1.967
+        },
+        {
+          "text": "prima",
+          "start": 2.027,
+          "end": 2.227
+        },
+        {
+          "text": "di",
+          "start": 2.267,
+          "end": 2.327
+        },
+        {
+          "text": "muoverti?",
+          "start": 2.367,
+          "end": 2.827
+        }
+      ]
+    },
+    {
+      "start": 3.887,
+      "end": 7.188,
+      "text": "La versione stocastica ne prende uno a caso, e si muove subito.",
+      "words": [
+        {
+          "text": "La",
+          "start": 3.887,
+          "end": 3.947
+        },
+        {
+          "text": "versione",
+          "start": 3.987,
+          "end": 4.287
+        },
+        {
+          "text": "stocastica",
+          "start": 4.347,
+          "end": 4.988
+        },
+        {
+          "text": "ne",
+          "start": 5.208,
+          "end": 5.268
+        },
+        {
+          "text": "prende",
+          "start": 5.308,
+          "end": 5.528
+        },
+        {
+          "text": "uno",
+          "start": 5.648,
+          "end": 5.768
+        },
+        {
+          "text": "a",
+          "start": 5.808,
+          "end": 5.848
+        },
+        {
+          "text": "caso,",
+          "start": 5.888,
+          "end": 6.188
+        },
+        {
+          "text": "e",
+          "start": 6.468,
+          "end": 6.508
+        },
+        {
+          "text": "si",
+          "start": 6.548,
+          "end": 6.608
+        },
+        {
+          "text": "muove",
+          "start": 6.648,
+          "end": 6.848
+        },
+        {
+          "text": "subito.",
+          "start": 6.888,
+          "end": 7.188
+        }
+      ]
+    },
+    {
+      "start": 7.868,
+      "end": 12.908,
+      "text": "Veloce, ma nervosa: ogni passo accontenta un esempio e magari scontenta gli altri.",
+      "words": [
+        {
+          "text": "Veloce,",
+          "start": 7.868,
+          "end": 8.248
+        },
+        {
+          "text": "ma",
+          "start": 8.528,
+          "end": 8.608
+        },
+        {
+          "text": "nervosa:",
+          "start": 8.748,
+          "end": 9.228
+        },
+        {
+          "text": "ogni",
+          "start": 9.788,
+          "end": 9.948
+        },
+        {
+          "text": "passo",
+          "start": 9.988,
+          "end": 10.228
+        },
+        {
+          "text": "accontenta",
+          "start": 10.268,
+          "end": 10.788
+        },
+        {
+          "text": "un",
+          "start": 10.828,
+          "end": 10.888
+        },
+        {
+          "text": "esempio",
+          "start": 10.928,
+          "end": 11.288
+        },
+        {
+          "text": "e",
+          "start": 11.408,
+          "end": 11.448
+        },
+        {
+          "text": "magari",
+          "start": 11.488,
+          "end": 11.748
+        },
+        {
+          "text": "scontenta",
+          "start": 11.868,
+          "end": 12.408
+        },
+        {
+          "text": "gli",
+          "start": 12.468,
+          "end": 12.568
+        },
+        {
+          "text": "altri.",
+          "start": 12.608,
+          "end": 12.908
+        }
+      ]
+    },
+    {
+      "start": 13.748,
+      "end": 17.149,
+      "text": "La versione batch li guarda tutti, e sceglie la direzione migliore.",
+      "words": [
+        {
+          "text": "La",
+          "start": 13.748,
+          "end": 13.808
+        },
+        {
+          "text": "versione",
+          "start": 13.848,
+          "end": 14.148
+        },
+        {
+          "text": "batch",
+          "start": 14.208,
+          "end": 14.428
+        },
+        {
+          "text": "li",
+          "start": 14.648,
+          "end": 14.728
+        },
+        {
+          "text": "guarda",
+          "start": 14.768,
+          "end": 15.028
+        },
+        {
+          "text": "tutti,",
+          "start": 15.108,
+          "end": 15.428
+        },
+        {
+          "text": "e",
+          "start": 15.849,
+          "end": 15.889
+        },
+        {
+          "text": "sceglie",
+          "start": 15.929,
+          "end": 16.209
+        },
+        {
+          "text": "la",
+          "start": 16.249,
+          "end": 16.289
+        },
+        {
+          "text": "direzione",
+          "start": 16.329,
+          "end": 16.729
+        },
+        {
+          "text": "migliore.",
+          "start": 16.749,
+          "end": 17.149
+        }
+      ]
+    },
+    {
+      "start": 17.709,
+      "end": 20.269,
+      "text": "Ma per fare un passo solo hai letto l'intero dataset.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 17.709,
+          "end": 17.789
+        },
+        {
+          "text": "per",
+          "start": 17.909,
+          "end": 18.029
+        },
+        {
+          "text": "fare",
+          "start": 18.069,
+          "end": 18.229
+        },
+        {
+          "text": "un",
+          "start": 18.249,
+          "end": 18.309
+        },
+        {
+          "text": "passo",
+          "start": 18.329,
+          "end": 18.529
+        },
+        {
+          "text": "solo",
+          "start": 18.569,
+          "end": 18.769
+        },
+        {
+          "text": "hai",
+          "start": 18.889,
+          "end": 19.029
+        },
+        {
+          "text": "letto",
+          "start": 19.089,
+          "end": 19.349
+        },
+        {
+          "text": "l'intero",
+          "start": 19.409,
+          "end": 19.789
+        },
+        {
+          "text": "dataset.",
+          "start": 19.829,
+          "end": 20.269
+        }
+      ]
+    },
+    {
+      "start": 21.429,
+      "end": 24.609,
+      "text": "In pratica si usano i mini-batch: qualche centinaio di esempi.",
+      "words": [
+        {
+          "text": "In",
+          "start": 21.429,
+          "end": 21.509
+        },
+        {
+          "text": "pratica",
+          "start": 21.529,
+          "end": 21.849
+        },
+        {
+          "text": "si",
+          "start": 21.909,
+          "end": 21.949
+        },
+        {
+          "text": "usano",
+          "start": 22.009,
+          "end": 22.249
+        },
+        {
+          "text": "i",
+          "start": 22.369,
+          "end": 22.409
+        },
+        {
+          "text": "mini-batch:",
+          "start": 22.509,
+          "end": 23.029
+        },
+        {
+          "text": "qualche",
+          "start": 23.369,
+          "end": 23.609
+        },
+        {
+          "text": "centinaio",
+          "start": 23.669,
+          "end": 24.129
+        },
+        {
+          "text": "di",
+          "start": 24.169,
+          "end": 24.209
+        },
+        {
+          "text": "esempi.",
+          "start": 24.269,
+          "end": 24.609
+        }
+      ]
+    },
+    {
+      "start": 25.249,
+      "end": 29.49,
+      "text": "Il gradiente è la media dei gradienti, e in forma di matrice si calcola in",
+      "words": [
+        {
+          "text": "Il",
+          "start": 25.249,
+          "end": 25.309
+        },
+        {
+          "text": "gradiente",
+          "start": 25.349,
+          "end": 25.789
+        },
+        {
+          "text": "è",
+          "start": 25.949,
+          "end": 25.989
+        },
+        {
+          "text": "la",
+          "start": 26.089,
+          "end": 26.169
+        },
+        {
+          "text": "media",
+          "start": 26.229,
+          "end": 26.53
+        },
+        {
+          "text": "dei",
+          "start": 26.59,
+          "end": 26.75
+        },
+        {
+          "text": "gradienti,",
+          "start": 26.77,
+          "end": 27.29
+        },
+        {
+          "text": "e",
+          "start": 27.83,
+          "end": 27.87
+        },
+        {
+          "text": "in",
+          "start": 27.93,
+          "end": 28.01
+        },
+        {
+          "text": "forma",
+          "start": 28.05,
+          "end": 28.27
+        },
+        {
+          "text": "di",
+          "start": 28.31,
+          "end": 28.37
+        },
+        {
+          "text": "matrice",
+          "start": 28.41,
+          "end": 28.73
+        },
+        {
+          "text": "si",
+          "start": 28.95,
+          "end": 29.03
+        },
+        {
+          "text": "calcola",
+          "start": 29.07,
+          "end": 29.41
+        },
+        {
+          "text": "in",
+          "start": 29.43,
+          "end": 29.49
+        }
+      ]
+    },
+    {
+      "start": 29.51,
+      "end": 29.87,
+      "text": "un colpo.",
+      "words": [
+        {
+          "text": "un",
+          "start": 29.51,
+          "end": 29.57
+        },
+        {
+          "text": "colpo.",
+          "start": 29.61,
+          "end": 29.87
+        }
+      ]
+    },
+    {
+      "start": 30.69,
+      "end": 31.91,
+      "text": "Le GPU sono fatte per questo.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 30.69,
+          "end": 30.77
+        },
+        {
+          "text": "GPU",
+          "start": 30.81,
+          "end": 31.03
+        },
+        {
+          "text": "sono",
+          "start": 31.15,
+          "end": 31.29
+        },
+        {
+          "text": "fatte",
+          "start": 31.33,
+          "end": 31.51
+        },
+        {
+          "text": "per",
+          "start": 31.55,
+          "end": 31.63
+        },
+        {
+          "text": "questo.",
+          "start": 31.67,
+          "end": 31.91
+        }
+      ]
+    },
+    {
+      "start": 33.11,
+      "end": 36.15,
+      "text": "Poi c'è eta, il learning rate, e non si impara:",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 33.11,
+          "end": 33.23
+        },
+        {
+          "text": "c'è",
+          "start": 33.25,
+          "end": 33.35
+        },
+        {
+          "text": "eta,",
+          "start": 33.47,
+          "end": 33.67
+        },
+        {
+          "text": "il",
+          "start": 34.01,
+          "end": 34.11
+        },
+        {
+          "text": "learning",
+          "start": 34.15,
+          "end": 34.53
+        },
+        {
+          "text": "rate,",
+          "start": 34.61,
+          "end": 34.93
+        },
+        {
+          "text": "e",
+          "start": 35.35,
+          "end": 35.39
+        },
+        {
+          "text": "non",
+          "start": 35.49,
+          "end": 35.63
+        },
+        {
+          "text": "si",
+          "start": 35.69,
+          "end": 35.77
+        },
+        {
+          "text": "impara:",
+          "start": 35.79,
+          "end": 36.15
+        }
+      ]
+    },
+    {
+      "start": 36.59,
+      "end": 37.07,
+      "text": "lo scegli tu.",
+      "words": [
+        {
+          "text": "lo",
+          "start": 36.59,
+          "end": 36.67
+        },
+        {
+          "text": "scegli",
+          "start": 36.69,
+          "end": 36.95
+        },
+        {
+          "text": "tu.",
+          "start": 36.99,
+          "end": 37.07
+        }
+      ]
+    },
+    {
+      "start": 37.791,
+      "end": 40.531,
+      "text": "Troppo grande, e salti da una parte all'altra della valle.",
+      "words": [
+        {
+          "text": "Troppo",
+          "start": 37.791,
+          "end": 38.051
+        },
+        {
+          "text": "grande,",
+          "start": 38.091,
+          "end": 38.411
+        },
+        {
+          "text": "e",
+          "start": 38.671,
+          "end": 38.711
+        },
+        {
+          "text": "salti",
+          "start": 38.791,
+          "end": 39.091
+        },
+        {
+          "text": "da",
+          "start": 39.151,
+          "end": 39.211
+        },
+        {
+          "text": "una",
+          "start": 39.251,
+          "end": 39.351
+        },
+        {
+          "text": "parte",
+          "start": 39.391,
+          "end": 39.651
+        },
+        {
+          "text": "all'altra",
+          "start": 39.691,
+          "end": 40.031
+        },
+        {
+          "text": "della",
+          "start": 40.071,
+          "end": 40.231
+        },
+        {
+          "text": "valle.",
+          "start": 40.271,
+          "end": 40.531
+        }
+      ]
+    },
+    {
+      "start": 41.111,
+      "end": 42.731,
+      "text": "Troppo piccolo, e non arrivi mai.",
+      "words": [
+        {
+          "text": "Troppo",
+          "start": 41.111,
+          "end": 41.351
+        },
+        {
+          "text": "piccolo,",
+          "start": 41.391,
+          "end": 41.731
+        },
+        {
+          "text": "e",
+          "start": 42.051,
+          "end": 42.091
+        },
+        {
+          "text": "non",
+          "start": 42.111,
+          "end": 42.231
+        },
+        {
+          "text": "arrivi",
+          "start": 42.251,
+          "end": 42.491
+        },
+        {
+          "text": "mai.",
+          "start": 42.551,
+          "end": 42.731
+        }
+      ]
+    },
+    {
+      "start": 43.671,
+      "end": 46.351,
+      "text": "Di solito si parte con passi ampi e li si accorcia.",
+      "words": [
+        {
+          "text": "Di",
+          "start": 43.671,
+          "end": 43.731
+        },
+        {
+          "text": "solito",
+          "start": 43.771,
+          "end": 44.071
+        },
+        {
+          "text": "si",
+          "start": 44.251,
+          "end": 44.331
+        },
+        {
+          "text": "parte",
+          "start": 44.371,
+          "end": 44.591
+        },
+        {
+          "text": "con",
+          "start": 44.651,
+          "end": 44.751
+        },
+        {
+          "text": "passi",
+          "start": 44.791,
+          "end": 45.011
+        },
+        {
+          "text": "ampi",
+          "start": 45.091,
+          "end": 45.331
+        },
+        {
+          "text": "e",
+          "start": 45.691,
+          "end": 45.731
+        },
+        {
+          "text": "li",
+          "start": 45.771,
+          "end": 45.831
+        },
+        {
+          "text": "si",
+          "start": 45.871,
+          "end": 45.931
+        },
+        {
+          "text": "accorcia.",
+          "start": 45.971,
+          "end": 46.351
+        }
+      ]
+    },
+    {
+      "start": 47.231,
+      "end": 47.831,
+      "text": "Quando ti fermi?",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 47.231,
+          "end": 47.431
+        },
+        {
+          "text": "ti",
+          "start": 47.471,
+          "end": 47.531
+        },
+        {
+          "text": "fermi?",
+          "start": 47.571,
+          "end": 47.831
+        }
+      ]
+    },
+    {
+      "start": 48.532,
+      "end": 52.832,
+      "text": "Quando il gradiente è quasi zero, oppure quando la loss sui dati tenuti da parte",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 48.532,
+          "end": 48.732
+        },
+        {
+          "text": "il",
+          "start": 48.772,
+          "end": 48.832
+        },
+        {
+          "text": "gradiente",
+          "start": 48.852,
+          "end": 49.292
+        },
+        {
+          "text": "è",
+          "start": 49.332,
+          "end": 49.372
+        },
+        {
+          "text": "quasi",
+          "start": 49.392,
+          "end": 49.652
+        },
+        {
+          "text": "zero,",
+          "start": 49.732,
+          "end": 49.972
+        },
+        {
+          "text": "oppure",
+          "start": 50.512,
+          "end": 50.852
+        },
+        {
+          "text": "quando",
+          "start": 51.112,
+          "end": 51.332
+        },
+        {
+          "text": "la",
+          "start": 51.372,
+          "end": 51.432
+        },
+        {
+          "text": "loss",
+          "start": 51.472,
+          "end": 51.652
+        },
+        {
+          "text": "sui",
+          "start": 51.752,
+          "end": 51.892
+        },
+        {
+          "text": "dati",
+          "start": 51.912,
+          "end": 52.112
+        },
+        {
+          "text": "tenuti",
+          "start": 52.172,
+          "end": 52.432
+        },
+        {
+          "text": "da",
+          "start": 52.452,
+          "end": 52.512
+        },
+        {
+          "text": "parte",
+          "start": 52.552,
+          "end": 52.832
+        }
+      ]
+    },
+    {
+      "start": 53.072,
+      "end": 53.852,
+      "text": "ricomincia a salire.",
+      "words": [
+        {
+          "text": "ricomincia",
+          "start": 53.072,
+          "end": 53.472
+        },
+        {
+          "text": "a",
+          "start": 53.512,
+          "end": 53.552
+        },
+        {
+          "text": "salire.",
+          "start": 53.592,
+          "end": 53.852
+        }
+      ]
+    }
+  ]
+}

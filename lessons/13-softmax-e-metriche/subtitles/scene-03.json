@@ -1,0 +1,868 @@
+{
+  "duration": 55.69,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 3.201,
+      "text": "Una ditta di torte cerca i tweet che parlano di lei:",
+      "words": [
+        {
+          "text": "Una",
+          "start": 0.08,
+          "end": 0.26
+        },
+        {
+          "text": "ditta",
+          "start": 0.3,
+          "end": 0.54
+        },
+        {
+          "text": "di",
+          "start": 0.58,
+          "end": 0.64
+        },
+        {
+          "text": "torte",
+          "start": 0.68,
+          "end": 1.06
+        },
+        {
+          "text": "cerca",
+          "start": 1.32,
+          "end": 1.62
+        },
+        {
+          "text": "i",
+          "start": 1.7,
+          "end": 1.74
+        },
+        {
+          "text": "tweet",
+          "start": 1.78,
+          "end": 2.06
+        },
+        {
+          "text": "che",
+          "start": 2.24,
+          "end": 2.32
+        },
+        {
+          "text": "parlano",
+          "start": 2.38,
+          "end": 2.781
+        },
+        {
+          "text": "di",
+          "start": 2.841,
+          "end": 2.921
+        },
+        {
+          "text": "lei:",
+          "start": 2.961,
+          "end": 3.201
+        }
+      ]
+    },
+    {
+      "start": 3.641,
+      "end": 4.961,
+      "text": "cento su un milione.",
+      "words": [
+        {
+          "text": "cento",
+          "start": 3.641,
+          "end": 4.021
+        },
+        {
+          "text": "su",
+          "start": 4.221,
+          "end": 4.281
+        },
+        {
+          "text": "un",
+          "start": 4.361,
+          "end": 4.421
+        },
+        {
+          "text": "milione.",
+          "start": 4.481,
+          "end": 4.961
+        }
+      ]
+    },
+    {
+      "start": 5.541,
+      "end": 10.542,
+      "text": "Un classificatore che risponde sempre no ha il novantanove e novantanove per cento di accuratezza,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 5.541,
+          "end": 5.621
+        },
+        {
+          "text": "classificatore",
+          "start": 5.641,
+          "end": 6.321
+        },
+        {
+          "text": "che",
+          "start": 6.381,
+          "end": 6.441
+        },
+        {
+          "text": "risponde",
+          "start": 6.481,
+          "end": 6.821
+        },
+        {
+          "text": "sempre",
+          "start": 6.901,
+          "end": 7.181
+        },
+        {
+          "text": "no",
+          "start": 7.241,
+          "end": 7.321
+        },
+        {
+          "text": "ha",
+          "start": 7.621,
+          "end": 7.681
+        },
+        {
+          "text": "il",
+          "start": 7.781,
+          "end": 7.861
+        },
+        {
+          "text": "novantanove",
+          "start": 7.901,
+          "end": 8.522
+        },
+        {
+          "text": "e",
+          "start": 8.662,
+          "end": 8.702
+        },
+        {
+          "text": "novantanove",
+          "start": 8.702,
+          "end": 9.202
+        },
+        {
+          "text": "per",
+          "start": 9.242,
+          "end": 9.362
+        },
+        {
+          "text": "cento",
+          "start": 9.422,
+          "end": 9.742
+        },
+        {
+          "text": "di",
+          "start": 9.782,
+          "end": 9.842
+        },
+        {
+          "text": "accuratezza,",
+          "start": 9.902,
+          "end": 10.542
+        }
+      ]
+    },
+    {
+      "start": 11.002,
+      "end": 11.902,
+      "text": "e non serve a nulla.",
+      "words": [
+        {
+          "text": "e",
+          "start": 11.002,
+          "end": 11.042
+        },
+        {
+          "text": "non",
+          "start": 11.082,
+          "end": 11.202
+        },
+        {
+          "text": "serve",
+          "start": 11.242,
+          "end": 11.462
+        },
+        {
+          "text": "a",
+          "start": 11.502,
+          "end": 11.542
+        },
+        {
+          "text": "nulla.",
+          "start": 11.602,
+          "end": 11.902
+        }
+      ]
+    },
+    {
+      "start": 12.602,
+      "end": 15.363,
+      "text": "Quando una classe è rara, l'accuratezza mente.",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 12.602,
+          "end": 12.822
+        },
+        {
+          "text": "una",
+          "start": 12.842,
+          "end": 12.942
+        },
+        {
+          "text": "classe",
+          "start": 12.982,
+          "end": 13.282
+        },
+        {
+          "text": "è",
+          "start": 13.342,
+          "end": 13.382
+        },
+        {
+          "text": "rara,",
+          "start": 13.442,
+          "end": 13.662
+        },
+        {
+          "text": "l'accuratezza",
+          "start": 14.003,
+          "end": 14.783
+        },
+        {
+          "text": "mente.",
+          "start": 14.963,
+          "end": 15.363
+        }
+      ]
+    },
+    {
+      "start": 16.003,
+      "end": 17.183,
+      "text": "Guardiamo allora i quattro casi.",
+      "words": [
+        {
+          "text": "Guardiamo",
+          "start": 16.003,
+          "end": 16.323
+        },
+        {
+          "text": "allora",
+          "start": 16.343,
+          "end": 16.583
+        },
+        {
+          "text": "i",
+          "start": 16.603,
+          "end": 16.643
+        },
+        {
+          "text": "quattro",
+          "start": 16.643,
+          "end": 16.883
+        },
+        {
+          "text": "casi.",
+          "start": 16.923,
+          "end": 17.183
+        }
+      ]
+    },
+    {
+      "start": 17.903,
+      "end": 21.864,
+      "text": "La precision chiede: di quello che ho segnalato, quanto era giusto?",
+      "words": [
+        {
+          "text": "La",
+          "start": 17.903,
+          "end": 17.963
+        },
+        {
+          "text": "precision",
+          "start": 18.003,
+          "end": 18.463
+        },
+        {
+          "text": "chiede:",
+          "start": 18.543,
+          "end": 18.863
+        },
+        {
+          "text": "di",
+          "start": 19.384,
+          "end": 19.464
+        },
+        {
+          "text": "quello",
+          "start": 19.524,
+          "end": 19.804
+        },
+        {
+          "text": "che",
+          "start": 19.844,
+          "end": 19.904
+        },
+        {
+          "text": "ho",
+          "start": 19.924,
+          "end": 19.984
+        },
+        {
+          "text": "segnalato,",
+          "start": 20.044,
+          "end": 20.644
+        },
+        {
+          "text": "quanto",
+          "start": 21.004,
+          "end": 21.304
+        },
+        {
+          "text": "era",
+          "start": 21.344,
+          "end": 21.464
+        },
+        {
+          "text": "giusto?",
+          "start": 21.544,
+          "end": 21.864
+        }
+      ]
+    },
+    {
+      "start": 22.544,
+      "end": 25.225,
+      "text": "La recall chiede: di quello che c'era da trovare,",
+      "words": [
+        {
+          "text": "La",
+          "start": 22.544,
+          "end": 22.604
+        },
+        {
+          "text": "recall",
+          "start": 22.644,
+          "end": 22.964
+        },
+        {
+          "text": "chiede:",
+          "start": 23.024,
+          "end": 23.344
+        },
+        {
+          "text": "di",
+          "start": 23.824,
+          "end": 23.884
+        },
+        {
+          "text": "quello",
+          "start": 23.924,
+          "end": 24.124
+        },
+        {
+          "text": "che",
+          "start": 24.164,
+          "end": 24.244
+        },
+        {
+          "text": "c'era",
+          "start": 24.324,
+          "end": 24.564
+        },
+        {
+          "text": "da",
+          "start": 24.604,
+          "end": 24.684
+        },
+        {
+          "text": "trovare,",
+          "start": 24.744,
+          "end": 25.225
+        }
+      ]
+    },
+    {
+      "start": 25.525,
+      "end": 26.325,
+      "text": "quanto ho trovato?",
+      "words": [
+        {
+          "text": "quanto",
+          "start": 25.525,
+          "end": 25.785
+        },
+        {
+          "text": "ho",
+          "start": 25.785,
+          "end": 25.865
+        },
+        {
+          "text": "trovato?",
+          "start": 25.905,
+          "end": 26.325
+        }
+      ]
+    },
+    {
+      "start": 27.265,
+      "end": 31.146,
+      "text": "Il secondo sistema ne trova ottanta su cento, con centoventi falsi allarmi.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 27.265,
+          "end": 27.345
+        },
+        {
+          "text": "secondo",
+          "start": 27.385,
+          "end": 27.705
+        },
+        {
+          "text": "sistema",
+          "start": 27.745,
+          "end": 28.085
+        },
+        {
+          "text": "ne",
+          "start": 28.145,
+          "end": 28.205
+        },
+        {
+          "text": "trova",
+          "start": 28.245,
+          "end": 28.425
+        },
+        {
+          "text": "ottanta",
+          "start": 28.485,
+          "end": 28.965
+        },
+        {
+          "text": "su",
+          "start": 29.045,
+          "end": 29.105
+        },
+        {
+          "text": "cento,",
+          "start": 29.205,
+          "end": 29.585
+        },
+        {
+          "text": "con",
+          "start": 29.725,
+          "end": 29.865
+        },
+        {
+          "text": "centoventi",
+          "start": 29.925,
+          "end": 30.425
+        },
+        {
+          "text": "falsi",
+          "start": 30.466,
+          "end": 30.706
+        },
+        {
+          "text": "allarmi.",
+          "start": 30.726,
+          "end": 31.146
+        }
+      ]
+    },
+    {
+      "start": 31.666,
+      "end": 34.386,
+      "text": "Accuratezza leggermente peggiore, ma è l'unico che lavora.",
+      "words": [
+        {
+          "text": "Accuratezza",
+          "start": 31.666,
+          "end": 32.186
+        },
+        {
+          "text": "leggermente",
+          "start": 32.226,
+          "end": 32.686
+        },
+        {
+          "text": "peggiore,",
+          "start": 32.726,
+          "end": 33.166
+        },
+        {
+          "text": "ma",
+          "start": 33.326,
+          "end": 33.406
+        },
+        {
+          "text": "è",
+          "start": 33.466,
+          "end": 33.506
+        },
+        {
+          "text": "l'unico",
+          "start": 33.566,
+          "end": 33.886
+        },
+        {
+          "text": "che",
+          "start": 33.946,
+          "end": 34.026
+        },
+        {
+          "text": "lavora.",
+          "start": 34.086,
+          "end": 34.386
+        }
+      ]
+    },
+    {
+      "start": 35.466,
+      "end": 37.327,
+      "text": "Per avere un numero solo si usa la F uno,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 35.466,
+          "end": 35.586
+        },
+        {
+          "text": "avere",
+          "start": 35.606,
+          "end": 35.786
+        },
+        {
+          "text": "un",
+          "start": 35.806,
+          "end": 35.866
+        },
+        {
+          "text": "numero",
+          "start": 35.906,
+          "end": 36.127
+        },
+        {
+          "text": "solo",
+          "start": 36.187,
+          "end": 36.407
+        },
+        {
+          "text": "si",
+          "start": 36.447,
+          "end": 36.507
+        },
+        {
+          "text": "usa",
+          "start": 36.567,
+          "end": 36.687
+        },
+        {
+          "text": "la",
+          "start": 36.747,
+          "end": 36.807
+        },
+        {
+          "text": "F",
+          "start": 36.887,
+          "end": 36.927
+        },
+        {
+          "text": "uno,",
+          "start": 37.167,
+          "end": 37.327
+        }
+      ]
+    },
+    {
+      "start": 37.647,
+      "end": 38.547,
+      "text": "la media armonica.",
+      "words": [
+        {
+          "text": "la",
+          "start": 37.647,
+          "end": 37.727
+        },
+        {
+          "text": "media",
+          "start": 37.767,
+          "end": 37.987
+        },
+        {
+          "text": "armonica.",
+          "start": 38.047,
+          "end": 38.547
+        }
+      ]
+    },
+    {
+      "start": 39.047,
+      "end": 39.807,
+      "text": "Perché armonica?",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 39.047,
+          "end": 39.267
+        },
+        {
+          "text": "armonica?",
+          "start": 39.367,
+          "end": 39.807
+        }
+      ]
+    },
+    {
+      "start": 40.287,
+      "end": 42.048,
+      "text": "Perché resta vicina al valore più basso.",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 40.287,
+          "end": 40.507
+        },
+        {
+          "text": "resta",
+          "start": 40.547,
+          "end": 40.767
+        },
+        {
+          "text": "vicina",
+          "start": 40.807,
+          "end": 41.087
+        },
+        {
+          "text": "al",
+          "start": 41.127,
+          "end": 41.187
+        },
+        {
+          "text": "valore",
+          "start": 41.207,
+          "end": 41.467
+        },
+        {
+          "text": "più",
+          "start": 41.528,
+          "end": 41.628
+        },
+        {
+          "text": "basso.",
+          "start": 41.708,
+          "end": 42.048
+        }
+      ]
+    },
+    {
+      "start": 42.548,
+      "end": 47.389,
+      "text": "Con precision nove decimi e recall un decimo, la media normale dà cinquanta,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 42.548,
+          "end": 42.668
+        },
+        {
+          "text": "precision",
+          "start": 42.688,
+          "end": 43.148
+        },
+        {
+          "text": "nove",
+          "start": 43.248,
+          "end": 43.468
+        },
+        {
+          "text": "decimi",
+          "start": 43.548,
+          "end": 44.008
+        },
+        {
+          "text": "e",
+          "start": 44.188,
+          "end": 44.228
+        },
+        {
+          "text": "recall",
+          "start": 44.308,
+          "end": 44.668
+        },
+        {
+          "text": "un",
+          "start": 44.848,
+          "end": 44.968
+        },
+        {
+          "text": "decimo,",
+          "start": 45.048,
+          "end": 45.528
+        },
+        {
+          "text": "la",
+          "start": 45.948,
+          "end": 46.028
+        },
+        {
+          "text": "media",
+          "start": 46.068,
+          "end": 46.268
+        },
+        {
+          "text": "normale",
+          "start": 46.308,
+          "end": 46.628
+        },
+        {
+          "text": "dà",
+          "start": 46.668,
+          "end": 46.728
+        },
+        {
+          "text": "cinquanta,",
+          "start": 46.788,
+          "end": 47.389
+        }
+      ]
+    },
+    {
+      "start": 47.749,
+      "end": 48.969,
+      "text": "la F uno diciotto.",
+      "words": [
+        {
+          "text": "la",
+          "start": 47.749,
+          "end": 47.809
+        },
+        {
+          "text": "F",
+          "start": 48.009,
+          "end": 48.049
+        },
+        {
+          "text": "uno",
+          "start": 48.209,
+          "end": 48.349
+        },
+        {
+          "text": "diciotto.",
+          "start": 48.449,
+          "end": 48.969
+        }
+      ]
+    },
+    {
+      "start": 49.509,
+      "end": 51.489,
+      "text": "Non ti fa nascondere una recall disastrosa.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 49.509,
+          "end": 49.629
+        },
+        {
+          "text": "ti",
+          "start": 49.649,
+          "end": 49.709
+        },
+        {
+          "text": "fa",
+          "start": 49.749,
+          "end": 49.809
+        },
+        {
+          "text": "nascondere",
+          "start": 49.889,
+          "end": 50.369
+        },
+        {
+          "text": "una",
+          "start": 50.489,
+          "end": 50.589
+        },
+        {
+          "text": "recall",
+          "start": 50.629,
+          "end": 50.869
+        },
+        {
+          "text": "disastrosa.",
+          "start": 50.909,
+          "end": 51.489
+        }
+      ]
+    },
+    {
+      "start": 52.169,
+      "end": 55.19,
+      "text": "Con beta maggiore di uno dai più peso alla recall.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 52.169,
+          "end": 52.289
+        },
+        {
+          "text": "beta",
+          "start": 52.329,
+          "end": 52.549
+        },
+        {
+          "text": "maggiore",
+          "start": 52.61,
+          "end": 52.93
+        },
+        {
+          "text": "di",
+          "start": 52.97,
+          "end": 53.05
+        },
+        {
+          "text": "uno",
+          "start": 53.13,
+          "end": 53.29
+        },
+        {
+          "text": "dai",
+          "start": 53.53,
+          "end": 53.71
+        },
+        {
+          "text": "più",
+          "start": 53.89,
+          "end": 54.05
+        },
+        {
+          "text": "peso",
+          "start": 54.19,
+          "end": 54.51
+        },
+        {
+          "text": "alla",
+          "start": 54.65,
+          "end": 54.81
+        },
+        {
+          "text": "recall.",
+          "start": 54.85,
+          "end": 55.19
+        }
+      ]
+    }
+  ]
+}

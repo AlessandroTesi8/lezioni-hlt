@@ -1,0 +1,1002 @@
+{
+  "duration": 58.925,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 1.8,
+      "text": "Come si imparano le probabilità?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 0.02,
+          "end": 0.2
+        },
+        {
+          "text": "si",
+          "start": 0.3,
+          "end": 0.38
+        },
+        {
+          "text": "imparano",
+          "start": 0.46,
+          "end": 1.06
+        },
+        {
+          "text": "le",
+          "start": 1.12,
+          "end": 1.2
+        },
+        {
+          "text": "probabilità?",
+          "start": 1.22,
+          "end": 1.8
+        }
+      ]
+    },
+    {
+      "start": 2.42,
+      "end": 2.9,
+      "text": "Contando.",
+      "words": [
+        {
+          "text": "Contando.",
+          "start": 2.42,
+          "end": 2.9
+        }
+      ]
+    },
+    {
+      "start": 3.44,
+      "end": 7.421,
+      "text": "Quante volte ho visto la coppia, diviso quante volte ho visto la prima parola.",
+      "words": [
+        {
+          "text": "Quante",
+          "start": 3.44,
+          "end": 3.74
+        },
+        {
+          "text": "volte",
+          "start": 3.76,
+          "end": 4.0
+        },
+        {
+          "text": "ho",
+          "start": 4.02,
+          "end": 4.08
+        },
+        {
+          "text": "visto",
+          "start": 4.12,
+          "end": 4.32
+        },
+        {
+          "text": "la",
+          "start": 4.36,
+          "end": 4.42
+        },
+        {
+          "text": "coppia,",
+          "start": 4.46,
+          "end": 4.84
+        },
+        {
+          "text": "diviso",
+          "start": 5.24,
+          "end": 5.58
+        },
+        {
+          "text": "quante",
+          "start": 5.701,
+          "end": 6.041
+        },
+        {
+          "text": "volte",
+          "start": 6.081,
+          "end": 6.361
+        },
+        {
+          "text": "ho",
+          "start": 6.381,
+          "end": 6.421
+        },
+        {
+          "text": "visto",
+          "start": 6.481,
+          "end": 6.721
+        },
+        {
+          "text": "la",
+          "start": 6.761,
+          "end": 6.821
+        },
+        {
+          "text": "prima",
+          "start": 6.861,
+          "end": 7.061
+        },
+        {
+          "text": "parola.",
+          "start": 7.101,
+          "end": 7.421
+        }
+      ]
+    },
+    {
+      "start": 8.301,
+      "end": 12.161,
+      "text": "È la stima di massima verosimiglianza: fra tutti i modelli possibili,",
+      "words": [
+        {
+          "text": "È",
+          "start": 8.301,
+          "end": 8.341
+        },
+        {
+          "text": "la",
+          "start": 8.381,
+          "end": 8.441
+        },
+        {
+          "text": "stima",
+          "start": 8.501,
+          "end": 8.721
+        },
+        {
+          "text": "di",
+          "start": 8.781,
+          "end": 8.841
+        },
+        {
+          "text": "massima",
+          "start": 8.941,
+          "end": 9.361
+        },
+        {
+          "text": "verosimiglianza:",
+          "start": 9.421,
+          "end": 10.261
+        },
+        {
+          "text": "fra",
+          "start": 10.781,
+          "end": 10.901
+        },
+        {
+          "text": "tutti",
+          "start": 11.001,
+          "end": 11.241
+        },
+        {
+          "text": "i",
+          "start": 11.261,
+          "end": 11.301
+        },
+        {
+          "text": "modelli",
+          "start": 11.321,
+          "end": 11.601
+        },
+        {
+          "text": "possibili,",
+          "start": 11.641,
+          "end": 12.161
+        }
+      ]
+    },
+    {
+      "start": 12.481,
+      "end": 14.921,
+      "text": "quello che rende più probabile il corpus che hai davanti.",
+      "words": [
+        {
+          "text": "quello",
+          "start": 12.481,
+          "end": 12.681
+        },
+        {
+          "text": "che",
+          "start": 12.701,
+          "end": 12.761
+        },
+        {
+          "text": "rende",
+          "start": 12.801,
+          "end": 13.001
+        },
+        {
+          "text": "più",
+          "start": 13.061,
+          "end": 13.161
+        },
+        {
+          "text": "probabile",
+          "start": 13.241,
+          "end": 13.701
+        },
+        {
+          "text": "il",
+          "start": 13.741,
+          "end": 13.801
+        },
+        {
+          "text": "corpus",
+          "start": 13.861,
+          "end": 14.261
+        },
+        {
+          "text": "che",
+          "start": 14.301,
+          "end": 14.401
+        },
+        {
+          "text": "hai",
+          "start": 14.401,
+          "end": 14.501
+        },
+        {
+          "text": "davanti.",
+          "start": 14.521,
+          "end": 14.921
+        }
+      ]
+    },
+    {
+      "start": 15.801,
+      "end": 18.882,
+      "text": "Corpus di tre frasi, con un simbolo di inizio e uno di fine.",
+      "words": [
+        {
+          "text": "Corpus",
+          "start": 15.801,
+          "end": 16.121
+        },
+        {
+          "text": "di",
+          "start": 16.201,
+          "end": 16.261
+        },
+        {
+          "text": "tre",
+          "start": 16.361,
+          "end": 16.461
+        },
+        {
+          "text": "frasi,",
+          "start": 16.561,
+          "end": 16.902
+        },
+        {
+          "text": "con",
+          "start": 17.162,
+          "end": 17.282
+        },
+        {
+          "text": "un",
+          "start": 17.302,
+          "end": 17.362
+        },
+        {
+          "text": "simbolo",
+          "start": 17.402,
+          "end": 17.662
+        },
+        {
+          "text": "di",
+          "start": 17.702,
+          "end": 17.742
+        },
+        {
+          "text": "inizio",
+          "start": 17.802,
+          "end": 18.162
+        },
+        {
+          "text": "e",
+          "start": 18.302,
+          "end": 18.342
+        },
+        {
+          "text": "uno",
+          "start": 18.402,
+          "end": 18.522
+        },
+        {
+          "text": "di",
+          "start": 18.562,
+          "end": 18.622
+        },
+        {
+          "text": "fine.",
+          "start": 18.662,
+          "end": 18.882
+        }
+      ]
+    },
+    {
+      "start": 19.662,
+      "end": 22.482,
+      "text": "Tre frasi iniziano, due con I: due terzi.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 19.662,
+          "end": 19.762
+        },
+        {
+          "text": "frasi",
+          "start": 19.822,
+          "end": 20.042
+        },
+        {
+          "text": "iniziano,",
+          "start": 20.082,
+          "end": 20.562
+        },
+        {
+          "text": "due",
+          "start": 20.782,
+          "end": 20.922
+        },
+        {
+          "text": "con",
+          "start": 20.962,
+          "end": 21.102
+        },
+        {
+          "text": "I:",
+          "start": 21.402,
+          "end": 21.442
+        },
+        {
+          "text": "due",
+          "start": 21.962,
+          "end": 22.102
+        },
+        {
+          "text": "terzi.",
+          "start": 22.122,
+          "end": 22.482
+        }
+      ]
+    },
+    {
+      "start": 23.282,
+      "end": 25.742,
+      "text": "I compare tre volte, due volte seguita da am:",
+      "words": [
+        {
+          "text": "I",
+          "start": 23.282,
+          "end": 23.322
+        },
+        {
+          "text": "compare",
+          "start": 23.382,
+          "end": 23.722
+        },
+        {
+          "text": "tre",
+          "start": 23.762,
+          "end": 23.882
+        },
+        {
+          "text": "volte,",
+          "start": 23.962,
+          "end": 24.302
+        },
+        {
+          "text": "due",
+          "start": 24.642,
+          "end": 24.782
+        },
+        {
+          "text": "volte",
+          "start": 24.822,
+          "end": 25.042
+        },
+        {
+          "text": "seguita",
+          "start": 25.082,
+          "end": 25.382
+        },
+        {
+          "text": "da",
+          "start": 25.422,
+          "end": 25.482
+        },
+        {
+          "text": "am:",
+          "start": 25.602,
+          "end": 25.742
+        }
+      ]
+    },
+    {
+      "start": 26.242,
+      "end": 26.742,
+      "text": "due terzi.",
+      "words": [
+        {
+          "text": "due",
+          "start": 26.242,
+          "end": 26.362
+        },
+        {
+          "text": "terzi.",
+          "start": 26.382,
+          "end": 26.742
+        }
+      ]
+    },
+    {
+      "start": 27.402,
+      "end": 29.643,
+      "text": "Dopo am c'è Sam una volta su due.",
+      "words": [
+        {
+          "text": "Dopo",
+          "start": 27.402,
+          "end": 27.602
+        },
+        {
+          "text": "am",
+          "start": 27.702,
+          "end": 27.802
+        },
+        {
+          "text": "c'è",
+          "start": 28.043,
+          "end": 28.143
+        },
+        {
+          "text": "Sam",
+          "start": 28.303,
+          "end": 28.563
+        },
+        {
+          "text": "una",
+          "start": 28.823,
+          "end": 28.943
+        },
+        {
+          "text": "volta",
+          "start": 28.983,
+          "end": 29.223
+        },
+        {
+          "text": "su",
+          "start": 29.303,
+          "end": 29.363
+        },
+        {
+          "text": "due.",
+          "start": 29.443,
+          "end": 29.643
+        }
+      ]
+    },
+    {
+      "start": 30.343,
+      "end": 32.683,
+      "text": "E dopo Sam la frase finisce una volta su due.",
+      "words": [
+        {
+          "text": "E",
+          "start": 30.343,
+          "end": 30.383
+        },
+        {
+          "text": "dopo",
+          "start": 30.423,
+          "end": 30.603
+        },
+        {
+          "text": "Sam",
+          "start": 30.683,
+          "end": 30.883
+        },
+        {
+          "text": "la",
+          "start": 30.963,
+          "end": 31.003
+        },
+        {
+          "text": "frase",
+          "start": 31.043,
+          "end": 31.263
+        },
+        {
+          "text": "finisce",
+          "start": 31.323,
+          "end": 31.783
+        },
+        {
+          "text": "una",
+          "start": 31.923,
+          "end": 32.043
+        },
+        {
+          "text": "volta",
+          "start": 32.083,
+          "end": 32.323
+        },
+        {
+          "text": "su",
+          "start": 32.363,
+          "end": 32.443
+        },
+        {
+          "text": "due.",
+          "start": 32.523,
+          "end": 32.683
+        }
+      ]
+    },
+    {
+      "start": 33.543,
+      "end": 35.923,
+      "text": "La probabilità di I am Sam è il prodotto:",
+      "words": [
+        {
+          "text": "La",
+          "start": 33.543,
+          "end": 33.623
+        },
+        {
+          "text": "probabilità",
+          "start": 33.683,
+          "end": 34.203
+        },
+        {
+          "text": "di",
+          "start": 34.263,
+          "end": 34.343
+        },
+        {
+          "text": "I",
+          "start": 34.583,
+          "end": 34.623
+        },
+        {
+          "text": "am",
+          "start": 34.663,
+          "end": 34.743
+        },
+        {
+          "text": "Sam",
+          "start": 34.843,
+          "end": 35.063
+        },
+        {
+          "text": "è",
+          "start": 35.243,
+          "end": 35.283
+        },
+        {
+          "text": "il",
+          "start": 35.343,
+          "end": 35.403
+        },
+        {
+          "text": "prodotto:",
+          "start": 35.443,
+          "end": 35.923
+        }
+      ]
+    },
+    {
+      "start": 36.303,
+      "end": 36.663,
+      "text": "un nono.",
+      "words": [
+        {
+          "text": "un",
+          "start": 36.303,
+          "end": 36.383
+        },
+        {
+          "text": "nono.",
+          "start": 36.423,
+          "end": 36.663
+        }
+      ]
+    },
+    {
+      "start": 37.463,
+      "end": 40.304,
+      "text": "Curiosità: la frase I am, che nel corpus non c'è,",
+      "words": [
+        {
+          "text": "Curiosità:",
+          "start": 37.463,
+          "end": 37.903
+        },
+        {
+          "text": "la",
+          "start": 38.143,
+          "end": 38.203
+        },
+        {
+          "text": "frase",
+          "start": 38.243,
+          "end": 38.483
+        },
+        {
+          "text": "I",
+          "start": 38.743,
+          "end": 38.783
+        },
+        {
+          "text": "am,",
+          "start": 38.883,
+          "end": 39.043
+        },
+        {
+          "text": "che",
+          "start": 39.344,
+          "end": 39.424
+        },
+        {
+          "text": "nel",
+          "start": 39.464,
+          "end": 39.564
+        },
+        {
+          "text": "corpus",
+          "start": 39.604,
+          "end": 39.884
+        },
+        {
+          "text": "non",
+          "start": 39.984,
+          "end": 40.104
+        },
+        {
+          "text": "c'è,",
+          "start": 40.164,
+          "end": 40.304
+        }
+      ]
+    },
+    {
+      "start": 40.624,
+      "end": 41.324,
+      "text": "ha due noni.",
+      "words": [
+        {
+          "text": "ha",
+          "start": 40.624,
+          "end": 40.684
+        },
+        {
+          "text": "due",
+          "start": 40.824,
+          "end": 41.004
+        },
+        {
+          "text": "noni.",
+          "start": 41.064,
+          "end": 41.324
+        }
+      ]
+    },
+    {
+      "start": 42.024,
+      "end": 45.904,
+      "text": "Il modello ricombina pezzi, e le frasi corte fatte di pezzi frequenti vincono.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 42.024,
+          "end": 42.104
+        },
+        {
+          "text": "modello",
+          "start": 42.124,
+          "end": 42.404
+        },
+        {
+          "text": "ricombina",
+          "start": 42.464,
+          "end": 42.844
+        },
+        {
+          "text": "pezzi,",
+          "start": 42.904,
+          "end": 43.284
+        },
+        {
+          "text": "e",
+          "start": 43.524,
+          "end": 43.564
+        },
+        {
+          "text": "le",
+          "start": 43.604,
+          "end": 43.664
+        },
+        {
+          "text": "frasi",
+          "start": 43.684,
+          "end": 43.904
+        },
+        {
+          "text": "corte",
+          "start": 43.964,
+          "end": 44.344
+        },
+        {
+          "text": "fatte",
+          "start": 44.404,
+          "end": 44.624
+        },
+        {
+          "text": "di",
+          "start": 44.664,
+          "end": 44.724
+        },
+        {
+          "text": "pezzi",
+          "start": 44.764,
+          "end": 44.984
+        },
+        {
+          "text": "frequenti",
+          "start": 45.024,
+          "end": 45.444
+        },
+        {
+          "text": "vincono.",
+          "start": 45.504,
+          "end": 45.904
+        }
+      ]
+    },
+    {
+      "start": 46.844,
+      "end": 48.464,
+      "text": "E il simbolo di fine non è un vezzo.",
+      "words": [
+        {
+          "text": "E",
+          "start": 46.844,
+          "end": 46.884
+        },
+        {
+          "text": "il",
+          "start": 46.944,
+          "end": 47.024
+        },
+        {
+          "text": "simbolo",
+          "start": 47.064,
+          "end": 47.344
+        },
+        {
+          "text": "di",
+          "start": 47.364,
+          "end": 47.424
+        },
+        {
+          "text": "fine",
+          "start": 47.464,
+          "end": 47.684
+        },
+        {
+          "text": "non",
+          "start": 47.724,
+          "end": 47.844
+        },
+        {
+          "text": "è",
+          "start": 47.904,
+          "end": 47.944
+        },
+        {
+          "text": "un",
+          "start": 48.024,
+          "end": 48.084
+        },
+        {
+          "text": "vezzo.",
+          "start": 48.124,
+          "end": 48.464
+        }
+      ]
+    },
+    {
+      "start": 49.004,
+      "end": 51.925,
+      "text": "Senza, le frasi di due parole sommerebbero a uno da sole,",
+      "words": [
+        {
+          "text": "Senza,",
+          "start": 49.004,
+          "end": 49.284
+        },
+        {
+          "text": "le",
+          "start": 49.464,
+          "end": 49.544
+        },
+        {
+          "text": "frasi",
+          "start": 49.564,
+          "end": 49.804
+        },
+        {
+          "text": "di",
+          "start": 49.864,
+          "end": 49.924
+        },
+        {
+          "text": "due",
+          "start": 49.984,
+          "end": 50.124
+        },
+        {
+          "text": "parole",
+          "start": 50.164,
+          "end": 50.444
+        },
+        {
+          "text": "sommerebbero",
+          "start": 50.485,
+          "end": 51.045
+        },
+        {
+          "text": "a",
+          "start": 51.185,
+          "end": 51.225
+        },
+        {
+          "text": "uno",
+          "start": 51.305,
+          "end": 51.445
+        },
+        {
+          "text": "da",
+          "start": 51.505,
+          "end": 51.565
+        },
+        {
+          "text": "sole,",
+          "start": 51.625,
+          "end": 51.925
+        }
+      ]
+    },
+    {
+      "start": 52.165,
+      "end": 53.685,
+      "text": "quelle di tre pure, e così via.",
+      "words": [
+        {
+          "text": "quelle",
+          "start": 52.165,
+          "end": 52.365
+        },
+        {
+          "text": "di",
+          "start": 52.405,
+          "end": 52.465
+        },
+        {
+          "text": "tre",
+          "start": 52.505,
+          "end": 52.625
+        },
+        {
+          "text": "pure,",
+          "start": 52.705,
+          "end": 53.045
+        },
+        {
+          "text": "e",
+          "start": 53.185,
+          "end": 53.225
+        },
+        {
+          "text": "così",
+          "start": 53.265,
+          "end": 53.465
+        },
+        {
+          "text": "via.",
+          "start": 53.505,
+          "end": 53.685
+        }
+      ]
+    },
+    {
+      "start": 54.225,
+      "end": 56.865,
+      "text": "Con la fine, il modello decide anche quando fermarsi,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 54.225,
+          "end": 54.365
+        },
+        {
+          "text": "la",
+          "start": 54.405,
+          "end": 54.465
+        },
+        {
+          "text": "fine,",
+          "start": 54.525,
+          "end": 54.805
+        },
+        {
+          "text": "il",
+          "start": 54.985,
+          "end": 55.065
+        },
+        {
+          "text": "modello",
+          "start": 55.105,
+          "end": 55.425
+        },
+        {
+          "text": "decide",
+          "start": 55.465,
+          "end": 55.785
+        },
+        {
+          "text": "anche",
+          "start": 55.865,
+          "end": 56.065
+        },
+        {
+          "text": "quando",
+          "start": 56.105,
+          "end": 56.305
+        },
+        {
+          "text": "fermarsi,",
+          "start": 56.345,
+          "end": 56.865
+        }
+      ]
+    },
+    {
+      "start": 57.145,
+      "end": 58.425,
+      "text": "e il totale torna a uno.",
+      "words": [
+        {
+          "text": "e",
+          "start": 57.145,
+          "end": 57.185
+        },
+        {
+          "text": "il",
+          "start": 57.245,
+          "end": 57.305
+        },
+        {
+          "text": "totale",
+          "start": 57.365,
+          "end": 57.765
+        },
+        {
+          "text": "torna",
+          "start": 57.845,
+          "end": 58.125
+        },
+        {
+          "text": "a",
+          "start": 58.185,
+          "end": 58.225
+        },
+        {
+          "text": "uno.",
+          "start": 58.245,
+          "end": 58.425
+        }
+      ]
+    }
+  ]
+}

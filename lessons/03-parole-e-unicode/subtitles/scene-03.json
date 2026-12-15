@@ -1,0 +1,930 @@
+{
+  "duration": 69.49,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 3.08,
+      "text": "Se le parole sono troppe, guardiamo che cosa c'è dentro.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 0.06,
+          "end": 0.12
+        },
+        {
+          "text": "le",
+          "start": 0.16,
+          "end": 0.24
+        },
+        {
+          "text": "parole",
+          "start": 0.28,
+          "end": 0.58
+        },
+        {
+          "text": "sono",
+          "start": 0.64,
+          "end": 0.82
+        },
+        {
+          "text": "troppe,",
+          "start": 0.88,
+          "end": 1.34
+        },
+        {
+          "text": "guardiamo",
+          "start": 1.82,
+          "end": 2.16
+        },
+        {
+          "text": "che",
+          "start": 2.22,
+          "end": 2.3
+        },
+        {
+          "text": "cosa",
+          "start": 2.34,
+          "end": 2.5
+        },
+        {
+          "text": "c'è",
+          "start": 2.54,
+          "end": 2.64
+        },
+        {
+          "text": "dentro.",
+          "start": 2.7,
+          "end": 3.08
+        }
+      ]
+    },
+    {
+      "start": 3.861,
+      "end": 7.481,
+      "text": "Un morfema è la più piccola unità che porta un significato.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 3.861,
+          "end": 3.941
+        },
+        {
+          "text": "morfema",
+          "start": 4.001,
+          "end": 4.521
+        },
+        {
+          "text": "è",
+          "start": 4.821,
+          "end": 4.861
+        },
+        {
+          "text": "la",
+          "start": 5.001,
+          "end": 5.061
+        },
+        {
+          "text": "più",
+          "start": 5.121,
+          "end": 5.241
+        },
+        {
+          "text": "piccola",
+          "start": 5.361,
+          "end": 5.821
+        },
+        {
+          "text": "unità",
+          "start": 5.861,
+          "end": 6.121
+        },
+        {
+          "text": "che",
+          "start": 6.221,
+          "end": 6.301
+        },
+        {
+          "text": "porta",
+          "start": 6.401,
+          "end": 6.661
+        },
+        {
+          "text": "un",
+          "start": 6.701,
+          "end": 6.781
+        },
+        {
+          "text": "significato.",
+          "start": 6.821,
+          "end": 7.481
+        }
+      ]
+    },
+    {
+      "start": 8.181,
+      "end": 9.881,
+      "text": "In carefully ce ne sono tre:",
+      "words": [
+        {
+          "text": "In",
+          "start": 8.181,
+          "end": 8.301
+        },
+        {
+          "text": "carefully",
+          "start": 8.461,
+          "end": 9.001
+        },
+        {
+          "text": "ce",
+          "start": 9.301,
+          "end": 9.381
+        },
+        {
+          "text": "ne",
+          "start": 9.421,
+          "end": 9.461
+        },
+        {
+          "text": "sono",
+          "start": 9.521,
+          "end": 9.681
+        },
+        {
+          "text": "tre:",
+          "start": 9.761,
+          "end": 9.881
+        }
+      ]
+    },
+    {
+      "start": 10.462,
+      "end": 13.722,
+      "text": "care, la radice, poi ful, poi ly.",
+      "words": [
+        {
+          "text": "care,",
+          "start": 10.462,
+          "end": 10.762
+        },
+        {
+          "text": "la",
+          "start": 11.082,
+          "end": 11.142
+        },
+        {
+          "text": "radice,",
+          "start": 11.182,
+          "end": 11.582
+        },
+        {
+          "text": "poi",
+          "start": 11.942,
+          "end": 12.122
+        },
+        {
+          "text": "ful,",
+          "start": 12.462,
+          "end": 12.702
+        },
+        {
+          "text": "poi",
+          "start": 13.142,
+          "end": 13.322
+        },
+        {
+          "text": "ly.",
+          "start": 13.622,
+          "end": 13.722
+        }
+      ]
+    },
+    {
+      "start": 14.742,
+      "end": 18.003,
+      "text": "Alcuni affissi sono flessionali: la esse del plurale,",
+      "words": [
+        {
+          "text": "Alcuni",
+          "start": 14.742,
+          "end": 15.022
+        },
+        {
+          "text": "affissi",
+          "start": 15.062,
+          "end": 15.482
+        },
+        {
+          "text": "sono",
+          "start": 15.562,
+          "end": 15.742
+        },
+        {
+          "text": "flessionali:",
+          "start": 15.802,
+          "end": 16.422
+        },
+        {
+          "text": "la",
+          "start": 16.923,
+          "end": 16.983
+        },
+        {
+          "text": "esse",
+          "start": 17.063,
+          "end": 17.263
+        },
+        {
+          "text": "del",
+          "start": 17.303,
+          "end": 17.423
+        },
+        {
+          "text": "plurale,",
+          "start": 17.463,
+          "end": 18.003
+        }
+      ]
+    },
+    {
+      "start": 18.583,
+      "end": 19.523,
+      "text": "ed del passato.",
+      "words": [
+        {
+          "text": "ed",
+          "start": 18.583,
+          "end": 18.723
+        },
+        {
+          "text": "del",
+          "start": 18.883,
+          "end": 19.003
+        },
+        {
+          "text": "passato.",
+          "start": 19.043,
+          "end": 19.523
+        }
+      ]
+    },
+    {
+      "start": 20.123,
+      "end": 24.064,
+      "text": "Sono regolari, prevedibili, e la parola resta della stessa classe.",
+      "words": [
+        {
+          "text": "Sono",
+          "start": 20.123,
+          "end": 20.303
+        },
+        {
+          "text": "regolari,",
+          "start": 20.403,
+          "end": 20.883
+        },
+        {
+          "text": "prevedibili,",
+          "start": 21.183,
+          "end": 21.803
+        },
+        {
+          "text": "e",
+          "start": 22.163,
+          "end": 22.203
+        },
+        {
+          "text": "la",
+          "start": 22.343,
+          "end": 22.403
+        },
+        {
+          "text": "parola",
+          "start": 22.443,
+          "end": 22.723
+        },
+        {
+          "text": "resta",
+          "start": 22.803,
+          "end": 23.043
+        },
+        {
+          "text": "della",
+          "start": 23.123,
+          "end": 23.303
+        },
+        {
+          "text": "stessa",
+          "start": 23.364,
+          "end": 23.604
+        },
+        {
+          "text": "classe.",
+          "start": 23.664,
+          "end": 24.064
+        }
+      ]
+    },
+    {
+      "start": 24.964,
+      "end": 29.984,
+      "text": "Altri sono derivazionali: care è un nome, careful un aggettivo,",
+      "words": [
+        {
+          "text": "Altri",
+          "start": 24.964,
+          "end": 25.284
+        },
+        {
+          "text": "sono",
+          "start": 25.464,
+          "end": 25.644
+        },
+        {
+          "text": "derivazionali:",
+          "start": 25.744,
+          "end": 26.604
+        },
+        {
+          "text": "care",
+          "start": 27.184,
+          "end": 27.424
+        },
+        {
+          "text": "è",
+          "start": 27.724,
+          "end": 27.764
+        },
+        {
+          "text": "un",
+          "start": 27.804,
+          "end": 27.864
+        },
+        {
+          "text": "nome,",
+          "start": 27.924,
+          "end": 28.164
+        },
+        {
+          "text": "careful",
+          "start": 28.584,
+          "end": 29.024
+        },
+        {
+          "text": "un",
+          "start": 29.344,
+          "end": 29.424
+        },
+        {
+          "text": "aggettivo,",
+          "start": 29.444,
+          "end": 29.984
+        }
+      ]
+    },
+    {
+      "start": 30.425,
+      "end": 31.705,
+      "text": "carefully un avverbio.",
+      "words": [
+        {
+          "text": "carefully",
+          "start": 30.425,
+          "end": 30.945
+        },
+        {
+          "text": "un",
+          "start": 31.185,
+          "end": 31.265
+        },
+        {
+          "text": "avverbio.",
+          "start": 31.285,
+          "end": 31.705
+        }
+      ]
+    },
+    {
+      "start": 32.265,
+      "end": 33.925,
+      "text": "Cambiano il mestiere della parola.",
+      "words": [
+        {
+          "text": "Cambiano",
+          "start": 32.265,
+          "end": 32.585
+        },
+        {
+          "text": "il",
+          "start": 32.725,
+          "end": 32.805
+        },
+        {
+          "text": "mestiere",
+          "start": 32.885,
+          "end": 33.405
+        },
+        {
+          "text": "della",
+          "start": 33.445,
+          "end": 33.605
+        },
+        {
+          "text": "parola.",
+          "start": 33.645,
+          "end": 33.925
+        }
+      ]
+    },
+    {
+      "start": 35.085,
+      "end": 37.906,
+      "text": "Poi ci sono i clitici, come l'apostrofo ve di",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 35.085,
+          "end": 35.225
+        },
+        {
+          "text": "ci",
+          "start": 35.285,
+          "end": 35.365
+        },
+        {
+          "text": "sono",
+          "start": 35.405,
+          "end": 35.565
+        },
+        {
+          "text": "i",
+          "start": 35.625,
+          "end": 35.665
+        },
+        {
+          "text": "clitici,",
+          "start": 35.705,
+          "end": 36.205
+        },
+        {
+          "text": "come",
+          "start": 36.565,
+          "end": 36.746
+        },
+        {
+          "text": "l'apostrofo",
+          "start": 36.906,
+          "end": 37.486
+        },
+        {
+          "text": "ve",
+          "start": 37.606,
+          "end": 37.706
+        },
+        {
+          "text": "di",
+          "start": 37.806,
+          "end": 37.906
+        }
+      ]
+    },
+    {
+      "start": 38.486,
+      "end": 40.826,
+      "text": "I've, o la elle apostrofo di l'opera:",
+      "words": [
+        {
+          "text": "I've,",
+          "start": 38.486,
+          "end": 38.686
+        },
+        {
+          "text": "o",
+          "start": 39.146,
+          "end": 39.186
+        },
+        {
+          "text": "la",
+          "start": 39.286,
+          "end": 39.366
+        },
+        {
+          "text": "elle",
+          "start": 39.426,
+          "end": 39.586
+        },
+        {
+          "text": "apostrofo",
+          "start": 39.626,
+          "end": 40.086
+        },
+        {
+          "text": "di",
+          "start": 40.146,
+          "end": 40.206
+        },
+        {
+          "text": "l'opera:",
+          "start": 40.426,
+          "end": 40.826
+        }
+      ]
+    },
+    {
+      "start": 41.506,
+      "end": 44.027,
+      "text": "si comportano da parole, ma non stanno in piedi da soli.",
+      "words": [
+        {
+          "text": "si",
+          "start": 41.506,
+          "end": 41.566
+        },
+        {
+          "text": "comportano",
+          "start": 41.606,
+          "end": 42.166
+        },
+        {
+          "text": "da",
+          "start": 42.206,
+          "end": 42.266
+        },
+        {
+          "text": "parole,",
+          "start": 42.306,
+          "end": 42.626
+        },
+        {
+          "text": "ma",
+          "start": 42.866,
+          "end": 42.926
+        },
+        {
+          "text": "non",
+          "start": 42.966,
+          "end": 43.066
+        },
+        {
+          "text": "stanno",
+          "start": 43.106,
+          "end": 43.327
+        },
+        {
+          "text": "in",
+          "start": 43.347,
+          "end": 43.407
+        },
+        {
+          "text": "piedi",
+          "start": 43.427,
+          "end": 43.627
+        },
+        {
+          "text": "da",
+          "start": 43.667,
+          "end": 43.727
+        },
+        {
+          "text": "soli.",
+          "start": 43.787,
+          "end": 44.027
+        }
+      ]
+    },
+    {
+      "start": 45.407,
+      "end": 47.887,
+      "text": "Le lingue usano i morfemi in modi diversissimi.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 45.407,
+          "end": 45.467
+        },
+        {
+          "text": "lingue",
+          "start": 45.507,
+          "end": 45.827
+        },
+        {
+          "text": "usano",
+          "start": 45.987,
+          "end": 46.227
+        },
+        {
+          "text": "i",
+          "start": 46.267,
+          "end": 46.307
+        },
+        {
+          "text": "morfemi",
+          "start": 46.327,
+          "end": 46.687
+        },
+        {
+          "text": "in",
+          "start": 46.707,
+          "end": 46.767
+        },
+        {
+          "text": "modi",
+          "start": 46.807,
+          "end": 47.007
+        },
+        {
+          "text": "diversissimi.",
+          "start": 47.087,
+          "end": 47.887
+        }
+      ]
+    },
+    {
+      "start": 48.527,
+      "end": 51.708,
+      "text": "In vietnamita quasi ogni parola è un morfema solo.",
+      "words": [
+        {
+          "text": "In",
+          "start": 48.527,
+          "end": 48.627
+        },
+        {
+          "text": "vietnamita",
+          "start": 48.667,
+          "end": 49.207
+        },
+        {
+          "text": "quasi",
+          "start": 49.347,
+          "end": 49.647
+        },
+        {
+          "text": "ogni",
+          "start": 49.867,
+          "end": 50.128
+        },
+        {
+          "text": "parola",
+          "start": 50.208,
+          "end": 50.588
+        },
+        {
+          "text": "è",
+          "start": 50.708,
+          "end": 50.748
+        },
+        {
+          "text": "un",
+          "start": 50.808,
+          "end": 50.868
+        },
+        {
+          "text": "morfema",
+          "start": 50.908,
+          "end": 51.308
+        },
+        {
+          "text": "solo.",
+          "start": 51.408,
+          "end": 51.708
+        }
+      ]
+    },
+    {
+      "start": 52.348,
+      "end": 53.928,
+      "text": "In coriaco, in Siberia,",
+      "words": [
+        {
+          "text": "In",
+          "start": 52.348,
+          "end": 52.428
+        },
+        {
+          "text": "coriaco,",
+          "start": 52.528,
+          "end": 53.108
+        },
+        {
+          "text": "in",
+          "start": 53.328,
+          "end": 53.428
+        },
+        {
+          "text": "Siberia,",
+          "start": 53.468,
+          "end": 53.928
+        }
+      ]
+    },
+    {
+      "start": 54.548,
+      "end": 56.448,
+      "text": "una parola può essere una frase intera.",
+      "words": [
+        {
+          "text": "una",
+          "start": 54.548,
+          "end": 54.668
+        },
+        {
+          "text": "parola",
+          "start": 54.708,
+          "end": 55.028
+        },
+        {
+          "text": "può",
+          "start": 55.068,
+          "end": 55.148
+        },
+        {
+          "text": "essere",
+          "start": 55.188,
+          "end": 55.428
+        },
+        {
+          "text": "una",
+          "start": 55.468,
+          "end": 55.568
+        },
+        {
+          "text": "frase",
+          "start": 55.608,
+          "end": 55.868
+        },
+        {
+          "text": "intera.",
+          "start": 55.948,
+          "end": 56.448
+        }
+      ]
+    },
+    {
+      "start": 57.089,
+      "end": 62.209,
+      "text": "E in turco i confini sono puliti, mentre in inglese la esse di reads dice",
+      "words": [
+        {
+          "text": "E",
+          "start": 57.089,
+          "end": 57.129
+        },
+        {
+          "text": "in",
+          "start": 57.169,
+          "end": 57.249
+        },
+        {
+          "text": "turco",
+          "start": 57.309,
+          "end": 57.649
+        },
+        {
+          "text": "i",
+          "start": 57.709,
+          "end": 57.749
+        },
+        {
+          "text": "confini",
+          "start": 57.769,
+          "end": 58.129
+        },
+        {
+          "text": "sono",
+          "start": 58.189,
+          "end": 58.369
+        },
+        {
+          "text": "puliti,",
+          "start": 58.469,
+          "end": 58.969
+        },
+        {
+          "text": "mentre",
+          "start": 59.389,
+          "end": 59.649
+        },
+        {
+          "text": "in",
+          "start": 59.689,
+          "end": 59.749
+        },
+        {
+          "text": "inglese",
+          "start": 59.769,
+          "end": 60.229
+        },
+        {
+          "text": "la",
+          "start": 60.369,
+          "end": 60.449
+        },
+        {
+          "text": "esse",
+          "start": 60.529,
+          "end": 60.769
+        },
+        {
+          "text": "di",
+          "start": 60.829,
+          "end": 60.909
+        },
+        {
+          "text": "reads",
+          "start": 61.209,
+          "end": 61.589
+        },
+        {
+          "text": "dice",
+          "start": 62.009,
+          "end": 62.209
+        }
+      ]
+    },
+    {
+      "start": 62.269,
+      "end": 65.45,
+      "text": "insieme terza persona, singolare e presente.",
+      "words": [
+        {
+          "text": "insieme",
+          "start": 62.269,
+          "end": 62.629
+        },
+        {
+          "text": "terza",
+          "start": 62.769,
+          "end": 63.089
+        },
+        {
+          "text": "persona,",
+          "start": 63.129,
+          "end": 63.67
+        },
+        {
+          "text": "singolare",
+          "start": 63.95,
+          "end": 64.59
+        },
+        {
+          "text": "e",
+          "start": 64.87,
+          "end": 64.91000000000001
+        },
+        {
+          "text": "presente.",
+          "start": 64.95,
+          "end": 65.45
+        }
+      ]
+    },
+    {
+      "start": 66.55,
+      "end": 68.99,
+      "text": "Segmentare in morfemi, quindi, non è sempre facile.",
+      "words": [
+        {
+          "text": "Segmentare",
+          "start": 66.55,
+          "end": 67.01
+        },
+        {
+          "text": "in",
+          "start": 67.05,
+          "end": 67.09
+        },
+        {
+          "text": "morfemi,",
+          "start": 67.11,
+          "end": 67.51
+        },
+        {
+          "text": "quindi,",
+          "start": 67.55,
+          "end": 67.83
+        },
+        {
+          "text": "non",
+          "start": 68.11,
+          "end": 68.21
+        },
+        {
+          "text": "è",
+          "start": 68.25,
+          "end": 68.29
+        },
+        {
+          "text": "sempre",
+          "start": 68.35,
+          "end": 68.57
+        },
+        {
+          "text": "facile.",
+          "start": 68.61,
+          "end": 68.99
+        }
+      ]
+    }
+  ]
+}

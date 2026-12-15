@@ -1,0 +1,809 @@
+{
+  "duration": 51.831,
+  "segments": [
+    {
+      "start": 1.102,
+      "end": 4.282,
+      "text": "La regressione logistica ha un pregio che le reti profonde hanno perso:",
+      "words": [
+        {
+          "text": "La",
+          "start": 1.102,
+          "end": 1.162
+        },
+        {
+          "text": "regressione",
+          "start": 1.202,
+          "end": 1.642
+        },
+        {
+          "text": "logistica",
+          "start": 1.682,
+          "end": 2.122
+        },
+        {
+          "text": "ha",
+          "start": 2.222,
+          "end": 2.282
+        },
+        {
+          "text": "un",
+          "start": 2.382,
+          "end": 2.462
+        },
+        {
+          "text": "pregio",
+          "start": 2.502,
+          "end": 2.822
+        },
+        {
+          "text": "che",
+          "start": 2.882,
+          "end": 2.962
+        },
+        {
+          "text": "le",
+          "start": 2.982,
+          "end": 3.042
+        },
+        {
+          "text": "reti",
+          "start": 3.082,
+          "end": 3.262
+        },
+        {
+          "text": "profonde",
+          "start": 3.282,
+          "end": 3.642
+        },
+        {
+          "text": "hanno",
+          "start": 3.662,
+          "end": 3.842
+        },
+        {
+          "text": "perso:",
+          "start": 3.882,
+          "end": 4.282
+        }
+      ]
+    },
+    {
+      "start": 4.882,
+      "end": 5.843,
+      "text": "si lascia leggere.",
+      "words": [
+        {
+          "text": "si",
+          "start": 4.882,
+          "end": 4.962
+        },
+        {
+          "text": "lascia",
+          "start": 5.042,
+          "end": 5.363
+        },
+        {
+          "text": "leggere.",
+          "start": 5.423,
+          "end": 5.843
+        }
+      ]
+    },
+    {
+      "start": 6.663,
+      "end": 9.843,
+      "text": "Il segno di un peso dice verso quale classe spinge quella feature,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 6.663,
+          "end": 6.743
+        },
+        {
+          "text": "segno",
+          "start": 6.783,
+          "end": 7.003
+        },
+        {
+          "text": "di",
+          "start": 7.043,
+          "end": 7.083
+        },
+        {
+          "text": "un",
+          "start": 7.123,
+          "end": 7.203
+        },
+        {
+          "text": "peso",
+          "start": 7.243,
+          "end": 7.463
+        },
+        {
+          "text": "dice",
+          "start": 7.503,
+          "end": 7.703
+        },
+        {
+          "text": "verso",
+          "start": 7.743,
+          "end": 8.023
+        },
+        {
+          "text": "quale",
+          "start": 8.123,
+          "end": 8.403
+        },
+        {
+          "text": "classe",
+          "start": 8.463,
+          "end": 8.863
+        },
+        {
+          "text": "spinge",
+          "start": 8.903,
+          "end": 9.203
+        },
+        {
+          "text": "quella",
+          "start": 9.243,
+          "end": 9.443
+        },
+        {
+          "text": "feature,",
+          "start": 9.463,
+          "end": 9.843
+        }
+      ]
+    },
+    {
+      "start": 10.263,
+      "end": 11.904,
+      "text": "la grandezza con quanta forza.",
+      "words": [
+        {
+          "text": "la",
+          "start": 10.263,
+          "end": 10.323
+        },
+        {
+          "text": "grandezza",
+          "start": 10.363,
+          "end": 10.844
+        },
+        {
+          "text": "con",
+          "start": 11.084,
+          "end": 11.244
+        },
+        {
+          "text": "quanta",
+          "start": 11.284,
+          "end": 11.524
+        },
+        {
+          "text": "forza.",
+          "start": 11.564,
+          "end": 11.904
+        }
+      ]
+    },
+    {
+      "start": 12.604,
+      "end": 16.985,
+      "text": "Per questo la usano anche linguisti e sociologi, non per predire ma per capire.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 12.604,
+          "end": 12.684
+        },
+        {
+          "text": "questo",
+          "start": 12.724,
+          "end": 12.924
+        },
+        {
+          "text": "la",
+          "start": 12.984,
+          "end": 13.044
+        },
+        {
+          "text": "usano",
+          "start": 13.084,
+          "end": 13.304
+        },
+        {
+          "text": "anche",
+          "start": 13.344,
+          "end": 13.524
+        },
+        {
+          "text": "linguisti",
+          "start": 13.584,
+          "end": 14.084
+        },
+        {
+          "text": "e",
+          "start": 14.144,
+          "end": 14.184
+        },
+        {
+          "text": "sociologi,",
+          "start": 14.224,
+          "end": 14.784
+        },
+        {
+          "text": "non",
+          "start": 15.204,
+          "end": 15.324
+        },
+        {
+          "text": "per",
+          "start": 15.384,
+          "end": 15.524
+        },
+        {
+          "text": "predire",
+          "start": 15.584,
+          "end": 15.964
+        },
+        {
+          "text": "ma",
+          "start": 16.024,
+          "end": 16.085
+        },
+        {
+          "text": "per",
+          "start": 16.185,
+          "end": 16.325
+        },
+        {
+          "text": "capire.",
+          "start": 16.465,
+          "end": 16.985
+        }
+      ]
+    },
+    {
+      "start": 17.845,
+      "end": 20.545,
+      "text": "Le negazioni sono davvero legate alle recensioni negative?",
+      "words": [
+        {
+          "text": "Le",
+          "start": 17.845,
+          "end": 17.925
+        },
+        {
+          "text": "negazioni",
+          "start": 17.965,
+          "end": 18.385
+        },
+        {
+          "text": "sono",
+          "start": 18.445,
+          "end": 18.625
+        },
+        {
+          "text": "davvero",
+          "start": 18.705,
+          "end": 19.105
+        },
+        {
+          "text": "legate",
+          "start": 19.145,
+          "end": 19.445
+        },
+        {
+          "text": "alle",
+          "start": 19.485,
+          "end": 19.605
+        },
+        {
+          "text": "recensioni",
+          "start": 19.645,
+          "end": 20.085
+        },
+        {
+          "text": "negative?",
+          "start": 20.125,
+          "end": 20.545
+        }
+      ]
+    },
+    {
+      "start": 21.065,
+      "end": 22.586,
+      "text": "Addestri, e guardi quel peso.",
+      "words": [
+        {
+          "text": "Addestri,",
+          "start": 21.065,
+          "end": 21.546
+        },
+        {
+          "text": "e",
+          "start": 21.806,
+          "end": 21.846
+        },
+        {
+          "text": "guardi",
+          "start": 21.886,
+          "end": 22.106
+        },
+        {
+          "text": "quel",
+          "start": 22.146,
+          "end": 22.286
+        },
+        {
+          "text": "peso.",
+          "start": 22.326,
+          "end": 22.586
+        }
+      ]
+    },
+    {
+      "start": 23.446,
+      "end": 24.486,
+      "text": "Attenzione ai confondenti.",
+      "words": [
+        {
+          "text": "Attenzione",
+          "start": 23.446,
+          "end": 23.826
+        },
+        {
+          "text": "ai",
+          "start": 23.866,
+          "end": 23.926
+        },
+        {
+          "text": "confondenti.",
+          "start": 23.946,
+          "end": 24.486
+        }
+      ]
+    },
+    {
+      "start": 25.066,
+      "end": 28.527,
+      "text": "Magari i film horror hanno più negazioni e anche voti più bassi.",
+      "words": [
+        {
+          "text": "Magari",
+          "start": 25.066,
+          "end": 25.326
+        },
+        {
+          "text": "i",
+          "start": 25.426,
+          "end": 25.466
+        },
+        {
+          "text": "film",
+          "start": 25.506,
+          "end": 25.726
+        },
+        {
+          "text": "horror",
+          "start": 25.766,
+          "end": 26.046
+        },
+        {
+          "text": "hanno",
+          "start": 26.126,
+          "end": 26.346
+        },
+        {
+          "text": "più",
+          "start": 26.426,
+          "end": 26.546
+        },
+        {
+          "text": "negazioni",
+          "start": 26.646,
+          "end": 27.247
+        },
+        {
+          "text": "e",
+          "start": 27.447,
+          "end": 27.487
+        },
+        {
+          "text": "anche",
+          "start": 27.567,
+          "end": 27.747
+        },
+        {
+          "text": "voti",
+          "start": 27.807,
+          "end": 28.007
+        },
+        {
+          "text": "più",
+          "start": 28.047,
+          "end": 28.127
+        },
+        {
+          "text": "bassi.",
+          "start": 28.207,
+          "end": 28.527
+        }
+      ]
+    },
+    {
+      "start": 29.387,
+      "end": 33.708,
+      "text": "Metti il genere fra le feature, e il peso della negazione ti dirà il suo",
+      "words": [
+        {
+          "text": "Metti",
+          "start": 29.387,
+          "end": 29.607
+        },
+        {
+          "text": "il",
+          "start": 29.747,
+          "end": 29.867
+        },
+        {
+          "text": "genere",
+          "start": 29.987,
+          "end": 30.407
+        },
+        {
+          "text": "fra",
+          "start": 30.547,
+          "end": 30.647
+        },
+        {
+          "text": "le",
+          "start": 30.707,
+          "end": 30.767
+        },
+        {
+          "text": "feature,",
+          "start": 30.827,
+          "end": 31.187
+        },
+        {
+          "text": "e",
+          "start": 31.667,
+          "end": 31.707
+        },
+        {
+          "text": "il",
+          "start": 31.747,
+          "end": 31.827
+        },
+        {
+          "text": "peso",
+          "start": 31.887,
+          "end": 32.187
+        },
+        {
+          "text": "della",
+          "start": 32.227,
+          "end": 32.408
+        },
+        {
+          "text": "negazione",
+          "start": 32.448,
+          "end": 33.008
+        },
+        {
+          "text": "ti",
+          "start": 33.088,
+          "end": 33.168
+        },
+        {
+          "text": "dirà",
+          "start": 33.188,
+          "end": 33.368
+        },
+        {
+          "text": "il",
+          "start": 33.468,
+          "end": 33.548
+        },
+        {
+          "text": "suo",
+          "start": 33.588,
+          "end": 33.708
+        }
+      ]
+    },
+    {
+      "start": 33.748,
+      "end": 35.088,
+      "text": "effetto a parità di genere.",
+      "words": [
+        {
+          "text": "effetto",
+          "start": 33.748,
+          "end": 34.088
+        },
+        {
+          "text": "a",
+          "start": 34.128,
+          "end": 34.168
+        },
+        {
+          "text": "parità",
+          "start": 34.268,
+          "end": 34.588
+        },
+        {
+          "text": "di",
+          "start": 34.628,
+          "end": 34.688
+        },
+        {
+          "text": "genere.",
+          "start": 34.748,
+          "end": 35.088
+        }
+      ]
+    },
+    {
+      "start": 35.908,
+      "end": 37.368,
+      "text": "I pesi però possono anche ingannare.",
+      "words": [
+        {
+          "text": "I",
+          "start": 35.908,
+          "end": 35.948
+        },
+        {
+          "text": "pesi",
+          "start": 35.968,
+          "end": 36.148
+        },
+        {
+          "text": "però",
+          "start": 36.188,
+          "end": 36.328
+        },
+        {
+          "text": "possono",
+          "start": 36.408,
+          "end": 36.668
+        },
+        {
+          "text": "anche",
+          "start": 36.708,
+          "end": 36.848
+        },
+        {
+          "text": "ingannare.",
+          "start": 36.868,
+          "end": 37.368
+        }
+      ]
+    },
+    {
+      "start": 37.989,
+      "end": 40.689,
+      "text": "Supponi che un nome raro compaia una volta sola,",
+      "words": [
+        {
+          "text": "Supponi",
+          "start": 37.989,
+          "end": 38.269
+        },
+        {
+          "text": "che",
+          "start": 38.349,
+          "end": 38.429
+        },
+        {
+          "text": "un",
+          "start": 38.489,
+          "end": 38.549
+        },
+        {
+          "text": "nome",
+          "start": 38.609,
+          "end": 38.789
+        },
+        {
+          "text": "raro",
+          "start": 38.869,
+          "end": 39.169
+        },
+        {
+          "text": "compaia",
+          "start": 39.249,
+          "end": 39.649
+        },
+        {
+          "text": "una",
+          "start": 39.869,
+          "end": 39.989
+        },
+        {
+          "text": "volta",
+          "start": 40.029,
+          "end": 40.309
+        },
+        {
+          "text": "sola,",
+          "start": 40.409,
+          "end": 40.689
+        }
+      ]
+    },
+    {
+      "start": 40.929,
+      "end": 42.129,
+      "text": "in una recensione positiva.",
+      "words": [
+        {
+          "text": "in",
+          "start": 40.929,
+          "end": 41.009
+        },
+        {
+          "text": "una",
+          "start": 41.049,
+          "end": 41.169
+        },
+        {
+          "text": "recensione",
+          "start": 41.209,
+          "end": 41.649
+        },
+        {
+          "text": "positiva.",
+          "start": 41.689,
+          "end": 42.129
+        }
+      ]
+    },
+    {
+      "start": 42.689,
+      "end": 46.73,
+      "text": "Per il modello è un indizio perfetto, e gli darà un peso gigantesco.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 42.689,
+          "end": 42.809
+        },
+        {
+          "text": "il",
+          "start": 42.849,
+          "end": 42.909
+        },
+        {
+          "text": "modello",
+          "start": 42.949,
+          "end": 43.27
+        },
+        {
+          "text": "è",
+          "start": 43.55,
+          "end": 43.59
+        },
+        {
+          "text": "un",
+          "start": 43.63,
+          "end": 43.69
+        },
+        {
+          "text": "indizio",
+          "start": 43.73,
+          "end": 44.05
+        },
+        {
+          "text": "perfetto,",
+          "start": 44.07,
+          "end": 44.55
+        },
+        {
+          "text": "e",
+          "start": 45.03,
+          "end": 45.07
+        },
+        {
+          "text": "gli",
+          "start": 45.09,
+          "end": 45.19
+        },
+        {
+          "text": "darà",
+          "start": 45.23,
+          "end": 45.37
+        },
+        {
+          "text": "un",
+          "start": 45.45,
+          "end": 45.53
+        },
+        {
+          "text": "peso",
+          "start": 45.59,
+          "end": 45.85
+        },
+        {
+          "text": "gigantesco.",
+          "start": 45.93,
+          "end": 46.73
+        }
+      ]
+    },
+    {
+      "start": 47.37,
+      "end": 48.29,
+      "text": "Ha imparato il rumore.",
+      "words": [
+        {
+          "text": "Ha",
+          "start": 47.37,
+          "end": 47.41
+        },
+        {
+          "text": "imparato",
+          "start": 47.47,
+          "end": 47.83
+        },
+        {
+          "text": "il",
+          "start": 47.85,
+          "end": 47.91
+        },
+        {
+          "text": "rumore.",
+          "start": 47.95,
+          "end": 48.29
+        }
+      ]
+    },
+    {
+      "start": 48.911,
+      "end": 51.331,
+      "text": "È l'overfitting, e va tenuto al guinzaglio.",
+      "words": [
+        {
+          "text": "È",
+          "start": 48.911,
+          "end": 48.951
+        },
+        {
+          "text": "l'overfitting,",
+          "start": 49.011,
+          "end": 49.771
+        },
+        {
+          "text": "e",
+          "start": 50.271,
+          "end": 50.311
+        },
+        {
+          "text": "va",
+          "start": 50.371,
+          "end": 50.431
+        },
+        {
+          "text": "tenuto",
+          "start": 50.491,
+          "end": 50.751
+        },
+        {
+          "text": "al",
+          "start": 50.771,
+          "end": 50.831
+        },
+        {
+          "text": "guinzaglio.",
+          "start": 50.851,
+          "end": 51.331
+        }
+      ]
+    }
+  ]
+}

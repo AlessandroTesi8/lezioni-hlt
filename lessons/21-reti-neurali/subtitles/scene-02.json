@@ -1,0 +1,770 @@
+{
+  "duration": 47.548,
+  "segments": [
+    {
+      "start": 0.519,
+      "end": 3.74,
+      "text": "Una singola unità traccia una linea retta: di qua zero,",
+      "words": [
+        {
+          "text": "Una",
+          "start": 0.519,
+          "end": 0.659
+        },
+        {
+          "text": "singola",
+          "start": 0.739,
+          "end": 1.059
+        },
+        {
+          "text": "unità",
+          "start": 1.119,
+          "end": 1.379
+        },
+        {
+          "text": "traccia",
+          "start": 1.599,
+          "end": 1.919
+        },
+        {
+          "text": "una",
+          "start": 1.979,
+          "end": 2.099
+        },
+        {
+          "text": "linea",
+          "start": 2.159,
+          "end": 2.379
+        },
+        {
+          "text": "retta:",
+          "start": 2.419,
+          "end": 2.739
+        },
+        {
+          "text": "di",
+          "start": 3.179,
+          "end": 3.259
+        },
+        {
+          "text": "qua",
+          "start": 3.299,
+          "end": 3.42
+        },
+        {
+          "text": "zero,",
+          "start": 3.52,
+          "end": 3.74
+        }
+      ]
+    },
+    {
+      "start": 3.92,
+      "end": 4.34,
+      "text": "di là uno.",
+      "words": [
+        {
+          "text": "di",
+          "start": 3.92,
+          "end": 3.98
+        },
+        {
+          "text": "là",
+          "start": 4.04,
+          "end": 4.12
+        },
+        {
+          "text": "uno.",
+          "start": 4.2,
+          "end": 4.34
+        }
+      ]
+    },
+    {
+      "start": 5.04,
+      "end": 9.241,
+      "text": "Prendi l'or esclusivo: vero quando uno solo dei due ingressi è acceso.",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 5.04,
+          "end": 5.28
+        },
+        {
+          "text": "l'or",
+          "start": 5.44,
+          "end": 5.6
+        },
+        {
+          "text": "esclusivo:",
+          "start": 5.66,
+          "end": 6.22
+        },
+        {
+          "text": "vero",
+          "start": 6.78,
+          "end": 7.04
+        },
+        {
+          "text": "quando",
+          "start": 7.1,
+          "end": 7.4
+        },
+        {
+          "text": "uno",
+          "start": 7.56,
+          "end": 7.78
+        },
+        {
+          "text": "solo",
+          "start": 7.86,
+          "end": 8.08
+        },
+        {
+          "text": "dei",
+          "start": 8.12,
+          "end": 8.24
+        },
+        {
+          "text": "due",
+          "start": 8.28,
+          "end": 8.4
+        },
+        {
+          "text": "ingressi",
+          "start": 8.44,
+          "end": 8.801
+        },
+        {
+          "text": "è",
+          "start": 8.821,
+          "end": 8.861
+        },
+        {
+          "text": "acceso.",
+          "start": 8.861,
+          "end": 9.241
+        }
+      ]
+    },
+    {
+      "start": 9.641,
+      "end": 12.901,
+      "text": "Sul piano, i pieni stanno su una diagonale e i vuoti sull'altra.",
+      "words": [
+        {
+          "text": "Sul",
+          "start": 9.641,
+          "end": 9.781
+        },
+        {
+          "text": "piano,",
+          "start": 9.821,
+          "end": 10.061
+        },
+        {
+          "text": "i",
+          "start": 10.161,
+          "end": 10.201
+        },
+        {
+          "text": "pieni",
+          "start": 10.241,
+          "end": 10.541
+        },
+        {
+          "text": "stanno",
+          "start": 10.761,
+          "end": 11.001
+        },
+        {
+          "text": "su",
+          "start": 11.041,
+          "end": 11.101
+        },
+        {
+          "text": "una",
+          "start": 11.141,
+          "end": 11.221
+        },
+        {
+          "text": "diagonale",
+          "start": 11.261,
+          "end": 11.761
+        },
+        {
+          "text": "e",
+          "start": 12.041,
+          "end": 12.081
+        },
+        {
+          "text": "i",
+          "start": 12.121,
+          "end": 12.161
+        },
+        {
+          "text": "vuoti",
+          "start": 12.181,
+          "end": 12.401
+        },
+        {
+          "text": "sull'altra.",
+          "start": 12.441,
+          "end": 12.901
+        }
+      ]
+    },
+    {
+      "start": 13.521,
+      "end": 15.242,
+      "text": "Prova a separarli con una riga sola.",
+      "words": [
+        {
+          "text": "Prova",
+          "start": 13.521,
+          "end": 13.722
+        },
+        {
+          "text": "a",
+          "start": 13.762,
+          "end": 13.802
+        },
+        {
+          "text": "separarli",
+          "start": 13.822,
+          "end": 14.282
+        },
+        {
+          "text": "con",
+          "start": 14.322,
+          "end": 14.462
+        },
+        {
+          "text": "una",
+          "start": 14.482,
+          "end": 14.622
+        },
+        {
+          "text": "riga",
+          "start": 14.682,
+          "end": 14.882
+        },
+        {
+          "text": "sola.",
+          "start": 14.962,
+          "end": 15.242
+        }
+      ]
+    },
+    {
+      "start": 15.942,
+      "end": 18.162,
+      "text": "Non ci riesci, e non ci riesce nessuno.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 15.942,
+          "end": 16.062
+        },
+        {
+          "text": "ci",
+          "start": 16.082,
+          "end": 16.162
+        },
+        {
+          "text": "riesci,",
+          "start": 16.182,
+          "end": 16.522
+        },
+        {
+          "text": "e",
+          "start": 16.962,
+          "end": 17.002
+        },
+        {
+          "text": "non",
+          "start": 17.082,
+          "end": 17.182
+        },
+        {
+          "text": "ci",
+          "start": 17.222,
+          "end": 17.282
+        },
+        {
+          "text": "riesce",
+          "start": 17.322,
+          "end": 17.562
+        },
+        {
+          "text": "nessuno.",
+          "start": 17.642,
+          "end": 18.162
+        }
+      ]
+    },
+    {
+      "start": 18.802,
+      "end": 20.803,
+      "text": "La dimostrazione è di quattro disuguaglianze.",
+      "words": [
+        {
+          "text": "La",
+          "start": 18.802,
+          "end": 18.863
+        },
+        {
+          "text": "dimostrazione",
+          "start": 18.883,
+          "end": 19.463
+        },
+        {
+          "text": "è",
+          "start": 19.523,
+          "end": 19.563
+        },
+        {
+          "text": "di",
+          "start": 19.603,
+          "end": 19.683
+        },
+        {
+          "text": "quattro",
+          "start": 19.743,
+          "end": 20.043
+        },
+        {
+          "text": "disuguaglianze.",
+          "start": 20.083,
+          "end": 20.803
+        }
+      ]
+    },
+    {
+      "start": 21.543,
+      "end": 25.644,
+      "text": "Le due dei punti pieni, sommate, dicono che una certa quantità è maggiore di zero.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 21.543,
+          "end": 21.623
+        },
+        {
+          "text": "due",
+          "start": 21.683,
+          "end": 21.783
+        },
+        {
+          "text": "dei",
+          "start": 21.803,
+          "end": 21.903
+        },
+        {
+          "text": "punti",
+          "start": 21.923,
+          "end": 22.143
+        },
+        {
+          "text": "pieni,",
+          "start": 22.183,
+          "end": 22.443
+        },
+        {
+          "text": "sommate,",
+          "start": 22.583,
+          "end": 23.083
+        },
+        {
+          "text": "dicono",
+          "start": 23.143,
+          "end": 23.423
+        },
+        {
+          "text": "che",
+          "start": 23.503,
+          "end": 23.583
+        },
+        {
+          "text": "una",
+          "start": 23.623,
+          "end": 23.743
+        },
+        {
+          "text": "certa",
+          "start": 23.803,
+          "end": 24.084
+        },
+        {
+          "text": "quantità",
+          "start": 24.144,
+          "end": 24.524
+        },
+        {
+          "text": "è",
+          "start": 24.684,
+          "end": 24.724
+        },
+        {
+          "text": "maggiore",
+          "start": 24.804,
+          "end": 25.144
+        },
+        {
+          "text": "di",
+          "start": 25.204,
+          "end": 25.264
+        },
+        {
+          "text": "zero.",
+          "start": 25.364,
+          "end": 25.644
+        }
+      ]
+    },
+    {
+      "start": 26.244,
+      "end": 28.364,
+      "text": "Le due dei vuoti dicono che è minore o uguale.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 26.244,
+          "end": 26.304
+        },
+        {
+          "text": "due",
+          "start": 26.364,
+          "end": 26.484
+        },
+        {
+          "text": "dei",
+          "start": 26.504,
+          "end": 26.624
+        },
+        {
+          "text": "vuoti",
+          "start": 26.644,
+          "end": 26.964
+        },
+        {
+          "text": "dicono",
+          "start": 27.004,
+          "end": 27.304
+        },
+        {
+          "text": "che",
+          "start": 27.384,
+          "end": 27.484
+        },
+        {
+          "text": "è",
+          "start": 27.544,
+          "end": 27.584
+        },
+        {
+          "text": "minore",
+          "start": 27.624,
+          "end": 27.944
+        },
+        {
+          "text": "o",
+          "start": 28.004,
+          "end": 28.044
+        },
+        {
+          "text": "uguale.",
+          "start": 28.024,
+          "end": 28.364
+        }
+      ]
+    },
+    {
+      "start": 28.864,
+      "end": 29.945,
+      "text": "Contraddizione, fine.",
+      "words": [
+        {
+          "text": "Contraddizione,",
+          "start": 28.864,
+          "end": 29.505
+        },
+        {
+          "text": "fine.",
+          "start": 29.745,
+          "end": 29.945
+        }
+      ]
+    },
+    {
+      "start": 30.665,
+      "end": 32.645,
+      "text": "È breve, ed è perfetta per un esame.",
+      "words": [
+        {
+          "text": "È",
+          "start": 30.665,
+          "end": 30.705
+        },
+        {
+          "text": "breve,",
+          "start": 30.765,
+          "end": 31.065
+        },
+        {
+          "text": "ed",
+          "start": 31.305,
+          "end": 31.385
+        },
+        {
+          "text": "è",
+          "start": 31.425,
+          "end": 31.465
+        },
+        {
+          "text": "perfetta",
+          "start": 31.545,
+          "end": 32.065
+        },
+        {
+          "text": "per",
+          "start": 32.105,
+          "end": 32.205
+        },
+        {
+          "text": "un",
+          "start": 32.245,
+          "end": 32.305
+        },
+        {
+          "text": "esame.",
+          "start": 32.345,
+          "end": 32.645
+        }
+      ]
+    },
+    {
+      "start": 33.345,
+      "end": 36.266,
+      "text": "Nel sessantanove Minsky e Papert lo misero nero su bianco,",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 33.345,
+          "end": 33.485
+        },
+        {
+          "text": "sessantanove",
+          "start": 33.525,
+          "end": 34.085
+        },
+        {
+          "text": "Minsky",
+          "start": 34.145,
+          "end": 34.406
+        },
+        {
+          "text": "e",
+          "start": 34.446,
+          "end": 34.486
+        },
+        {
+          "text": "Papert",
+          "start": 34.526,
+          "end": 34.906
+        },
+        {
+          "text": "lo",
+          "start": 35.086,
+          "end": 35.166
+        },
+        {
+          "text": "misero",
+          "start": 35.226,
+          "end": 35.486
+        },
+        {
+          "text": "nero",
+          "start": 35.566,
+          "end": 35.726
+        },
+        {
+          "text": "su",
+          "start": 35.786,
+          "end": 35.846
+        },
+        {
+          "text": "bianco,",
+          "start": 35.886,
+          "end": 36.266
+        }
+      ]
+    },
+    {
+      "start": 36.666,
+      "end": 38.906,
+      "text": "e l'entusiasmo per il percettrone si raffreddò.",
+      "words": [
+        {
+          "text": "e",
+          "start": 36.666,
+          "end": 36.706
+        },
+        {
+          "text": "l'entusiasmo",
+          "start": 36.766,
+          "end": 37.326
+        },
+        {
+          "text": "per",
+          "start": 37.366,
+          "end": 37.466
+        },
+        {
+          "text": "il",
+          "start": 37.486,
+          "end": 37.566
+        },
+        {
+          "text": "percettrone",
+          "start": 37.606,
+          "end": 38.266
+        },
+        {
+          "text": "si",
+          "start": 38.346,
+          "end": 38.406
+        },
+        {
+          "text": "raffreddò.",
+          "start": 38.466,
+          "end": 38.906
+        }
+      ]
+    },
+    {
+      "start": 39.807,
+      "end": 41.967,
+      "text": "La soluzione era aggiungere uno strato in mezzo.",
+      "words": [
+        {
+          "text": "La",
+          "start": 39.807,
+          "end": 39.867
+        },
+        {
+          "text": "soluzione",
+          "start": 39.907,
+          "end": 40.347
+        },
+        {
+          "text": "era",
+          "start": 40.367,
+          "end": 40.467
+        },
+        {
+          "text": "aggiungere",
+          "start": 40.487,
+          "end": 40.887
+        },
+        {
+          "text": "uno",
+          "start": 40.967,
+          "end": 41.087
+        },
+        {
+          "text": "strato",
+          "start": 41.147,
+          "end": 41.447
+        },
+        {
+          "text": "in",
+          "start": 41.507,
+          "end": 41.567
+        },
+        {
+          "text": "mezzo.",
+          "start": 41.607,
+          "end": 41.967
+        }
+      ]
+    },
+    {
+      "start": 42.467,
+      "end": 47.048,
+      "text": "Mancava un modo pratico di addestrarlo, e per quello ci vollero altri quindici anni.",
+      "words": [
+        {
+          "text": "Mancava",
+          "start": 42.467,
+          "end": 42.807
+        },
+        {
+          "text": "un",
+          "start": 42.867,
+          "end": 42.927
+        },
+        {
+          "text": "modo",
+          "start": 42.947,
+          "end": 43.127
+        },
+        {
+          "text": "pratico",
+          "start": 43.187,
+          "end": 43.567
+        },
+        {
+          "text": "di",
+          "start": 43.607,
+          "end": 43.647
+        },
+        {
+          "text": "addestrarlo,",
+          "start": 43.707,
+          "end": 44.367
+        },
+        {
+          "text": "e",
+          "start": 44.708,
+          "end": 44.748
+        },
+        {
+          "text": "per",
+          "start": 44.888,
+          "end": 45.008
+        },
+        {
+          "text": "quello",
+          "start": 45.048,
+          "end": 45.288
+        },
+        {
+          "text": "ci",
+          "start": 45.348,
+          "end": 45.448
+        },
+        {
+          "text": "vollero",
+          "start": 45.488,
+          "end": 45.828
+        },
+        {
+          "text": "altri",
+          "start": 45.948,
+          "end": 46.288
+        },
+        {
+          "text": "quindici",
+          "start": 46.348,
+          "end": 46.728
+        },
+        {
+          "text": "anni.",
+          "start": 46.808,
+          "end": 47.048
+        }
+      ]
+    }
+  ]
+}

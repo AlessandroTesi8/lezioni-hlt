@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>N-grammi</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>N-grammi, perplexity, entropia</h1><p>Lezioni 4 e 5 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Addestra un modello a n-grammi</h2>
+<p class="lead">Una frase per riga. Il modello conta, divide, e genera pescando dalla distribuzione.</p>
+<textarea id="nc" aria-label="Corpus">I am Sam
+Sam I am
+I do not like green eggs and ham</textarea>
+<label class="ctl"><span class="n">n</span><input type="range" id="nn" min="1" max="4" value="2"><output id="nno"></output></label>
+<label class="ctl"><span class="n">Contesto da esplorare</span><select id="nx"></select></label>
+<div id="nb"></div>
+<label class="ctl"><span class="n">Frase da valutare</span><input type="text" id="nf" value="I am Sam"></label>
+<div class="calc" id="np"></div>
+<div class="btns"><button id="ng">Genera cinque frasi</button></div>
+<div class="calc" id="no">…</div>
+</section>
+<section class="card">
+<h2>2 · La perplexity dei tre colori</h2>
+<p class="lead">Scegli le probabilità del modello. I pesi vengono normalizzati perché sommino a 1.</p>
+<input type="text" id="ct" value="red red red red blue" aria-label="Testo di prova">
+<label class="ctl"><span class="n">red</span><input type="range" id="cr" min="0" max="100" value="33"><output id="cro"></output></label>
+<label class="ctl"><span class="n">blue</span><input type="range" id="cb" min="0" max="100" value="33"><output id="cbo"></output></label>
+<label class="ctl"><span class="n">green</span><input type="range" id="cg" min="0" max="100" value="33"><output id="cgo"></output></label>
+<div id="cbars"></div><div class="calc" id="cc"></div>
+</section>
+<section class="card">
+<h2>3 · Confronta gli smoothing</h2>
+<p class="lead">Corpus di Sam, 11 continuazioni possibili. In arancione le parole viste dopo il contesto.</p>
+<label class="ctl"><span class="n">Contesto</span><select id="sw"><option>am</option><option>I</option><option>Sam</option><option>green</option></select></label>
+<label class="ctl"><span class="n">add-k: k</span><input type="range" id="sk" min="0" max="1" step="0.01" value="1"><output id="sko"></output></label>
+<label class="ctl"><span class="n">interpolazione: λ bigramma</span><input type="range" id="sl" min="0" max="1" step="0.05" value="0.5"><output id="slo"></output></label>
+<div class="scroll" id="st"></div><div class="calc" id="sc"></div>
+</section>
+<section class="card">
+<h2>4 · Entropia e codici</h2>
+<p class="lead">Otto cavalli. Sposta i pesi: l'entropia è il minimo numero medio di bit per dire chi ha vinto.</p>
+<div class="btns"><button data-h="32 16 8 4 1 1 1 1">Corsa delle slide</button><button data-h="1 1 1 1 1 1 1 1">Tutti uguali</button><button data-h="64 1 1 1 1 1 1 1">Un favorito</button></div>
+<div id="hs"></div><div class="scroll" id="ht"></div><div class="calc" id="hc"></div>
+</section>
+</main>
+<script>
+// 1
+const sents = () => $("#nc").value.split("\n").map((l) => l.trim().split(/\s+/).filter(Boolean)).filter((l) => l.length);
+let model = {};
+const train = () => {
+  const n = val("nn"); model = {};
+  sents().forEach((s) => { const w = [...Array(Math.max(1, n - 1)).fill("<s>"), ...s, "</s>"]; for (let i = Math.max(1, n - 1); i < w.length; i++) { const c = w.slice(i - n + 1, i).join(" "); (model[c] ||= {})[w[i]] = (model[c]?.[w[i]] || 0) + 1; } });
+  const cur = $("#nx").value;
+  $("#nx").innerHTML = Object.keys(model).map((c) => `<option value="${esc(c)}">${esc(c) || "(nessun contesto)"}</option>`).join("");
+  if (model[cur]) $("#nx").value = cur;
+  show();
+};
+const show = () => {
+  const r = model[$("#nx").value] || {}, t = Object.values(r).reduce((a, b) => a + b, 0);
+  bars($("#nb"), Object.entries(r).sort((a, b) => b[1] - a[1]).slice(0, 10).map(([w, c]) => [w, c / t, "", `${c}/${t} = ${f2(c / t)}`]));
+  const n = val("nn"), s = $("#nf").value.trim().split(/\s+/).filter(Boolean), k = Math.max(1, n - 1), w = [...Array(k).fill("<s>"), ...s, "</s>"];
+  let lp = 0; const parts = [];
+  for (let i = k; i < w.length; i++) { const c = w.slice(i - n + 1, i).join(" "), m = model[c] || {}, tot = Object.values(m).reduce((a, b) => a + b, 0), p = tot ? (m[w[i]] || 0) / tot : 0; lp += Math.log(p); parts.push(`P(${esc(w[i])}${c ? " | " + esc(c) : ""}) = ${m[w[i]] || 0}/${tot}`); }
+  const N = s.length + 1;
+  $("#np").innerHTML = parts.join("\n") + `\n<b>P = ${Math.exp(lp).toPrecision(3)}</b>   N = ${N}   <b>perplexity = ${f2(Math.exp(-lp / N))}</b>${lp === -Infinity ? "   uno zero basta ad azzerare tutto" : ""}`;
+};
+const gen = () => { const n = val("nn"), k = Math.max(1, n - 1); let h = Array(k).fill("<s>"), o = []; while (o.length < 25) { const r = model[n > 1 ? h.slice(-(n - 1)).join(" ") : ""]; if (!r) break; let u = Math.random() * Object.values(r).reduce((a, b) => a + b, 0), w; for (w of Object.keys(r)) if ((u -= r[w]) <= 0) break; if (w === "</s>") break; o.push(w); h.push(w); } return o.join(" "); };
+$("#ng").onclick = () => { const c = new Set(sents().map((s) => s.join(" "))); $("#no").innerHTML = Array.from({ length: 5 }, gen).map((s) => `${esc(s) || "(frase vuota)"}${c.has(s) ? "   <b>← copia dal corpus</b>" : ""}`).join("\n"); };
+on("nc nn", train); $("#nx").addEventListener("input", show); $("#nf").addEventListener("input", show);
+// 2
+on("ct cr cb cg", () => {
+  const w = { red: val("cr"), blue: val("cb"), green: val("cg") }, t = w.red + w.blue + w.green || 1, T = $("#ct").value.trim().split(/\s+/).filter((x) => x in w);
+  bars($("#cbars"), [["red", w.red / t, "var(--red)"], ["blue", w.blue / t, "var(--blue)"], ["green", w.green / t, "var(--green)"]]);
+  const lp = T.reduce((s, x) => s + Math.log2(w[x] / t), 0), H = -lp / T.length;
+  $("#cc").innerHTML = `P(T) = ${(2 ** lp).toPrecision(3)}   su ${T.length} parole\ncross-entropy = ${f2(H)} bit per parola\n<b>perplexity = 2^${f2(H)} = ${f2(2 ** H)}</b>`;
+});
+// 3
+const SAM = [["I", "am", "Sam"], ["Sam", "I", "am"], "I do not like green eggs and ham".split(" ")], uni = {}, big = {};
+SAM.forEach((s) => { const w = ["<s>", ...s, "</s>"]; w.slice(1).forEach((x, i) => { uni[x] = (uni[x] || 0) + 1; (big[w[i]] ||= {})[x] = (big[w[i]][x] || 0) + 1; }); });
+on("sw sk sl", () => {
+  const c = $("#sw").value, k = val("sk"), l = val("sl"), V = 11, N = 17, C = uni[c], r = big[c] || {};
+  const rows = Object.keys(uni).sort((a, b) => (r[b] || 0) - (r[a] || 0) || uni[b] - uni[a]).map((w) => { const q = r[w] || 0; return [w, q / C, (q + k) / (C + k * V), (1 - l) * uni[w] / N + l * q / C]; });
+  table($("#st"), ["dopo «" + c + "»", "MLE", `add-${k}`, "interpolato"], rows.map((x) => [x[1] ? `<span style="color:var(--acc)">${esc(x[0])}</span>` : esc(x[0]), ...x.slice(1).map((v) => f2(v, 3))]));
+  const un = rows.filter((x) => !x[1]).reduce((a, x) => [a[0] + x[2], a[1] + x[3]], [0, 0]);
+  $("#sc").innerHTML = `Massa alle parole mai viste dopo «${c}»:  add-k <b>${f2(100 * un[0], 0)}%</b>   interpolazione <b>${f2(100 * un[1], 0)}%</b>`;
+});
+// 4
+let H = [32, 16, 8, 4, 1, 1, 1, 1];
+const huff = (p) => { let q = p.map((v, i) => ({ v, s: [i] })).filter((x) => x.v > 0); const code = p.map(() => ""); if (q.length === 1) code[q[0].s[0]] = ""; while (q.length > 1) { q.sort((a, b) => a.v - b.v || b.s[0] - a.s[0]); const [a, b] = q.splice(0, 2); a.s.forEach((i) => (code[i] = "1" + code[i])); b.s.forEach((i) => (code[i] = "0" + code[i])); q.push({ v: a.v + b.v, s: [...b.s, ...a.s] }); } return code; };
+const horses = () => {
+  const t = H.reduce((a, b) => a + b, 0) || 1, p = H.map((x) => x / t), c = huff(p);
+  table($("#ht"), ["cavallo", "p", "−log₂ p", "codice ottimo", "bit"], p.map((x, i) => [i + 1, f2(x, 3), x ? f2(-Math.log2(x)) : "—", c[i] || "—", c[i].length]));
+  const e = p.reduce((s, x) => s - (x ? x * Math.log2(x) : 0), 0);
+  $("#hc").innerHTML = `Entropia <b>${f2(e, 3)} bit</b>   codice di Huffman ${f2(p.reduce((s, x, i) => s + x * c[i].length, 0), 3)} bit in media   codice fisso 3 bit\nFattore di ramificazione equivalente: 2^H = ${f2(2 ** e)}`;
+};
+$("#hs").innerHTML = H.map((h, i) => `<label class="ctl"><span class="n">cavallo ${i + 1}</span><input type="range" min="0" max="64" value="${h}" data-i="${i}"></label>`).join("");
+$$("#hs input").forEach((x) => x.addEventListener("input", () => { H[x.dataset.i] = Number(x.value); horses(); }));
+$$("[data-h]").forEach((b) => (b.onclick = () => { H = b.dataset.h.split(" ").map(Number); $$("#hs input").forEach((x, i) => (x.value = H[i])); horses(); }));
+horses();
+</script>
+</body></html>

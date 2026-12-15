@@ -1,0 +1,816 @@
+{
+  "duration": 56.012,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 3.801,
+      "text": "Un neurone artificiale, del neurone vero, ha solo il nome.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.06,
+          "end": 0.14
+        },
+        {
+          "text": "neurone",
+          "start": 0.2,
+          "end": 0.6
+        },
+        {
+          "text": "artificiale,",
+          "start": 0.68,
+          "end": 1.46
+        },
+        {
+          "text": "del",
+          "start": 1.88,
+          "end": 2.0
+        },
+        {
+          "text": "neurone",
+          "start": 2.04,
+          "end": 2.36
+        },
+        {
+          "text": "vero,",
+          "start": 2.4,
+          "end": 2.681
+        },
+        {
+          "text": "ha",
+          "start": 3.121,
+          "end": 3.181
+        },
+        {
+          "text": "solo",
+          "start": 3.261,
+          "end": 3.441
+        },
+        {
+          "text": "il",
+          "start": 3.481,
+          "end": 3.541
+        },
+        {
+          "text": "nome.",
+          "start": 3.581,
+          "end": 3.801
+        }
+      ]
+    },
+    {
+      "start": 4.561,
+      "end": 7.541,
+      "text": "Fa una somma pesata degli ingressi, aggiunge un bias,",
+      "words": [
+        {
+          "text": "Fa",
+          "start": 4.561,
+          "end": 4.621
+        },
+        {
+          "text": "una",
+          "start": 4.721,
+          "end": 4.821
+        },
+        {
+          "text": "somma",
+          "start": 4.881,
+          "end": 5.101
+        },
+        {
+          "text": "pesata",
+          "start": 5.141,
+          "end": 5.481
+        },
+        {
+          "text": "degli",
+          "start": 5.521,
+          "end": 5.681
+        },
+        {
+          "text": "ingressi,",
+          "start": 5.701,
+          "end": 6.181
+        },
+        {
+          "text": "aggiunge",
+          "start": 6.501,
+          "end": 6.921
+        },
+        {
+          "text": "un",
+          "start": 6.961,
+          "end": 7.021
+        },
+        {
+          "text": "bias,",
+          "start": 7.081,
+          "end": 7.541
+        }
+      ]
+    },
+    {
+      "start": 8.082,
+      "end": 10.622,
+      "text": "e passa il risultato in una funzione non lineare.",
+      "words": [
+        {
+          "text": "e",
+          "start": 8.082,
+          "end": 8.122
+        },
+        {
+          "text": "passa",
+          "start": 8.222,
+          "end": 8.462
+        },
+        {
+          "text": "il",
+          "start": 8.522,
+          "end": 8.602
+        },
+        {
+          "text": "risultato",
+          "start": 8.702,
+          "end": 9.202
+        },
+        {
+          "text": "in",
+          "start": 9.242,
+          "end": 9.302
+        },
+        {
+          "text": "una",
+          "start": 9.342,
+          "end": 9.462
+        },
+        {
+          "text": "funzione",
+          "start": 9.522,
+          "end": 9.922
+        },
+        {
+          "text": "non",
+          "start": 10.002,
+          "end": 10.142
+        },
+        {
+          "text": "lineare.",
+          "start": 10.182,
+          "end": 10.622
+        }
+      ]
+    },
+    {
+      "start": 11.362,
+      "end": 14.443,
+      "text": "Con la sigmoide, è la regressione logistica che già conosci.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 11.362,
+          "end": 11.462
+        },
+        {
+          "text": "la",
+          "start": 11.482,
+          "end": 11.542
+        },
+        {
+          "text": "sigmoide,",
+          "start": 11.562,
+          "end": 12.042
+        },
+        {
+          "text": "è",
+          "start": 12.302,
+          "end": 12.342
+        },
+        {
+          "text": "la",
+          "start": 12.502,
+          "end": 12.562
+        },
+        {
+          "text": "regressione",
+          "start": 12.622,
+          "end": 13.103
+        },
+        {
+          "text": "logistica",
+          "start": 13.163,
+          "end": 13.683
+        },
+        {
+          "text": "che",
+          "start": 13.743,
+          "end": 13.823
+        },
+        {
+          "text": "già",
+          "start": 13.863,
+          "end": 13.943
+        },
+        {
+          "text": "conosci.",
+          "start": 14.003,
+          "end": 14.443
+        }
+      ]
+    },
+    {
+      "start": 14.863,
+      "end": 19.164,
+      "text": "Con questi numeri, zero virgola ottantasette, e poi zero virgola sette.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 14.863,
+          "end": 14.963
+        },
+        {
+          "text": "questi",
+          "start": 14.983,
+          "end": 15.203
+        },
+        {
+          "text": "numeri,",
+          "start": 15.243,
+          "end": 15.523
+        },
+        {
+          "text": "zero",
+          "start": 16.243,
+          "end": 16.383
+        },
+        {
+          "text": "virgola",
+          "start": 16.423,
+          "end": 16.703
+        },
+        {
+          "text": "ottantasette,",
+          "start": 16.723,
+          "end": 17.543
+        },
+        {
+          "text": "e",
+          "start": 17.963,
+          "end": 18.003
+        },
+        {
+          "text": "poi",
+          "start": 18.084,
+          "end": 18.244
+        },
+        {
+          "text": "zero",
+          "start": 18.344,
+          "end": 18.484
+        },
+        {
+          "text": "virgola",
+          "start": 18.524,
+          "end": 18.804
+        },
+        {
+          "text": "sette.",
+          "start": 18.844,
+          "end": 19.164
+        }
+      ]
+    },
+    {
+      "start": 20.184,
+      "end": 21.164,
+      "text": "Quale funzione scegliere?",
+      "words": [
+        {
+          "text": "Quale",
+          "start": 20.184,
+          "end": 20.384
+        },
+        {
+          "text": "funzione",
+          "start": 20.404,
+          "end": 20.744
+        },
+        {
+          "text": "scegliere?",
+          "start": 20.784,
+          "end": 21.164
+        }
+      ]
+    },
+    {
+      "start": 22.144,
+      "end": 24.025,
+      "text": "In uscita decide il compito:",
+      "words": [
+        {
+          "text": "In",
+          "start": 22.144,
+          "end": 22.244
+        },
+        {
+          "text": "uscita",
+          "start": 22.264,
+          "end": 22.664
+        },
+        {
+          "text": "decide",
+          "start": 22.944,
+          "end": 23.305
+        },
+        {
+          "text": "il",
+          "start": 23.425,
+          "end": 23.505
+        },
+        {
+          "text": "compito:",
+          "start": 23.565,
+          "end": 24.025
+        }
+      ]
+    },
+    {
+      "start": 24.585,
+      "end": 25.825,
+      "text": "sigmoide per sì o no,",
+      "words": [
+        {
+          "text": "sigmoide",
+          "start": 24.585,
+          "end": 25.105
+        },
+        {
+          "text": "per",
+          "start": 25.185,
+          "end": 25.345
+        },
+        {
+          "text": "sì",
+          "start": 25.425,
+          "end": 25.505
+        },
+        {
+          "text": "o",
+          "start": 25.605,
+          "end": 25.645
+        },
+        {
+          "text": "no,",
+          "start": 25.725,
+          "end": 25.825
+        }
+      ]
+    },
+    {
+      "start": 26.625,
+      "end": 28.245,
+      "text": "softmax per molte classi.",
+      "words": [
+        {
+          "text": "softmax",
+          "start": 26.625,
+          "end": 27.145
+        },
+        {
+          "text": "per",
+          "start": 27.445,
+          "end": 27.565
+        },
+        {
+          "text": "molte",
+          "start": 27.625,
+          "end": 27.845
+        },
+        {
+          "text": "classi.",
+          "start": 27.885,
+          "end": 28.245
+        }
+      ]
+    },
+    {
+      "start": 29.186,
+      "end": 31.926,
+      "text": "Negli strati interni decide ciò che si addestra bene.",
+      "words": [
+        {
+          "text": "Negli",
+          "start": 29.186,
+          "end": 29.386
+        },
+        {
+          "text": "strati",
+          "start": 29.426,
+          "end": 29.686
+        },
+        {
+          "text": "interni",
+          "start": 29.726,
+          "end": 30.226
+        },
+        {
+          "text": "decide",
+          "start": 30.446,
+          "end": 30.746
+        },
+        {
+          "text": "ciò",
+          "start": 30.866,
+          "end": 30.966
+        },
+        {
+          "text": "che",
+          "start": 31.066,
+          "end": 31.166
+        },
+        {
+          "text": "si",
+          "start": 31.226,
+          "end": 31.286
+        },
+        {
+          "text": "addestra",
+          "start": 31.326,
+          "end": 31.666
+        },
+        {
+          "text": "bene.",
+          "start": 31.706,
+          "end": 31.926
+        }
+      ]
+    },
+    {
+      "start": 32.726,
+      "end": 35.307,
+      "text": "La tangente iperbolica sopravvive nelle reti ricorrenti.",
+      "words": [
+        {
+          "text": "La",
+          "start": 32.726,
+          "end": 32.806
+        },
+        {
+          "text": "tangente",
+          "start": 32.846,
+          "end": 33.226
+        },
+        {
+          "text": "iperbolica",
+          "start": 33.266,
+          "end": 33.747
+        },
+        {
+          "text": "sopravvive",
+          "start": 33.787,
+          "end": 34.227
+        },
+        {
+          "text": "nelle",
+          "start": 34.267,
+          "end": 34.427
+        },
+        {
+          "text": "reti",
+          "start": 34.467,
+          "end": 34.627
+        },
+        {
+          "text": "ricorrenti.",
+          "start": 34.667,
+          "end": 35.307
+        }
+      ]
+    },
+    {
+      "start": 35.847,
+      "end": 38.828,
+      "text": "Lo standard è la ReLU: se è negativo metti zero,",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 35.847,
+          "end": 35.927
+        },
+        {
+          "text": "standard",
+          "start": 35.967,
+          "end": 36.447
+        },
+        {
+          "text": "è",
+          "start": 36.607,
+          "end": 36.647
+        },
+        {
+          "text": "la",
+          "start": 36.727,
+          "end": 36.807
+        },
+        {
+          "text": "ReLU:",
+          "start": 36.887,
+          "end": 37.167
+        },
+        {
+          "text": "se",
+          "start": 37.587,
+          "end": 37.647
+        },
+        {
+          "text": "è",
+          "start": 37.667,
+          "end": 37.707
+        },
+        {
+          "text": "negativo",
+          "start": 37.767,
+          "end": 38.167
+        },
+        {
+          "text": "metti",
+          "start": 38.327,
+          "end": 38.547
+        },
+        {
+          "text": "zero,",
+          "start": 38.627,
+          "end": 38.828
+        }
+      ]
+    },
+    {
+      "start": 39.188,
+      "end": 40.088,
+      "text": "altrimenti lascia stare.",
+      "words": [
+        {
+          "text": "altrimenti",
+          "start": 39.188,
+          "end": 39.588
+        },
+        {
+          "text": "lascia",
+          "start": 39.608,
+          "end": 39.808
+        },
+        {
+          "text": "stare.",
+          "start": 39.828,
+          "end": 40.088
+        }
+      ]
+    },
+    {
+      "start": 40.888,
+      "end": 43.008,
+      "text": "Nei transformer si usa la sua versione liscia.",
+      "words": [
+        {
+          "text": "Nei",
+          "start": 40.888,
+          "end": 41.008
+        },
+        {
+          "text": "transformer",
+          "start": 41.028,
+          "end": 41.628
+        },
+        {
+          "text": "si",
+          "start": 41.688,
+          "end": 41.768
+        },
+        {
+          "text": "usa",
+          "start": 41.808,
+          "end": 41.928
+        },
+        {
+          "text": "la",
+          "start": 41.988,
+          "end": 42.048
+        },
+        {
+          "text": "sua",
+          "start": 42.088,
+          "end": 42.208
+        },
+        {
+          "text": "versione",
+          "start": 42.248,
+          "end": 42.628
+        },
+        {
+          "text": "liscia.",
+          "start": 42.688,
+          "end": 43.008
+        }
+      ]
+    },
+    {
+      "start": 43.748,
+      "end": 44.829,
+      "text": "E perché non la sigmoide?",
+      "words": [
+        {
+          "text": "E",
+          "start": 43.748,
+          "end": 43.788
+        },
+        {
+          "text": "perché",
+          "start": 43.889,
+          "end": 44.109
+        },
+        {
+          "text": "non",
+          "start": 44.149,
+          "end": 44.249
+        },
+        {
+          "text": "la",
+          "start": 44.269,
+          "end": 44.329
+        },
+        {
+          "text": "sigmoide?",
+          "start": 44.369,
+          "end": 44.829
+        }
+      ]
+    },
+    {
+      "start": 45.469,
+      "end": 47.949,
+      "text": "Perché la sua pendenza è al massimo un quarto.",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 45.469,
+          "end": 45.689
+        },
+        {
+          "text": "la",
+          "start": 45.729,
+          "end": 45.789
+        },
+        {
+          "text": "sua",
+          "start": 45.829,
+          "end": 45.949
+        },
+        {
+          "text": "pendenza",
+          "start": 45.989,
+          "end": 46.549
+        },
+        {
+          "text": "è",
+          "start": 46.649,
+          "end": 46.689
+        },
+        {
+          "text": "al",
+          "start": 46.729,
+          "end": 46.809
+        },
+        {
+          "text": "massimo",
+          "start": 46.909,
+          "end": 47.369
+        },
+        {
+          "text": "un",
+          "start": 47.429,
+          "end": 47.489
+        },
+        {
+          "text": "quarto.",
+          "start": 47.549,
+          "end": 47.949
+        }
+      ]
+    },
+    {
+      "start": 48.589,
+      "end": 52.53,
+      "text": "Mettine dieci in fila, e il segnale d'errore che torna indietro svanisce.",
+      "words": [
+        {
+          "text": "Mettine",
+          "start": 48.589,
+          "end": 48.929
+        },
+        {
+          "text": "dieci",
+          "start": 49.029,
+          "end": 49.27
+        },
+        {
+          "text": "in",
+          "start": 49.31,
+          "end": 49.37
+        },
+        {
+          "text": "fila,",
+          "start": 49.43,
+          "end": 49.69
+        },
+        {
+          "text": "e",
+          "start": 50.09,
+          "end": 50.13
+        },
+        {
+          "text": "il",
+          "start": 50.15,
+          "end": 50.23
+        },
+        {
+          "text": "segnale",
+          "start": 50.27,
+          "end": 50.57
+        },
+        {
+          "text": "d'errore",
+          "start": 50.59,
+          "end": 50.97
+        },
+        {
+          "text": "che",
+          "start": 51.01,
+          "end": 51.09
+        },
+        {
+          "text": "torna",
+          "start": 51.17,
+          "end": 51.41
+        },
+        {
+          "text": "indietro",
+          "start": 51.47,
+          "end": 51.87
+        },
+        {
+          "text": "svanisce.",
+          "start": 51.93,
+          "end": 52.53
+        }
+      ]
+    },
+    {
+      "start": 53.19,
+      "end": 55.391,
+      "text": "La ReLU, per valori positivi, ha pendenza uno.",
+      "words": [
+        {
+          "text": "La",
+          "start": 53.19,
+          "end": 53.25
+        },
+        {
+          "text": "ReLU,",
+          "start": 53.29,
+          "end": 53.51
+        },
+        {
+          "text": "per",
+          "start": 53.65,
+          "end": 53.77
+        },
+        {
+          "text": "valori",
+          "start": 53.81,
+          "end": 54.07
+        },
+        {
+          "text": "positivi,",
+          "start": 54.13,
+          "end": 54.571
+        },
+        {
+          "text": "ha",
+          "start": 54.591,
+          "end": 54.631
+        },
+        {
+          "text": "pendenza",
+          "start": 54.691,
+          "end": 55.111
+        },
+        {
+          "text": "uno.",
+          "start": 55.211,
+          "end": 55.391
+        }
+      ]
+    }
+  ]
+}

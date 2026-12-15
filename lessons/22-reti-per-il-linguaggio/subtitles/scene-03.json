@@ -1,0 +1,711 @@
+{
+  "duration": 47.25,
+  "segments": [
+    {
+      "start": 0.764,
+      "end": 2.244,
+      "text": "In pratica non derivi niente a mano.",
+      "words": [
+        {
+          "text": "In",
+          "start": 0.764,
+          "end": 0.824
+        },
+        {
+          "text": "pratica",
+          "start": 0.844,
+          "end": 1.164
+        },
+        {
+          "text": "non",
+          "start": 1.224,
+          "end": 1.344
+        },
+        {
+          "text": "derivi",
+          "start": 1.364,
+          "end": 1.604
+        },
+        {
+          "text": "niente",
+          "start": 1.624,
+          "end": 1.904
+        },
+        {
+          "text": "a",
+          "start": 1.944,
+          "end": 1.984
+        },
+        {
+          "text": "mano.",
+          "start": 2.024,
+          "end": 2.244
+        }
+      ]
+    },
+    {
+      "start": 2.864,
+      "end": 3.344,
+      "text": "Cinque righe.",
+      "words": [
+        {
+          "text": "Cinque",
+          "start": 2.864,
+          "end": 3.124
+        },
+        {
+          "text": "righe.",
+          "start": 3.144,
+          "end": 3.344
+        }
+      ]
+    },
+    {
+      "start": 4.384,
+      "end": 5.765,
+      "text": "Azzeri i gradienti del giro prima.",
+      "words": [
+        {
+          "text": "Azzeri",
+          "start": 4.384,
+          "end": 4.684
+        },
+        {
+          "text": "i",
+          "start": 4.704,
+          "end": 4.744
+        },
+        {
+          "text": "gradienti",
+          "start": 4.744,
+          "end": 5.144
+        },
+        {
+          "text": "del",
+          "start": 5.184,
+          "end": 5.284
+        },
+        {
+          "text": "giro",
+          "start": 5.324,
+          "end": 5.484
+        },
+        {
+          "text": "prima.",
+          "start": 5.504,
+          "end": 5.765
+        }
+      ]
+    },
+    {
+      "start": 6.325,
+      "end": 10.045,
+      "text": "Se lo dimentichi si sommano, e passerai una serata a capire perché non impara.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 6.325,
+          "end": 6.385
+        },
+        {
+          "text": "lo",
+          "start": 6.425,
+          "end": 6.485
+        },
+        {
+          "text": "dimentichi",
+          "start": 6.505,
+          "end": 6.925
+        },
+        {
+          "text": "si",
+          "start": 7.045,
+          "end": 7.105
+        },
+        {
+          "text": "sommano,",
+          "start": 7.165,
+          "end": 7.545
+        },
+        {
+          "text": "e",
+          "start": 7.985,
+          "end": 8.025
+        },
+        {
+          "text": "passerai",
+          "start": 8.085,
+          "end": 8.425
+        },
+        {
+          "text": "una",
+          "start": 8.445,
+          "end": 8.545
+        },
+        {
+          "text": "serata",
+          "start": 8.585,
+          "end": 8.865
+        },
+        {
+          "text": "a",
+          "start": 8.885,
+          "end": 8.925
+        },
+        {
+          "text": "capire",
+          "start": 8.905,
+          "end": 9.165
+        },
+        {
+          "text": "perché",
+          "start": 9.205,
+          "end": 9.425
+        },
+        {
+          "text": "non",
+          "start": 9.485,
+          "end": 9.625
+        },
+        {
+          "text": "impara.",
+          "start": 9.665,
+          "end": 10.045
+        }
+      ]
+    },
+    {
+      "start": 10.805,
+      "end": 13.706,
+      "text": "Passo in avanti, e la libreria intanto registra il grafo.",
+      "words": [
+        {
+          "text": "Passo",
+          "start": 10.805,
+          "end": 11.045
+        },
+        {
+          "text": "in",
+          "start": 11.085,
+          "end": 11.145
+        },
+        {
+          "text": "avanti,",
+          "start": 11.185,
+          "end": 11.605
+        },
+        {
+          "text": "e",
+          "start": 11.945,
+          "end": 11.985
+        },
+        {
+          "text": "la",
+          "start": 12.025,
+          "end": 12.065
+        },
+        {
+          "text": "libreria",
+          "start": 12.105,
+          "end": 12.485
+        },
+        {
+          "text": "intanto",
+          "start": 12.525,
+          "end": 12.905
+        },
+        {
+          "text": "registra",
+          "start": 12.945,
+          "end": 13.286
+        },
+        {
+          "text": "il",
+          "start": 13.326,
+          "end": 13.386
+        },
+        {
+          "text": "grafo.",
+          "start": 13.406,
+          "end": 13.706
+        }
+      ]
+    },
+    {
+      "start": 14.386,
+      "end": 15.626,
+      "text": "La loss: un numero.",
+      "words": [
+        {
+          "text": "La",
+          "start": 14.386,
+          "end": 14.466
+        },
+        {
+          "text": "loss:",
+          "start": 14.526,
+          "end": 14.826
+        },
+        {
+          "text": "un",
+          "start": 15.266,
+          "end": 15.326
+        },
+        {
+          "text": "numero.",
+          "start": 15.366,
+          "end": 15.626
+        }
+      ]
+    },
+    {
+      "start": 16.386,
+      "end": 18.386,
+      "text": "Backward: percorre il grafo all'indietro.",
+      "words": [
+        {
+          "text": "Backward:",
+          "start": 16.386,
+          "end": 16.826
+        },
+        {
+          "text": "percorre",
+          "start": 17.126,
+          "end": 17.466
+        },
+        {
+          "text": "il",
+          "start": 17.506,
+          "end": 17.566
+        },
+        {
+          "text": "grafo",
+          "start": 17.586,
+          "end": 17.806
+        },
+        {
+          "text": "all'indietro.",
+          "start": 17.846,
+          "end": 18.386
+        }
+      ]
+    },
+    {
+      "start": 18.986,
+      "end": 20.266,
+      "text": "E l'ottimizzatore fa il passo.",
+      "words": [
+        {
+          "text": "E",
+          "start": 18.986,
+          "end": 19.026
+        },
+        {
+          "text": "l'ottimizzatore",
+          "start": 19.066,
+          "end": 19.726
+        },
+        {
+          "text": "fa",
+          "start": 19.786,
+          "end": 19.826
+        },
+        {
+          "text": "il",
+          "start": 19.866,
+          "end": 19.926
+        },
+        {
+          "text": "passo.",
+          "start": 19.966,
+          "end": 20.266
+        }
+      ]
+    },
+    {
+      "start": 21.147,
+      "end": 23.147,
+      "text": "Da dove parte il gradiente, in cima?",
+      "words": [
+        {
+          "text": "Da",
+          "start": 21.147,
+          "end": 21.207
+        },
+        {
+          "text": "dove",
+          "start": 21.247,
+          "end": 21.407
+        },
+        {
+          "text": "parte",
+          "start": 21.447,
+          "end": 21.767
+        },
+        {
+          "text": "il",
+          "start": 21.807,
+          "end": 21.887
+        },
+        {
+          "text": "gradiente,",
+          "start": 21.907,
+          "end": 22.487
+        },
+        {
+          "text": "in",
+          "start": 22.647,
+          "end": 22.727
+        },
+        {
+          "text": "cima?",
+          "start": 22.827,
+          "end": 23.147
+        }
+      ]
+    },
+    {
+      "start": 23.847,
+      "end": 24.367,
+      "text": "Da un regalo.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 23.847,
+          "end": 23.907
+        },
+        {
+          "text": "un",
+          "start": 23.967,
+          "end": 24.027
+        },
+        {
+          "text": "regalo.",
+          "start": 24.047,
+          "end": 24.367
+        }
+      ]
+    },
+    {
+      "start": 25.047,
+      "end": 29.328,
+      "text": "Softmax e cross-entropy insieme danno predetto meno vero.",
+      "words": [
+        {
+          "text": "Softmax",
+          "start": 25.047,
+          "end": 25.547
+        },
+        {
+          "text": "e",
+          "start": 25.847,
+          "end": 25.887
+        },
+        {
+          "text": "cross-entropy",
+          "start": 26.007,
+          "end": 26.667
+        },
+        {
+          "text": "insieme",
+          "start": 26.747,
+          "end": 27.267
+        },
+        {
+          "text": "danno",
+          "start": 27.747,
+          "end": 28.047
+        },
+        {
+          "text": "predetto",
+          "start": 28.188,
+          "end": 28.728
+        },
+        {
+          "text": "meno",
+          "start": 28.868,
+          "end": 29.048
+        },
+        {
+          "text": "vero.",
+          "start": 29.088,
+          "end": 29.328
+        }
+      ]
+    },
+    {
+      "start": 29.768,
+      "end": 30.588,
+      "text": "Lo stesso di sempre.",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 29.768,
+          "end": 29.848
+        },
+        {
+          "text": "stesso",
+          "start": 29.868,
+          "end": 30.108
+        },
+        {
+          "text": "di",
+          "start": 30.148,
+          "end": 30.208
+        },
+        {
+          "text": "sempre.",
+          "start": 30.248,
+          "end": 30.588
+        }
+      ]
+    },
+    {
+      "start": 31.068,
+      "end": 32.628,
+      "text": "È il motivo per cui si usano in coppia.",
+      "words": [
+        {
+          "text": "È",
+          "start": 31.068,
+          "end": 31.108
+        },
+        {
+          "text": "il",
+          "start": 31.148,
+          "end": 31.208
+        },
+        {
+          "text": "motivo",
+          "start": 31.248,
+          "end": 31.548
+        },
+        {
+          "text": "per",
+          "start": 31.588,
+          "end": 31.688
+        },
+        {
+          "text": "cui",
+          "start": 31.728,
+          "end": 31.848
+        },
+        {
+          "text": "si",
+          "start": 31.888,
+          "end": 31.948
+        },
+        {
+          "text": "usano",
+          "start": 32.008,
+          "end": 32.208
+        },
+        {
+          "text": "in",
+          "start": 32.228,
+          "end": 32.288
+        },
+        {
+          "text": "coppia.",
+          "start": 32.308,
+          "end": 32.628
+        }
+      ]
+    },
+    {
+      "start": 33.908,
+      "end": 35.909,
+      "text": "Una differenza dalla regressione logistica c'è:",
+      "words": [
+        {
+          "text": "Una",
+          "start": 33.908,
+          "end": 34.028
+        },
+        {
+          "text": "differenza",
+          "start": 34.068,
+          "end": 34.568
+        },
+        {
+          "text": "dalla",
+          "start": 34.608,
+          "end": 34.768
+        },
+        {
+          "text": "regressione",
+          "start": 34.808,
+          "end": 35.248
+        },
+        {
+          "text": "logistica",
+          "start": 35.288,
+          "end": 35.749
+        },
+        {
+          "text": "c'è:",
+          "start": 35.809,
+          "end": 35.909
+        }
+      ]
+    },
+    {
+      "start": 36.689,
+      "end": 38.109,
+      "text": "la loss non è più una ciotola.",
+      "words": [
+        {
+          "text": "la",
+          "start": 36.689,
+          "end": 36.769
+        },
+        {
+          "text": "loss",
+          "start": 36.829,
+          "end": 37.069
+        },
+        {
+          "text": "non",
+          "start": 37.189,
+          "end": 37.309
+        },
+        {
+          "text": "è",
+          "start": 37.329,
+          "end": 37.369
+        },
+        {
+          "text": "più",
+          "start": 37.409,
+          "end": 37.509
+        },
+        {
+          "text": "una",
+          "start": 37.569,
+          "end": 37.669
+        },
+        {
+          "text": "ciotola.",
+          "start": 37.749,
+          "end": 38.109
+        }
+      ]
+    },
+    {
+      "start": 38.609,
+      "end": 41.149,
+      "text": "Ha valli, selle, altopiani.",
+      "words": [
+        {
+          "text": "Ha",
+          "start": 38.609,
+          "end": 38.669
+        },
+        {
+          "text": "valli,",
+          "start": 38.829,
+          "end": 39.309
+        },
+        {
+          "text": "selle,",
+          "start": 39.669,
+          "end": 40.129
+        },
+        {
+          "text": "altopiani.",
+          "start": 40.469,
+          "end": 41.149
+        }
+      ]
+    },
+    {
+      "start": 41.989,
+      "end": 45.13,
+      "text": "Non troverai il minimo assoluto, e nella pratica va bene così:",
+      "words": [
+        {
+          "text": "Non",
+          "start": 41.989,
+          "end": 42.109
+        },
+        {
+          "text": "troverai",
+          "start": 42.149,
+          "end": 42.489
+        },
+        {
+          "text": "il",
+          "start": 42.529,
+          "end": 42.589
+        },
+        {
+          "text": "minimo",
+          "start": 42.649,
+          "end": 42.889
+        },
+        {
+          "text": "assoluto,",
+          "start": 42.949,
+          "end": 43.43
+        },
+        {
+          "text": "e",
+          "start": 43.87,
+          "end": 43.91
+        },
+        {
+          "text": "nella",
+          "start": 44.01,
+          "end": 44.19
+        },
+        {
+          "text": "pratica",
+          "start": 44.21,
+          "end": 44.57
+        },
+        {
+          "text": "va",
+          "start": 44.65,
+          "end": 44.69
+        },
+        {
+          "text": "bene",
+          "start": 44.73,
+          "end": 44.91
+        },
+        {
+          "text": "così:",
+          "start": 44.95,
+          "end": 45.13
+        }
+      ]
+    },
+    {
+      "start": 45.59,
+      "end": 46.75,
+      "text": "basta un minimo buono.",
+      "words": [
+        {
+          "text": "basta",
+          "start": 45.59,
+          "end": 45.81
+        },
+        {
+          "text": "un",
+          "start": 45.87,
+          "end": 45.95
+        },
+        {
+          "text": "minimo",
+          "start": 45.99,
+          "end": 46.33
+        },
+        {
+          "text": "buono.",
+          "start": 46.41,
+          "end": 46.75
+        }
+      ]
+    }
+  ]
+}

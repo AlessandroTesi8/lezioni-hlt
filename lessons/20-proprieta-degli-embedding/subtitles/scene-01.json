@@ -1,0 +1,770 @@
+{
+  "duration": 50.15,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 1.62,
+      "text": "Skip-gram ha dei parenti.",
+      "words": [
+        {
+          "text": "Skip-gram",
+          "start": 0.08,
+          "end": 0.6
+        },
+        {
+          "text": "ha",
+          "start": 0.8,
+          "end": 0.86
+        },
+        {
+          "text": "dei",
+          "start": 0.98,
+          "end": 1.12
+        },
+        {
+          "text": "parenti.",
+          "start": 1.16,
+          "end": 1.62
+        }
+      ]
+    },
+    {
+      "start": 2.36,
+      "end": 5.001,
+      "text": "Lui, dalla parola al centro, indovina i vicini.",
+      "words": [
+        {
+          "text": "Lui,",
+          "start": 2.36,
+          "end": 2.54
+        },
+        {
+          "text": "dalla",
+          "start": 2.781,
+          "end": 2.981
+        },
+        {
+          "text": "parola",
+          "start": 3.021,
+          "end": 3.301
+        },
+        {
+          "text": "al",
+          "start": 3.341,
+          "end": 3.421
+        },
+        {
+          "text": "centro,",
+          "start": 3.481,
+          "end": 3.881
+        },
+        {
+          "text": "indovina",
+          "start": 4.181,
+          "end": 4.581
+        },
+        {
+          "text": "i",
+          "start": 4.581,
+          "end": 4.621
+        },
+        {
+          "text": "vicini.",
+          "start": 4.621,
+          "end": 5.001
+        }
+      ]
+    },
+    {
+      "start": 5.621,
+      "end": 9.522,
+      "text": "CBOW fa il contrario: fa la media dei vicini e indovina chi sta al centro.",
+      "words": [
+        {
+          "text": "CBOW",
+          "start": 5.621,
+          "end": 5.921
+        },
+        {
+          "text": "fa",
+          "start": 6.021,
+          "end": 6.081
+        },
+        {
+          "text": "il",
+          "start": 6.141,
+          "end": 6.201
+        },
+        {
+          "text": "contrario:",
+          "start": 6.221,
+          "end": 6.741
+        },
+        {
+          "text": "fa",
+          "start": 7.141,
+          "end": 7.201
+        },
+        {
+          "text": "la",
+          "start": 7.301,
+          "end": 7.341
+        },
+        {
+          "text": "media",
+          "start": 7.381,
+          "end": 7.621
+        },
+        {
+          "text": "dei",
+          "start": 7.641,
+          "end": 7.742
+        },
+        {
+          "text": "vicini",
+          "start": 7.762,
+          "end": 8.142
+        },
+        {
+          "text": "e",
+          "start": 8.262,
+          "end": 8.302
+        },
+        {
+          "text": "indovina",
+          "start": 8.342,
+          "end": 8.762
+        },
+        {
+          "text": "chi",
+          "start": 8.802,
+          "end": 8.882
+        },
+        {
+          "text": "sta",
+          "start": 8.922,
+          "end": 9.022
+        },
+        {
+          "text": "al",
+          "start": 9.062,
+          "end": 9.122
+        },
+        {
+          "text": "centro.",
+          "start": 9.162,
+          "end": 9.522
+        }
+      ]
+    },
+    {
+      "start": 9.922,
+      "end": 13.583,
+      "text": "È più rapido, e siccome fa la media, l'ordine dei vicini si perde.",
+      "words": [
+        {
+          "text": "È",
+          "start": 9.922,
+          "end": 9.962
+        },
+        {
+          "text": "più",
+          "start": 10.022,
+          "end": 10.122
+        },
+        {
+          "text": "rapido,",
+          "start": 10.202,
+          "end": 10.542
+        },
+        {
+          "text": "e",
+          "start": 10.982,
+          "end": 11.022
+        },
+        {
+          "text": "siccome",
+          "start": 11.102,
+          "end": 11.402
+        },
+        {
+          "text": "fa",
+          "start": 11.462,
+          "end": 11.522
+        },
+        {
+          "text": "la",
+          "start": 11.582,
+          "end": 11.642
+        },
+        {
+          "text": "media,",
+          "start": 11.682,
+          "end": 11.942
+        },
+        {
+          "text": "l'ordine",
+          "start": 12.262,
+          "end": 12.662
+        },
+        {
+          "text": "dei",
+          "start": 12.722,
+          "end": 12.802
+        },
+        {
+          "text": "vicini",
+          "start": 12.822,
+          "end": 13.123
+        },
+        {
+          "text": "si",
+          "start": 13.163,
+          "end": 13.243
+        },
+        {
+          "text": "perde.",
+          "start": 13.283,
+          "end": 13.583
+        }
+      ]
+    },
+    {
+      "start": 14.603,
+      "end": 16.623,
+      "text": "FastText affronta le parole mai viste.",
+      "words": [
+        {
+          "text": "FastText",
+          "start": 14.603,
+          "end": 15.143
+        },
+        {
+          "text": "affronta",
+          "start": 15.403,
+          "end": 15.763
+        },
+        {
+          "text": "le",
+          "start": 15.823,
+          "end": 15.863
+        },
+        {
+          "text": "parole",
+          "start": 15.903,
+          "end": 16.163
+        },
+        {
+          "text": "mai",
+          "start": 16.203,
+          "end": 16.303
+        },
+        {
+          "text": "viste.",
+          "start": 16.323,
+          "end": 16.623
+        }
+      ]
+    },
+    {
+      "start": 17.463,
+      "end": 21.444,
+      "text": "Spezza ogni parola in gruppetti di caratteri, con i segni di inizio e fine,",
+      "words": [
+        {
+          "text": "Spezza",
+          "start": 17.463,
+          "end": 17.783
+        },
+        {
+          "text": "ogni",
+          "start": 17.923,
+          "end": 18.144
+        },
+        {
+          "text": "parola",
+          "start": 18.224,
+          "end": 18.524
+        },
+        {
+          "text": "in",
+          "start": 18.564,
+          "end": 18.604
+        },
+        {
+          "text": "gruppetti",
+          "start": 18.644,
+          "end": 19.004
+        },
+        {
+          "text": "di",
+          "start": 19.024,
+          "end": 19.084
+        },
+        {
+          "text": "caratteri,",
+          "start": 19.124,
+          "end": 19.604
+        },
+        {
+          "text": "con",
+          "start": 20.064,
+          "end": 20.204
+        },
+        {
+          "text": "i",
+          "start": 20.224,
+          "end": 20.264
+        },
+        {
+          "text": "segni",
+          "start": 20.284,
+          "end": 20.504
+        },
+        {
+          "text": "di",
+          "start": 20.544,
+          "end": 20.604
+        },
+        {
+          "text": "inizio",
+          "start": 20.664,
+          "end": 21.024
+        },
+        {
+          "text": "e",
+          "start": 21.064,
+          "end": 21.104
+        },
+        {
+          "text": "fine,",
+          "start": 21.164,
+          "end": 21.444
+        }
+      ]
+    },
+    {
+      "start": 22.064,
+      "end": 24.045,
+      "text": "e le dà come vettore la somma dei pezzi.",
+      "words": [
+        {
+          "text": "e",
+          "start": 22.064,
+          "end": 22.104
+        },
+        {
+          "text": "le",
+          "start": 22.164,
+          "end": 22.224
+        },
+        {
+          "text": "dà",
+          "start": 22.244,
+          "end": 22.324
+        },
+        {
+          "text": "come",
+          "start": 22.384,
+          "end": 22.544
+        },
+        {
+          "text": "vettore",
+          "start": 22.604,
+          "end": 23.024
+        },
+        {
+          "text": "la",
+          "start": 23.204,
+          "end": 23.265
+        },
+        {
+          "text": "somma",
+          "start": 23.325,
+          "end": 23.545
+        },
+        {
+          "text": "dei",
+          "start": 23.585,
+          "end": 23.705
+        },
+        {
+          "text": "pezzi.",
+          "start": 23.725,
+          "end": 24.045
+        }
+      ]
+    },
+    {
+      "start": 24.885,
+      "end": 27.185,
+      "text": "Se arriva una parola nuova, hai comunque i suoi pezzi.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 24.885,
+          "end": 24.925
+        },
+        {
+          "text": "arriva",
+          "start": 24.965,
+          "end": 25.185
+        },
+        {
+          "text": "una",
+          "start": 25.245,
+          "end": 25.345
+        },
+        {
+          "text": "parola",
+          "start": 25.385,
+          "end": 25.625
+        },
+        {
+          "text": "nuova,",
+          "start": 25.665,
+          "end": 25.925
+        },
+        {
+          "text": "hai",
+          "start": 26.045,
+          "end": 26.185
+        },
+        {
+          "text": "comunque",
+          "start": 26.225,
+          "end": 26.605
+        },
+        {
+          "text": "i",
+          "start": 26.645,
+          "end": 26.685
+        },
+        {
+          "text": "suoi",
+          "start": 26.725,
+          "end": 26.845
+        },
+        {
+          "text": "pezzi.",
+          "start": 26.865,
+          "end": 27.185
+        }
+      ]
+    },
+    {
+      "start": 27.905,
+      "end": 32.186,
+      "text": "Pensa all'italiano: mangiavamo, mangerebbero, mangiandola.",
+      "words": [
+        {
+          "text": "Pensa",
+          "start": 27.905,
+          "end": 28.125
+        },
+        {
+          "text": "all'italiano:",
+          "start": 28.145,
+          "end": 28.666
+        },
+        {
+          "text": "mangiavamo,",
+          "start": 29.246,
+          "end": 29.886
+        },
+        {
+          "text": "mangerebbero,",
+          "start": 30.326,
+          "end": 31.126
+        },
+        {
+          "text": "mangiandola.",
+          "start": 31.586,
+          "end": 32.186
+        }
+      ]
+    },
+    {
+      "start": 32.766,
+      "end": 34.607,
+      "text": "Forme rare, ma con la radice in comune.",
+      "words": [
+        {
+          "text": "Forme",
+          "start": 32.766,
+          "end": 32.986
+        },
+        {
+          "text": "rare,",
+          "start": 33.026,
+          "end": 33.266
+        },
+        {
+          "text": "ma",
+          "start": 33.426,
+          "end": 33.506
+        },
+        {
+          "text": "con",
+          "start": 33.607,
+          "end": 33.727
+        },
+        {
+          "text": "la",
+          "start": 33.767,
+          "end": 33.827
+        },
+        {
+          "text": "radice",
+          "start": 33.867,
+          "end": 34.167
+        },
+        {
+          "text": "in",
+          "start": 34.207,
+          "end": 34.247
+        },
+        {
+          "text": "comune.",
+          "start": 34.287,
+          "end": 34.607
+        }
+      ]
+    },
+    {
+      "start": 35.687,
+      "end": 39.608,
+      "text": "GloVe infine parte dai conteggi globali di tutto il corpus,",
+      "words": [
+        {
+          "text": "GloVe",
+          "start": 35.687,
+          "end": 36.007
+        },
+        {
+          "text": "infine",
+          "start": 36.227,
+          "end": 36.627
+        },
+        {
+          "text": "parte",
+          "start": 37.027,
+          "end": 37.247
+        },
+        {
+          "text": "dai",
+          "start": 37.287,
+          "end": 37.407
+        },
+        {
+          "text": "conteggi",
+          "start": 37.447,
+          "end": 37.847
+        },
+        {
+          "text": "globali",
+          "start": 37.927,
+          "end": 38.307
+        },
+        {
+          "text": "di",
+          "start": 38.347,
+          "end": 38.427
+        },
+        {
+          "text": "tutto",
+          "start": 38.527,
+          "end": 38.868
+        },
+        {
+          "text": "il",
+          "start": 38.928,
+          "end": 38.988
+        },
+        {
+          "text": "corpus,",
+          "start": 39.088,
+          "end": 39.608
+        }
+      ]
+    },
+    {
+      "start": 40.048,
+      "end": 41.828,
+      "text": "e lavora sui rapporti fra probabilità.",
+      "words": [
+        {
+          "text": "e",
+          "start": 40.048,
+          "end": 40.088
+        },
+        {
+          "text": "lavora",
+          "start": 40.188,
+          "end": 40.448
+        },
+        {
+          "text": "sui",
+          "start": 40.508,
+          "end": 40.648
+        },
+        {
+          "text": "rapporti",
+          "start": 40.688,
+          "end": 41.068
+        },
+        {
+          "text": "fra",
+          "start": 41.128,
+          "end": 41.248
+        },
+        {
+          "text": "probabilità.",
+          "start": 41.308,
+          "end": 41.828
+        }
+      ]
+    },
+    {
+      "start": 42.348,
+      "end": 44.649,
+      "text": "È un ponte fra il contare e il predire.",
+      "words": [
+        {
+          "text": "È",
+          "start": 42.348,
+          "end": 42.388
+        },
+        {
+          "text": "un",
+          "start": 42.468,
+          "end": 42.548
+        },
+        {
+          "text": "ponte",
+          "start": 42.588,
+          "end": 42.848
+        },
+        {
+          "text": "fra",
+          "start": 42.888,
+          "end": 42.968
+        },
+        {
+          "text": "il",
+          "start": 43.028,
+          "end": 43.108
+        },
+        {
+          "text": "contare",
+          "start": 43.168,
+          "end": 43.728
+        },
+        {
+          "text": "e",
+          "start": 44.029,
+          "end": 44.069
+        },
+        {
+          "text": "il",
+          "start": 44.129,
+          "end": 44.209
+        },
+        {
+          "text": "predire.",
+          "start": 44.249,
+          "end": 44.649
+        }
+      ]
+    },
+    {
+      "start": 45.329,
+      "end": 48.229,
+      "text": "Tutti e quattro hanno lo stesso limite: un vettore per parola,",
+      "words": [
+        {
+          "text": "Tutti",
+          "start": 45.329,
+          "end": 45.469
+        },
+        {
+          "text": "e",
+          "start": 45.489,
+          "end": 45.529
+        },
+        {
+          "text": "quattro",
+          "start": 45.549,
+          "end": 45.789
+        },
+        {
+          "text": "hanno",
+          "start": 45.809,
+          "end": 45.989
+        },
+        {
+          "text": "lo",
+          "start": 46.029,
+          "end": 46.089
+        },
+        {
+          "text": "stesso",
+          "start": 46.109,
+          "end": 46.369
+        },
+        {
+          "text": "limite:",
+          "start": 46.429,
+          "end": 46.729
+        },
+        {
+          "text": "un",
+          "start": 47.169,
+          "end": 47.269
+        },
+        {
+          "text": "vettore",
+          "start": 47.309,
+          "end": 47.709
+        },
+        {
+          "text": "per",
+          "start": 47.749,
+          "end": 47.849
+        },
+        {
+          "text": "parola,",
+          "start": 47.909,
+          "end": 48.229
+        }
+      ]
+    },
+    {
+      "start": 48.549,
+      "end": 49.65,
+      "text": "qualunque sia il senso.",
+      "words": [
+        {
+          "text": "qualunque",
+          "start": 48.549,
+          "end": 49.07
+        },
+        {
+          "text": "sia",
+          "start": 49.11,
+          "end": 49.19
+        },
+        {
+          "text": "il",
+          "start": 49.23,
+          "end": 49.27
+        },
+        {
+          "text": "senso.",
+          "start": 49.33,
+          "end": 49.65
+        }
+      ]
+    }
+  ]
+}

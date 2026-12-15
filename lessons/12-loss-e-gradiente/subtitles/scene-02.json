@@ -1,0 +1,836 @@
+{
+  "duration": 48.554,
+  "segments": [
+    {
+      "start": 0.869,
+      "end": 1.909,
+      "text": "Ora bisogna scendere.",
+      "words": [
+        {
+          "text": "Ora",
+          "start": 0.869,
+          "end": 1.009
+        },
+        {
+          "text": "bisogna",
+          "start": 1.089,
+          "end": 1.449
+        },
+        {
+          "text": "scendere.",
+          "start": 1.489,
+          "end": 1.909
+        }
+      ]
+    },
+    {
+      "start": 2.289,
+      "end": 4.99,
+      "text": "Immagina di essere in montagna nella nebbia: non vedi la valle,",
+      "words": [
+        {
+          "text": "Immagina",
+          "start": 2.289,
+          "end": 2.629
+        },
+        {
+          "text": "di",
+          "start": 2.669,
+          "end": 2.709
+        },
+        {
+          "text": "essere",
+          "start": 2.749,
+          "end": 2.949
+        },
+        {
+          "text": "in",
+          "start": 2.989,
+          "end": 3.029
+        },
+        {
+          "text": "montagna",
+          "start": 3.049,
+          "end": 3.469
+        },
+        {
+          "text": "nella",
+          "start": 3.509,
+          "end": 3.67
+        },
+        {
+          "text": "nebbia:",
+          "start": 3.69,
+          "end": 3.99
+        },
+        {
+          "text": "non",
+          "start": 4.33,
+          "end": 4.43
+        },
+        {
+          "text": "vedi",
+          "start": 4.45,
+          "end": 4.59
+        },
+        {
+          "text": "la",
+          "start": 4.63,
+          "end": 4.69
+        },
+        {
+          "text": "valle,",
+          "start": 4.73,
+          "end": 4.99
+        }
+      ]
+    },
+    {
+      "start": 5.07,
+      "end": 6.69,
+      "text": "ma senti la pendenza sotto i piedi.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 5.07,
+          "end": 5.13
+        },
+        {
+          "text": "senti",
+          "start": 5.27,
+          "end": 5.47
+        },
+        {
+          "text": "la",
+          "start": 5.51,
+          "end": 5.57
+        },
+        {
+          "text": "pendenza",
+          "start": 5.61,
+          "end": 6.09
+        },
+        {
+          "text": "sotto",
+          "start": 6.15,
+          "end": 6.33
+        },
+        {
+          "text": "i",
+          "start": 6.37,
+          "end": 6.41
+        },
+        {
+          "text": "piedi.",
+          "start": 6.41,
+          "end": 6.69
+        }
+      ]
+    },
+    {
+      "start": 7.19,
+      "end": 8.97,
+      "text": "Fai un passo in discesa, e ripeti.",
+      "words": [
+        {
+          "text": "Fai",
+          "start": 7.19,
+          "end": 7.31
+        },
+        {
+          "text": "un",
+          "start": 7.35,
+          "end": 7.41
+        },
+        {
+          "text": "passo",
+          "start": 7.43,
+          "end": 7.63
+        },
+        {
+          "text": "in",
+          "start": 7.67,
+          "end": 7.75
+        },
+        {
+          "text": "discesa,",
+          "start": 7.77,
+          "end": 8.29
+        },
+        {
+          "text": "e",
+          "start": 8.47,
+          "end": 8.51
+        },
+        {
+          "text": "ripeti.",
+          "start": 8.61,
+          "end": 8.97
+        }
+      ]
+    },
+    {
+      "start": 9.59,
+      "end": 14.131,
+      "text": "È la discesa del gradiente: nuovi parametri uguale vecchi meno il gradiente,",
+      "words": [
+        {
+          "text": "È",
+          "start": 9.59,
+          "end": 9.63
+        },
+        {
+          "text": "la",
+          "start": 9.79,
+          "end": 9.87
+        },
+        {
+          "text": "discesa",
+          "start": 9.91,
+          "end": 10.31
+        },
+        {
+          "text": "del",
+          "start": 10.35,
+          "end": 10.47
+        },
+        {
+          "text": "gradiente:",
+          "start": 10.53,
+          "end": 11.11
+        },
+        {
+          "text": "nuovi",
+          "start": 11.61,
+          "end": 11.83
+        },
+        {
+          "text": "parametri",
+          "start": 11.87,
+          "end": 12.31
+        },
+        {
+          "text": "uguale",
+          "start": 12.39,
+          "end": 12.67
+        },
+        {
+          "text": "vecchi",
+          "start": 12.73,
+          "end": 13.11
+        },
+        {
+          "text": "meno",
+          "start": 13.25,
+          "end": 13.41
+        },
+        {
+          "text": "il",
+          "start": 13.451,
+          "end": 13.491
+        },
+        {
+          "text": "gradiente,",
+          "start": 13.531,
+          "end": 14.131
+        }
+      ]
+    },
+    {
+      "start": 14.451,
+      "end": 16.731,
+      "text": "moltiplicato per la lunghezza del passo, eta.",
+      "words": [
+        {
+          "text": "moltiplicato",
+          "start": 14.451,
+          "end": 15.011
+        },
+        {
+          "text": "per",
+          "start": 15.051,
+          "end": 15.151
+        },
+        {
+          "text": "la",
+          "start": 15.191,
+          "end": 15.251
+        },
+        {
+          "text": "lunghezza",
+          "start": 15.291,
+          "end": 15.631
+        },
+        {
+          "text": "del",
+          "start": 15.671,
+          "end": 15.771
+        },
+        {
+          "text": "passo,",
+          "start": 15.851,
+          "end": 16.171
+        },
+        {
+          "text": "eta.",
+          "start": 16.511,
+          "end": 16.731
+        }
+      ]
+    },
+    {
+      "start": 17.451,
+      "end": 19.751,
+      "text": "Se la pendenza è negativa, il minimo è a destra,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 17.451,
+          "end": 17.511
+        },
+        {
+          "text": "la",
+          "start": 17.551,
+          "end": 17.611
+        },
+        {
+          "text": "pendenza",
+          "start": 17.631,
+          "end": 17.951
+        },
+        {
+          "text": "è",
+          "start": 17.991,
+          "end": 18.031
+        },
+        {
+          "text": "negativa,",
+          "start": 18.051,
+          "end": 18.491
+        },
+        {
+          "text": "il",
+          "start": 18.711,
+          "end": 18.791
+        },
+        {
+          "text": "minimo",
+          "start": 18.851,
+          "end": 19.111
+        },
+        {
+          "text": "è",
+          "start": 19.171,
+          "end": 19.211
+        },
+        {
+          "text": "a",
+          "start": 19.251,
+          "end": 19.291
+        },
+        {
+          "text": "destra,",
+          "start": 19.371,
+          "end": 19.751
+        }
+      ]
+    },
+    {
+      "start": 19.991,
+      "end": 21.131,
+      "text": "e il segno meno ti ci porta.",
+      "words": [
+        {
+          "text": "e",
+          "start": 19.991,
+          "end": 20.031
+        },
+        {
+          "text": "il",
+          "start": 20.071,
+          "end": 20.111
+        },
+        {
+          "text": "segno",
+          "start": 20.151,
+          "end": 20.351
+        },
+        {
+          "text": "meno",
+          "start": 20.391,
+          "end": 20.571
+        },
+        {
+          "text": "ti",
+          "start": 20.611,
+          "end": 20.671
+        },
+        {
+          "text": "ci",
+          "start": 20.691,
+          "end": 20.791
+        },
+        {
+          "text": "porta.",
+          "start": 20.831,
+          "end": 21.131
+        }
+      ]
+    },
+    {
+      "start": 21.971,
+      "end": 22.871,
+      "text": "Adesso la parte bella.",
+      "words": [
+        {
+          "text": "Adesso",
+          "start": 21.971,
+          "end": 22.211
+        },
+        {
+          "text": "la",
+          "start": 22.311,
+          "end": 22.351
+        },
+        {
+          "text": "parte",
+          "start": 22.391,
+          "end": 22.591
+        },
+        {
+          "text": "bella.",
+          "start": 22.631,
+          "end": 22.871
+        }
+      ]
+    },
+    {
+      "start": 23.572,
+      "end": 26.072,
+      "text": "La derivata della cross-entropy, dopo un po' di conti,",
+      "words": [
+        {
+          "text": "La",
+          "start": 23.572,
+          "end": 23.632
+        },
+        {
+          "text": "derivata",
+          "start": 23.692,
+          "end": 24.112
+        },
+        {
+          "text": "della",
+          "start": 24.152,
+          "end": 24.292
+        },
+        {
+          "text": "cross-entropy,",
+          "start": 24.332,
+          "end": 24.972
+        },
+        {
+          "text": "dopo",
+          "start": 25.232,
+          "end": 25.372
+        },
+        {
+          "text": "un",
+          "start": 25.412,
+          "end": 25.472
+        },
+        {
+          "text": "po'",
+          "start": 25.492,
+          "end": 25.552
+        },
+        {
+          "text": "di",
+          "start": 25.592,
+          "end": 25.652
+        },
+        {
+          "text": "conti,",
+          "start": 25.712,
+          "end": 26.072
+        }
+      ]
+    },
+    {
+      "start": 26.452,
+      "end": 28.812,
+      "text": "diventa quasi imbarazzante da quanto è semplice.",
+      "words": [
+        {
+          "text": "diventa",
+          "start": 26.452,
+          "end": 26.712
+        },
+        {
+          "text": "quasi",
+          "start": 26.772,
+          "end": 26.972
+        },
+        {
+          "text": "imbarazzante",
+          "start": 27.032,
+          "end": 27.892
+        },
+        {
+          "text": "da",
+          "start": 28.052,
+          "end": 28.092
+        },
+        {
+          "text": "quanto",
+          "start": 28.132,
+          "end": 28.312
+        },
+        {
+          "text": "è",
+          "start": 28.352,
+          "end": 28.392
+        },
+        {
+          "text": "semplice.",
+          "start": 28.412,
+          "end": 28.812
+        }
+      ]
+    },
+    {
+      "start": 29.372,
+      "end": 32.692,
+      "text": "L'errore, cioè predetto meno vero, per il valore della feature.",
+      "words": [
+        {
+          "text": "L'errore,",
+          "start": 29.372,
+          "end": 29.812
+        },
+        {
+          "text": "cioè",
+          "start": 30.192,
+          "end": 30.312
+        },
+        {
+          "text": "predetto",
+          "start": 30.392,
+          "end": 30.772
+        },
+        {
+          "text": "meno",
+          "start": 30.812,
+          "end": 30.972
+        },
+        {
+          "text": "vero,",
+          "start": 31.012,
+          "end": 31.252
+        },
+        {
+          "text": "per",
+          "start": 31.672,
+          "end": 31.792
+        },
+        {
+          "text": "il",
+          "start": 31.832,
+          "end": 31.892
+        },
+        {
+          "text": "valore",
+          "start": 31.932,
+          "end": 32.172
+        },
+        {
+          "text": "della",
+          "start": 32.192,
+          "end": 32.352
+        },
+        {
+          "text": "feature.",
+          "start": 32.372,
+          "end": 32.692
+        }
+      ]
+    },
+    {
+      "start": 33.353,
+      "end": 34.693,
+      "text": "Se non hai sbagliato, non cambi.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 33.353,
+          "end": 33.413
+        },
+        {
+          "text": "non",
+          "start": 33.433,
+          "end": 33.513
+        },
+        {
+          "text": "hai",
+          "start": 33.533,
+          "end": 33.593
+        },
+        {
+          "text": "sbagliato,",
+          "start": 33.613,
+          "end": 34.073
+        },
+        {
+          "text": "non",
+          "start": 34.213,
+          "end": 34.353
+        },
+        {
+          "text": "cambi.",
+          "start": 34.413,
+          "end": 34.693
+        }
+      ]
+    },
+    {
+      "start": 35.233,
+      "end": 37.433,
+      "text": "Se una feature era zero, il suo peso non c'entrava,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 35.233,
+          "end": 35.293
+        },
+        {
+          "text": "una",
+          "start": 35.333,
+          "end": 35.433
+        },
+        {
+          "text": "feature",
+          "start": 35.453,
+          "end": 35.713
+        },
+        {
+          "text": "era",
+          "start": 35.753,
+          "end": 35.853
+        },
+        {
+          "text": "zero,",
+          "start": 35.973,
+          "end": 36.253
+        },
+        {
+          "text": "il",
+          "start": 36.453,
+          "end": 36.513
+        },
+        {
+          "text": "suo",
+          "start": 36.533,
+          "end": 36.633
+        },
+        {
+          "text": "peso",
+          "start": 36.653,
+          "end": 36.833
+        },
+        {
+          "text": "non",
+          "start": 36.873,
+          "end": 36.953
+        },
+        {
+          "text": "c'entrava,",
+          "start": 36.993,
+          "end": 37.433
+        }
+      ]
+    },
+    {
+      "start": 37.633,
+      "end": 38.233,
+      "text": "e non si tocca.",
+      "words": [
+        {
+          "text": "e",
+          "start": 37.633,
+          "end": 37.673
+        },
+        {
+          "text": "non",
+          "start": 37.713,
+          "end": 37.833
+        },
+        {
+          "text": "si",
+          "start": 37.853,
+          "end": 37.933
+        },
+        {
+          "text": "tocca.",
+          "start": 37.973,
+          "end": 38.233
+        }
+      ]
+    },
+    {
+      "start": 39.013,
+      "end": 43.354,
+      "text": "E qui siamo fortunati: la loss è convessa, una ciotola con un solo fondo.",
+      "words": [
+        {
+          "text": "E",
+          "start": 39.013,
+          "end": 39.053
+        },
+        {
+          "text": "qui",
+          "start": 39.133,
+          "end": 39.233
+        },
+        {
+          "text": "siamo",
+          "start": 39.373,
+          "end": 39.553
+        },
+        {
+          "text": "fortunati:",
+          "start": 39.613,
+          "end": 40.133
+        },
+        {
+          "text": "la",
+          "start": 40.493,
+          "end": 40.553
+        },
+        {
+          "text": "loss",
+          "start": 40.593,
+          "end": 40.753
+        },
+        {
+          "text": "è",
+          "start": 40.873,
+          "end": 40.913
+        },
+        {
+          "text": "convessa,",
+          "start": 40.993,
+          "end": 41.593
+        },
+        {
+          "text": "una",
+          "start": 41.953,
+          "end": 42.073
+        },
+        {
+          "text": "ciotola",
+          "start": 42.133,
+          "end": 42.453
+        },
+        {
+          "text": "con",
+          "start": 42.493,
+          "end": 42.613
+        },
+        {
+          "text": "un",
+          "start": 42.633,
+          "end": 42.733
+        },
+        {
+          "text": "solo",
+          "start": 42.793,
+          "end": 43.013
+        },
+        {
+          "text": "fondo.",
+          "start": 43.053,
+          "end": 43.354
+        }
+      ]
+    },
+    {
+      "start": 43.714,
+      "end": 45.374,
+      "text": "Da qualunque punto parti, arrivi.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 43.714,
+          "end": 43.774
+        },
+        {
+          "text": "qualunque",
+          "start": 43.814,
+          "end": 44.174
+        },
+        {
+          "text": "punto",
+          "start": 44.214,
+          "end": 44.494
+        },
+        {
+          "text": "parti,",
+          "start": 44.534,
+          "end": 44.874
+        },
+        {
+          "text": "arrivi.",
+          "start": 45.034,
+          "end": 45.374
+        }
+      ]
+    },
+    {
+      "start": 45.914,
+      "end": 48.054,
+      "text": "Con le reti neurali questa garanzia la perderemo.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 45.914,
+          "end": 46.014
+        },
+        {
+          "text": "le",
+          "start": 46.034,
+          "end": 46.094
+        },
+        {
+          "text": "reti",
+          "start": 46.134,
+          "end": 46.314
+        },
+        {
+          "text": "neurali",
+          "start": 46.374,
+          "end": 46.774
+        },
+        {
+          "text": "questa",
+          "start": 46.914,
+          "end": 47.114
+        },
+        {
+          "text": "garanzia",
+          "start": 47.154,
+          "end": 47.494
+        },
+        {
+          "text": "la",
+          "start": 47.534,
+          "end": 47.574
+        },
+        {
+          "text": "perderemo.",
+          "start": 47.614,
+          "end": 48.054
+        }
+      ]
+    }
+  ]
+}

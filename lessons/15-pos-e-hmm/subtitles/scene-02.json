@@ -1,0 +1,874 @@
+{
+  "duration": 55.863,
+  "segments": [
+    {
+      "start": 0.873,
+      "end": 5.494,
+      "text": "Il tagging dà una classe a ogni parola, e la lunghezza dell'uscita è quella dell'ingresso.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.873,
+          "end": 0.973
+        },
+        {
+          "text": "tagging",
+          "start": 1.013,
+          "end": 1.413
+        },
+        {
+          "text": "dà",
+          "start": 1.553,
+          "end": 1.613
+        },
+        {
+          "text": "una",
+          "start": 1.713,
+          "end": 1.833
+        },
+        {
+          "text": "classe",
+          "start": 1.873,
+          "end": 2.193
+        },
+        {
+          "text": "a",
+          "start": 2.253,
+          "end": 2.293
+        },
+        {
+          "text": "ogni",
+          "start": 2.313,
+          "end": 2.494
+        },
+        {
+          "text": "parola,",
+          "start": 2.554,
+          "end": 2.934
+        },
+        {
+          "text": "e",
+          "start": 3.294,
+          "end": 3.334
+        },
+        {
+          "text": "la",
+          "start": 3.434,
+          "end": 3.494
+        },
+        {
+          "text": "lunghezza",
+          "start": 3.534,
+          "end": 3.874
+        },
+        {
+          "text": "dell'uscita",
+          "start": 3.914,
+          "end": 4.454
+        },
+        {
+          "text": "è",
+          "start": 4.554,
+          "end": 4.594
+        },
+        {
+          "text": "quella",
+          "start": 4.634,
+          "end": 4.834
+        },
+        {
+          "text": "dell'ingresso.",
+          "start": 4.874,
+          "end": 5.494
+        }
+      ]
+    },
+    {
+      "start": 6.254,
+      "end": 8.555,
+      "text": "Book that flight: book è un verbo.",
+      "words": [
+        {
+          "text": "Book",
+          "start": 6.254,
+          "end": 6.394
+        },
+        {
+          "text": "that",
+          "start": 6.474,
+          "end": 6.634
+        },
+        {
+          "text": "flight:",
+          "start": 6.694,
+          "end": 7.094
+        },
+        {
+          "text": "book",
+          "start": 7.654,
+          "end": 7.834
+        },
+        {
+          "text": "è",
+          "start": 7.995,
+          "end": 8.035
+        },
+        {
+          "text": "un",
+          "start": 8.095,
+          "end": 8.175
+        },
+        {
+          "text": "verbo.",
+          "start": 8.235,
+          "end": 8.555
+        }
+      ]
+    },
+    {
+      "start": 9.275,
+      "end": 11.095,
+      "text": "Hand me that book: è un nome.",
+      "words": [
+        {
+          "text": "Hand",
+          "start": 9.275,
+          "end": 9.435
+        },
+        {
+          "text": "me",
+          "start": 9.475,
+          "end": 9.535
+        },
+        {
+          "text": "that",
+          "start": 9.675,
+          "end": 9.835
+        },
+        {
+          "text": "book:",
+          "start": 9.935,
+          "end": 10.175
+        },
+        {
+          "text": "è",
+          "start": 10.715,
+          "end": 10.755
+        },
+        {
+          "text": "un",
+          "start": 10.795,
+          "end": 10.855
+        },
+        {
+          "text": "nome.",
+          "start": 10.895,
+          "end": 11.095
+        }
+      ]
+    },
+    {
+      "start": 11.855,
+      "end": 13.736,
+      "text": "La parola è identica, decide il contesto.",
+      "words": [
+        {
+          "text": "La",
+          "start": 11.855,
+          "end": 11.915
+        },
+        {
+          "text": "parola",
+          "start": 11.955,
+          "end": 12.195
+        },
+        {
+          "text": "è",
+          "start": 12.215,
+          "end": 12.255
+        },
+        {
+          "text": "identica,",
+          "start": 12.275,
+          "end": 12.755
+        },
+        {
+          "text": "decide",
+          "start": 12.895,
+          "end": 13.135
+        },
+        {
+          "text": "il",
+          "start": 13.175,
+          "end": 13.235
+        },
+        {
+          "text": "contesto.",
+          "start": 13.255,
+          "end": 13.736
+        }
+      ]
+    },
+    {
+      "start": 14.536,
+      "end": 17.156,
+      "text": "La parola back, da sola, può avere sei etichette diverse.",
+      "words": [
+        {
+          "text": "La",
+          "start": 14.536,
+          "end": 14.596
+        },
+        {
+          "text": "parola",
+          "start": 14.636,
+          "end": 14.876
+        },
+        {
+          "text": "back,",
+          "start": 14.936,
+          "end": 15.156
+        },
+        {
+          "text": "da",
+          "start": 15.296,
+          "end": 15.356
+        },
+        {
+          "text": "sola,",
+          "start": 15.436,
+          "end": 15.656
+        },
+        {
+          "text": "può",
+          "start": 15.696,
+          "end": 15.776
+        },
+        {
+          "text": "avere",
+          "start": 15.816,
+          "end": 15.996
+        },
+        {
+          "text": "sei",
+          "start": 16.136,
+          "end": 16.296
+        },
+        {
+          "text": "etichette",
+          "start": 16.356,
+          "end": 16.716
+        },
+        {
+          "text": "diverse.",
+          "start": 16.756,
+          "end": 17.156
+        }
+      ]
+    },
+    {
+      "start": 17.836,
+      "end": 18.916,
+      "text": "Quanto è diffusa l'ambiguità?",
+      "words": [
+        {
+          "text": "Quanto",
+          "start": 17.836,
+          "end": 18.016
+        },
+        {
+          "text": "è",
+          "start": 18.036,
+          "end": 18.076
+        },
+        {
+          "text": "diffusa",
+          "start": 18.096,
+          "end": 18.436
+        },
+        {
+          "text": "l'ambiguità?",
+          "start": 18.456,
+          "end": 18.916
+        }
+      ]
+    },
+    {
+      "start": 19.757,
+      "end": 22.837,
+      "text": "Se guardi il dizionario, poco: solo il quindici per cento dei tipi.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 19.757,
+          "end": 19.817
+        },
+        {
+          "text": "guardi",
+          "start": 19.877,
+          "end": 20.097
+        },
+        {
+          "text": "il",
+          "start": 20.117,
+          "end": 20.177
+        },
+        {
+          "text": "dizionario,",
+          "start": 20.197,
+          "end": 20.677
+        },
+        {
+          "text": "poco:",
+          "start": 20.737,
+          "end": 20.997
+        },
+        {
+          "text": "solo",
+          "start": 21.437,
+          "end": 21.597
+        },
+        {
+          "text": "il",
+          "start": 21.637,
+          "end": 21.697
+        },
+        {
+          "text": "quindici",
+          "start": 21.737,
+          "end": 22.017
+        },
+        {
+          "text": "per",
+          "start": 22.077,
+          "end": 22.177
+        },
+        {
+          "text": "cento",
+          "start": 22.197,
+          "end": 22.437
+        },
+        {
+          "text": "dei",
+          "start": 22.477,
+          "end": 22.597
+        },
+        {
+          "text": "tipi.",
+          "start": 22.617,
+          "end": 22.837
+        }
+      ]
+    },
+    {
+      "start": 23.517,
+      "end": 26.618,
+      "text": "Ma nel testo che scorre è ambigua più di una parola su due.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 23.517,
+          "end": 23.597
+        },
+        {
+          "text": "nel",
+          "start": 23.717,
+          "end": 23.837
+        },
+        {
+          "text": "testo",
+          "start": 23.877,
+          "end": 24.117
+        },
+        {
+          "text": "che",
+          "start": 24.157,
+          "end": 24.237
+        },
+        {
+          "text": "scorre",
+          "start": 24.277,
+          "end": 24.677
+        },
+        {
+          "text": "è",
+          "start": 24.818,
+          "end": 24.858
+        },
+        {
+          "text": "ambigua",
+          "start": 24.918,
+          "end": 25.338
+        },
+        {
+          "text": "più",
+          "start": 25.458,
+          "end": 25.618
+        },
+        {
+          "text": "di",
+          "start": 25.718,
+          "end": 25.778
+        },
+        {
+          "text": "una",
+          "start": 25.818,
+          "end": 25.938
+        },
+        {
+          "text": "parola",
+          "start": 25.978,
+          "end": 26.218
+        },
+        {
+          "text": "su",
+          "start": 26.258,
+          "end": 26.338
+        },
+        {
+          "text": "due.",
+          "start": 26.398,
+          "end": 26.618
+        }
+      ]
+    },
+    {
+      "start": 27.378,
+      "end": 29.538,
+      "text": "Perché le parole ambigue sono proprio quelle comuni:",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 27.378,
+          "end": 27.598
+        },
+        {
+          "text": "le",
+          "start": 27.698,
+          "end": 27.758
+        },
+        {
+          "text": "parole",
+          "start": 27.798,
+          "end": 28.038
+        },
+        {
+          "text": "ambigue",
+          "start": 28.078,
+          "end": 28.438
+        },
+        {
+          "text": "sono",
+          "start": 28.498,
+          "end": 28.658
+        },
+        {
+          "text": "proprio",
+          "start": 28.698,
+          "end": 28.958
+        },
+        {
+          "text": "quelle",
+          "start": 28.998,
+          "end": 29.198
+        },
+        {
+          "text": "comuni:",
+          "start": 29.218,
+          "end": 29.538
+        }
+      ]
+    },
+    {
+      "start": 30.098,
+      "end": 32.359,
+      "text": "that, back, down, put.",
+      "words": [
+        {
+          "text": "that,",
+          "start": 30.098,
+          "end": 30.379
+        },
+        {
+          "text": "back,",
+          "start": 30.759,
+          "end": 31.019
+        },
+        {
+          "text": "down,",
+          "start": 31.459,
+          "end": 31.739
+        },
+        {
+          "text": "put.",
+          "start": 32.139,
+          "end": 32.359
+        }
+      ]
+    },
+    {
+      "start": 33.599,
+      "end": 35.96,
+      "text": "Eppure esiste una strategia sciocca che va benissimo.",
+      "words": [
+        {
+          "text": "Eppure",
+          "start": 33.599,
+          "end": 33.819
+        },
+        {
+          "text": "esiste",
+          "start": 33.859,
+          "end": 34.119
+        },
+        {
+          "text": "una",
+          "start": 34.159,
+          "end": 34.259
+        },
+        {
+          "text": "strategia",
+          "start": 34.279,
+          "end": 34.699
+        },
+        {
+          "text": "sciocca",
+          "start": 34.719,
+          "end": 35.059
+        },
+        {
+          "text": "che",
+          "start": 35.119,
+          "end": 35.199
+        },
+        {
+          "text": "va",
+          "start": 35.239,
+          "end": 35.299
+        },
+        {
+          "text": "benissimo.",
+          "start": 35.439,
+          "end": 35.96
+        }
+      ]
+    },
+    {
+      "start": 36.64,
+      "end": 38.92,
+      "text": "Dai a ogni parola la sua etichetta più frequente,",
+      "words": [
+        {
+          "text": "Dai",
+          "start": 36.64,
+          "end": 36.8
+        },
+        {
+          "text": "a",
+          "start": 36.86,
+          "end": 36.9
+        },
+        {
+          "text": "ogni",
+          "start": 36.96,
+          "end": 37.16
+        },
+        {
+          "text": "parola",
+          "start": 37.24,
+          "end": 37.58
+        },
+        {
+          "text": "la",
+          "start": 37.7,
+          "end": 37.76
+        },
+        {
+          "text": "sua",
+          "start": 37.8,
+          "end": 37.9
+        },
+        {
+          "text": "etichetta",
+          "start": 37.94,
+          "end": 38.26
+        },
+        {
+          "text": "più",
+          "start": 38.3,
+          "end": 38.38
+        },
+        {
+          "text": "frequente,",
+          "start": 38.42,
+          "end": 38.92
+        }
+      ]
+    },
+    {
+      "start": 39.28,
+      "end": 40.72,
+      "text": "e NN a quelle sconosciute:",
+      "words": [
+        {
+          "text": "e",
+          "start": 39.28,
+          "end": 39.32
+        },
+        {
+          "text": "NN",
+          "start": 39.54,
+          "end": 39.82
+        },
+        {
+          "text": "a",
+          "start": 39.92,
+          "end": 39.96
+        },
+        {
+          "text": "quelle",
+          "start": 39.98,
+          "end": 40.16
+        },
+        {
+          "text": "sconosciute:",
+          "start": 40.2,
+          "end": 40.72
+        }
+      ]
+    },
+    {
+      "start": 41.3,
+      "end": 42.321,
+      "text": "novantadue per cento.",
+      "words": [
+        {
+          "text": "novantadue",
+          "start": 41.3,
+          "end": 41.821
+        },
+        {
+          "text": "per",
+          "start": 41.861,
+          "end": 41.961
+        },
+        {
+          "text": "cento.",
+          "start": 42.021,
+          "end": 42.321
+        }
+      ]
+    },
+    {
+      "start": 43.341,
+      "end": 46.441,
+      "text": "I sistemi veri arrivano al novantasette, come gli esseri umani fra loro.",
+      "words": [
+        {
+          "text": "I",
+          "start": 43.341,
+          "end": 43.381
+        },
+        {
+          "text": "sistemi",
+          "start": 43.421,
+          "end": 43.701
+        },
+        {
+          "text": "veri",
+          "start": 43.761,
+          "end": 43.941
+        },
+        {
+          "text": "arrivano",
+          "start": 43.961,
+          "end": 44.281
+        },
+        {
+          "text": "al",
+          "start": 44.301,
+          "end": 44.381
+        },
+        {
+          "text": "novantasette,",
+          "start": 44.401,
+          "end": 45.061
+        },
+        {
+          "text": "come",
+          "start": 45.321,
+          "end": 45.441
+        },
+        {
+          "text": "gli",
+          "start": 45.461,
+          "end": 45.561
+        },
+        {
+          "text": "esseri",
+          "start": 45.581,
+          "end": 45.801
+        },
+        {
+          "text": "umani",
+          "start": 45.841,
+          "end": 46.041
+        },
+        {
+          "text": "fra",
+          "start": 46.081,
+          "end": 46.161
+        },
+        {
+          "text": "loro.",
+          "start": 46.241,
+          "end": 46.441
+        }
+      ]
+    },
+    {
+      "start": 47.062,
+      "end": 50.862,
+      "text": "Morale: prima di vantarti del tuo novantatré, confrontati con la baseline.",
+      "words": [
+        {
+          "text": "Morale:",
+          "start": 47.062,
+          "end": 47.402
+        },
+        {
+          "text": "prima",
+          "start": 47.842,
+          "end": 48.022
+        },
+        {
+          "text": "di",
+          "start": 48.062,
+          "end": 48.102
+        },
+        {
+          "text": "vantarti",
+          "start": 48.142,
+          "end": 48.482
+        },
+        {
+          "text": "del",
+          "start": 48.522,
+          "end": 48.622
+        },
+        {
+          "text": "tuo",
+          "start": 48.662,
+          "end": 48.762
+        },
+        {
+          "text": "novantatré,",
+          "start": 48.802,
+          "end": 49.262
+        },
+        {
+          "text": "confrontati",
+          "start": 49.482,
+          "end": 50.102
+        },
+        {
+          "text": "con",
+          "start": 50.142,
+          "end": 50.222
+        },
+        {
+          "text": "la",
+          "start": 50.262,
+          "end": 50.302
+        },
+        {
+          "text": "baseline.",
+          "start": 50.342,
+          "end": 50.862
+        }
+      ]
+    },
+    {
+      "start": 51.382,
+      "end": 55.363,
+      "text": "E occhio al dominio: su Twitter o su testi antichi si perdono anche quaranta punti.",
+      "words": [
+        {
+          "text": "E",
+          "start": 51.382,
+          "end": 51.422
+        },
+        {
+          "text": "occhio",
+          "start": 51.582,
+          "end": 51.862
+        },
+        {
+          "text": "al",
+          "start": 51.902,
+          "end": 51.982
+        },
+        {
+          "text": "dominio:",
+          "start": 52.022,
+          "end": 52.442
+        },
+        {
+          "text": "su",
+          "start": 52.743,
+          "end": 52.803
+        },
+        {
+          "text": "Twitter",
+          "start": 52.863,
+          "end": 53.243
+        },
+        {
+          "text": "o",
+          "start": 53.343,
+          "end": 53.383
+        },
+        {
+          "text": "su",
+          "start": 53.423,
+          "end": 53.503
+        },
+        {
+          "text": "testi",
+          "start": 53.563,
+          "end": 53.783
+        },
+        {
+          "text": "antichi",
+          "start": 53.823,
+          "end": 54.123
+        },
+        {
+          "text": "si",
+          "start": 54.163,
+          "end": 54.223
+        },
+        {
+          "text": "perdono",
+          "start": 54.263,
+          "end": 54.503
+        },
+        {
+          "text": "anche",
+          "start": 54.543,
+          "end": 54.683
+        },
+        {
+          "text": "quaranta",
+          "start": 54.723,
+          "end": 55.043
+        },
+        {
+          "text": "punti.",
+          "start": 55.083,
+          "end": 55.363
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,908 @@
+{
+  "duration": 60.145,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 3.08,
+      "text": "C'è un ostacolo: la distribuzione vera, p,",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 0.08,
+          "end": 0.2
+        },
+        {
+          "text": "un",
+          "start": 0.26,
+          "end": 0.34
+        },
+        {
+          "text": "ostacolo:",
+          "start": 0.38,
+          "end": 0.94
+        },
+        {
+          "text": "la",
+          "start": 1.58,
+          "end": 1.64
+        },
+        {
+          "text": "distribuzione",
+          "start": 1.7,
+          "end": 2.4
+        },
+        {
+          "text": "vera,",
+          "start": 2.46,
+          "end": 2.76
+        },
+        {
+          "text": "p,",
+          "start": 3.04,
+          "end": 3.08
+        }
+      ]
+    },
+    {
+      "start": 3.76,
+      "end": 4.48,
+      "text": "non la conosciamo.",
+      "words": [
+        {
+          "text": "non",
+          "start": 3.76,
+          "end": 3.86
+        },
+        {
+          "text": "la",
+          "start": 3.9,
+          "end": 3.94
+        },
+        {
+          "text": "conosciamo.",
+          "start": 3.98,
+          "end": 4.48
+        }
+      ]
+    },
+    {
+      "start": 5.06,
+      "end": 6.701,
+      "text": "Abbiamo solo un modello, m.",
+      "words": [
+        {
+          "text": "Abbiamo",
+          "start": 5.06,
+          "end": 5.28
+        },
+        {
+          "text": "solo",
+          "start": 5.38,
+          "end": 5.621
+        },
+        {
+          "text": "un",
+          "start": 5.681,
+          "end": 5.741
+        },
+        {
+          "text": "modello,",
+          "start": 5.781,
+          "end": 6.221
+        },
+        {
+          "text": "m.",
+          "start": 6.661,
+          "end": 6.701
+        }
+      ]
+    },
+    {
+      "start": 8.001,
+      "end": 9.221,
+      "text": "La cross-entropy fa così:",
+      "words": [
+        {
+          "text": "La",
+          "start": 8.001,
+          "end": 8.061
+        },
+        {
+          "text": "cross-entropy",
+          "start": 8.101,
+          "end": 8.801
+        },
+        {
+          "text": "fa",
+          "start": 8.861,
+          "end": 8.921
+        },
+        {
+          "text": "così:",
+          "start": 9.001,
+          "end": 9.221
+        }
+      ]
+    },
+    {
+      "start": 9.981,
+      "end": 13.681,
+      "text": "gli eventi li pesca la realtà, ma i bit li calcola il modello.",
+      "words": [
+        {
+          "text": "gli",
+          "start": 9.981,
+          "end": 10.101
+        },
+        {
+          "text": "eventi",
+          "start": 10.161,
+          "end": 10.561
+        },
+        {
+          "text": "li",
+          "start": 10.821,
+          "end": 10.901
+        },
+        {
+          "text": "pesca",
+          "start": 10.941,
+          "end": 11.201
+        },
+        {
+          "text": "la",
+          "start": 11.241,
+          "end": 11.321
+        },
+        {
+          "text": "realtà,",
+          "start": 11.341,
+          "end": 11.641
+        },
+        {
+          "text": "ma",
+          "start": 12.141,
+          "end": 12.201
+        },
+        {
+          "text": "i",
+          "start": 12.281,
+          "end": 12.321
+        },
+        {
+          "text": "bit",
+          "start": 12.381,
+          "end": 12.621
+        },
+        {
+          "text": "li",
+          "start": 12.761,
+          "end": 12.841
+        },
+        {
+          "text": "calcola",
+          "start": 12.881,
+          "end": 13.221
+        },
+        {
+          "text": "il",
+          "start": 13.241,
+          "end": 13.301
+        },
+        {
+          "text": "modello.",
+          "start": 13.321,
+          "end": 13.681
+        }
+      ]
+    },
+    {
+      "start": 14.541,
+      "end": 18.902,
+      "text": "Quanti bit spendo, se uso il codice del modello su un mondo che segue p?",
+      "words": [
+        {
+          "text": "Quanti",
+          "start": 14.541,
+          "end": 14.941
+        },
+        {
+          "text": "bit",
+          "start": 15.001,
+          "end": 15.221
+        },
+        {
+          "text": "spendo,",
+          "start": 15.341,
+          "end": 15.901
+        },
+        {
+          "text": "se",
+          "start": 16.241,
+          "end": 16.341
+        },
+        {
+          "text": "uso",
+          "start": 16.401,
+          "end": 16.541
+        },
+        {
+          "text": "il",
+          "start": 16.561,
+          "end": 16.621
+        },
+        {
+          "text": "codice",
+          "start": 16.681,
+          "end": 17.022
+        },
+        {
+          "text": "del",
+          "start": 17.062,
+          "end": 17.182
+        },
+        {
+          "text": "modello",
+          "start": 17.222,
+          "end": 17.542
+        },
+        {
+          "text": "su",
+          "start": 17.622,
+          "end": 17.702
+        },
+        {
+          "text": "un",
+          "start": 17.742,
+          "end": 17.802
+        },
+        {
+          "text": "mondo",
+          "start": 17.902,
+          "end": 18.282
+        },
+        {
+          "text": "che",
+          "start": 18.342,
+          "end": 18.422
+        },
+        {
+          "text": "segue",
+          "start": 18.522,
+          "end": 18.762
+        },
+        {
+          "text": "p?",
+          "start": 18.862,
+          "end": 18.902
+        }
+      ]
+    },
+    {
+      "start": 20.062,
+      "end": 22.582,
+      "text": "E con il trucco di prima, basta un testo lungo:",
+      "words": [
+        {
+          "text": "E",
+          "start": 20.062,
+          "end": 20.102
+        },
+        {
+          "text": "con",
+          "start": 20.342,
+          "end": 20.482
+        },
+        {
+          "text": "il",
+          "start": 20.522,
+          "end": 20.602
+        },
+        {
+          "text": "trucco",
+          "start": 20.642,
+          "end": 20.922
+        },
+        {
+          "text": "di",
+          "start": 20.962,
+          "end": 21.022
+        },
+        {
+          "text": "prima,",
+          "start": 21.062,
+          "end": 21.382
+        },
+        {
+          "text": "basta",
+          "start": 21.742,
+          "end": 21.942
+        },
+        {
+          "text": "un",
+          "start": 21.982,
+          "end": 22.022
+        },
+        {
+          "text": "testo",
+          "start": 22.062,
+          "end": 22.302
+        },
+        {
+          "text": "lungo:",
+          "start": 22.342,
+          "end": 22.582
+        }
+      ]
+    },
+    {
+      "start": 23.342,
+      "end": 26.722,
+      "text": "logaritmo della probabilità che gli dà il modello, diviso N,",
+      "words": [
+        {
+          "text": "logaritmo",
+          "start": 23.342,
+          "end": 23.882
+        },
+        {
+          "text": "della",
+          "start": 23.922,
+          "end": 24.082
+        },
+        {
+          "text": "probabilità",
+          "start": 24.122,
+          "end": 24.662
+        },
+        {
+          "text": "che",
+          "start": 24.902,
+          "end": 25.002
+        },
+        {
+          "text": "gli",
+          "start": 25.042,
+          "end": 25.162
+        },
+        {
+          "text": "dà",
+          "start": 25.202,
+          "end": 25.262
+        },
+        {
+          "text": "il",
+          "start": 25.322,
+          "end": 25.382
+        },
+        {
+          "text": "modello,",
+          "start": 25.422,
+          "end": 25.842
+        },
+        {
+          "text": "diviso",
+          "start": 26.042,
+          "end": 26.402
+        },
+        {
+          "text": "N,",
+          "start": 26.682,
+          "end": 26.722
+        }
+      ]
+    },
+    {
+      "start": 27.002,
+      "end": 28.023,
+      "text": "con il meno davanti.",
+      "words": [
+        {
+          "text": "con",
+          "start": 27.002,
+          "end": 27.142
+        },
+        {
+          "text": "il",
+          "start": 27.202,
+          "end": 27.302
+        },
+        {
+          "text": "meno",
+          "start": 27.382,
+          "end": 27.562
+        },
+        {
+          "text": "davanti.",
+          "start": 27.602,
+          "end": 28.023
+        }
+      ]
+    },
+    {
+      "start": 29.023,
+      "end": 30.683,
+      "text": "La p è sparita dalla formula.",
+      "words": [
+        {
+          "text": "La",
+          "start": 29.023,
+          "end": 29.123
+        },
+        {
+          "text": "p",
+          "start": 29.203,
+          "end": 29.243
+        },
+        {
+          "text": "è",
+          "start": 29.623,
+          "end": 29.663
+        },
+        {
+          "text": "sparita",
+          "start": 29.703,
+          "end": 30.063
+        },
+        {
+          "text": "dalla",
+          "start": 30.103,
+          "end": 30.263
+        },
+        {
+          "text": "formula.",
+          "start": 30.303,
+          "end": 30.683
+        }
+      ]
+    },
+    {
+      "start": 31.183,
+      "end": 32.003,
+      "text": "È nascosta nei dati.",
+      "words": [
+        {
+          "text": "È",
+          "start": 31.183,
+          "end": 31.223
+        },
+        {
+          "text": "nascosta",
+          "start": 31.243,
+          "end": 31.603
+        },
+        {
+          "text": "nei",
+          "start": 31.643,
+          "end": 31.743
+        },
+        {
+          "text": "dati.",
+          "start": 31.763,
+          "end": 32.003
+        }
+      ]
+    },
+    {
+      "start": 32.883,
+      "end": 34.823,
+      "text": "Ora la proprietà che rende tutto utile:",
+      "words": [
+        {
+          "text": "Ora",
+          "start": 32.883,
+          "end": 33.023
+        },
+        {
+          "text": "la",
+          "start": 33.263,
+          "end": 33.323
+        },
+        {
+          "text": "proprietà",
+          "start": 33.363,
+          "end": 33.723
+        },
+        {
+          "text": "che",
+          "start": 33.783,
+          "end": 33.863
+        },
+        {
+          "text": "rende",
+          "start": 33.943,
+          "end": 34.163
+        },
+        {
+          "text": "tutto",
+          "start": 34.223,
+          "end": 34.483
+        },
+        {
+          "text": "utile:",
+          "start": 34.563,
+          "end": 34.823
+        }
+      ]
+    },
+    {
+      "start": 35.603,
+      "end": 38.843,
+      "text": "la cross-entropy non può mai scendere sotto l'entropia vera.",
+      "words": [
+        {
+          "text": "la",
+          "start": 35.603,
+          "end": 35.663
+        },
+        {
+          "text": "cross-entropy",
+          "start": 35.703,
+          "end": 36.343
+        },
+        {
+          "text": "non",
+          "start": 36.503,
+          "end": 36.623
+        },
+        {
+          "text": "può",
+          "start": 36.643,
+          "end": 36.743
+        },
+        {
+          "text": "mai",
+          "start": 36.883,
+          "end": 37.063
+        },
+        {
+          "text": "scendere",
+          "start": 37.163,
+          "end": 37.703
+        },
+        {
+          "text": "sotto",
+          "start": 37.763,
+          "end": 38.023
+        },
+        {
+          "text": "l'entropia",
+          "start": 38.063,
+          "end": 38.583
+        },
+        {
+          "text": "vera.",
+          "start": 38.623,
+          "end": 38.843
+        }
+      ]
+    },
+    {
+      "start": 39.584,
+      "end": 43.284,
+      "text": "Un modello non può essere fortunato e sembrare migliore della realtà.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 39.584,
+          "end": 39.664
+        },
+        {
+          "text": "modello",
+          "start": 39.704,
+          "end": 40.064
+        },
+        {
+          "text": "non",
+          "start": 40.124,
+          "end": 40.224
+        },
+        {
+          "text": "può",
+          "start": 40.284,
+          "end": 40.384
+        },
+        {
+          "text": "essere",
+          "start": 40.464,
+          "end": 40.784
+        },
+        {
+          "text": "fortunato",
+          "start": 40.844,
+          "end": 41.564
+        },
+        {
+          "text": "e",
+          "start": 41.764,
+          "end": 41.804
+        },
+        {
+          "text": "sembrare",
+          "start": 41.904,
+          "end": 42.264
+        },
+        {
+          "text": "migliore",
+          "start": 42.344,
+          "end": 42.724
+        },
+        {
+          "text": "della",
+          "start": 42.764,
+          "end": 42.944
+        },
+        {
+          "text": "realtà.",
+          "start": 42.984,
+          "end": 43.284
+        }
+      ]
+    },
+    {
+      "start": 44.204,
+      "end": 48.404,
+      "text": "Quindi, fra due modelli, chi ha la cross-entropy più bassa è più vicino al vero.",
+      "words": [
+        {
+          "text": "Quindi,",
+          "start": 44.204,
+          "end": 44.404
+        },
+        {
+          "text": "fra",
+          "start": 44.564,
+          "end": 44.684
+        },
+        {
+          "text": "due",
+          "start": 44.764,
+          "end": 44.904
+        },
+        {
+          "text": "modelli,",
+          "start": 44.944,
+          "end": 45.404
+        },
+        {
+          "text": "chi",
+          "start": 45.664,
+          "end": 45.744
+        },
+        {
+          "text": "ha",
+          "start": 45.764,
+          "end": 45.804
+        },
+        {
+          "text": "la",
+          "start": 45.844,
+          "end": 45.904
+        },
+        {
+          "text": "cross-entropy",
+          "start": 45.944,
+          "end": 46.624
+        },
+        {
+          "text": "più",
+          "start": 46.704,
+          "end": 46.804
+        },
+        {
+          "text": "bassa",
+          "start": 46.884,
+          "end": 47.264
+        },
+        {
+          "text": "è",
+          "start": 47.584,
+          "end": 47.624
+        },
+        {
+          "text": "più",
+          "start": 47.684,
+          "end": 47.784
+        },
+        {
+          "text": "vicino",
+          "start": 47.824,
+          "end": 48.084
+        },
+        {
+          "text": "al",
+          "start": 48.124,
+          "end": 48.184
+        },
+        {
+          "text": "vero.",
+          "start": 48.204,
+          "end": 48.404
+        }
+      ]
+    },
+    {
+      "start": 49.684,
+      "end": 51.425,
+      "text": "Qui la verità vale uno e mezzo.",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 49.684,
+          "end": 49.804
+        },
+        {
+          "text": "la",
+          "start": 50.024,
+          "end": 50.104
+        },
+        {
+          "text": "verità",
+          "start": 50.144,
+          "end": 50.424
+        },
+        {
+          "text": "vale",
+          "start": 50.685,
+          "end": 50.865
+        },
+        {
+          "text": "uno",
+          "start": 50.925,
+          "end": 51.025
+        },
+        {
+          "text": "e",
+          "start": 51.045,
+          "end": 51.085
+        },
+        {
+          "text": "mezzo.",
+          "start": 51.125,
+          "end": 51.425
+        }
+      ]
+    },
+    {
+      "start": 51.925,
+      "end": 53.885,
+      "text": "Il modello uniforme uno e cinquantotto.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 51.925,
+          "end": 52.005
+        },
+        {
+          "text": "modello",
+          "start": 52.025,
+          "end": 52.285
+        },
+        {
+          "text": "uniforme",
+          "start": 52.305,
+          "end": 52.745
+        },
+        {
+          "text": "uno",
+          "start": 52.985,
+          "end": 53.105
+        },
+        {
+          "text": "e",
+          "start": 53.145,
+          "end": 53.185
+        },
+        {
+          "text": "cinquantotto.",
+          "start": 53.205,
+          "end": 53.885
+        }
+      ]
+    },
+    {
+      "start": 54.405,
+      "end": 57.065,
+      "text": "Quello che punta tutto sul rosso, uno e ottantadue.",
+      "words": [
+        {
+          "text": "Quello",
+          "start": 54.405,
+          "end": 54.605
+        },
+        {
+          "text": "che",
+          "start": 54.625,
+          "end": 54.685
+        },
+        {
+          "text": "punta",
+          "start": 54.745,
+          "end": 54.985
+        },
+        {
+          "text": "tutto",
+          "start": 55.105,
+          "end": 55.365
+        },
+        {
+          "text": "sul",
+          "start": 55.425,
+          "end": 55.545
+        },
+        {
+          "text": "rosso,",
+          "start": 55.585,
+          "end": 55.905
+        },
+        {
+          "text": "uno",
+          "start": 56.125,
+          "end": 56.305
+        },
+        {
+          "text": "e",
+          "start": 56.345,
+          "end": 56.385
+        },
+        {
+          "text": "ottantadue.",
+          "start": 56.445,
+          "end": 57.065
+        }
+      ]
+    },
+    {
+      "start": 57.705,
+      "end": 59.645,
+      "text": "È più sicuro di sé, e sbaglia di più.",
+      "words": [
+        {
+          "text": "È",
+          "start": 57.705,
+          "end": 57.745
+        },
+        {
+          "text": "più",
+          "start": 57.825,
+          "end": 57.925
+        },
+        {
+          "text": "sicuro",
+          "start": 58.045,
+          "end": 58.365
+        },
+        {
+          "text": "di",
+          "start": 58.405,
+          "end": 58.465
+        },
+        {
+          "text": "sé,",
+          "start": 58.525,
+          "end": 58.625
+        },
+        {
+          "text": "e",
+          "start": 59.025,
+          "end": 59.065
+        },
+        {
+          "text": "sbaglia",
+          "start": 59.125,
+          "end": 59.405
+        },
+        {
+          "text": "di",
+          "start": 59.445,
+          "end": 59.505
+        },
+        {
+          "text": "più.",
+          "start": 59.545,
+          "end": 59.645
+        }
+      ]
+    }
+  ]
+}

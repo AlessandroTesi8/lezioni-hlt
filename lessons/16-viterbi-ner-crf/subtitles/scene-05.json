@@ -1,0 +1,781 @@
+{
+  "duration": 60.79,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 2.22,
+      "text": "Come si usa un CRF addestrato?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 0.04,
+          "end": 0.22
+        },
+        {
+          "text": "si",
+          "start": 0.3,
+          "end": 0.38
+        },
+        {
+          "text": "usa",
+          "start": 0.48,
+          "end": 0.68
+        },
+        {
+          "text": "un",
+          "start": 0.8,
+          "end": 0.88
+        },
+        {
+          "text": "CRF",
+          "start": 0.92,
+          "end": 1.5
+        },
+        {
+          "text": "addestrato?",
+          "start": 1.64,
+          "end": 2.22
+        }
+      ]
+    },
+    {
+      "start": 2.92,
+      "end": 4.661,
+      "text": "Con una sorpresa piacevole.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 2.92,
+          "end": 3.061
+        },
+        {
+          "text": "una",
+          "start": 3.081,
+          "end": 3.221
+        },
+        {
+          "text": "sorpresa",
+          "start": 3.281,
+          "end": 3.841
+        },
+        {
+          "text": "piacevole.",
+          "start": 4.001,
+          "end": 4.661
+        }
+      ]
+    },
+    {
+      "start": 5.261,
+      "end": 10.842,
+      "text": "Cercando solo la sequenza migliore, l'esponenziale e il denominatore Z spariscono:",
+      "words": [
+        {
+          "text": "Cercando",
+          "start": 5.261,
+          "end": 5.941
+        },
+        {
+          "text": "solo",
+          "start": 6.101,
+          "end": 6.401
+        },
+        {
+          "text": "la",
+          "start": 6.441,
+          "end": 6.501
+        },
+        {
+          "text": "sequenza",
+          "start": 6.561,
+          "end": 6.961
+        },
+        {
+          "text": "migliore,",
+          "start": 7.001,
+          "end": 7.481
+        },
+        {
+          "text": "l'esponenziale",
+          "start": 8.001,
+          "end": 8.881
+        },
+        {
+          "text": "e",
+          "start": 9.001,
+          "end": 9.041
+        },
+        {
+          "text": "il",
+          "start": 9.122,
+          "end": 9.182
+        },
+        {
+          "text": "denominatore",
+          "start": 9.282,
+          "end": 9.882
+        },
+        {
+          "text": "Z",
+          "start": 9.982,
+          "end": 10.022
+        },
+        {
+          "text": "spariscono:",
+          "start": 10.282,
+          "end": 10.842
+        }
+      ]
+    },
+    {
+      "start": 11.322,
+      "end": 12.642,
+      "text": "non cambiano chi vince.",
+      "words": [
+        {
+          "text": "non",
+          "start": 11.322,
+          "end": 11.522
+        },
+        {
+          "text": "cambiano",
+          "start": 11.622,
+          "end": 12.102
+        },
+        {
+          "text": "chi",
+          "start": 12.142,
+          "end": 12.242
+        },
+        {
+          "text": "vince.",
+          "start": 12.282,
+          "end": 12.642
+        }
+      ]
+    },
+    {
+      "start": 13.422,
+      "end": 15.803,
+      "text": "Resta una somma di punteggi locali,",
+      "words": [
+        {
+          "text": "Resta",
+          "start": 13.422,
+          "end": 13.722
+        },
+        {
+          "text": "una",
+          "start": 13.822,
+          "end": 13.962
+        },
+        {
+          "text": "somma",
+          "start": 14.102,
+          "end": 14.462
+        },
+        {
+          "text": "di",
+          "start": 14.722,
+          "end": 14.802
+        },
+        {
+          "text": "punteggi",
+          "start": 14.882,
+          "end": 15.383
+        },
+        {
+          "text": "locali,",
+          "start": 15.423,
+          "end": 15.803
+        }
+      ]
+    },
+    {
+      "start": 16.363,
+      "end": 17.763,
+      "text": "e quindi si usa di nuovo Viterbi.",
+      "words": [
+        {
+          "text": "e",
+          "start": 16.363,
+          "end": 16.403
+        },
+        {
+          "text": "quindi",
+          "start": 16.463,
+          "end": 16.703
+        },
+        {
+          "text": "si",
+          "start": 16.743,
+          "end": 16.803
+        },
+        {
+          "text": "usa",
+          "start": 16.863,
+          "end": 16.963
+        },
+        {
+          "text": "di",
+          "start": 17.023,
+          "end": 17.083
+        },
+        {
+          "text": "nuovo",
+          "start": 17.123,
+          "end": 17.343
+        },
+        {
+          "text": "Viterbi.",
+          "start": 17.383,
+          "end": 17.763
+        }
+      ]
+    },
+    {
+      "start": 18.423,
+      "end": 21.003,
+      "text": "Al posto di moltiplicare probabilità, sommi pesi.",
+      "words": [
+        {
+          "text": "Al",
+          "start": 18.423,
+          "end": 18.523
+        },
+        {
+          "text": "posto",
+          "start": 18.583,
+          "end": 18.843
+        },
+        {
+          "text": "di",
+          "start": 18.883,
+          "end": 18.943
+        },
+        {
+          "text": "moltiplicare",
+          "start": 19.003,
+          "end": 19.563
+        },
+        {
+          "text": "probabilità,",
+          "start": 19.603,
+          "end": 20.123
+        },
+        {
+          "text": "sommi",
+          "start": 20.443,
+          "end": 20.683
+        },
+        {
+          "text": "pesi.",
+          "start": 20.743,
+          "end": 21.003
+        }
+      ]
+    },
+    {
+      "start": 21.624,
+      "end": 22.284,
+      "text": "Confrontiamoli.",
+      "words": [
+        {
+          "text": "Confrontiamoli.",
+          "start": 21.624,
+          "end": 22.284
+        }
+      ]
+    },
+    {
+      "start": 23.204,
+      "end": 27.825,
+      "text": "L'HMM si stima contando, il CRF con la discesa del gradiente,",
+      "words": [
+        {
+          "text": "L'HMM",
+          "start": 23.204,
+          "end": 23.844
+        },
+        {
+          "text": "si",
+          "start": 24.124,
+          "end": 24.224
+        },
+        {
+          "text": "stima",
+          "start": 24.304,
+          "end": 24.544
+        },
+        {
+          "text": "contando,",
+          "start": 24.604,
+          "end": 25.184
+        },
+        {
+          "text": "il",
+          "start": 25.564,
+          "end": 25.664
+        },
+        {
+          "text": "CRF",
+          "start": 25.704,
+          "end": 26.224
+        },
+        {
+          "text": "con",
+          "start": 26.384,
+          "end": 26.524
+        },
+        {
+          "text": "la",
+          "start": 26.564,
+          "end": 26.624
+        },
+        {
+          "text": "discesa",
+          "start": 26.664,
+          "end": 27.084
+        },
+        {
+          "text": "del",
+          "start": 27.124,
+          "end": 27.245
+        },
+        {
+          "text": "gradiente,",
+          "start": 27.285,
+          "end": 27.825
+        }
+      ]
+    },
+    {
+      "start": 28.245,
+      "end": 30.245,
+      "text": "e la regolarizzazione qui conta molto.",
+      "words": [
+        {
+          "text": "e",
+          "start": 28.245,
+          "end": 28.285
+        },
+        {
+          "text": "la",
+          "start": 28.365,
+          "end": 28.425
+        },
+        {
+          "text": "regolarizzazione",
+          "start": 28.485,
+          "end": 29.265
+        },
+        {
+          "text": "qui",
+          "start": 29.345,
+          "end": 29.485
+        },
+        {
+          "text": "conta",
+          "start": 29.585,
+          "end": 29.885
+        },
+        {
+          "text": "molto.",
+          "start": 29.925,
+          "end": 30.245
+        }
+      ]
+    },
+    {
+      "start": 30.965,
+      "end": 36.466,
+      "text": "L'HMM vede il tag precedente e la parola, il CRF tutto quello che sai descrivere.",
+      "words": [
+        {
+          "text": "L'HMM",
+          "start": 30.965,
+          "end": 31.645
+        },
+        {
+          "text": "vede",
+          "start": 31.885,
+          "end": 32.085
+        },
+        {
+          "text": "il",
+          "start": 32.145,
+          "end": 32.225
+        },
+        {
+          "text": "tag",
+          "start": 32.285,
+          "end": 32.465
+        },
+        {
+          "text": "precedente",
+          "start": 32.565,
+          "end": 33.185
+        },
+        {
+          "text": "e",
+          "start": 33.346,
+          "end": 33.386
+        },
+        {
+          "text": "la",
+          "start": 33.426,
+          "end": 33.486
+        },
+        {
+          "text": "parola,",
+          "start": 33.526,
+          "end": 33.846
+        },
+        {
+          "text": "il",
+          "start": 34.306,
+          "end": 34.406
+        },
+        {
+          "text": "CRF",
+          "start": 34.446,
+          "end": 34.926
+        },
+        {
+          "text": "tutto",
+          "start": 35.166,
+          "end": 35.466
+        },
+        {
+          "text": "quello",
+          "start": 35.506,
+          "end": 35.746
+        },
+        {
+          "text": "che",
+          "start": 35.766,
+          "end": 35.846
+        },
+        {
+          "text": "sai",
+          "start": 35.886,
+          "end": 35.986
+        },
+        {
+          "text": "descrivere.",
+          "start": 36.026,
+          "end": 36.466
+        }
+      ]
+    },
+    {
+      "start": 37.046,
+      "end": 38.406,
+      "text": "La decodifica è la stessa.",
+      "words": [
+        {
+          "text": "La",
+          "start": 37.046,
+          "end": 37.126
+        },
+        {
+          "text": "decodifica",
+          "start": 37.186,
+          "end": 37.706
+        },
+        {
+          "text": "è",
+          "start": 37.906,
+          "end": 37.946
+        },
+        {
+          "text": "la",
+          "start": 37.986,
+          "end": 38.046
+        },
+        {
+          "text": "stessa.",
+          "start": 38.086,
+          "end": 38.406
+        }
+      ]
+    },
+    {
+      "start": 39.327,
+      "end": 40.967,
+      "text": "Con questo si chiudono i fondamenti.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 39.327,
+          "end": 39.467
+        },
+        {
+          "text": "questo",
+          "start": 39.507,
+          "end": 39.807
+        },
+        {
+          "text": "si",
+          "start": 39.967,
+          "end": 40.027
+        },
+        {
+          "text": "chiudono",
+          "start": 40.087,
+          "end": 40.347
+        },
+        {
+          "text": "i",
+          "start": 40.387,
+          "end": 40.427
+        },
+        {
+          "text": "fondamenti.",
+          "start": 40.427,
+          "end": 40.967
+        }
+      ]
+    },
+    {
+      "start": 41.567,
+      "end": 45.948,
+      "text": "Hai visto contare, interpolare, classificare, etichettare.",
+      "words": [
+        {
+          "text": "Hai",
+          "start": 41.567,
+          "end": 41.687
+        },
+        {
+          "text": "visto",
+          "start": 41.747,
+          "end": 42.047
+        },
+        {
+          "text": "contare,",
+          "start": 42.167,
+          "end": 42.727
+        },
+        {
+          "text": "interpolare,",
+          "start": 43.147,
+          "end": 43.867
+        },
+        {
+          "text": "classificare,",
+          "start": 44.107,
+          "end": 44.907
+        },
+        {
+          "text": "etichettare.",
+          "start": 45.187,
+          "end": 45.948
+        }
+      ]
+    },
+    {
+      "start": 46.448,
+      "end": 49.028,
+      "text": "E in tutti questi modelli c'era lo stesso difetto:",
+      "words": [
+        {
+          "text": "E",
+          "start": 46.448,
+          "end": 46.488
+        },
+        {
+          "text": "in",
+          "start": 46.548,
+          "end": 46.628
+        },
+        {
+          "text": "tutti",
+          "start": 46.688,
+          "end": 46.948
+        },
+        {
+          "text": "questi",
+          "start": 46.988,
+          "end": 47.208
+        },
+        {
+          "text": "modelli",
+          "start": 47.268,
+          "end": 47.648
+        },
+        {
+          "text": "c'era",
+          "start": 47.808,
+          "end": 47.988
+        },
+        {
+          "text": "lo",
+          "start": 48.068,
+          "end": 48.128
+        },
+        {
+          "text": "stesso",
+          "start": 48.188,
+          "end": 48.568
+        },
+        {
+          "text": "difetto:",
+          "start": 48.588,
+          "end": 49.028
+        }
+      ]
+    },
+    {
+      "start": 49.528,
+      "end": 54.469,
+      "text": "per loro gatto e cane sono simboli qualunque, distanti quanto gatto e democrazia.",
+      "words": [
+        {
+          "text": "per",
+          "start": 49.528,
+          "end": 49.668
+        },
+        {
+          "text": "loro",
+          "start": 49.708,
+          "end": 49.888
+        },
+        {
+          "text": "gatto",
+          "start": 50.008,
+          "end": 50.308
+        },
+        {
+          "text": "e",
+          "start": 50.368,
+          "end": 50.408
+        },
+        {
+          "text": "cane",
+          "start": 50.468,
+          "end": 50.728
+        },
+        {
+          "text": "sono",
+          "start": 50.788,
+          "end": 50.948
+        },
+        {
+          "text": "simboli",
+          "start": 50.988,
+          "end": 51.308
+        },
+        {
+          "text": "qualunque,",
+          "start": 51.348,
+          "end": 51.849
+        },
+        {
+          "text": "distanti",
+          "start": 52.329,
+          "end": 52.769
+        },
+        {
+          "text": "quanto",
+          "start": 52.889,
+          "end": 53.209
+        },
+        {
+          "text": "gatto",
+          "start": 53.409,
+          "end": 53.769
+        },
+        {
+          "text": "e",
+          "start": 53.809,
+          "end": 53.849
+        },
+        {
+          "text": "democrazia.",
+          "start": 53.869,
+          "end": 54.469
+        }
+      ]
+    },
+    {
+      "start": 55.349,
+      "end": 58.97,
+      "text": "Nella prossima parte diamo alle parole una posizione nello spazio,",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 55.349,
+          "end": 55.549
+        },
+        {
+          "text": "prossima",
+          "start": 55.589,
+          "end": 55.929
+        },
+        {
+          "text": "parte",
+          "start": 55.989,
+          "end": 56.349
+        },
+        {
+          "text": "diamo",
+          "start": 56.829,
+          "end": 57.009
+        },
+        {
+          "text": "alle",
+          "start": 57.049,
+          "end": 57.189
+        },
+        {
+          "text": "parole",
+          "start": 57.229,
+          "end": 57.49
+        },
+        {
+          "text": "una",
+          "start": 57.55,
+          "end": 57.67
+        },
+        {
+          "text": "posizione",
+          "start": 57.73,
+          "end": 58.23
+        },
+        {
+          "text": "nello",
+          "start": 58.27,
+          "end": 58.47
+        },
+        {
+          "text": "spazio,",
+          "start": 58.51,
+          "end": 58.97
+        }
+      ]
+    },
+    {
+      "start": 59.51,
+      "end": 60.29,
+      "text": "e cambia tutto.",
+      "words": [
+        {
+          "text": "e",
+          "start": 59.51,
+          "end": 59.55
+        },
+        {
+          "text": "cambia",
+          "start": 59.65,
+          "end": 59.95
+        },
+        {
+          "text": "tutto.",
+          "start": 60.01,
+          "end": 60.29
+        }
+      ]
+    }
+  ]
+}

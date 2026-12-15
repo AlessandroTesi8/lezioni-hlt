@@ -1,0 +1,754 @@
+{
+  "duration": 54.338,
+  "segments": [
+    {
+      "start": 0.814,
+      "end": 2.494,
+      "text": "E se tolgo la funzione non lineare?",
+      "words": [
+        {
+          "text": "E",
+          "start": 0.814,
+          "end": 0.854
+        },
+        {
+          "text": "se",
+          "start": 0.994,
+          "end": 1.074
+        },
+        {
+          "text": "tolgo",
+          "start": 1.134,
+          "end": 1.374
+        },
+        {
+          "text": "la",
+          "start": 1.434,
+          "end": 1.474
+        },
+        {
+          "text": "funzione",
+          "start": 1.514,
+          "end": 1.914
+        },
+        {
+          "text": "non",
+          "start": 1.954,
+          "end": 2.054
+        },
+        {
+          "text": "lineare?",
+          "start": 2.094,
+          "end": 2.494
+        }
+      ]
+    },
+    {
+      "start": 3.274,
+      "end": 6.714,
+      "text": "Due strati lineari, uno sull'altro, si fondono in uno solo:",
+      "words": [
+        {
+          "text": "Due",
+          "start": 3.274,
+          "end": 3.474
+        },
+        {
+          "text": "strati",
+          "start": 3.514,
+          "end": 3.794
+        },
+        {
+          "text": "lineari,",
+          "start": 3.854,
+          "end": 4.354
+        },
+        {
+          "text": "uno",
+          "start": 4.554,
+          "end": 4.694
+        },
+        {
+          "text": "sull'altro,",
+          "start": 4.754,
+          "end": 5.354
+        },
+        {
+          "text": "si",
+          "start": 5.594,
+          "end": 5.674
+        },
+        {
+          "text": "fondono",
+          "start": 5.734,
+          "end": 6.094
+        },
+        {
+          "text": "in",
+          "start": 6.134,
+          "end": 6.214
+        },
+        {
+          "text": "uno",
+          "start": 6.254,
+          "end": 6.394
+        },
+        {
+          "text": "solo:",
+          "start": 6.454,
+          "end": 6.714
+        }
+      ]
+    },
+    {
+      "start": 7.174,
+      "end": 9.115,
+      "text": "prodotto delle matrici, nuovo bias.",
+      "words": [
+        {
+          "text": "prodotto",
+          "start": 7.174,
+          "end": 7.595
+        },
+        {
+          "text": "delle",
+          "start": 7.635,
+          "end": 7.795
+        },
+        {
+          "text": "matrici,",
+          "start": 7.835,
+          "end": 8.235
+        },
+        {
+          "text": "nuovo",
+          "start": 8.415,
+          "end": 8.635
+        },
+        {
+          "text": "bias.",
+          "start": 8.695,
+          "end": 9.115
+        }
+      ]
+    },
+    {
+      "start": 9.695,
+      "end": 13.175,
+      "text": "Dieci strati o uno, stessa cosa, solo più parametri.",
+      "words": [
+        {
+          "text": "Dieci",
+          "start": 9.695,
+          "end": 9.975
+        },
+        {
+          "text": "strati",
+          "start": 10.035,
+          "end": 10.455
+        },
+        {
+          "text": "o",
+          "start": 10.675,
+          "end": 10.715
+        },
+        {
+          "text": "uno,",
+          "start": 10.835,
+          "end": 11.035
+        },
+        {
+          "text": "stessa",
+          "start": 11.415,
+          "end": 11.655
+        },
+        {
+          "text": "cosa,",
+          "start": 11.695,
+          "end": 11.955
+        },
+        {
+          "text": "solo",
+          "start": 12.295,
+          "end": 12.555
+        },
+        {
+          "text": "più",
+          "start": 12.615,
+          "end": 12.695
+        },
+        {
+          "text": "parametri.",
+          "start": 12.735,
+          "end": 13.175
+        }
+      ]
+    },
+    {
+      "start": 14.015,
+      "end": 15.476,
+      "text": "La curva non è un ornamento:",
+      "words": [
+        {
+          "text": "La",
+          "start": 14.015,
+          "end": 14.095
+        },
+        {
+          "text": "curva",
+          "start": 14.155,
+          "end": 14.475
+        },
+        {
+          "text": "non",
+          "start": 14.615,
+          "end": 14.755
+        },
+        {
+          "text": "è",
+          "start": 14.795,
+          "end": 14.835
+        },
+        {
+          "text": "un",
+          "start": 14.875,
+          "end": 14.935
+        },
+        {
+          "text": "ornamento:",
+          "start": 14.995,
+          "end": 15.476
+        }
+      ]
+    },
+    {
+      "start": 16.156,
+      "end": 18.056,
+      "text": "è ciò che rende utile la profondità.",
+      "words": [
+        {
+          "text": "è",
+          "start": 16.156,
+          "end": 16.196
+        },
+        {
+          "text": "ciò",
+          "start": 16.276,
+          "end": 16.396
+        },
+        {
+          "text": "che",
+          "start": 16.456,
+          "end": 16.536
+        },
+        {
+          "text": "rende",
+          "start": 16.616,
+          "end": 16.876
+        },
+        {
+          "text": "utile",
+          "start": 16.996,
+          "end": 17.296
+        },
+        {
+          "text": "la",
+          "start": 17.376,
+          "end": 17.436
+        },
+        {
+          "text": "profondità.",
+          "start": 17.516,
+          "end": 18.056
+        }
+      ]
+    },
+    {
+      "start": 19.196,
+      "end": 21.296,
+      "text": "Con la curva, invece, succede una cosa notevole.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 19.196,
+          "end": 19.296
+        },
+        {
+          "text": "la",
+          "start": 19.316,
+          "end": 19.376
+        },
+        {
+          "text": "curva,",
+          "start": 19.416,
+          "end": 19.636
+        },
+        {
+          "text": "invece,",
+          "start": 19.696,
+          "end": 19.936
+        },
+        {
+          "text": "succede",
+          "start": 19.976,
+          "end": 20.356
+        },
+        {
+          "text": "una",
+          "start": 20.476,
+          "end": 20.616
+        },
+        {
+          "text": "cosa",
+          "start": 20.656,
+          "end": 20.856
+        },
+        {
+          "text": "notevole.",
+          "start": 20.896,
+          "end": 21.296
+        }
+      ]
+    },
+    {
+      "start": 21.936,
+      "end": 24.217,
+      "text": "Il teorema di approssimazione universale:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 21.936,
+          "end": 22.016
+        },
+        {
+          "text": "teorema",
+          "start": 22.096,
+          "end": 22.556
+        },
+        {
+          "text": "di",
+          "start": 22.716,
+          "end": 22.796
+        },
+        {
+          "text": "approssimazione",
+          "start": 22.836,
+          "end": 23.577
+        },
+        {
+          "text": "universale:",
+          "start": 23.617,
+          "end": 24.217
+        }
+      ]
+    },
+    {
+      "start": 24.837,
+      "end": 30.357,
+      "text": "con un solo strato nascosto, abbastanza largo, puoi imitare qualunque funzione continua,",
+      "words": [
+        {
+          "text": "con",
+          "start": 24.837,
+          "end": 24.977
+        },
+        {
+          "text": "un",
+          "start": 25.017,
+          "end": 25.097
+        },
+        {
+          "text": "solo",
+          "start": 25.137,
+          "end": 25.337
+        },
+        {
+          "text": "strato",
+          "start": 25.397,
+          "end": 25.677
+        },
+        {
+          "text": "nascosto,",
+          "start": 25.717,
+          "end": 26.337
+        },
+        {
+          "text": "abbastanza",
+          "start": 26.617,
+          "end": 27.157
+        },
+        {
+          "text": "largo,",
+          "start": 27.197,
+          "end": 27.537
+        },
+        {
+          "text": "puoi",
+          "start": 27.997,
+          "end": 28.137
+        },
+        {
+          "text": "imitare",
+          "start": 28.197,
+          "end": 28.557
+        },
+        {
+          "text": "qualunque",
+          "start": 28.697,
+          "end": 29.257
+        },
+        {
+          "text": "funzione",
+          "start": 29.317,
+          "end": 29.757
+        },
+        {
+          "text": "continua,",
+          "start": 29.817,
+          "end": 30.357
+        }
+      ]
+    },
+    {
+      "start": 30.657,
+      "end": 31.578,
+      "text": "bene quanto vuoi.",
+      "words": [
+        {
+          "text": "bene",
+          "start": 30.657,
+          "end": 30.937
+        },
+        {
+          "text": "quanto",
+          "start": 31.057,
+          "end": 31.297
+        },
+        {
+          "text": "vuoi.",
+          "start": 31.357,
+          "end": 31.578
+        }
+      ]
+    },
+    {
+      "start": 32.398,
+      "end": 34.938,
+      "text": "Sembra la fine della storia, ma leggi le clausole.",
+      "words": [
+        {
+          "text": "Sembra",
+          "start": 32.398,
+          "end": 32.638
+        },
+        {
+          "text": "la",
+          "start": 32.678,
+          "end": 32.718
+        },
+        {
+          "text": "fine",
+          "start": 32.738,
+          "end": 32.898
+        },
+        {
+          "text": "della",
+          "start": 32.918,
+          "end": 33.078
+        },
+        {
+          "text": "storia,",
+          "start": 33.118,
+          "end": 33.458
+        },
+        {
+          "text": "ma",
+          "start": 33.658,
+          "end": 33.718
+        },
+        {
+          "text": "leggi",
+          "start": 33.978,
+          "end": 34.278
+        },
+        {
+          "text": "le",
+          "start": 34.338,
+          "end": 34.398
+        },
+        {
+          "text": "clausole.",
+          "start": 34.458,
+          "end": 34.938
+        }
+      ]
+    },
+    {
+      "start": 35.998,
+      "end": 38.118,
+      "text": "Ti garantisce che i pesi giusti esistono.",
+      "words": [
+        {
+          "text": "Ti",
+          "start": 35.998,
+          "end": 36.058
+        },
+        {
+          "text": "garantisce",
+          "start": 36.098,
+          "end": 36.538
+        },
+        {
+          "text": "che",
+          "start": 36.578,
+          "end": 36.638
+        },
+        {
+          "text": "i",
+          "start": 36.678,
+          "end": 36.718
+        },
+        {
+          "text": "pesi",
+          "start": 36.718,
+          "end": 36.918
+        },
+        {
+          "text": "giusti",
+          "start": 36.958,
+          "end": 37.238
+        },
+        {
+          "text": "esistono.",
+          "start": 37.458,
+          "end": 38.118
+        }
+      ]
+    },
+    {
+      "start": 38.738,
+      "end": 42.179,
+      "text": "Non ti dice quante unità servono, e possono essere astronomiche.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 38.738,
+          "end": 38.858
+        },
+        {
+          "text": "ti",
+          "start": 38.898,
+          "end": 38.978
+        },
+        {
+          "text": "dice",
+          "start": 39.018,
+          "end": 39.198
+        },
+        {
+          "text": "quante",
+          "start": 39.258,
+          "end": 39.558
+        },
+        {
+          "text": "unità",
+          "start": 39.598,
+          "end": 39.819
+        },
+        {
+          "text": "servono,",
+          "start": 39.879,
+          "end": 40.359
+        },
+        {
+          "text": "e",
+          "start": 40.519,
+          "end": 40.559
+        },
+        {
+          "text": "possono",
+          "start": 40.599,
+          "end": 40.919
+        },
+        {
+          "text": "essere",
+          "start": 40.959,
+          "end": 41.239
+        },
+        {
+          "text": "astronomiche.",
+          "start": 41.379,
+          "end": 42.179
+        }
+      ]
+    },
+    {
+      "start": 42.879,
+      "end": 44.099,
+      "text": "Non ti dice come trovarli.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 42.879,
+          "end": 43.019
+        },
+        {
+          "text": "ti",
+          "start": 43.079,
+          "end": 43.139
+        },
+        {
+          "text": "dice",
+          "start": 43.179,
+          "end": 43.379
+        },
+        {
+          "text": "come",
+          "start": 43.419,
+          "end": 43.579
+        },
+        {
+          "text": "trovarli.",
+          "start": 43.619,
+          "end": 44.099
+        }
+      ]
+    },
+    {
+      "start": 44.619,
+      "end": 46.759,
+      "text": "E non promette niente sui dati nuovi.",
+      "words": [
+        {
+          "text": "E",
+          "start": 44.619,
+          "end": 44.659
+        },
+        {
+          "text": "non",
+          "start": 44.759,
+          "end": 44.879
+        },
+        {
+          "text": "promette",
+          "start": 44.899,
+          "end": 45.259
+        },
+        {
+          "text": "niente",
+          "start": 45.399,
+          "end": 45.919
+        },
+        {
+          "text": "sui",
+          "start": 46.059,
+          "end": 46.219
+        },
+        {
+          "text": "dati",
+          "start": 46.239,
+          "end": 46.439
+        },
+        {
+          "text": "nuovi.",
+          "start": 46.499,
+          "end": 46.759
+        }
+      ]
+    },
+    {
+      "start": 47.519,
+      "end": 49.28,
+      "text": "Per questo si va in profondità:",
+      "words": [
+        {
+          "text": "Per",
+          "start": 47.519,
+          "end": 47.639
+        },
+        {
+          "text": "questo",
+          "start": 47.78,
+          "end": 48.26
+        },
+        {
+          "text": "si",
+          "start": 48.52,
+          "end": 48.58
+        },
+        {
+          "text": "va",
+          "start": 48.62,
+          "end": 48.68
+        },
+        {
+          "text": "in",
+          "start": 48.72,
+          "end": 48.78
+        },
+        {
+          "text": "profondità:",
+          "start": 48.8,
+          "end": 49.28
+        }
+      ]
+    },
+    {
+      "start": 50.1,
+      "end": 53.18,
+      "text": "ogni strato costruisce mattoni con i mattoni di quello sotto.",
+      "words": [
+        {
+          "text": "ogni",
+          "start": 50.1,
+          "end": 50.26
+        },
+        {
+          "text": "strato",
+          "start": 50.32,
+          "end": 50.6
+        },
+        {
+          "text": "costruisce",
+          "start": 50.66,
+          "end": 51.12
+        },
+        {
+          "text": "mattoni",
+          "start": 51.18,
+          "end": 51.74
+        },
+        {
+          "text": "con",
+          "start": 51.96,
+          "end": 52.08
+        },
+        {
+          "text": "i",
+          "start": 52.12,
+          "end": 52.16
+        },
+        {
+          "text": "mattoni",
+          "start": 52.18,
+          "end": 52.52
+        },
+        {
+          "text": "di",
+          "start": 52.56,
+          "end": 52.6
+        },
+        {
+          "text": "quello",
+          "start": 52.64,
+          "end": 52.84
+        },
+        {
+          "text": "sotto.",
+          "start": 52.88,
+          "end": 53.18
+        }
+      ]
+    }
+  ]
+}

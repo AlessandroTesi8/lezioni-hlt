@@ -1,0 +1,774 @@
+{
+  "duration": 53.176,
+  "segments": [
+    {
+      "start": 0.611,
+      "end": 3.432,
+      "text": "Ma da dove prendiamo questi punti, senza intervistare nessuno?",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 0.611,
+          "end": 0.671
+        },
+        {
+          "text": "da",
+          "start": 0.811,
+          "end": 0.871
+        },
+        {
+          "text": "dove",
+          "start": 0.911,
+          "end": 1.071
+        },
+        {
+          "text": "prendiamo",
+          "start": 1.111,
+          "end": 1.451
+        },
+        {
+          "text": "questi",
+          "start": 1.491,
+          "end": 1.711
+        },
+        {
+          "text": "punti,",
+          "start": 1.751,
+          "end": 2.011
+        },
+        {
+          "text": "senza",
+          "start": 2.071,
+          "end": 2.391
+        },
+        {
+          "text": "intervistare",
+          "start": 2.431,
+          "end": 3.011
+        },
+        {
+          "text": "nessuno?",
+          "start": 3.051,
+          "end": 3.432
+        }
+      ]
+    },
+    {
+      "start": 4.192,
+      "end": 4.432,
+      "text": "Gioco.",
+      "words": [
+        {
+          "text": "Gioco.",
+          "start": 4.192,
+          "end": 4.432
+        }
+      ]
+    },
+    {
+      "start": 5.072,
+      "end": 6.512,
+      "text": "Non sai che cosa sia l'ongchoi.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 5.072,
+          "end": 5.192
+        },
+        {
+          "text": "sai",
+          "start": 5.252,
+          "end": 5.392
+        },
+        {
+          "text": "che",
+          "start": 5.412,
+          "end": 5.492
+        },
+        {
+          "text": "cosa",
+          "start": 5.552,
+          "end": 5.752
+        },
+        {
+          "text": "sia",
+          "start": 5.812,
+          "end": 5.952
+        },
+        {
+          "text": "l'ongchoi.",
+          "start": 6.072,
+          "end": 6.512
+        }
+      ]
+    },
+    {
+      "start": 7.152,
+      "end": 9.932,
+      "text": "Leggi che si salta con l'aglio, che è ottimo sul riso,",
+      "words": [
+        {
+          "text": "Leggi",
+          "start": 7.152,
+          "end": 7.372
+        },
+        {
+          "text": "che",
+          "start": 7.412,
+          "end": 7.492
+        },
+        {
+          "text": "si",
+          "start": 7.532,
+          "end": 7.612
+        },
+        {
+          "text": "salta",
+          "start": 7.652,
+          "end": 7.892
+        },
+        {
+          "text": "con",
+          "start": 7.932,
+          "end": 8.052
+        },
+        {
+          "text": "l'aglio,",
+          "start": 8.092,
+          "end": 8.472
+        },
+        {
+          "text": "che",
+          "start": 8.792,
+          "end": 8.872
+        },
+        {
+          "text": "è",
+          "start": 8.912,
+          "end": 8.952
+        },
+        {
+          "text": "ottimo",
+          "start": 8.992,
+          "end": 9.332
+        },
+        {
+          "text": "sul",
+          "start": 9.452,
+          "end": 9.592
+        },
+        {
+          "text": "riso,",
+          "start": 9.652,
+          "end": 9.932
+        }
+      ]
+    },
+    {
+      "start": 10.392,
+      "end": 12.212,
+      "text": "che ha foglie e salse salate.",
+      "words": [
+        {
+          "text": "che",
+          "start": 10.392,
+          "end": 10.472
+        },
+        {
+          "text": "ha",
+          "start": 10.512,
+          "end": 10.552
+        },
+        {
+          "text": "foglie",
+          "start": 10.692,
+          "end": 11.112
+        },
+        {
+          "text": "e",
+          "start": 11.172,
+          "end": 11.212
+        },
+        {
+          "text": "salse",
+          "start": 11.332,
+          "end": 11.752
+        },
+        {
+          "text": "salate.",
+          "start": 11.812,
+          "end": 12.212
+        }
+      ]
+    },
+    {
+      "start": 12.912,
+      "end": 16.453,
+      "text": "Scommetto che hai già pensato a una verdura, tipo gli spinaci.",
+      "words": [
+        {
+          "text": "Scommetto",
+          "start": 12.912,
+          "end": 13.452
+        },
+        {
+          "text": "che",
+          "start": 13.512,
+          "end": 13.592
+        },
+        {
+          "text": "hai",
+          "start": 13.632,
+          "end": 13.732
+        },
+        {
+          "text": "già",
+          "start": 13.792,
+          "end": 13.892
+        },
+        {
+          "text": "pensato",
+          "start": 13.972,
+          "end": 14.393
+        },
+        {
+          "text": "a",
+          "start": 14.433,
+          "end": 14.473
+        },
+        {
+          "text": "una",
+          "start": 14.513,
+          "end": 14.613
+        },
+        {
+          "text": "verdura,",
+          "start": 14.653,
+          "end": 15.093
+        },
+        {
+          "text": "tipo",
+          "start": 15.473,
+          "end": 15.753
+        },
+        {
+          "text": "gli",
+          "start": 15.773,
+          "end": 15.933
+        },
+        {
+          "text": "spinaci.",
+          "start": 15.973,
+          "end": 16.453
+        }
+      ]
+    },
+    {
+      "start": 17.033,
+      "end": 18.733,
+      "text": "È proprio così: è lo spinacio d'acqua.",
+      "words": [
+        {
+          "text": "È",
+          "start": 17.033,
+          "end": 17.073
+        },
+        {
+          "text": "proprio",
+          "start": 17.133,
+          "end": 17.393
+        },
+        {
+          "text": "così:",
+          "start": 17.433,
+          "end": 17.613
+        },
+        {
+          "text": "è",
+          "start": 17.793,
+          "end": 17.833
+        },
+        {
+          "text": "lo",
+          "start": 17.873,
+          "end": 17.953
+        },
+        {
+          "text": "spinacio",
+          "start": 18.013,
+          "end": 18.393
+        },
+        {
+          "text": "d'acqua.",
+          "start": 18.433,
+          "end": 18.733
+        }
+      ]
+    },
+    {
+      "start": 19.333,
+      "end": 24.873,
+      "text": "Hai usato l'ipotesi distribuzionale: parole con vicini simili hanno significati simili.",
+      "words": [
+        {
+          "text": "Hai",
+          "start": 19.333,
+          "end": 19.433
+        },
+        {
+          "text": "usato",
+          "start": 19.473,
+          "end": 19.713
+        },
+        {
+          "text": "l'ipotesi",
+          "start": 19.753,
+          "end": 20.253
+        },
+        {
+          "text": "distribuzionale:",
+          "start": 20.293,
+          "end": 21.173
+        },
+        {
+          "text": "parole",
+          "start": 21.593,
+          "end": 21.973
+        },
+        {
+          "text": "con",
+          "start": 22.053,
+          "end": 22.193
+        },
+        {
+          "text": "vicini",
+          "start": 22.253,
+          "end": 22.653
+        },
+        {
+          "text": "simili",
+          "start": 22.793,
+          "end": 23.173
+        },
+        {
+          "text": "hanno",
+          "start": 23.433,
+          "end": 23.693
+        },
+        {
+          "text": "significati",
+          "start": 23.793,
+          "end": 24.453
+        },
+        {
+          "text": "simili.",
+          "start": 24.533,
+          "end": 24.873
+        }
+      ]
+    },
+    {
+      "start": 25.654,
+      "end": 27.494,
+      "text": "I linguisti la scrissero negli anni cinquanta.",
+      "words": [
+        {
+          "text": "I",
+          "start": 25.654,
+          "end": 25.694
+        },
+        {
+          "text": "linguisti",
+          "start": 25.734,
+          "end": 26.054
+        },
+        {
+          "text": "la",
+          "start": 26.094,
+          "end": 26.154
+        },
+        {
+          "text": "scrissero",
+          "start": 26.194,
+          "end": 26.554
+        },
+        {
+          "text": "negli",
+          "start": 26.594,
+          "end": 26.754
+        },
+        {
+          "text": "anni",
+          "start": 26.774,
+          "end": 26.914
+        },
+        {
+          "text": "cinquanta.",
+          "start": 26.934,
+          "end": 27.494
+        }
+      ]
+    },
+    {
+      "start": 27.914,
+      "end": 29.834,
+      "text": "Oggi regge tutti i modelli linguistici.",
+      "words": [
+        {
+          "text": "Oggi",
+          "start": 27.914,
+          "end": 28.114
+        },
+        {
+          "text": "regge",
+          "start": 28.274,
+          "end": 28.494
+        },
+        {
+          "text": "tutti",
+          "start": 28.594,
+          "end": 28.874
+        },
+        {
+          "text": "i",
+          "start": 28.914,
+          "end": 28.954
+        },
+        {
+          "text": "modelli",
+          "start": 28.934,
+          "end": 29.234
+        },
+        {
+          "text": "linguistici.",
+          "start": 29.294,
+          "end": 29.834
+        }
+      ]
+    },
+    {
+      "start": 30.694,
+      "end": 34.174,
+      "text": "Per un computer, i vicini si contano o si imparano.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 30.694,
+          "end": 30.794
+        },
+        {
+          "text": "un",
+          "start": 30.834,
+          "end": 30.894
+        },
+        {
+          "text": "computer,",
+          "start": 30.914,
+          "end": 31.314
+        },
+        {
+          "text": "i",
+          "start": 31.454,
+          "end": 31.494
+        },
+        {
+          "text": "vicini",
+          "start": 31.534,
+          "end": 31.854
+        },
+        {
+          "text": "si",
+          "start": 32.114,
+          "end": 32.194
+        },
+        {
+          "text": "contano",
+          "start": 32.294,
+          "end": 32.854
+        },
+        {
+          "text": "o",
+          "start": 33.154,
+          "end": 33.194
+        },
+        {
+          "text": "si",
+          "start": 33.374,
+          "end": 33.474
+        },
+        {
+          "text": "imparano.",
+          "start": 33.574,
+          "end": 34.174
+        }
+      ]
+    },
+    {
+      "start": 34.814,
+      "end": 37.835,
+      "text": "Se li conti, ottieni vettori lunghissimi e pieni di zeri:",
+      "words": [
+        {
+          "text": "Se",
+          "start": 34.814,
+          "end": 34.874
+        },
+        {
+          "text": "li",
+          "start": 34.934,
+          "end": 34.974
+        },
+        {
+          "text": "conti,",
+          "start": 35.014,
+          "end": 35.294
+        },
+        {
+          "text": "ottieni",
+          "start": 35.434,
+          "end": 35.754
+        },
+        {
+          "text": "vettori",
+          "start": 35.794,
+          "end": 36.134
+        },
+        {
+          "text": "lunghissimi",
+          "start": 36.215,
+          "end": 36.915
+        },
+        {
+          "text": "e",
+          "start": 36.995,
+          "end": 37.035
+        },
+        {
+          "text": "pieni",
+          "start": 37.075,
+          "end": 37.295
+        },
+        {
+          "text": "di",
+          "start": 37.355,
+          "end": 37.435
+        },
+        {
+          "text": "zeri:",
+          "start": 37.535,
+          "end": 37.835
+        }
+      ]
+    },
+    {
+      "start": 38.235,
+      "end": 39.015,
+      "text": "oggi faremo questi.",
+      "words": [
+        {
+          "text": "oggi",
+          "start": 38.235,
+          "end": 38.415
+        },
+        {
+          "text": "faremo",
+          "start": 38.455,
+          "end": 38.695
+        },
+        {
+          "text": "questi.",
+          "start": 38.715,
+          "end": 39.015
+        }
+      ]
+    },
+    {
+      "start": 39.655,
+      "end": 43.395,
+      "text": "Se li impari, vettori corti e densi: prossimo capitolo.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 39.655,
+          "end": 39.715
+        },
+        {
+          "text": "li",
+          "start": 39.775,
+          "end": 39.835
+        },
+        {
+          "text": "impari,",
+          "start": 39.895,
+          "end": 40.315
+        },
+        {
+          "text": "vettori",
+          "start": 40.595,
+          "end": 40.895
+        },
+        {
+          "text": "corti",
+          "start": 40.995,
+          "end": 41.455
+        },
+        {
+          "text": "e",
+          "start": 41.695,
+          "end": 41.735
+        },
+        {
+          "text": "densi:",
+          "start": 41.835,
+          "end": 42.235
+        },
+        {
+          "text": "prossimo",
+          "start": 42.635,
+          "end": 42.975
+        },
+        {
+          "text": "capitolo.",
+          "start": 43.015,
+          "end": 43.395
+        }
+      ]
+    },
+    {
+      "start": 44.135,
+      "end": 46.455,
+      "text": "In tutti e due i casi, un vettore solo per parola:",
+      "words": [
+        {
+          "text": "In",
+          "start": 44.135,
+          "end": 44.195
+        },
+        {
+          "text": "tutti",
+          "start": 44.235,
+          "end": 44.415
+        },
+        {
+          "text": "e",
+          "start": 44.415,
+          "end": 44.455
+        },
+        {
+          "text": "due",
+          "start": 44.475,
+          "end": 44.575
+        },
+        {
+          "text": "i",
+          "start": 44.595,
+          "end": 44.635
+        },
+        {
+          "text": "casi,",
+          "start": 44.655,
+          "end": 44.935
+        },
+        {
+          "text": "un",
+          "start": 45.175,
+          "end": 45.255
+        },
+        {
+          "text": "vettore",
+          "start": 45.295,
+          "end": 45.655
+        },
+        {
+          "text": "solo",
+          "start": 45.715,
+          "end": 45.915
+        },
+        {
+          "text": "per",
+          "start": 45.935,
+          "end": 46.055
+        },
+        {
+          "text": "parola:",
+          "start": 46.115,
+          "end": 46.455
+        }
+      ]
+    },
+    {
+      "start": 46.955,
+      "end": 50.536,
+      "text": "topo e dispositivo finiscono mescolati nello stesso punto.",
+      "words": [
+        {
+          "text": "topo",
+          "start": 46.955,
+          "end": 47.236
+        },
+        {
+          "text": "e",
+          "start": 47.416,
+          "end": 47.456
+        },
+        {
+          "text": "dispositivo",
+          "start": 47.536,
+          "end": 48.196
+        },
+        {
+          "text": "finiscono",
+          "start": 48.296,
+          "end": 48.716
+        },
+        {
+          "text": "mescolati",
+          "start": 48.816,
+          "end": 49.556
+        },
+        {
+          "text": "nello",
+          "start": 49.616,
+          "end": 49.836
+        },
+        {
+          "text": "stesso",
+          "start": 49.896,
+          "end": 50.176
+        },
+        {
+          "text": "punto.",
+          "start": 50.216,
+          "end": 50.536
+        }
+      ]
+    },
+    {
+      "start": 50.996,
+      "end": 52.676,
+      "text": "Si chiamano embedding statici.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 50.996,
+          "end": 51.056
+        },
+        {
+          "text": "chiamano",
+          "start": 51.076,
+          "end": 51.356
+        },
+        {
+          "text": "embedding",
+          "start": 51.496,
+          "end": 52.016
+        },
+        {
+          "text": "statici.",
+          "start": 52.276,
+          "end": 52.676
+        }
+      ]
+    }
+  ]
+}

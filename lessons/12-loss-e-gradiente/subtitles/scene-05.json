@@ -1,0 +1,715 @@
+{
+  "duration": 52.4,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 4.602,
+      "text": "Predici, misura l'errore, calcola il gradiente, fai un passo,",
+      "words": [
+        {
+          "text": "Predici,",
+          "start": 0.02,
+          "end": 0.5
+        },
+        {
+          "text": "misura",
+          "start": 1.0,
+          "end": 1.321
+        },
+        {
+          "text": "l'errore,",
+          "start": 1.361,
+          "end": 1.861
+        },
+        {
+          "text": "calcola",
+          "start": 2.281,
+          "end": 2.661
+        },
+        {
+          "text": "il",
+          "start": 2.701,
+          "end": 2.761
+        },
+        {
+          "text": "gradiente,",
+          "start": 2.781,
+          "end": 3.361
+        },
+        {
+          "text": "fai",
+          "start": 3.741,
+          "end": 3.942
+        },
+        {
+          "text": "un",
+          "start": 4.022,
+          "end": 4.082
+        },
+        {
+          "text": "passo,",
+          "start": 4.202,
+          "end": 4.602
+        }
+      ]
+    },
+    {
+      "start": 5.002,
+      "end": 5.442,
+      "text": "ricomincia.",
+      "words": [
+        {
+          "text": "ricomincia.",
+          "start": 5.002,
+          "end": 5.442
+        }
+      ]
+    },
+    {
+      "start": 6.302,
+      "end": 12.445,
+      "text": "Questo ciclo, identico, addestra la regressione logistica di oggi e i modelli con centinaia di",
+      "words": [
+        {
+          "text": "Questo",
+          "start": 6.302,
+          "end": 6.523
+        },
+        {
+          "text": "ciclo,",
+          "start": 6.583,
+          "end": 6.963
+        },
+        {
+          "text": "identico,",
+          "start": 7.283,
+          "end": 7.963
+        },
+        {
+          "text": "addestra",
+          "start": 8.443,
+          "end": 8.863
+        },
+        {
+          "text": "la",
+          "start": 8.923,
+          "end": 8.983
+        },
+        {
+          "text": "regressione",
+          "start": 9.003,
+          "end": 9.424
+        },
+        {
+          "text": "logistica",
+          "start": 9.464,
+          "end": 9.904
+        },
+        {
+          "text": "di",
+          "start": 9.944,
+          "end": 10.024
+        },
+        {
+          "text": "oggi",
+          "start": 10.104,
+          "end": 10.364
+        },
+        {
+          "text": "e",
+          "start": 10.604,
+          "end": 10.644
+        },
+        {
+          "text": "i",
+          "start": 10.724,
+          "end": 10.764
+        },
+        {
+          "text": "modelli",
+          "start": 10.844,
+          "end": 11.264
+        },
+        {
+          "text": "con",
+          "start": 11.304,
+          "end": 11.464
+        },
+        {
+          "text": "centinaia",
+          "start": 11.564,
+          "end": 12.345
+        },
+        {
+          "text": "di",
+          "start": 12.385,
+          "end": 12.445
+        }
+      ]
+    },
+    {
+      "start": 12.485,
+      "end": 13.445,
+      "text": "miliardi di parametri.",
+      "words": [
+        {
+          "text": "miliardi",
+          "start": 12.485,
+          "end": 12.865
+        },
+        {
+          "text": "di",
+          "start": 12.905,
+          "end": 12.965
+        },
+        {
+          "text": "parametri.",
+          "start": 13.005,
+          "end": 13.445
+        }
+      ]
+    },
+    {
+      "start": 14.325,
+      "end": 17.227,
+      "text": "Cambia quello che c'è dentro la predizione, non il ciclo.",
+      "words": [
+        {
+          "text": "Cambia",
+          "start": 14.325,
+          "end": 14.566
+        },
+        {
+          "text": "quello",
+          "start": 14.706,
+          "end": 14.906
+        },
+        {
+          "text": "che",
+          "start": 14.946,
+          "end": 15.026
+        },
+        {
+          "text": "c'è",
+          "start": 15.106,
+          "end": 15.206
+        },
+        {
+          "text": "dentro",
+          "start": 15.306,
+          "end": 15.626
+        },
+        {
+          "text": "la",
+          "start": 15.666,
+          "end": 15.726
+        },
+        {
+          "text": "predizione,",
+          "start": 15.746,
+          "end": 16.346
+        },
+        {
+          "text": "non",
+          "start": 16.666,
+          "end": 16.786
+        },
+        {
+          "text": "il",
+          "start": 16.826,
+          "end": 16.886
+        },
+        {
+          "text": "ciclo.",
+          "start": 16.926,
+          "end": 17.227
+        }
+      ]
+    },
+    {
+      "start": 18.267,
+      "end": 22.649,
+      "text": "La loss è meno il logaritmo della probabilità data alla classe giusta.",
+      "words": [
+        {
+          "text": "La",
+          "start": 18.267,
+          "end": 18.347
+        },
+        {
+          "text": "loss",
+          "start": 18.387,
+          "end": 18.647
+        },
+        {
+          "text": "è",
+          "start": 19.007,
+          "end": 19.047
+        },
+        {
+          "text": "meno",
+          "start": 19.568,
+          "end": 19.888
+        },
+        {
+          "text": "il",
+          "start": 19.968,
+          "end": 20.048
+        },
+        {
+          "text": "logaritmo",
+          "start": 20.088,
+          "end": 20.608
+        },
+        {
+          "text": "della",
+          "start": 20.668,
+          "end": 20.808
+        },
+        {
+          "text": "probabilità",
+          "start": 20.828,
+          "end": 21.328
+        },
+        {
+          "text": "data",
+          "start": 21.588,
+          "end": 21.848
+        },
+        {
+          "text": "alla",
+          "start": 21.888,
+          "end": 22.008
+        },
+        {
+          "text": "classe",
+          "start": 22.048,
+          "end": 22.309
+        },
+        {
+          "text": "giusta.",
+          "start": 22.349,
+          "end": 22.649
+        }
+      ]
+    },
+    {
+      "start": 23.369,
+      "end": 26.11,
+      "text": "Il gradiente è errore per ingresso:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 23.369,
+          "end": 23.449
+        },
+        {
+          "text": "gradiente",
+          "start": 23.489,
+          "end": 24.009
+        },
+        {
+          "text": "è",
+          "start": 24.429,
+          "end": 24.469
+        },
+        {
+          "text": "errore",
+          "start": 24.83,
+          "end": 25.35
+        },
+        {
+          "text": "per",
+          "start": 25.45,
+          "end": 25.57
+        },
+        {
+          "text": "ingresso:",
+          "start": 25.61,
+          "end": 26.11
+        }
+      ]
+    },
+    {
+      "start": 26.73,
+      "end": 28.471,
+      "text": "se ti ricordi una cosa sola, ricorda questa.",
+      "words": [
+        {
+          "text": "se",
+          "start": 26.73,
+          "end": 26.81
+        },
+        {
+          "text": "ti",
+          "start": 26.85,
+          "end": 26.91
+        },
+        {
+          "text": "ricordi",
+          "start": 26.93,
+          "end": 27.21
+        },
+        {
+          "text": "una",
+          "start": 27.25,
+          "end": 27.35
+        },
+        {
+          "text": "cosa",
+          "start": 27.391,
+          "end": 27.551
+        },
+        {
+          "text": "sola,",
+          "start": 27.611,
+          "end": 27.791
+        },
+        {
+          "text": "ricorda",
+          "start": 27.831,
+          "end": 28.151
+        },
+        {
+          "text": "questa.",
+          "start": 28.191,
+          "end": 28.471
+        }
+      ]
+    },
+    {
+      "start": 29.571,
+      "end": 32.713,
+      "text": "La logistica ha una loss convessa, le reti no.",
+      "words": [
+        {
+          "text": "La",
+          "start": 29.571,
+          "end": 29.631
+        },
+        {
+          "text": "logistica",
+          "start": 29.671,
+          "end": 30.172
+        },
+        {
+          "text": "ha",
+          "start": 30.352,
+          "end": 30.412
+        },
+        {
+          "text": "una",
+          "start": 30.472,
+          "end": 30.612
+        },
+        {
+          "text": "loss",
+          "start": 30.652,
+          "end": 30.812
+        },
+        {
+          "text": "convessa,",
+          "start": 30.872,
+          "end": 31.392
+        },
+        {
+          "text": "le",
+          "start": 31.852,
+          "end": 31.932
+        },
+        {
+          "text": "reti",
+          "start": 31.972,
+          "end": 32.212
+        },
+        {
+          "text": "no.",
+          "start": 32.613,
+          "end": 32.713
+        }
+      ]
+    },
+    {
+      "start": 33.493,
+      "end": 35.133,
+      "text": "E con i mini-batch si fa la media.",
+      "words": [
+        {
+          "text": "E",
+          "start": 33.493,
+          "end": 33.533
+        },
+        {
+          "text": "con",
+          "start": 33.573,
+          "end": 33.693
+        },
+        {
+          "text": "i",
+          "start": 33.713,
+          "end": 33.753
+        },
+        {
+          "text": "mini-batch",
+          "start": 33.773,
+          "end": 34.273
+        },
+        {
+          "text": "si",
+          "start": 34.593,
+          "end": 34.673
+        },
+        {
+          "text": "fa",
+          "start": 34.713,
+          "end": 34.773
+        },
+        {
+          "text": "la",
+          "start": 34.813,
+          "end": 34.873
+        },
+        {
+          "text": "media.",
+          "start": 34.893,
+          "end": 35.133
+        }
+      ]
+    },
+    {
+      "start": 36.354,
+      "end": 37.855,
+      "text": "Finora le classi erano due.",
+      "words": [
+        {
+          "text": "Finora",
+          "start": 36.354,
+          "end": 36.694
+        },
+        {
+          "text": "le",
+          "start": 36.934,
+          "end": 37.014
+        },
+        {
+          "text": "classi",
+          "start": 37.034,
+          "end": 37.314
+        },
+        {
+          "text": "erano",
+          "start": 37.354,
+          "end": 37.594
+        },
+        {
+          "text": "due.",
+          "start": 37.654,
+          "end": 37.855
+        }
+      ]
+    },
+    {
+      "start": 38.615,
+      "end": 42.896,
+      "text": "Per il sentimento neutro ne servono tre, per le etichette grammaticali una ventina,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 38.615,
+          "end": 38.735
+        },
+        {
+          "text": "il",
+          "start": 38.755,
+          "end": 38.835
+        },
+        {
+          "text": "sentimento",
+          "start": 38.855,
+          "end": 39.295
+        },
+        {
+          "text": "neutro",
+          "start": 39.335,
+          "end": 39.635
+        },
+        {
+          "text": "ne",
+          "start": 39.675,
+          "end": 39.735
+        },
+        {
+          "text": "servono",
+          "start": 39.815,
+          "end": 40.135
+        },
+        {
+          "text": "tre,",
+          "start": 40.175,
+          "end": 40.315
+        },
+        {
+          "text": "per",
+          "start": 40.836,
+          "end": 40.976
+        },
+        {
+          "text": "le",
+          "start": 41.056,
+          "end": 41.136
+        },
+        {
+          "text": "etichette",
+          "start": 41.216,
+          "end": 41.596
+        },
+        {
+          "text": "grammaticali",
+          "start": 41.636,
+          "end": 42.236
+        },
+        {
+          "text": "una",
+          "start": 42.296,
+          "end": 42.416
+        },
+        {
+          "text": "ventina,",
+          "start": 42.436,
+          "end": 42.896
+        }
+      ]
+    },
+    {
+      "start": 43.337,
+      "end": 46.258,
+      "text": "per predire la prossima parola decine di migliaia.",
+      "words": [
+        {
+          "text": "per",
+          "start": 43.337,
+          "end": 43.457
+        },
+        {
+          "text": "predire",
+          "start": 43.497,
+          "end": 43.837
+        },
+        {
+          "text": "la",
+          "start": 43.897,
+          "end": 43.957
+        },
+        {
+          "text": "prossima",
+          "start": 43.977,
+          "end": 44.357
+        },
+        {
+          "text": "parola",
+          "start": 44.397,
+          "end": 44.737
+        },
+        {
+          "text": "decine",
+          "start": 44.977,
+          "end": 45.537
+        },
+        {
+          "text": "di",
+          "start": 45.618,
+          "end": 45.698
+        },
+        {
+          "text": "migliaia.",
+          "start": 45.758,
+          "end": 46.258
+        }
+      ]
+    },
+    {
+      "start": 47.038,
+      "end": 50.119,
+      "text": "La sigmoide non basta più, ma la sua sorella maggiore sì.",
+      "words": [
+        {
+          "text": "La",
+          "start": 47.038,
+          "end": 47.098
+        },
+        {
+          "text": "sigmoide",
+          "start": 47.158,
+          "end": 47.558
+        },
+        {
+          "text": "non",
+          "start": 47.618,
+          "end": 47.718
+        },
+        {
+          "text": "basta",
+          "start": 47.778,
+          "end": 48.018
+        },
+        {
+          "text": "più,",
+          "start": 48.058,
+          "end": 48.178
+        },
+        {
+          "text": "ma",
+          "start": 48.639,
+          "end": 48.699
+        },
+        {
+          "text": "la",
+          "start": 48.759,
+          "end": 48.799
+        },
+        {
+          "text": "sua",
+          "start": 48.859,
+          "end": 48.999
+        },
+        {
+          "text": "sorella",
+          "start": 49.059,
+          "end": 49.399
+        },
+        {
+          "text": "maggiore",
+          "start": 49.439,
+          "end": 49.839
+        },
+        {
+          "text": "sì.",
+          "start": 50.039,
+          "end": 50.119
+        }
+      ]
+    },
+    {
+      "start": 50.799,
+      "end": 51.9,
+      "text": "Si chiama softmax.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 50.799,
+          "end": 50.86
+        },
+        {
+          "text": "chiama",
+          "start": 50.9,
+          "end": 51.14
+        },
+        {
+          "text": "softmax.",
+          "start": 51.44,
+          "end": 51.9
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,739 @@
+{
+  "duration": 45.948,
+  "segments": [
+    {
+      "start": 0.702,
+      "end": 2.622,
+      "text": "Come misuro se due righe si somigliano?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 0.702,
+          "end": 0.882
+        },
+        {
+          "text": "misuro",
+          "start": 0.922,
+          "end": 1.262
+        },
+        {
+          "text": "se",
+          "start": 1.342,
+          "end": 1.422
+        },
+        {
+          "text": "due",
+          "start": 1.542,
+          "end": 1.702
+        },
+        {
+          "text": "righe",
+          "start": 1.762,
+          "end": 1.942
+        },
+        {
+          "text": "si",
+          "start": 2.002,
+          "end": 2.062
+        },
+        {
+          "text": "somigliano?",
+          "start": 2.122,
+          "end": 2.622
+        }
+      ]
+    },
+    {
+      "start": 3.282,
+      "end": 6.623,
+      "text": "Il prodotto scalare: moltiplichi posto per posto e sommi.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 3.282,
+          "end": 3.382
+        },
+        {
+          "text": "prodotto",
+          "start": 3.442,
+          "end": 3.822
+        },
+        {
+          "text": "scalare:",
+          "start": 3.862,
+          "end": 4.242
+        },
+        {
+          "text": "moltiplichi",
+          "start": 4.662,
+          "end": 5.162
+        },
+        {
+          "text": "posto",
+          "start": 5.262,
+          "end": 5.542
+        },
+        {
+          "text": "per",
+          "start": 5.562,
+          "end": 5.682
+        },
+        {
+          "text": "posto",
+          "start": 5.742,
+          "end": 6.042
+        },
+        {
+          "text": "e",
+          "start": 6.182,
+          "end": 6.222
+        },
+        {
+          "text": "sommi.",
+          "start": 6.322,
+          "end": 6.623
+        }
+      ]
+    },
+    {
+      "start": 7.203,
+      "end": 9.583,
+      "text": "È alto quando i valori grandi stanno nelle stesse colonne.",
+      "words": [
+        {
+          "text": "È",
+          "start": 7.203,
+          "end": 7.243
+        },
+        {
+          "text": "alto",
+          "start": 7.303,
+          "end": 7.483
+        },
+        {
+          "text": "quando",
+          "start": 7.523,
+          "end": 7.723
+        },
+        {
+          "text": "i",
+          "start": 7.743,
+          "end": 7.783
+        },
+        {
+          "text": "valori",
+          "start": 7.783,
+          "end": 8.043
+        },
+        {
+          "text": "grandi",
+          "start": 8.063,
+          "end": 8.403
+        },
+        {
+          "text": "stanno",
+          "start": 8.483,
+          "end": 8.723
+        },
+        {
+          "text": "nelle",
+          "start": 8.763,
+          "end": 8.923
+        },
+        {
+          "text": "stesse",
+          "start": 8.963,
+          "end": 9.203
+        },
+        {
+          "text": "colonne.",
+          "start": 9.223,
+          "end": 9.583
+        }
+      ]
+    },
+    {
+      "start": 10.043,
+      "end": 12.363,
+      "text": "Ma ha un difetto: i vettori lunghi vincono sempre,",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 10.043,
+          "end": 10.103
+        },
+        {
+          "text": "ha",
+          "start": 10.123,
+          "end": 10.183
+        },
+        {
+          "text": "un",
+          "start": 10.203,
+          "end": 10.263
+        },
+        {
+          "text": "difetto:",
+          "start": 10.283,
+          "end": 10.683
+        },
+        {
+          "text": "i",
+          "start": 11.023,
+          "end": 11.063
+        },
+        {
+          "text": "vettori",
+          "start": 11.083,
+          "end": 11.363
+        },
+        {
+          "text": "lunghi",
+          "start": 11.423,
+          "end": 11.643
+        },
+        {
+          "text": "vincono",
+          "start": 11.703,
+          "end": 11.983
+        },
+        {
+          "text": "sempre,",
+          "start": 12.043,
+          "end": 12.363
+        }
+      ]
+    },
+    {
+      "start": 12.783,
+      "end": 14.744,
+      "text": "e sono lunghi quelli delle parole frequenti.",
+      "words": [
+        {
+          "text": "e",
+          "start": 12.783,
+          "end": 12.823
+        },
+        {
+          "text": "sono",
+          "start": 12.923,
+          "end": 13.103
+        },
+        {
+          "text": "lunghi",
+          "start": 13.163,
+          "end": 13.404
+        },
+        {
+          "text": "quelli",
+          "start": 13.524,
+          "end": 13.804
+        },
+        {
+          "text": "delle",
+          "start": 13.844,
+          "end": 14.004
+        },
+        {
+          "text": "parole",
+          "start": 14.044,
+          "end": 14.264
+        },
+        {
+          "text": "frequenti.",
+          "start": 14.304,
+          "end": 14.744
+        }
+      ]
+    },
+    {
+      "start": 15.284,
+      "end": 16.824,
+      "text": "Allora dividi per le due lunghezze.",
+      "words": [
+        {
+          "text": "Allora",
+          "start": 15.284,
+          "end": 15.524
+        },
+        {
+          "text": "dividi",
+          "start": 15.584,
+          "end": 15.904
+        },
+        {
+          "text": "per",
+          "start": 15.944,
+          "end": 16.064
+        },
+        {
+          "text": "le",
+          "start": 16.124,
+          "end": 16.184
+        },
+        {
+          "text": "due",
+          "start": 16.224,
+          "end": 16.344
+        },
+        {
+          "text": "lunghezze.",
+          "start": 16.384,
+          "end": 16.824
+        }
+      ]
+    },
+    {
+      "start": 17.084,
+      "end": 18.884,
+      "text": "Quello che resta è il coseno dell'angolo.",
+      "words": [
+        {
+          "text": "Quello",
+          "start": 17.084,
+          "end": 17.264
+        },
+        {
+          "text": "che",
+          "start": 17.264,
+          "end": 17.344
+        },
+        {
+          "text": "resta",
+          "start": 17.404,
+          "end": 17.584
+        },
+        {
+          "text": "è",
+          "start": 17.724,
+          "end": 17.764
+        },
+        {
+          "text": "il",
+          "start": 17.824,
+          "end": 17.904
+        },
+        {
+          "text": "coseno",
+          "start": 17.984,
+          "end": 18.364
+        },
+        {
+          "text": "dell'angolo.",
+          "start": 18.404,
+          "end": 18.884
+        }
+      ]
+    },
+    {
+      "start": 19.344,
+      "end": 22.445,
+      "text": "Guarda il disegno: information è molto più lunga di digital,",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 19.344,
+          "end": 19.544
+        },
+        {
+          "text": "il",
+          "start": 19.584,
+          "end": 19.644
+        },
+        {
+          "text": "disegno:",
+          "start": 19.664,
+          "end": 19.984
+        },
+        {
+          "text": "information",
+          "start": 20.465,
+          "end": 21.005
+        },
+        {
+          "text": "è",
+          "start": 21.125,
+          "end": 21.165
+        },
+        {
+          "text": "molto",
+          "start": 21.285,
+          "end": 21.525
+        },
+        {
+          "text": "più",
+          "start": 21.565,
+          "end": 21.645
+        },
+        {
+          "text": "lunga",
+          "start": 21.705,
+          "end": 21.925
+        },
+        {
+          "text": "di",
+          "start": 21.965,
+          "end": 22.025
+        },
+        {
+          "text": "digital,",
+          "start": 22.065,
+          "end": 22.445
+        }
+      ]
+    },
+    {
+      "start": 22.765,
+      "end": 24.545,
+      "text": "ma puntano nella stessa direzione.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 22.765,
+          "end": 22.825
+        },
+        {
+          "text": "puntano",
+          "start": 22.985,
+          "end": 23.385
+        },
+        {
+          "text": "nella",
+          "start": 23.445,
+          "end": 23.645
+        },
+        {
+          "text": "stessa",
+          "start": 23.705,
+          "end": 23.985
+        },
+        {
+          "text": "direzione.",
+          "start": 24.025,
+          "end": 24.545
+        }
+      ]
+    },
+    {
+      "start": 25.025,
+      "end": 25.885,
+      "text": "Cherry punta altrove.",
+      "words": [
+        {
+          "text": "Cherry",
+          "start": 25.025,
+          "end": 25.265
+        },
+        {
+          "text": "punta",
+          "start": 25.325,
+          "end": 25.505
+        },
+        {
+          "text": "altrove.",
+          "start": 25.545,
+          "end": 25.885
+        }
+      ]
+    },
+    {
+      "start": 26.565,
+      "end": 30.186,
+      "text": "Con tre dimensioni vere, cherry e information hanno coseno quasi zero:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 26.565,
+          "end": 26.725
+        },
+        {
+          "text": "tre",
+          "start": 26.765,
+          "end": 26.885
+        },
+        {
+          "text": "dimensioni",
+          "start": 26.945,
+          "end": 27.346
+        },
+        {
+          "text": "vere,",
+          "start": 27.406,
+          "end": 27.666
+        },
+        {
+          "text": "cherry",
+          "start": 27.846,
+          "end": 28.126
+        },
+        {
+          "text": "e",
+          "start": 28.166,
+          "end": 28.206
+        },
+        {
+          "text": "information",
+          "start": 28.226,
+          "end": 28.806
+        },
+        {
+          "text": "hanno",
+          "start": 28.886,
+          "end": 29.086
+        },
+        {
+          "text": "coseno",
+          "start": 29.126,
+          "end": 29.426
+        },
+        {
+          "text": "quasi",
+          "start": 29.546,
+          "end": 29.806
+        },
+        {
+          "text": "zero:",
+          "start": 29.926,
+          "end": 30.186
+        }
+      ]
+    },
+    {
+      "start": 30.586,
+      "end": 31.606,
+      "text": "perpendicolari.",
+      "words": [
+        {
+          "text": "perpendicolari.",
+          "start": 30.586,
+          "end": 31.606
+        }
+      ]
+    },
+    {
+      "start": 32.146,
+      "end": 33.906,
+      "text": "Digital e information quasi uno.",
+      "words": [
+        {
+          "text": "Digital",
+          "start": 32.146,
+          "end": 32.566
+        },
+        {
+          "text": "e",
+          "start": 32.666,
+          "end": 32.706
+        },
+        {
+          "text": "information",
+          "start": 32.746,
+          "end": 33.266
+        },
+        {
+          "text": "quasi",
+          "start": 33.406,
+          "end": 33.686
+        },
+        {
+          "text": "uno.",
+          "start": 33.766,
+          "end": 33.906
+        }
+      ]
+    },
+    {
+      "start": 34.527,
+      "end": 36.907,
+      "text": "In generale il coseno va da meno uno a uno,",
+      "words": [
+        {
+          "text": "In",
+          "start": 34.527,
+          "end": 34.587
+        },
+        {
+          "text": "generale",
+          "start": 34.627,
+          "end": 34.987
+        },
+        {
+          "text": "il",
+          "start": 35.007,
+          "end": 35.067
+        },
+        {
+          "text": "coseno",
+          "start": 35.087,
+          "end": 35.387
+        },
+        {
+          "text": "va",
+          "start": 35.427,
+          "end": 35.507
+        },
+        {
+          "text": "da",
+          "start": 35.567,
+          "end": 35.647
+        },
+        {
+          "text": "meno",
+          "start": 35.787,
+          "end": 36.007
+        },
+        {
+          "text": "uno",
+          "start": 36.127,
+          "end": 36.327
+        },
+        {
+          "text": "a",
+          "start": 36.547,
+          "end": 36.587
+        },
+        {
+          "text": "uno,",
+          "start": 36.707,
+          "end": 36.907
+        }
+      ]
+    },
+    {
+      "start": 37.347,
+      "end": 39.267,
+      "text": "ma con i conteggi, che non sono mai negativi,",
+      "words": [
+        {
+          "text": "ma",
+          "start": 37.347,
+          "end": 37.407
+        },
+        {
+          "text": "con",
+          "start": 37.507,
+          "end": 37.607
+        },
+        {
+          "text": "i",
+          "start": 37.647,
+          "end": 37.687
+        },
+        {
+          "text": "conteggi,",
+          "start": 37.707,
+          "end": 38.207
+        },
+        {
+          "text": "che",
+          "start": 38.327,
+          "end": 38.407
+        },
+        {
+          "text": "non",
+          "start": 38.427,
+          "end": 38.527
+        },
+        {
+          "text": "sono",
+          "start": 38.547,
+          "end": 38.687
+        },
+        {
+          "text": "mai",
+          "start": 38.727,
+          "end": 38.827
+        },
+        {
+          "text": "negativi,",
+          "start": 38.847,
+          "end": 39.267
+        }
+      ]
+    },
+    {
+      "start": 39.467,
+      "end": 40.107,
+      "text": "parte da zero.",
+      "words": [
+        {
+          "text": "parte",
+          "start": 39.467,
+          "end": 39.687
+        },
+        {
+          "text": "da",
+          "start": 39.727,
+          "end": 39.787
+        },
+        {
+          "text": "zero.",
+          "start": 39.867,
+          "end": 40.107
+        }
+      ]
+    },
+    {
+      "start": 40.887,
+      "end": 45.448,
+      "text": "Attenzione: coseno zero vuol dire niente in comune, non significato opposto.",
+      "words": [
+        {
+          "text": "Attenzione:",
+          "start": 40.887,
+          "end": 41.508
+        },
+        {
+          "text": "coseno",
+          "start": 41.868,
+          "end": 42.148
+        },
+        {
+          "text": "zero",
+          "start": 42.208,
+          "end": 42.348
+        },
+        {
+          "text": "vuol",
+          "start": 42.388,
+          "end": 42.508
+        },
+        {
+          "text": "dire",
+          "start": 42.548,
+          "end": 42.708
+        },
+        {
+          "text": "niente",
+          "start": 42.868,
+          "end": 43.228
+        },
+        {
+          "text": "in",
+          "start": 43.268,
+          "end": 43.328
+        },
+        {
+          "text": "comune,",
+          "start": 43.368,
+          "end": 43.788
+        },
+        {
+          "text": "non",
+          "start": 44.148,
+          "end": 44.328
+        },
+        {
+          "text": "significato",
+          "start": 44.428,
+          "end": 44.988
+        },
+        {
+          "text": "opposto.",
+          "start": 45.028,
+          "end": 45.448
+        }
+      ]
+    }
+  ]
+}

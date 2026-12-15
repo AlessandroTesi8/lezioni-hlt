@@ -1,0 +1,795 @@
+{
+  "duration": 59.355,
+  "segments": [
+    {
+      "start": 0.63,
+      "end": 3.09,
+      "text": "Frase: the fans watch the race.",
+      "words": [
+        {
+          "text": "Frase:",
+          "start": 0.63,
+          "end": 0.97
+        },
+        {
+          "text": "the",
+          "start": 1.61,
+          "end": 1.69
+        },
+        {
+          "text": "fans",
+          "start": 1.77,
+          "end": 2.09
+        },
+        {
+          "text": "watch",
+          "start": 2.37,
+          "end": 2.59
+        },
+        {
+          "text": "the",
+          "start": 2.65,
+          "end": 2.71
+        },
+        {
+          "text": "race.",
+          "start": 2.77,
+          "end": 3.09
+        }
+      ]
+    },
+    {
+      "start": 4.29,
+      "end": 7.53,
+      "text": "A sinistra le transizioni, a destra le emissioni.",
+      "words": [
+        {
+          "text": "A",
+          "start": 4.29,
+          "end": 4.33
+        },
+        {
+          "text": "sinistra",
+          "start": 4.43,
+          "end": 4.85
+        },
+        {
+          "text": "le",
+          "start": 4.99,
+          "end": 5.05
+        },
+        {
+          "text": "transizioni,",
+          "start": 5.09,
+          "end": 5.75
+        },
+        {
+          "text": "a",
+          "start": 6.23,
+          "end": 6.2700000000000005
+        },
+        {
+          "text": "destra",
+          "start": 6.31,
+          "end": 6.65
+        },
+        {
+          "text": "le",
+          "start": 6.87,
+          "end": 6.95
+        },
+        {
+          "text": "emissioni.",
+          "start": 7.03,
+          "end": 7.53
+        }
+      ]
+    },
+    {
+      "start": 8.47,
+      "end": 11.931,
+      "text": "The può essere solo un determinante: uno per zero virgola due.",
+      "words": [
+        {
+          "text": "The",
+          "start": 8.47,
+          "end": 8.55
+        },
+        {
+          "text": "può",
+          "start": 8.77,
+          "end": 8.85
+        },
+        {
+          "text": "essere",
+          "start": 8.93,
+          "end": 9.171
+        },
+        {
+          "text": "solo",
+          "start": 9.251,
+          "end": 9.431
+        },
+        {
+          "text": "un",
+          "start": 9.471,
+          "end": 9.551
+        },
+        {
+          "text": "determinante:",
+          "start": 9.571,
+          "end": 10.191
+        },
+        {
+          "text": "uno",
+          "start": 10.691,
+          "end": 10.871
+        },
+        {
+          "text": "per",
+          "start": 11.031,
+          "end": 11.171
+        },
+        {
+          "text": "zero",
+          "start": 11.271,
+          "end": 11.431
+        },
+        {
+          "text": "virgola",
+          "start": 11.471,
+          "end": 11.751
+        },
+        {
+          "text": "due.",
+          "start": 11.791,
+          "end": 11.931
+        }
+      ]
+    },
+    {
+      "start": 12.891,
+      "end": 16.511,
+      "text": "Fans come nome: zero virgola due, per zero virgola nove,",
+      "words": [
+        {
+          "text": "Fans",
+          "start": 12.891,
+          "end": 13.191
+        },
+        {
+          "text": "come",
+          "start": 13.671,
+          "end": 13.831
+        },
+        {
+          "text": "nome:",
+          "start": 13.891,
+          "end": 14.111
+        },
+        {
+          "text": "zero",
+          "start": 14.531,
+          "end": 14.691
+        },
+        {
+          "text": "virgola",
+          "start": 14.731,
+          "end": 15.051
+        },
+        {
+          "text": "due,",
+          "start": 15.111,
+          "end": 15.311
+        },
+        {
+          "text": "per",
+          "start": 15.551,
+          "end": 15.671
+        },
+        {
+          "text": "zero",
+          "start": 15.751,
+          "end": 15.911
+        },
+        {
+          "text": "virgola",
+          "start": 15.951,
+          "end": 16.251
+        },
+        {
+          "text": "nove,",
+          "start": 16.311,
+          "end": 16.511
+        }
+      ]
+    },
+    {
+      "start": 16.671,
+      "end": 17.571,
+      "text": "per zero virgola uno.",
+      "words": [
+        {
+          "text": "per",
+          "start": 16.671,
+          "end": 16.791
+        },
+        {
+          "text": "zero",
+          "start": 16.871,
+          "end": 17.031
+        },
+        {
+          "text": "virgola",
+          "start": 17.071,
+          "end": 17.371
+        },
+        {
+          "text": "uno.",
+          "start": 17.451,
+          "end": 17.571
+        }
+      ]
+    },
+    {
+      "start": 17.971,
+      "end": 18.891,
+      "text": "Diciotto millesimi.",
+      "words": [
+        {
+          "text": "Diciotto",
+          "start": 17.971,
+          "end": 18.391
+        },
+        {
+          "text": "millesimi.",
+          "start": 18.431,
+          "end": 18.891
+        }
+      ]
+    },
+    {
+      "start": 19.451,
+      "end": 21.112,
+      "text": "Come verbo, quattro millesimi.",
+      "words": [
+        {
+          "text": "Come",
+          "start": 19.451,
+          "end": 19.611
+        },
+        {
+          "text": "verbo,",
+          "start": 19.651,
+          "end": 19.911
+        },
+        {
+          "text": "quattro",
+          "start": 20.272,
+          "end": 20.612
+        },
+        {
+          "text": "millesimi.",
+          "start": 20.652,
+          "end": 21.112
+        }
+      ]
+    },
+    {
+      "start": 22.212,
+      "end": 22.492,
+      "text": "Watch.",
+      "words": [
+        {
+          "text": "Watch.",
+          "start": 22.212,
+          "end": 22.492
+        }
+      ]
+    },
+    {
+      "start": 23.232,
+      "end": 26.472,
+      "text": "Come nome, arrivando da nome: due virgola sette millesimi.",
+      "words": [
+        {
+          "text": "Come",
+          "start": 23.232,
+          "end": 23.372
+        },
+        {
+          "text": "nome,",
+          "start": 23.452,
+          "end": 23.652
+        },
+        {
+          "text": "arrivando",
+          "start": 23.872,
+          "end": 24.352
+        },
+        {
+          "text": "da",
+          "start": 24.432,
+          "end": 24.492
+        },
+        {
+          "text": "nome:",
+          "start": 24.572,
+          "end": 24.852
+        },
+        {
+          "text": "due",
+          "start": 25.152,
+          "end": 25.332
+        },
+        {
+          "text": "virgola",
+          "start": 25.372,
+          "end": 25.672
+        },
+        {
+          "text": "sette",
+          "start": 25.732,
+          "end": 25.952
+        },
+        {
+          "text": "millesimi.",
+          "start": 25.992,
+          "end": 26.472
+        }
+      ]
+    },
+    {
+      "start": 27.052,
+      "end": 27.992,
+      "text": "Come verbo: la metà.",
+      "words": [
+        {
+          "text": "Come",
+          "start": 27.052,
+          "end": 27.192
+        },
+        {
+          "text": "verbo:",
+          "start": 27.252,
+          "end": 27.492
+        },
+        {
+          "text": "la",
+          "start": 27.692,
+          "end": 27.752
+        },
+        {
+          "text": "metà.",
+          "start": 27.792,
+          "end": 27.992
+        }
+      ]
+    },
+    {
+      "start": 28.972,
+      "end": 30.372,
+      "text": "Se scegliessi qui, diresti nome.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 28.972,
+          "end": 29.052
+        },
+        {
+          "text": "scegliessi",
+          "start": 29.092,
+          "end": 29.512
+        },
+        {
+          "text": "qui,",
+          "start": 29.572,
+          "end": 29.692
+        },
+        {
+          "text": "diresti",
+          "start": 29.792,
+          "end": 30.132
+        },
+        {
+          "text": "nome.",
+          "start": 30.172,
+          "end": 30.372
+        }
+      ]
+    },
+    {
+      "start": 30.872,
+      "end": 32.153,
+      "text": "Ma aspetta la parola dopo.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 30.872,
+          "end": 30.952
+        },
+        {
+          "text": "aspetta",
+          "start": 31.032,
+          "end": 31.493
+        },
+        {
+          "text": "la",
+          "start": 31.533,
+          "end": 31.593
+        },
+        {
+          "text": "parola",
+          "start": 31.633,
+          "end": 31.893
+        },
+        {
+          "text": "dopo.",
+          "start": 31.933,
+          "end": 32.153
+        }
+      ]
+    },
+    {
+      "start": 32.793,
+      "end": 34.673,
+      "text": "Di nuovo the, solo determinante.",
+      "words": [
+        {
+          "text": "Di",
+          "start": 32.793,
+          "end": 32.853
+        },
+        {
+          "text": "nuovo",
+          "start": 32.893,
+          "end": 33.093
+        },
+        {
+          "text": "the,",
+          "start": 33.273,
+          "end": 33.373
+        },
+        {
+          "text": "solo",
+          "start": 33.793,
+          "end": 34.013
+        },
+        {
+          "text": "determinante.",
+          "start": 34.053,
+          "end": 34.673
+        }
+      ]
+    },
+    {
+      "start": 35.373,
+      "end": 39.133,
+      "text": "Da nome a determinante la transizione vale zero: quella strada è morta.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 35.373,
+          "end": 35.453
+        },
+        {
+          "text": "nome",
+          "start": 35.533,
+          "end": 35.773
+        },
+        {
+          "text": "a",
+          "start": 35.833,
+          "end": 35.873
+        },
+        {
+          "text": "determinante",
+          "start": 35.893,
+          "end": 36.493
+        },
+        {
+          "text": "la",
+          "start": 36.533,
+          "end": 36.593
+        },
+        {
+          "text": "transizione",
+          "start": 36.613,
+          "end": 37.093
+        },
+        {
+          "text": "vale",
+          "start": 37.133,
+          "end": 37.293
+        },
+        {
+          "text": "zero:",
+          "start": 37.373,
+          "end": 37.653
+        },
+        {
+          "text": "quella",
+          "start": 38.053,
+          "end": 38.233
+        },
+        {
+          "text": "strada",
+          "start": 38.273,
+          "end": 38.533
+        },
+        {
+          "text": "è",
+          "start": 38.693,
+          "end": 38.733
+        },
+        {
+          "text": "morta.",
+          "start": 38.813,
+          "end": 39.133
+        }
+      ]
+    },
+    {
+      "start": 39.893,
+      "end": 41.493,
+      "text": "L'unica che passa è quella del verbo.",
+      "words": [
+        {
+          "text": "L'unica",
+          "start": 39.893,
+          "end": 40.233
+        },
+        {
+          "text": "che",
+          "start": 40.273,
+          "end": 40.353
+        },
+        {
+          "text": "passa",
+          "start": 40.413,
+          "end": 40.653
+        },
+        {
+          "text": "è",
+          "start": 40.693,
+          "end": 40.733
+        },
+        {
+          "text": "quella",
+          "start": 40.773,
+          "end": 41.033
+        },
+        {
+          "text": "del",
+          "start": 41.073,
+          "end": 41.173
+        },
+        {
+          "text": "verbo.",
+          "start": 41.213,
+          "end": 41.493
+        }
+      ]
+    },
+    {
+      "start": 42.454,
+      "end": 45.594,
+      "text": "E race chiude come nome, tre volte più probabile del verbo.",
+      "words": [
+        {
+          "text": "E",
+          "start": 42.454,
+          "end": 42.494
+        },
+        {
+          "text": "race",
+          "start": 42.614,
+          "end": 42.914
+        },
+        {
+          "text": "chiude",
+          "start": 43.074,
+          "end": 43.294
+        },
+        {
+          "text": "come",
+          "start": 43.334,
+          "end": 43.494
+        },
+        {
+          "text": "nome,",
+          "start": 43.534,
+          "end": 43.754
+        },
+        {
+          "text": "tre",
+          "start": 44.174,
+          "end": 44.314
+        },
+        {
+          "text": "volte",
+          "start": 44.394,
+          "end": 44.634
+        },
+        {
+          "text": "più",
+          "start": 44.654,
+          "end": 44.754
+        },
+        {
+          "text": "probabile",
+          "start": 44.774,
+          "end": 45.194
+        },
+        {
+          "text": "del",
+          "start": 45.214,
+          "end": 45.314
+        },
+        {
+          "text": "verbo.",
+          "start": 45.354,
+          "end": 45.594
+        }
+      ]
+    },
+    {
+      "start": 46.654,
+      "end": 51.214,
+      "text": "Segui i puntatori all'indietro, e leggi: determinante, nome, verbo,",
+      "words": [
+        {
+          "text": "Segui",
+          "start": 46.654,
+          "end": 46.934
+        },
+        {
+          "text": "i",
+          "start": 46.974,
+          "end": 47.014
+        },
+        {
+          "text": "puntatori",
+          "start": 47.034,
+          "end": 47.434
+        },
+        {
+          "text": "all'indietro,",
+          "start": 47.474,
+          "end": 47.994
+        },
+        {
+          "text": "e",
+          "start": 48.034,
+          "end": 48.074
+        },
+        {
+          "text": "leggi:",
+          "start": 48.114,
+          "end": 48.354
+        },
+        {
+          "text": "determinante,",
+          "start": 48.814,
+          "end": 49.634
+        },
+        {
+          "text": "nome,",
+          "start": 50.094,
+          "end": 50.394
+        },
+        {
+          "text": "verbo,",
+          "start": 50.874,
+          "end": 51.214
+        }
+      ]
+    },
+    {
+      "start": 51.614,
+      "end": 52.934,
+      "text": "determinante, nome.",
+      "words": [
+        {
+          "text": "determinante,",
+          "start": 51.614,
+          "end": 52.274
+        },
+        {
+          "text": "nome.",
+          "start": 52.694,
+          "end": 52.934
+        }
+      ]
+    },
+    {
+      "start": 54.375,
+      "end": 56.035,
+      "text": "Questa è la lezione di Viterbi:",
+      "words": [
+        {
+          "text": "Questa",
+          "start": 54.375,
+          "end": 54.695
+        },
+        {
+          "text": "è",
+          "start": 54.975,
+          "end": 55.015
+        },
+        {
+          "text": "la",
+          "start": 55.075,
+          "end": 55.135
+        },
+        {
+          "text": "lezione",
+          "start": 55.175,
+          "end": 55.535
+        },
+        {
+          "text": "di",
+          "start": 55.575,
+          "end": 55.615
+        },
+        {
+          "text": "Viterbi:",
+          "start": 55.655,
+          "end": 56.035
+        }
+      ]
+    },
+    {
+      "start": 56.635,
+      "end": 58.855,
+      "text": "non decidere mai prima di aver visto la fine.",
+      "words": [
+        {
+          "text": "non",
+          "start": 56.635,
+          "end": 56.775
+        },
+        {
+          "text": "decidere",
+          "start": 56.795,
+          "end": 57.215
+        },
+        {
+          "text": "mai",
+          "start": 57.315,
+          "end": 57.575
+        },
+        {
+          "text": "prima",
+          "start": 57.795,
+          "end": 58.015
+        },
+        {
+          "text": "di",
+          "start": 58.055,
+          "end": 58.095
+        },
+        {
+          "text": "aver",
+          "start": 58.135,
+          "end": 58.275
+        },
+        {
+          "text": "visto",
+          "start": 58.315,
+          "end": 58.515
+        },
+        {
+          "text": "la",
+          "start": 58.555,
+          "end": 58.615
+        },
+        {
+          "text": "fine.",
+          "start": 58.635,
+          "end": 58.855
+        }
+      ]
+    }
+  ]
+}

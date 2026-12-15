@@ -1,0 +1,842 @@
+{
+  "duration": 55.356,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 4.421,
+      "text": "Le etichette si influenzano fra vicine: dopo un articolo è raro trovare un verbo.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 0.04,
+          "end": 0.08
+        },
+        {
+          "text": "etichette",
+          "start": 0.14,
+          "end": 0.6
+        },
+        {
+          "text": "si",
+          "start": 0.7,
+          "end": 0.76
+        },
+        {
+          "text": "influenzano",
+          "start": 0.84,
+          "end": 1.42
+        },
+        {
+          "text": "fra",
+          "start": 1.46,
+          "end": 1.56
+        },
+        {
+          "text": "vicine:",
+          "start": 1.6,
+          "end": 2.0
+        },
+        {
+          "text": "dopo",
+          "start": 2.52,
+          "end": 2.7
+        },
+        {
+          "text": "un",
+          "start": 2.76,
+          "end": 2.82
+        },
+        {
+          "text": "articolo",
+          "start": 2.86,
+          "end": 3.281
+        },
+        {
+          "text": "è",
+          "start": 3.341,
+          "end": 3.3810000000000002
+        },
+        {
+          "text": "raro",
+          "start": 3.461,
+          "end": 3.701
+        },
+        {
+          "text": "trovare",
+          "start": 3.741,
+          "end": 4.001
+        },
+        {
+          "text": "un",
+          "start": 4.021,
+          "end": 4.081
+        },
+        {
+          "text": "verbo.",
+          "start": 4.121,
+          "end": 4.421
+        }
+      ]
+    },
+    {
+      "start": 5.661,
+      "end": 7.501,
+      "text": "Per modellarlo partiamo dal meteo.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 5.661,
+          "end": 5.781
+        },
+        {
+          "text": "modellarlo",
+          "start": 5.821,
+          "end": 6.381
+        },
+        {
+          "text": "partiamo",
+          "start": 6.601,
+          "end": 6.961
+        },
+        {
+          "text": "dal",
+          "start": 7.021,
+          "end": 7.141
+        },
+        {
+          "text": "meteo.",
+          "start": 7.181,
+          "end": 7.501
+        }
+      ]
+    },
+    {
+      "start": 8.021,
+      "end": 12.142,
+      "text": "Tre stati, e una tabella che dice con che probabilità si passa dall'uno all'altro.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 8.021,
+          "end": 8.141
+        },
+        {
+          "text": "stati,",
+          "start": 8.221,
+          "end": 8.581
+        },
+        {
+          "text": "e",
+          "start": 8.882,
+          "end": 8.922
+        },
+        {
+          "text": "una",
+          "start": 8.962,
+          "end": 9.082
+        },
+        {
+          "text": "tabella",
+          "start": 9.102,
+          "end": 9.402
+        },
+        {
+          "text": "che",
+          "start": 9.442,
+          "end": 9.522
+        },
+        {
+          "text": "dice",
+          "start": 9.582,
+          "end": 9.802
+        },
+        {
+          "text": "con",
+          "start": 9.902,
+          "end": 10.042
+        },
+        {
+          "text": "che",
+          "start": 10.122,
+          "end": 10.222
+        },
+        {
+          "text": "probabilità",
+          "start": 10.282,
+          "end": 10.842
+        },
+        {
+          "text": "si",
+          "start": 11.022,
+          "end": 11.082
+        },
+        {
+          "text": "passa",
+          "start": 11.142,
+          "end": 11.382
+        },
+        {
+          "text": "dall'uno",
+          "start": 11.422,
+          "end": 11.682
+        },
+        {
+          "text": "all'altro.",
+          "start": 11.702,
+          "end": 12.142
+        }
+      ]
+    },
+    {
+      "start": 13.062,
+      "end": 15.443,
+      "text": "Ogni riga somma a uno, perché domani un tempo ci sarà.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 13.062,
+          "end": 13.262
+        },
+        {
+          "text": "riga",
+          "start": 13.322,
+          "end": 13.542
+        },
+        {
+          "text": "somma",
+          "start": 13.622,
+          "end": 13.862
+        },
+        {
+          "text": "a",
+          "start": 13.902,
+          "end": 13.942
+        },
+        {
+          "text": "uno,",
+          "start": 13.962,
+          "end": 14.122
+        },
+        {
+          "text": "perché",
+          "start": 14.162,
+          "end": 14.363
+        },
+        {
+          "text": "domani",
+          "start": 14.423,
+          "end": 14.683
+        },
+        {
+          "text": "un",
+          "start": 14.723,
+          "end": 14.783
+        },
+        {
+          "text": "tempo",
+          "start": 14.823,
+          "end": 15.083
+        },
+        {
+          "text": "ci",
+          "start": 15.143,
+          "end": 15.223
+        },
+        {
+          "text": "sarà.",
+          "start": 15.263,
+          "end": 15.443
+        }
+      ]
+    },
+    {
+      "start": 16.163,
+      "end": 18.303,
+      "text": "E una distribuzione iniziale, pi greco.",
+      "words": [
+        {
+          "text": "E",
+          "start": 16.163,
+          "end": 16.203
+        },
+        {
+          "text": "una",
+          "start": 16.283,
+          "end": 16.383
+        },
+        {
+          "text": "distribuzione",
+          "start": 16.423,
+          "end": 17.003
+        },
+        {
+          "text": "iniziale,",
+          "start": 17.043,
+          "end": 17.563
+        },
+        {
+          "text": "pi",
+          "start": 17.903,
+          "end": 17.963
+        },
+        {
+          "text": "greco.",
+          "start": 18.023,
+          "end": 18.303
+        }
+      ]
+    },
+    {
+      "start": 19.103,
+      "end": 23.044,
+      "text": "L'ipotesi è quella che già conosci: il domani dipende solo dall'oggi.",
+      "words": [
+        {
+          "text": "L'ipotesi",
+          "start": 19.103,
+          "end": 19.523
+        },
+        {
+          "text": "è",
+          "start": 19.683,
+          "end": 19.723
+        },
+        {
+          "text": "quella",
+          "start": 19.783,
+          "end": 20.003
+        },
+        {
+          "text": "che",
+          "start": 20.043,
+          "end": 20.104
+        },
+        {
+          "text": "già",
+          "start": 20.144,
+          "end": 20.224
+        },
+        {
+          "text": "conosci:",
+          "start": 20.284,
+          "end": 20.684
+        },
+        {
+          "text": "il",
+          "start": 21.104,
+          "end": 21.204
+        },
+        {
+          "text": "domani",
+          "start": 21.244,
+          "end": 21.584
+        },
+        {
+          "text": "dipende",
+          "start": 21.804,
+          "end": 22.184
+        },
+        {
+          "text": "solo",
+          "start": 22.284,
+          "end": 22.544
+        },
+        {
+          "text": "dall'oggi.",
+          "start": 22.584,
+          "end": 23.044
+        }
+      ]
+    },
+    {
+      "start": 24.364,
+      "end": 25.624,
+      "text": "Quattro giorni caldi di fila:",
+      "words": [
+        {
+          "text": "Quattro",
+          "start": 24.364,
+          "end": 24.644
+        },
+        {
+          "text": "giorni",
+          "start": 24.704,
+          "end": 24.944
+        },
+        {
+          "text": "caldi",
+          "start": 25.004,
+          "end": 25.224
+        },
+        {
+          "text": "di",
+          "start": 25.264,
+          "end": 25.324
+        },
+        {
+          "text": "fila:",
+          "start": 25.364,
+          "end": 25.624
+        }
+      ]
+    },
+    {
+      "start": 26.185,
+      "end": 29.845,
+      "text": "zero virgola uno per partire, poi tre volte zero virgola sei.",
+      "words": [
+        {
+          "text": "zero",
+          "start": 26.185,
+          "end": 26.445
+        },
+        {
+          "text": "virgola",
+          "start": 26.485,
+          "end": 26.825
+        },
+        {
+          "text": "uno",
+          "start": 26.885,
+          "end": 27.025
+        },
+        {
+          "text": "per",
+          "start": 27.065,
+          "end": 27.185
+        },
+        {
+          "text": "partire,",
+          "start": 27.225,
+          "end": 27.725
+        },
+        {
+          "text": "poi",
+          "start": 28.025,
+          "end": 28.205
+        },
+        {
+          "text": "tre",
+          "start": 28.445,
+          "end": 28.565
+        },
+        {
+          "text": "volte",
+          "start": 28.665,
+          "end": 28.965
+        },
+        {
+          "text": "zero",
+          "start": 29.045,
+          "end": 29.225
+        },
+        {
+          "text": "virgola",
+          "start": 29.265,
+          "end": 29.565
+        },
+        {
+          "text": "sei.",
+          "start": 29.625,
+          "end": 29.845
+        }
+      ]
+    },
+    {
+      "start": 30.445,
+      "end": 31.045,
+      "text": "Due per cento.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 30.445,
+          "end": 30.585
+        },
+        {
+          "text": "per",
+          "start": 30.605,
+          "end": 30.705
+        },
+        {
+          "text": "cento.",
+          "start": 30.745,
+          "end": 31.045
+        }
+      ]
+    },
+    {
+      "start": 32.306,
+      "end": 36.746,
+      "text": "Freddo, caldo, freddo, caldo: trenta volte meno, anche se il freddo è il punto di",
+      "words": [
+        {
+          "text": "Freddo,",
+          "start": 32.306,
+          "end": 32.706
+        },
+        {
+          "text": "caldo,",
+          "start": 32.746,
+          "end": 33.126
+        },
+        {
+          "text": "freddo,",
+          "start": 33.166,
+          "end": 33.446
+        },
+        {
+          "text": "caldo:",
+          "start": 33.486,
+          "end": 33.906
+        },
+        {
+          "text": "trenta",
+          "start": 34.286,
+          "end": 34.666
+        },
+        {
+          "text": "volte",
+          "start": 34.706,
+          "end": 34.946
+        },
+        {
+          "text": "meno,",
+          "start": 34.986,
+          "end": 35.186
+        },
+        {
+          "text": "anche",
+          "start": 35.566,
+          "end": 35.746
+        },
+        {
+          "text": "se",
+          "start": 35.786,
+          "end": 35.846
+        },
+        {
+          "text": "il",
+          "start": 35.886,
+          "end": 35.946
+        },
+        {
+          "text": "freddo",
+          "start": 35.966,
+          "end": 36.246
+        },
+        {
+          "text": "è",
+          "start": 36.286,
+          "end": 36.326
+        },
+        {
+          "text": "il",
+          "start": 36.366,
+          "end": 36.426
+        },
+        {
+          "text": "punto",
+          "start": 36.466,
+          "end": 36.666
+        },
+        {
+          "text": "di",
+          "start": 36.686,
+          "end": 36.746
+        }
+      ]
+    },
+    {
+      "start": 36.766,
+      "end": 37.807,
+      "text": "partenza più probabile.",
+      "words": [
+        {
+          "text": "partenza",
+          "start": 36.766,
+          "end": 37.146
+        },
+        {
+          "text": "più",
+          "start": 37.206,
+          "end": 37.287
+        },
+        {
+          "text": "probabile.",
+          "start": 37.327,
+          "end": 37.807
+        }
+      ]
+    },
+    {
+      "start": 38.667,
+      "end": 39.987,
+      "text": "Che cosa ha imparato il modello?",
+      "words": [
+        {
+          "text": "Che",
+          "start": 38.667,
+          "end": 38.747
+        },
+        {
+          "text": "cosa",
+          "start": 38.807,
+          "end": 38.967
+        },
+        {
+          "text": "ha",
+          "start": 38.967,
+          "end": 39.047
+        },
+        {
+          "text": "imparato",
+          "start": 39.067,
+          "end": 39.487
+        },
+        {
+          "text": "il",
+          "start": 39.527,
+          "end": 39.587
+        },
+        {
+          "text": "modello?",
+          "start": 39.607,
+          "end": 39.987
+        }
+      ]
+    },
+    {
+      "start": 40.547,
+      "end": 42.667,
+      "text": "Che il tempo è pigro, e tende a restare com'è.",
+      "words": [
+        {
+          "text": "Che",
+          "start": 40.547,
+          "end": 40.647
+        },
+        {
+          "text": "il",
+          "start": 40.687,
+          "end": 40.727
+        },
+        {
+          "text": "tempo",
+          "start": 40.767,
+          "end": 40.987
+        },
+        {
+          "text": "è",
+          "start": 41.047,
+          "end": 41.087
+        },
+        {
+          "text": "pigro,",
+          "start": 41.107,
+          "end": 41.407
+        },
+        {
+          "text": "e",
+          "start": 41.687,
+          "end": 41.727
+        },
+        {
+          "text": "tende",
+          "start": 41.807,
+          "end": 42.027
+        },
+        {
+          "text": "a",
+          "start": 42.067,
+          "end": 42.107
+        },
+        {
+          "text": "restare",
+          "start": 42.147,
+          "end": 42.447
+        },
+        {
+          "text": "com'è.",
+          "start": 42.467,
+          "end": 42.667
+        }
+      ]
+    },
+    {
+      "start": 43.508,
+      "end": 46.108,
+      "text": "E se al posto di caldo e freddo metti delle parole,",
+      "words": [
+        {
+          "text": "E",
+          "start": 43.508,
+          "end": 43.548
+        },
+        {
+          "text": "se",
+          "start": 43.668,
+          "end": 43.728
+        },
+        {
+          "text": "al",
+          "start": 43.788,
+          "end": 43.868
+        },
+        {
+          "text": "posto",
+          "start": 43.928,
+          "end": 44.188
+        },
+        {
+          "text": "di",
+          "start": 44.248,
+          "end": 44.308
+        },
+        {
+          "text": "caldo",
+          "start": 44.388,
+          "end": 44.708
+        },
+        {
+          "text": "e",
+          "start": 44.728,
+          "end": 44.768
+        },
+        {
+          "text": "freddo",
+          "start": 44.828,
+          "end": 45.128
+        },
+        {
+          "text": "metti",
+          "start": 45.228,
+          "end": 45.468
+        },
+        {
+          "text": "delle",
+          "start": 45.508,
+          "end": 45.688
+        },
+        {
+          "text": "parole,",
+          "start": 45.728,
+          "end": 46.108
+        }
+      ]
+    },
+    {
+      "start": 46.588,
+      "end": 50.209,
+      "text": "riconosci l'oggetto: è il modello a bigrammi del capitolo sette.",
+      "words": [
+        {
+          "text": "riconosci",
+          "start": 46.588,
+          "end": 47.008
+        },
+        {
+          "text": "l'oggetto:",
+          "start": 47.048,
+          "end": 47.468
+        },
+        {
+          "text": "è",
+          "start": 47.928,
+          "end": 47.968
+        },
+        {
+          "text": "il",
+          "start": 48.068,
+          "end": 48.148
+        },
+        {
+          "text": "modello",
+          "start": 48.208,
+          "end": 48.568
+        },
+        {
+          "text": "a",
+          "start": 48.608,
+          "end": 48.648
+        },
+        {
+          "text": "bigrammi",
+          "start": 48.728,
+          "end": 49.269
+        },
+        {
+          "text": "del",
+          "start": 49.329,
+          "end": 49.449
+        },
+        {
+          "text": "capitolo",
+          "start": 49.489,
+          "end": 49.869
+        },
+        {
+          "text": "sette.",
+          "start": 49.909,
+          "end": 50.209
+        }
+      ]
+    },
+    {
+      "start": 50.989,
+      "end": 54.53,
+      "text": "Adesso facciamo un passo in più, e nascondiamo gli stati.",
+      "words": [
+        {
+          "text": "Adesso",
+          "start": 50.989,
+          "end": 51.249
+        },
+        {
+          "text": "facciamo",
+          "start": 51.529,
+          "end": 51.849
+        },
+        {
+          "text": "un",
+          "start": 51.889,
+          "end": 51.949
+        },
+        {
+          "text": "passo",
+          "start": 52.049,
+          "end": 52.349
+        },
+        {
+          "text": "in",
+          "start": 52.409,
+          "end": 52.469
+        },
+        {
+          "text": "più,",
+          "start": 52.529,
+          "end": 52.669
+        },
+        {
+          "text": "e",
+          "start": 53.029,
+          "end": 53.069
+        },
+        {
+          "text": "nascondiamo",
+          "start": 53.189,
+          "end": 53.949
+        },
+        {
+          "text": "gli",
+          "start": 53.989,
+          "end": 54.129
+        },
+        {
+          "text": "stati.",
+          "start": 54.189,
+          "end": 54.53
+        }
+      ]
+    }
+  ]
+}

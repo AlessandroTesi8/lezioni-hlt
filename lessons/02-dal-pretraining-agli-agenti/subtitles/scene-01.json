@@ -1,0 +1,807 @@
+{
+  "duration": 54.685,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.86,
+      "text": "Predire la parola dopo non è un'idea di ieri.",
+      "words": [
+        {
+          "text": "Predire",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "text": "la",
+          "start": 0.6,
+          "end": 0.66
+        },
+        {
+          "text": "parola",
+          "start": 0.72,
+          "end": 1.0
+        },
+        {
+          "text": "dopo",
+          "start": 1.06,
+          "end": 1.38
+        },
+        {
+          "text": "non",
+          "start": 1.8,
+          "end": 1.94
+        },
+        {
+          "text": "è",
+          "start": 1.98,
+          "end": 2.02
+        },
+        {
+          "text": "un'idea",
+          "start": 2.06,
+          "end": 2.38
+        },
+        {
+          "text": "di",
+          "start": 2.42,
+          "end": 2.5
+        },
+        {
+          "text": "ieri.",
+          "start": 2.56,
+          "end": 2.86
+        }
+      ]
+    },
+    {
+      "start": 3.46,
+      "end": 7.061,
+      "text": "Negli anni cinquanta Claude Shannon gioca già a indovinare la lettera successiva,",
+      "words": [
+        {
+          "text": "Negli",
+          "start": 3.46,
+          "end": 3.6
+        },
+        {
+          "text": "anni",
+          "start": 3.62,
+          "end": 3.74
+        },
+        {
+          "text": "cinquanta",
+          "start": 3.76,
+          "end": 4.18
+        },
+        {
+          "text": "Claude",
+          "start": 4.26,
+          "end": 4.5
+        },
+        {
+          "text": "Shannon",
+          "start": 4.54,
+          "end": 4.88
+        },
+        {
+          "text": "gioca",
+          "start": 5.08,
+          "end": 5.3
+        },
+        {
+          "text": "già",
+          "start": 5.4,
+          "end": 5.481
+        },
+        {
+          "text": "a",
+          "start": 5.541,
+          "end": 5.581
+        },
+        {
+          "text": "indovinare",
+          "start": 5.601,
+          "end": 6.061
+        },
+        {
+          "text": "la",
+          "start": 6.121,
+          "end": 6.1610000000000005
+        },
+        {
+          "text": "lettera",
+          "start": 6.201,
+          "end": 6.461
+        },
+        {
+          "text": "successiva,",
+          "start": 6.521,
+          "end": 7.061
+        }
+      ]
+    },
+    {
+      "start": 7.621,
+      "end": 12.441,
+      "text": "nascono le prime reti neurali, e qualcuno propone che il significato di una parola stia",
+      "words": [
+        {
+          "text": "nascono",
+          "start": 7.621,
+          "end": 8.041
+        },
+        {
+          "text": "le",
+          "start": 8.121,
+          "end": 8.201
+        },
+        {
+          "text": "prime",
+          "start": 8.281,
+          "end": 8.681
+        },
+        {
+          "text": "reti",
+          "start": 8.761,
+          "end": 8.941
+        },
+        {
+          "text": "neurali,",
+          "start": 8.981,
+          "end": 9.441
+        },
+        {
+          "text": "e",
+          "start": 9.761,
+          "end": 9.801
+        },
+        {
+          "text": "qualcuno",
+          "start": 9.841,
+          "end": 10.121
+        },
+        {
+          "text": "propone",
+          "start": 10.161,
+          "end": 10.501
+        },
+        {
+          "text": "che",
+          "start": 10.881,
+          "end": 10.961
+        },
+        {
+          "text": "il",
+          "start": 11.021,
+          "end": 11.101
+        },
+        {
+          "text": "significato",
+          "start": 11.141,
+          "end": 11.721
+        },
+        {
+          "text": "di",
+          "start": 11.761,
+          "end": 11.801
+        },
+        {
+          "text": "una",
+          "start": 11.821,
+          "end": 11.921
+        },
+        {
+          "text": "parola",
+          "start": 11.961,
+          "end": 12.221
+        },
+        {
+          "text": "stia",
+          "start": 12.261,
+          "end": 12.441
+        }
+      ]
+    },
+    {
+      "start": 12.521,
+      "end": 13.441,
+      "text": "nel suo contesto.",
+      "words": [
+        {
+          "text": "nel",
+          "start": 12.521,
+          "end": 12.661
+        },
+        {
+          "text": "suo",
+          "start": 12.721,
+          "end": 12.841
+        },
+        {
+          "text": "contesto.",
+          "start": 12.901,
+          "end": 13.441
+        }
+      ]
+    },
+    {
+      "start": 13.921,
+      "end": 15.201,
+      "text": "Gli ingredienti ci sono tutti.",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 13.921,
+          "end": 14.021
+        },
+        {
+          "text": "ingredienti",
+          "start": 14.041,
+          "end": 14.501
+        },
+        {
+          "text": "ci",
+          "start": 14.621,
+          "end": 14.701
+        },
+        {
+          "text": "sono",
+          "start": 14.741,
+          "end": 14.901
+        },
+        {
+          "text": "tutti.",
+          "start": 14.941,
+          "end": 15.201
+        }
+      ]
+    },
+    {
+      "start": 16.361,
+      "end": 17.682,
+      "text": "Poi arriva la svolta simbolica.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 16.361,
+          "end": 16.502
+        },
+        {
+          "text": "arriva",
+          "start": 16.542,
+          "end": 16.762
+        },
+        {
+          "text": "la",
+          "start": 16.802,
+          "end": 16.842
+        },
+        {
+          "text": "svolta",
+          "start": 16.862,
+          "end": 17.122
+        },
+        {
+          "text": "simbolica.",
+          "start": 17.162,
+          "end": 17.682
+        }
+      ]
+    },
+    {
+      "start": 18.342,
+      "end": 22.662,
+      "text": "Chomsky critica i modelli statistici, Minsky e Papert criticano le reti neurali,",
+      "words": [
+        {
+          "text": "Chomsky",
+          "start": 18.342,
+          "end": 18.682
+        },
+        {
+          "text": "critica",
+          "start": 18.802,
+          "end": 19.202
+        },
+        {
+          "text": "i",
+          "start": 19.262,
+          "end": 19.302
+        },
+        {
+          "text": "modelli",
+          "start": 19.322,
+          "end": 19.602
+        },
+        {
+          "text": "statistici,",
+          "start": 19.642,
+          "end": 20.222
+        },
+        {
+          "text": "Minsky",
+          "start": 20.582,
+          "end": 20.942
+        },
+        {
+          "text": "e",
+          "start": 21.002,
+          "end": 21.042
+        },
+        {
+          "text": "Papert",
+          "start": 21.062,
+          "end": 21.382
+        },
+        {
+          "text": "criticano",
+          "start": 21.422,
+          "end": 21.902
+        },
+        {
+          "text": "le",
+          "start": 21.942,
+          "end": 22.002
+        },
+        {
+          "text": "reti",
+          "start": 22.022,
+          "end": 22.202
+        },
+        {
+          "text": "neurali,",
+          "start": 22.222,
+          "end": 22.662
+        }
+      ]
+    },
+    {
+      "start": 23.062,
+      "end": 27.062,
+      "text": "e per venticinque anni si lavora con grammatiche e regole scritte a mano.",
+      "words": [
+        {
+          "text": "e",
+          "start": 23.062,
+          "end": 23.102
+        },
+        {
+          "text": "per",
+          "start": 23.202,
+          "end": 23.322
+        },
+        {
+          "text": "venticinque",
+          "start": 23.442,
+          "end": 24.102
+        },
+        {
+          "text": "anni",
+          "start": 24.162,
+          "end": 24.422
+        },
+        {
+          "text": "si",
+          "start": 24.662,
+          "end": 24.742
+        },
+        {
+          "text": "lavora",
+          "start": 24.782,
+          "end": 25.042
+        },
+        {
+          "text": "con",
+          "start": 25.082,
+          "end": 25.222
+        },
+        {
+          "text": "grammatiche",
+          "start": 25.282,
+          "end": 25.882
+        },
+        {
+          "text": "e",
+          "start": 26.022,
+          "end": 26.062
+        },
+        {
+          "text": "regole",
+          "start": 26.142,
+          "end": 26.382
+        },
+        {
+          "text": "scritte",
+          "start": 26.422,
+          "end": 26.742
+        },
+        {
+          "text": "a",
+          "start": 26.782,
+          "end": 26.822
+        },
+        {
+          "text": "mano.",
+          "start": 26.842,
+          "end": 27.062
+        }
+      ]
+    },
+    {
+      "start": 28.063,
+      "end": 33.563,
+      "text": "L'empirismo ritorna dalla porta del riconoscimento vocale: in IBM Jelinek usa gli n-grammi,",
+      "words": [
+        {
+          "text": "L'empirismo",
+          "start": 28.063,
+          "end": 28.703
+        },
+        {
+          "text": "ritorna",
+          "start": 28.763,
+          "end": 29.103
+        },
+        {
+          "text": "dalla",
+          "start": 29.143,
+          "end": 29.323
+        },
+        {
+          "text": "porta",
+          "start": 29.363,
+          "end": 29.603
+        },
+        {
+          "text": "del",
+          "start": 29.643,
+          "end": 29.743
+        },
+        {
+          "text": "riconoscimento",
+          "start": 29.783,
+          "end": 30.443
+        },
+        {
+          "text": "vocale:",
+          "start": 30.483,
+          "end": 30.863
+        },
+        {
+          "text": "in",
+          "start": 31.363,
+          "end": 31.463
+        },
+        {
+          "text": "IBM",
+          "start": 31.483,
+          "end": 31.823
+        },
+        {
+          "text": "Jelinek",
+          "start": 32.063,
+          "end": 32.443
+        },
+        {
+          "text": "usa",
+          "start": 32.503,
+          "end": 32.703
+        },
+        {
+          "text": "gli",
+          "start": 32.783,
+          "end": 32.903
+        },
+        {
+          "text": "n-grammi,",
+          "start": 33.063,
+          "end": 33.563
+        }
+      ]
+    },
+    {
+      "start": 33.883,
+      "end": 35.943,
+      "text": "e conia il termine modello linguistico.",
+      "words": [
+        {
+          "text": "e",
+          "start": 33.883,
+          "end": 33.923
+        },
+        {
+          "text": "conia",
+          "start": 33.943,
+          "end": 34.183
+        },
+        {
+          "text": "il",
+          "start": 34.203,
+          "end": 34.263
+        },
+        {
+          "text": "termine",
+          "start": 34.283,
+          "end": 34.643
+        },
+        {
+          "text": "modello",
+          "start": 34.743,
+          "end": 35.203
+        },
+        {
+          "text": "linguistico.",
+          "start": 35.263,
+          "end": 35.943
+        }
+      ]
+    },
+    {
+      "start": 36.703,
+      "end": 40.844,
+      "text": "Torna la backpropagation, nel duemilatré il primo modello linguistico neurale,",
+      "words": [
+        {
+          "text": "Torna",
+          "start": 36.703,
+          "end": 36.963
+        },
+        {
+          "text": "la",
+          "start": 37.023,
+          "end": 37.083
+        },
+        {
+          "text": "backpropagation,",
+          "start": 37.143,
+          "end": 37.903
+        },
+        {
+          "text": "nel",
+          "start": 38.404,
+          "end": 38.544
+        },
+        {
+          "text": "duemilatré",
+          "start": 38.564,
+          "end": 38.964
+        },
+        {
+          "text": "il",
+          "start": 39.144,
+          "end": 39.224
+        },
+        {
+          "text": "primo",
+          "start": 39.324,
+          "end": 39.584
+        },
+        {
+          "text": "modello",
+          "start": 39.624,
+          "end": 39.904
+        },
+        {
+          "text": "linguistico",
+          "start": 39.944,
+          "end": 40.424
+        },
+        {
+          "text": "neurale,",
+          "start": 40.444,
+          "end": 40.844
+        }
+      ]
+    },
+    {
+      "start": 41.264,
+      "end": 43.224,
+      "text": "nel duemiladiciassette il transformer.",
+      "words": [
+        {
+          "text": "nel",
+          "start": 41.264,
+          "end": 41.384
+        },
+        {
+          "text": "duemiladiciassette",
+          "start": 41.424,
+          "end": 42.204
+        },
+        {
+          "text": "il",
+          "start": 42.364,
+          "end": 42.444
+        },
+        {
+          "text": "transformer.",
+          "start": 42.504,
+          "end": 43.224
+        }
+      ]
+    },
+    {
+      "start": 43.784,
+      "end": 46.904,
+      "text": "Dal duemiladiciannove il gesto che conosci: scrivi una domanda,",
+      "words": [
+        {
+          "text": "Dal",
+          "start": 43.784,
+          "end": 43.904
+        },
+        {
+          "text": "duemiladiciannove",
+          "start": 43.924,
+          "end": 44.624
+        },
+        {
+          "text": "il",
+          "start": 44.784,
+          "end": 44.864
+        },
+        {
+          "text": "gesto",
+          "start": 44.884,
+          "end": 45.124
+        },
+        {
+          "text": "che",
+          "start": 45.164,
+          "end": 45.244
+        },
+        {
+          "text": "conosci:",
+          "start": 45.284,
+          "end": 45.664
+        },
+        {
+          "text": "scrivi",
+          "start": 46.144,
+          "end": 46.404
+        },
+        {
+          "text": "una",
+          "start": 46.444,
+          "end": 46.544
+        },
+        {
+          "text": "domanda,",
+          "start": 46.584,
+          "end": 46.904
+        }
+      ]
+    },
+    {
+      "start": 47.044,
+      "end": 49.004,
+      "text": "e lasci che il modello predica la risposta.",
+      "words": [
+        {
+          "text": "e",
+          "start": 47.044,
+          "end": 47.084
+        },
+        {
+          "text": "lasci",
+          "start": 47.124,
+          "end": 47.344
+        },
+        {
+          "text": "che",
+          "start": 47.384,
+          "end": 47.464
+        },
+        {
+          "text": "il",
+          "start": 47.504,
+          "end": 47.564
+        },
+        {
+          "text": "modello",
+          "start": 47.604,
+          "end": 47.964
+        },
+        {
+          "text": "predica",
+          "start": 48.024,
+          "end": 48.404
+        },
+        {
+          "text": "la",
+          "start": 48.444,
+          "end": 48.504
+        },
+        {
+          "text": "risposta.",
+          "start": 48.524,
+          "end": 49.004
+        }
+      ]
+    },
+    {
+      "start": 49.545,
+      "end": 50.405,
+      "text": "È un cambio di mestiere.",
+      "words": [
+        {
+          "text": "È",
+          "start": 49.545,
+          "end": 49.585
+        },
+        {
+          "text": "un",
+          "start": 49.605,
+          "end": 49.685
+        },
+        {
+          "text": "cambio",
+          "start": 49.705,
+          "end": 49.925
+        },
+        {
+          "text": "di",
+          "start": 49.945,
+          "end": 50.005
+        },
+        {
+          "text": "mestiere.",
+          "start": 50.025,
+          "end": 50.405
+        }
+      ]
+    },
+    {
+      "start": 50.785,
+      "end": 54.185,
+      "text": "Prima il testo si analizzava, adesso soprattutto si genera.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 50.785,
+          "end": 50.965
+        },
+        {
+          "text": "il",
+          "start": 51.005,
+          "end": 51.065
+        },
+        {
+          "text": "testo",
+          "start": 51.085,
+          "end": 51.305
+        },
+        {
+          "text": "si",
+          "start": 51.425,
+          "end": 51.485
+        },
+        {
+          "text": "analizzava,",
+          "start": 51.525,
+          "end": 52.165
+        },
+        {
+          "text": "adesso",
+          "start": 52.525,
+          "end": 52.805
+        },
+        {
+          "text": "soprattutto",
+          "start": 52.925,
+          "end": 53.645
+        },
+        {
+          "text": "si",
+          "start": 53.705,
+          "end": 53.785
+        },
+        {
+          "text": "genera.",
+          "start": 53.865,
+          "end": 54.185
+        }
+      ]
+    }
+  ]
+}

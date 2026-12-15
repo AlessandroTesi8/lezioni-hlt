@@ -1,0 +1,953 @@
+{
+  "duration": 62.34,
+  "segments": [
+    {
+      "start": 0.954,
+      "end": 3.454,
+      "text": "Abbiamo parlato di corpus come se fossero neutri.",
+      "words": [
+        {
+          "text": "Abbiamo",
+          "start": 0.954,
+          "end": 1.194
+        },
+        {
+          "text": "parlato",
+          "start": 1.234,
+          "end": 1.534
+        },
+        {
+          "text": "di",
+          "start": 1.554,
+          "end": 1.614
+        },
+        {
+          "text": "corpus",
+          "start": 1.694,
+          "end": 2.215
+        },
+        {
+          "text": "come",
+          "start": 2.374,
+          "end": 2.514
+        },
+        {
+          "text": "se",
+          "start": 2.554,
+          "end": 2.614
+        },
+        {
+          "text": "fossero",
+          "start": 2.654,
+          "end": 3.014
+        },
+        {
+          "text": "neutri.",
+          "start": 3.054,
+          "end": 3.454
+        }
+      ]
+    },
+    {
+      "start": 3.934,
+      "end": 5.055,
+      "text": "Non lo sono mai.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 3.934,
+          "end": 4.094
+        },
+        {
+          "text": "lo",
+          "start": 4.154,
+          "end": 4.234
+        },
+        {
+          "text": "sono",
+          "start": 4.294,
+          "end": 4.534
+        },
+        {
+          "text": "mai.",
+          "start": 4.814,
+          "end": 5.055
+        }
+      ]
+    },
+    {
+      "start": 5.675,
+      "end": 8.375,
+      "text": "Ogni testo l'ha scritto qualcuno, in una certa lingua,",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 5.675,
+          "end": 5.835
+        },
+        {
+          "text": "testo",
+          "start": 5.895,
+          "end": 6.235
+        },
+        {
+          "text": "l'ha",
+          "start": 6.316,
+          "end": 6.415
+        },
+        {
+          "text": "scritto",
+          "start": 6.435,
+          "end": 6.715
+        },
+        {
+          "text": "qualcuno,",
+          "start": 6.755,
+          "end": 7.316
+        },
+        {
+          "text": "in",
+          "start": 7.475,
+          "end": 7.555
+        },
+        {
+          "text": "una",
+          "start": 7.596,
+          "end": 7.695
+        },
+        {
+          "text": "certa",
+          "start": 7.735,
+          "end": 7.975
+        },
+        {
+          "text": "lingua,",
+          "start": 8.035,
+          "end": 8.375
+        }
+      ]
+    },
+    {
+      "start": 8.475,
+      "end": 10.735,
+      "text": "in una certa varietà, in un certo momento.",
+      "words": [
+        {
+          "text": "in",
+          "start": 8.475,
+          "end": 8.535
+        },
+        {
+          "text": "una",
+          "start": 8.555,
+          "end": 8.675
+        },
+        {
+          "text": "certa",
+          "start": 8.715,
+          "end": 8.975
+        },
+        {
+          "text": "varietà,",
+          "start": 9.015,
+          "end": 9.355
+        },
+        {
+          "text": "in",
+          "start": 9.835,
+          "end": 9.915
+        },
+        {
+          "text": "un",
+          "start": 9.935,
+          "end": 9.995
+        },
+        {
+          "text": "certo",
+          "start": 10.015,
+          "end": 10.255
+        },
+        {
+          "text": "momento.",
+          "start": 10.316,
+          "end": 10.735
+        }
+      ]
+    },
+    {
+      "start": 11.555,
+      "end": 15.075,
+      "text": "Nell'inglese afroamericano I don't può diventare iont,",
+      "words": [
+        {
+          "text": "Nell'inglese",
+          "start": 11.555,
+          "end": 11.995
+        },
+        {
+          "text": "afroamericano",
+          "start": 12.135,
+          "end": 12.816
+        },
+        {
+          "text": "I",
+          "start": 13.456,
+          "end": 13.496
+        },
+        {
+          "text": "don't",
+          "start": 13.555,
+          "end": 13.855
+        },
+        {
+          "text": "può",
+          "start": 14.075,
+          "end": 14.155
+        },
+        {
+          "text": "diventare",
+          "start": 14.215,
+          "end": 14.655
+        },
+        {
+          "text": "iont,",
+          "start": 14.816,
+          "end": 15.075
+        }
+      ]
+    },
+    {
+      "start": 15.635,
+      "end": 16.935,
+      "text": "e già la divisione in parole cambia.",
+      "words": [
+        {
+          "text": "e",
+          "start": 15.635,
+          "end": 15.675
+        },
+        {
+          "text": "già",
+          "start": 15.715,
+          "end": 15.795
+        },
+        {
+          "text": "la",
+          "start": 15.835,
+          "end": 15.895
+        },
+        {
+          "text": "divisione",
+          "start": 15.915,
+          "end": 16.255
+        },
+        {
+          "text": "in",
+          "start": 16.295,
+          "end": 16.335
+        },
+        {
+          "text": "parole",
+          "start": 16.355,
+          "end": 16.596
+        },
+        {
+          "text": "cambia.",
+          "start": 16.615,
+          "end": 16.935
+        }
+      ]
+    },
+    {
+      "start": 17.596,
+      "end": 20.556,
+      "text": "Moltissimi parlanti mescolano due lingue nella stessa frase.",
+      "words": [
+        {
+          "text": "Moltissimi",
+          "start": 17.596,
+          "end": 18.096
+        },
+        {
+          "text": "parlanti",
+          "start": 18.156,
+          "end": 18.636
+        },
+        {
+          "text": "mescolano",
+          "start": 18.676,
+          "end": 19.116
+        },
+        {
+          "text": "due",
+          "start": 19.197,
+          "end": 19.376
+        },
+        {
+          "text": "lingue",
+          "start": 19.436,
+          "end": 19.736
+        },
+        {
+          "text": "nella",
+          "start": 19.776,
+          "end": 19.936
+        },
+        {
+          "text": "stessa",
+          "start": 19.956,
+          "end": 20.176
+        },
+        {
+          "text": "frase.",
+          "start": 20.216,
+          "end": 20.556
+        }
+      ]
+    },
+    {
+      "start": 21.156,
+      "end": 23.456,
+      "text": "Un modello addestrato solo su giornali si perderà.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 21.156,
+          "end": 21.216
+        },
+        {
+          "text": "modello",
+          "start": 21.256,
+          "end": 21.516
+        },
+        {
+          "text": "addestrato",
+          "start": 21.556,
+          "end": 22.036
+        },
+        {
+          "text": "solo",
+          "start": 22.116,
+          "end": 22.276
+        },
+        {
+          "text": "su",
+          "start": 22.337,
+          "end": 22.396
+        },
+        {
+          "text": "giornali",
+          "start": 22.476,
+          "end": 22.896
+        },
+        {
+          "text": "si",
+          "start": 23.056,
+          "end": 23.136
+        },
+        {
+          "text": "perderà.",
+          "start": 23.176,
+          "end": 23.456
+        }
+      ]
+    },
+    {
+      "start": 24.337,
+      "end": 28.916,
+      "text": "Per questo si scrive un datasheet, una carta d'identità del corpus.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 24.337,
+          "end": 24.476
+        },
+        {
+          "text": "questo",
+          "start": 24.536,
+          "end": 25.016
+        },
+        {
+          "text": "si",
+          "start": 25.337,
+          "end": 25.396
+        },
+        {
+          "text": "scrive",
+          "start": 25.456,
+          "end": 25.736
+        },
+        {
+          "text": "un",
+          "start": 25.816,
+          "end": 25.896
+        },
+        {
+          "text": "datasheet,",
+          "start": 25.956,
+          "end": 26.576
+        },
+        {
+          "text": "una",
+          "start": 27.056,
+          "end": 27.176
+        },
+        {
+          "text": "carta",
+          "start": 27.276,
+          "end": 27.636
+        },
+        {
+          "text": "d'identità",
+          "start": 27.676,
+          "end": 28.216
+        },
+        {
+          "text": "del",
+          "start": 28.276,
+          "end": 28.396
+        },
+        {
+          "text": "corpus.",
+          "start": 28.456,
+          "end": 28.916
+        }
+      ]
+    },
+    {
+      "start": 29.496,
+      "end": 30.497,
+      "text": "Perché è stato raccolto.",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 29.496,
+          "end": 29.716
+        },
+        {
+          "text": "è",
+          "start": 29.756,
+          "end": 29.796
+        },
+        {
+          "text": "stato",
+          "start": 29.796,
+          "end": 29.976
+        },
+        {
+          "text": "raccolto.",
+          "start": 30.016,
+          "end": 30.497
+        }
+      ]
+    },
+    {
+      "start": 31.137,
+      "end": 32.837,
+      "text": "In che situazione è nato il testo.",
+      "words": [
+        {
+          "text": "In",
+          "start": 31.137,
+          "end": 31.218
+        },
+        {
+          "text": "che",
+          "start": 31.237,
+          "end": 31.317
+        },
+        {
+          "text": "situazione",
+          "start": 31.377,
+          "end": 31.957
+        },
+        {
+          "text": "è",
+          "start": 32.017,
+          "end": 32.058
+        },
+        {
+          "text": "nato",
+          "start": 32.137,
+          "end": 32.317
+        },
+        {
+          "text": "il",
+          "start": 32.357,
+          "end": 32.417
+        },
+        {
+          "text": "testo.",
+          "start": 32.497,
+          "end": 32.837
+        }
+      ]
+    },
+    {
+      "start": 33.297,
+      "end": 34.438,
+      "text": "In quale varietà di lingua.",
+      "words": [
+        {
+          "text": "In",
+          "start": 33.297,
+          "end": 33.377
+        },
+        {
+          "text": "quale",
+          "start": 33.417,
+          "end": 33.617
+        },
+        {
+          "text": "varietà",
+          "start": 33.677,
+          "end": 33.957
+        },
+        {
+          "text": "di",
+          "start": 34.017,
+          "end": 34.078
+        },
+        {
+          "text": "lingua.",
+          "start": 34.117,
+          "end": 34.438
+        }
+      ]
+    },
+    {
+      "start": 34.897,
+      "end": 35.757,
+      "text": "Chi erano gli autori.",
+      "words": [
+        {
+          "text": "Chi",
+          "start": 34.897,
+          "end": 34.977
+        },
+        {
+          "text": "erano",
+          "start": 34.997,
+          "end": 35.218
+        },
+        {
+          "text": "gli",
+          "start": 35.237,
+          "end": 35.337
+        },
+        {
+          "text": "autori.",
+          "start": 35.377,
+          "end": 35.757
+        }
+      ]
+    },
+    {
+      "start": 36.218,
+      "end": 38.438,
+      "text": "Come è stato campionato, e con quale consenso.",
+      "words": [
+        {
+          "text": "Come",
+          "start": 36.218,
+          "end": 36.357
+        },
+        {
+          "text": "è",
+          "start": 36.377,
+          "end": 36.418
+        },
+        {
+          "text": "stato",
+          "start": 36.417,
+          "end": 36.617
+        },
+        {
+          "text": "campionato,",
+          "start": 36.657,
+          "end": 37.218
+        },
+        {
+          "text": "e",
+          "start": 37.497,
+          "end": 37.537
+        },
+        {
+          "text": "con",
+          "start": 37.557,
+          "end": 37.657
+        },
+        {
+          "text": "quale",
+          "start": 37.697,
+          "end": 37.857
+        },
+        {
+          "text": "consenso.",
+          "start": 37.877,
+          "end": 38.438
+        }
+      ]
+    },
+    {
+      "start": 38.957,
+      "end": 39.817,
+      "text": "Chi lo ha annotato.",
+      "words": [
+        {
+          "text": "Chi",
+          "start": 38.957,
+          "end": 39.057
+        },
+        {
+          "text": "lo",
+          "start": 39.117,
+          "end": 39.177
+        },
+        {
+          "text": "ha",
+          "start": 39.197,
+          "end": 39.257
+        },
+        {
+          "text": "annotato.",
+          "start": 39.277,
+          "end": 39.817
+        }
+      ]
+    },
+    {
+      "start": 40.297,
+      "end": 41.218,
+      "text": "E chi può usarlo.",
+      "words": [
+        {
+          "text": "E",
+          "start": 40.297,
+          "end": 40.338
+        },
+        {
+          "text": "chi",
+          "start": 40.417,
+          "end": 40.557
+        },
+        {
+          "text": "può",
+          "start": 40.637,
+          "end": 40.718
+        },
+        {
+          "text": "usarlo.",
+          "start": 40.797,
+          "end": 41.218
+        }
+      ]
+    },
+    {
+      "start": 42.157,
+      "end": 45.438,
+      "text": "Un esercizio tipico è assegnare un fatto alla sezione giusta.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 42.157,
+          "end": 42.237
+        },
+        {
+          "text": "esercizio",
+          "start": 42.257,
+          "end": 42.697
+        },
+        {
+          "text": "tipico",
+          "start": 42.737,
+          "end": 43.078
+        },
+        {
+          "text": "è",
+          "start": 43.258,
+          "end": 43.299
+        },
+        {
+          "text": "assegnare",
+          "start": 43.338,
+          "end": 43.758
+        },
+        {
+          "text": "un",
+          "start": 43.819,
+          "end": 43.898
+        },
+        {
+          "text": "fatto",
+          "start": 43.998,
+          "end": 44.378
+        },
+        {
+          "text": "alla",
+          "start": 44.498,
+          "end": 44.658
+        },
+        {
+          "text": "sezione",
+          "start": 44.718,
+          "end": 45.098
+        },
+        {
+          "text": "giusta.",
+          "start": 45.138,
+          "end": 45.438
+        }
+      ]
+    },
+    {
+      "start": 46.018,
+      "end": 47.738,
+      "text": "Campionati l'uno per cento dei tweet?",
+      "words": [
+        {
+          "text": "Campionati",
+          "start": 46.018,
+          "end": 46.518
+        },
+        {
+          "text": "l'uno",
+          "start": 46.638,
+          "end": 46.838
+        },
+        {
+          "text": "per",
+          "start": 46.878,
+          "end": 47.018
+        },
+        {
+          "text": "cento",
+          "start": 47.078,
+          "end": 47.319
+        },
+        {
+          "text": "dei",
+          "start": 47.358,
+          "end": 47.478
+        },
+        {
+          "text": "tweet?",
+          "start": 47.498,
+          "end": 47.738
+        }
+      ]
+    },
+    {
+      "start": 48.258,
+      "end": 49.258,
+      "text": "È il processo di raccolta.",
+      "words": [
+        {
+          "text": "È",
+          "start": 48.258,
+          "end": 48.299
+        },
+        {
+          "text": "il",
+          "start": 48.338,
+          "end": 48.398
+        },
+        {
+          "text": "processo",
+          "start": 48.418,
+          "end": 48.758
+        },
+        {
+          "text": "di",
+          "start": 48.778,
+          "end": 48.838
+        },
+        {
+          "text": "raccolta.",
+          "start": 48.858,
+          "end": 49.258
+        }
+      ]
+    },
+    {
+      "start": 50.038,
+      "end": 51.938,
+      "text": "Autori fra i diciotto e i trent'anni?",
+      "words": [
+        {
+          "text": "Autori",
+          "start": 50.038,
+          "end": 50.459
+        },
+        {
+          "text": "fra",
+          "start": 50.598,
+          "end": 50.698
+        },
+        {
+          "text": "i",
+          "start": 50.778,
+          "end": 50.819
+        },
+        {
+          "text": "diciotto",
+          "start": 50.858,
+          "end": 51.298
+        },
+        {
+          "text": "e",
+          "start": 51.319,
+          "end": 51.359
+        },
+        {
+          "text": "i",
+          "start": 51.338,
+          "end": 51.379
+        },
+        {
+          "text": "trent'anni?",
+          "start": 51.398,
+          "end": 51.938
+        }
+      ]
+    },
+    {
+      "start": 52.618,
+      "end": 53.178,
+      "text": "Demografia.",
+      "words": [
+        {
+          "text": "Demografia.",
+          "start": 52.618,
+          "end": 53.178
+        }
+      ]
+    },
+    {
+      "start": 53.878,
+      "end": 55.7,
+      "text": "Testo in italiano con un po' di napoletano?",
+      "words": [
+        {
+          "text": "Testo",
+          "start": 53.878,
+          "end": 54.078
+        },
+        {
+          "text": "in",
+          "start": 54.118,
+          "end": 54.178
+        },
+        {
+          "text": "italiano",
+          "start": 54.198,
+          "end": 54.558
+        },
+        {
+          "text": "con",
+          "start": 54.658,
+          "end": 54.778
+        },
+        {
+          "text": "un",
+          "start": 54.819,
+          "end": 54.898
+        },
+        {
+          "text": "po'",
+          "start": 54.938,
+          "end": 55.018
+        },
+        {
+          "text": "di",
+          "start": 55.058,
+          "end": 55.118
+        },
+        {
+          "text": "napoletano?",
+          "start": 55.158,
+          "end": 55.7
+        }
+      ]
+    },
+    {
+      "start": 56.319,
+      "end": 56.679,
+      "text": "Varietà.",
+      "words": [
+        {
+          "text": "Varietà.",
+          "start": 56.319,
+          "end": 56.679
+        }
+      ]
+    },
+    {
+      "start": 57.84,
+      "end": 61.84,
+      "text": "Nel prossimo capitolo torniamo alle mani sul testo, con le espressioni regolari.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 57.84,
+          "end": 57.959
+        },
+        {
+          "text": "prossimo",
+          "start": 57.999,
+          "end": 58.299
+        },
+        {
+          "text": "capitolo",
+          "start": 58.34,
+          "end": 58.739
+        },
+        {
+          "text": "torniamo",
+          "start": 58.919,
+          "end": 59.239
+        },
+        {
+          "text": "alle",
+          "start": 59.279,
+          "end": 59.459
+        },
+        {
+          "text": "mani",
+          "start": 59.499,
+          "end": 59.739
+        },
+        {
+          "text": "sul",
+          "start": 59.799,
+          "end": 59.939
+        },
+        {
+          "text": "testo,",
+          "start": 60.019,
+          "end": 60.359
+        },
+        {
+          "text": "con",
+          "start": 60.659,
+          "end": 60.799
+        },
+        {
+          "text": "le",
+          "start": 60.84,
+          "end": 60.899
+        },
+        {
+          "text": "espressioni",
+          "start": 60.939,
+          "end": 61.419
+        },
+        {
+          "text": "regolari.",
+          "start": 61.479,
+          "end": 61.84
+        }
+      ]
+    }
+  ]
+}

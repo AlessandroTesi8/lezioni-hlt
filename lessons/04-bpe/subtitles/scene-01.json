@@ -1,0 +1,880 @@
+{
+  "duration": 59.31,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 1.76,
+      "text": "Serve un'unità per il modello.",
+      "words": [
+        {
+          "text": "Serve",
+          "start": 0.08,
+          "end": 0.36
+        },
+        {
+          "text": "un'unità",
+          "start": 0.46,
+          "end": 0.88
+        },
+        {
+          "text": "per",
+          "start": 1.0,
+          "end": 1.12
+        },
+        {
+          "text": "il",
+          "start": 1.16,
+          "end": 1.24
+        },
+        {
+          "text": "modello.",
+          "start": 1.28,
+          "end": 1.76
+        }
+      ]
+    },
+    {
+      "start": 2.32,
+      "end": 2.6,
+      "text": "Quale?",
+      "words": [
+        {
+          "text": "Quale?",
+          "start": 2.32,
+          "end": 2.6
+        }
+      ]
+    },
+    {
+      "start": 3.461,
+      "end": 5.141,
+      "text": "Le parole hanno il significato giusto.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 3.461,
+          "end": 3.541
+        },
+        {
+          "text": "parole",
+          "start": 3.561,
+          "end": 3.841
+        },
+        {
+          "text": "hanno",
+          "start": 3.901,
+          "end": 4.101
+        },
+        {
+          "text": "il",
+          "start": 4.141,
+          "end": 4.221
+        },
+        {
+          "text": "significato",
+          "start": 4.261,
+          "end": 4.781
+        },
+        {
+          "text": "giusto.",
+          "start": 4.821,
+          "end": 5.141
+        }
+      ]
+    },
+    {
+      "start": 5.641,
+      "end": 7.661,
+      "text": "Ma in cinese, in giapponese, in thai",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 5.641,
+          "end": 5.701
+        },
+        {
+          "text": "in",
+          "start": 5.861,
+          "end": 5.961
+        },
+        {
+          "text": "cinese,",
+          "start": 6.021,
+          "end": 6.441
+        },
+        {
+          "text": "in",
+          "start": 6.521,
+          "end": 6.581
+        },
+        {
+          "text": "giapponese,",
+          "start": 6.621,
+          "end": 7.141
+        },
+        {
+          "text": "in",
+          "start": 7.261,
+          "end": 7.341
+        },
+        {
+          "text": "thai",
+          "start": 7.401,
+          "end": 7.661
+        }
+      ]
+    },
+    {
+      "start": 8.301,
+      "end": 9.122,
+      "text": "non ci sono spazi,",
+      "words": [
+        {
+          "text": "non",
+          "start": 8.301,
+          "end": 8.421
+        },
+        {
+          "text": "ci",
+          "start": 8.461,
+          "end": 8.541
+        },
+        {
+          "text": "sono",
+          "start": 8.581,
+          "end": 8.742
+        },
+        {
+          "text": "spazi,",
+          "start": 8.782,
+          "end": 9.122
+        }
+      ]
+    },
+    {
+      "start": 9.722,
+      "end": 12.742,
+      "text": "e comunque, lo sappiamo da Heaps, ne spuntano sempre di nuove.",
+      "words": [
+        {
+          "text": "e",
+          "start": 9.722,
+          "end": 9.762
+        },
+        {
+          "text": "comunque,",
+          "start": 9.782,
+          "end": 10.082
+        },
+        {
+          "text": "lo",
+          "start": 10.342,
+          "end": 10.422
+        },
+        {
+          "text": "sappiamo",
+          "start": 10.442,
+          "end": 10.742
+        },
+        {
+          "text": "da",
+          "start": 10.782,
+          "end": 10.822
+        },
+        {
+          "text": "Heaps,",
+          "start": 10.882,
+          "end": 11.102
+        },
+        {
+          "text": "ne",
+          "start": 11.422,
+          "end": 11.522
+        },
+        {
+          "text": "spuntano",
+          "start": 11.542,
+          "end": 11.942
+        },
+        {
+          "text": "sempre",
+          "start": 12.002,
+          "end": 12.302
+        },
+        {
+          "text": "di",
+          "start": 12.342,
+          "end": 12.402
+        },
+        {
+          "text": "nuove.",
+          "start": 12.462,
+          "end": 12.742
+        }
+      ]
+    },
+    {
+      "start": 13.642,
+      "end": 15.263,
+      "text": "I morfemi sarebbero perfetti,",
+      "words": [
+        {
+          "text": "I",
+          "start": 13.642,
+          "end": 13.682
+        },
+        {
+          "text": "morfemi",
+          "start": 13.722,
+          "end": 14.242
+        },
+        {
+          "text": "sarebbero",
+          "start": 14.383,
+          "end": 14.743
+        },
+        {
+          "text": "perfetti,",
+          "start": 14.783,
+          "end": 15.263
+        }
+      ]
+    },
+    {
+      "start": 15.903,
+      "end": 17.443,
+      "text": "se fossimo d'accordo su come trovarli.",
+      "words": [
+        {
+          "text": "se",
+          "start": 15.903,
+          "end": 15.983
+        },
+        {
+          "text": "fossimo",
+          "start": 16.023,
+          "end": 16.343
+        },
+        {
+          "text": "d'accordo",
+          "start": 16.363,
+          "end": 16.703
+        },
+        {
+          "text": "su",
+          "start": 16.743,
+          "end": 16.803
+        },
+        {
+          "text": "come",
+          "start": 16.863,
+          "end": 17.023
+        },
+        {
+          "text": "trovarli.",
+          "start": 17.043,
+          "end": 17.443
+        }
+      ]
+    },
+    {
+      "start": 18.603,
+      "end": 22.984,
+      "text": "I caratteri sono ben definiti, ma una lettera da sola non significa quasi niente,",
+      "words": [
+        {
+          "text": "I",
+          "start": 18.603,
+          "end": 18.643
+        },
+        {
+          "text": "caratteri",
+          "start": 18.683,
+          "end": 19.123
+        },
+        {
+          "text": "sono",
+          "start": 19.183,
+          "end": 19.363
+        },
+        {
+          "text": "ben",
+          "start": 19.463,
+          "end": 19.603
+        },
+        {
+          "text": "definiti,",
+          "start": 19.643,
+          "end": 20.144
+        },
+        {
+          "text": "ma",
+          "start": 20.464,
+          "end": 20.524
+        },
+        {
+          "text": "una",
+          "start": 20.624,
+          "end": 20.764
+        },
+        {
+          "text": "lettera",
+          "start": 20.804,
+          "end": 21.084
+        },
+        {
+          "text": "da",
+          "start": 21.124,
+          "end": 21.184
+        },
+        {
+          "text": "sola",
+          "start": 21.244,
+          "end": 21.424
+        },
+        {
+          "text": "non",
+          "start": 21.464,
+          "end": 21.564
+        },
+        {
+          "text": "significa",
+          "start": 21.604,
+          "end": 22.024
+        },
+        {
+          "text": "quasi",
+          "start": 22.124,
+          "end": 22.404
+        },
+        {
+          "text": "niente,",
+          "start": 22.504,
+          "end": 22.984
+        }
+      ]
+    },
+    {
+      "start": 23.424,
+      "end": 25.024,
+      "text": "e le sequenze diventano lunghissime.",
+      "words": [
+        {
+          "text": "e",
+          "start": 23.424,
+          "end": 23.464
+        },
+        {
+          "text": "le",
+          "start": 23.484,
+          "end": 23.544
+        },
+        {
+          "text": "sequenze",
+          "start": 23.604,
+          "end": 23.984
+        },
+        {
+          "text": "diventano",
+          "start": 24.024,
+          "end": 24.424
+        },
+        {
+          "text": "lunghissime.",
+          "start": 24.484,
+          "end": 25.024
+        }
+      ]
+    },
+    {
+      "start": 26.045,
+      "end": 28.265,
+      "text": "La soluzione è lasciare che decidano i dati.",
+      "words": [
+        {
+          "text": "La",
+          "start": 26.045,
+          "end": 26.105
+        },
+        {
+          "text": "soluzione",
+          "start": 26.145,
+          "end": 26.625
+        },
+        {
+          "text": "è",
+          "start": 26.745,
+          "end": 26.785
+        },
+        {
+          "text": "lasciare",
+          "start": 26.825,
+          "end": 27.165
+        },
+        {
+          "text": "che",
+          "start": 27.225,
+          "end": 27.305
+        },
+        {
+          "text": "decidano",
+          "start": 27.365,
+          "end": 27.785
+        },
+        {
+          "text": "i",
+          "start": 27.865,
+          "end": 27.905
+        },
+        {
+          "text": "dati.",
+          "start": 27.965,
+          "end": 28.265
+        }
+      ]
+    },
+    {
+      "start": 29.185,
+      "end": 31.646,
+      "text": "I subword sono pezzi imparati da un corpus:",
+      "words": [
+        {
+          "text": "I",
+          "start": 29.185,
+          "end": 29.225
+        },
+        {
+          "text": "subword",
+          "start": 29.305,
+          "end": 29.785
+        },
+        {
+          "text": "sono",
+          "start": 29.885,
+          "end": 30.085
+        },
+        {
+          "text": "pezzi",
+          "start": 30.165,
+          "end": 30.445
+        },
+        {
+          "text": "imparati",
+          "start": 30.485,
+          "end": 30.845
+        },
+        {
+          "text": "da",
+          "start": 30.885,
+          "end": 30.945
+        },
+        {
+          "text": "un",
+          "start": 31.005,
+          "end": 31.085
+        },
+        {
+          "text": "corpus:",
+          "start": 31.145,
+          "end": 31.646
+        }
+      ]
+    },
+    {
+      "start": 32.346,
+      "end": 35.446,
+      "text": "le parole frequenti restano intere, quelle rare si spezzano,",
+      "words": [
+        {
+          "text": "le",
+          "start": 32.346,
+          "end": 32.426
+        },
+        {
+          "text": "parole",
+          "start": 32.446,
+          "end": 32.706
+        },
+        {
+          "text": "frequenti",
+          "start": 32.766,
+          "end": 33.226
+        },
+        {
+          "text": "restano",
+          "start": 33.286,
+          "end": 33.586
+        },
+        {
+          "text": "intere,",
+          "start": 33.626,
+          "end": 33.966
+        },
+        {
+          "text": "quelle",
+          "start": 34.286,
+          "end": 34.506
+        },
+        {
+          "text": "rare",
+          "start": 34.566,
+          "end": 34.726
+        },
+        {
+          "text": "si",
+          "start": 34.786,
+          "end": 34.866
+        },
+        {
+          "text": "spezzano,",
+          "start": 34.906,
+          "end": 35.446
+        }
+      ]
+    },
+    {
+      "start": 35.726,
+      "end": 37.767,
+      "text": "e nel caso peggiore si arriva alle singole lettere.",
+      "words": [
+        {
+          "text": "e",
+          "start": 35.726,
+          "end": 35.766
+        },
+        {
+          "text": "nel",
+          "start": 35.826,
+          "end": 35.966
+        },
+        {
+          "text": "caso",
+          "start": 36.006,
+          "end": 36.186
+        },
+        {
+          "text": "peggiore",
+          "start": 36.226,
+          "end": 36.526
+        },
+        {
+          "text": "si",
+          "start": 36.566,
+          "end": 36.626
+        },
+        {
+          "text": "arriva",
+          "start": 36.646,
+          "end": 36.846
+        },
+        {
+          "text": "alle",
+          "start": 36.886,
+          "end": 37.006
+        },
+        {
+          "text": "singole",
+          "start": 37.046,
+          "end": 37.387
+        },
+        {
+          "text": "lettere.",
+          "start": 37.427,
+          "end": 37.767
+        }
+      ]
+    },
+    {
+      "start": 38.487,
+      "end": 43.568,
+      "text": "Se il modello conosce low e conosce er, può leggere lower anche senza averlo mai",
+      "words": [
+        {
+          "text": "Se",
+          "start": 38.487,
+          "end": 38.547
+        },
+        {
+          "text": "il",
+          "start": 38.607,
+          "end": 38.687
+        },
+        {
+          "text": "modello",
+          "start": 38.707,
+          "end": 39.027
+        },
+        {
+          "text": "conosce",
+          "start": 39.067,
+          "end": 39.427
+        },
+        {
+          "text": "low",
+          "start": 39.647,
+          "end": 39.867
+        },
+        {
+          "text": "e",
+          "start": 40.087,
+          "end": 40.127
+        },
+        {
+          "text": "conosce",
+          "start": 40.167,
+          "end": 40.527
+        },
+        {
+          "text": "er,",
+          "start": 40.807,
+          "end": 41.027
+        },
+        {
+          "text": "può",
+          "start": 41.427,
+          "end": 41.507
+        },
+        {
+          "text": "leggere",
+          "start": 41.587,
+          "end": 41.927
+        },
+        {
+          "text": "lower",
+          "start": 42.147,
+          "end": 42.547
+        },
+        {
+          "text": "anche",
+          "start": 42.767,
+          "end": 42.927
+        },
+        {
+          "text": "senza",
+          "start": 42.967,
+          "end": 43.148
+        },
+        {
+          "text": "averlo",
+          "start": 43.168,
+          "end": 43.408
+        },
+        {
+          "text": "mai",
+          "start": 43.448,
+          "end": 43.568
+        }
+      ]
+    },
+    {
+      "start": 43.608,
+      "end": 43.868,
+      "text": "visto.",
+      "words": [
+        {
+          "text": "visto.",
+          "start": 43.608,
+          "end": 43.868
+        }
+      ]
+    },
+    {
+      "start": 44.588,
+      "end": 45.808,
+      "text": "Niente più parole sconosciute.",
+      "words": [
+        {
+          "text": "Niente",
+          "start": 44.588,
+          "end": 44.908
+        },
+        {
+          "text": "più",
+          "start": 44.928,
+          "end": 45.028
+        },
+        {
+          "text": "parole",
+          "start": 45.048,
+          "end": 45.308
+        },
+        {
+          "text": "sconosciute.",
+          "start": 45.328,
+          "end": 45.808
+        }
+      ]
+    },
+    {
+      "start": 47.148,
+      "end": 50.129,
+      "text": "L'algoritmo più usato è il byte-pair encoding, BPE,",
+      "words": [
+        {
+          "text": "L'algoritmo",
+          "start": 47.148,
+          "end": 47.628
+        },
+        {
+          "text": "più",
+          "start": 47.668,
+          "end": 47.748
+        },
+        {
+          "text": "usato",
+          "start": 47.808,
+          "end": 48.108
+        },
+        {
+          "text": "è",
+          "start": 48.208,
+          "end": 48.248
+        },
+        {
+          "text": "il",
+          "start": 48.328,
+          "end": 48.408
+        },
+        {
+          "text": "byte-pair",
+          "start": 48.488,
+          "end": 49.009
+        },
+        {
+          "text": "encoding,",
+          "start": 49.029,
+          "end": 49.549
+        },
+        {
+          "text": "BPE,",
+          "start": 49.849,
+          "end": 50.129
+        }
+      ]
+    },
+    {
+      "start": 50.849,
+      "end": 52.509,
+      "text": "e ha due fasi da non confondere.",
+      "words": [
+        {
+          "text": "e",
+          "start": 50.849,
+          "end": 50.889
+        },
+        {
+          "text": "ha",
+          "start": 50.989,
+          "end": 51.049
+        },
+        {
+          "text": "due",
+          "start": 51.209,
+          "end": 51.369
+        },
+        {
+          "text": "fasi",
+          "start": 51.429,
+          "end": 51.669
+        },
+        {
+          "text": "da",
+          "start": 51.689,
+          "end": 51.749
+        },
+        {
+          "text": "non",
+          "start": 51.789,
+          "end": 51.909
+        },
+        {
+          "text": "confondere.",
+          "start": 51.949,
+          "end": 52.509
+        }
+      ]
+    },
+    {
+      "start": 53.069,
+      "end": 57.79,
+      "text": "L'addestramento, che impara il vocabolario, e la codifica, che lo applica a un testo nuovo.",
+      "words": [
+        {
+          "text": "L'addestramento,",
+          "start": 53.069,
+          "end": 53.729
+        },
+        {
+          "text": "che",
+          "start": 54.009,
+          "end": 54.089
+        },
+        {
+          "text": "impara",
+          "start": 54.149,
+          "end": 54.409
+        },
+        {
+          "text": "il",
+          "start": 54.449,
+          "end": 54.489
+        },
+        {
+          "text": "vocabolario,",
+          "start": 54.509,
+          "end": 55.09
+        },
+        {
+          "text": "e",
+          "start": 55.35,
+          "end": 55.39
+        },
+        {
+          "text": "la",
+          "start": 55.49,
+          "end": 55.55
+        },
+        {
+          "text": "codifica,",
+          "start": 55.61,
+          "end": 56.09
+        },
+        {
+          "text": "che",
+          "start": 56.29,
+          "end": 56.39
+        },
+        {
+          "text": "lo",
+          "start": 56.45,
+          "end": 56.53
+        },
+        {
+          "text": "applica",
+          "start": 56.61,
+          "end": 57.01
+        },
+        {
+          "text": "a",
+          "start": 57.03,
+          "end": 57.07
+        },
+        {
+          "text": "un",
+          "start": 57.09,
+          "end": 57.17
+        },
+        {
+          "text": "testo",
+          "start": 57.21,
+          "end": 57.49
+        },
+        {
+          "text": "nuovo.",
+          "start": 57.53,
+          "end": 57.79
+        }
+      ]
+    }
+  ]
+}

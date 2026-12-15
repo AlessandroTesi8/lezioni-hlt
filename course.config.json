@@ -1,0 +1,53 @@
+{
+  "slug": "hlt-unipi",
+  "title": "Human Language Technologies",
+  "subtitle": "Videolezioni, esperimenti e ripasso",
+  "eyebrow": [
+    "Università di Pisa",
+    "Human Language Technologies",
+    "2026/27"
+  ],
+  "language": "it",
+  "default_theme": "studio",
+  "tutor_avatar": {
+    "enabled": true,
+    "name": "Lia",
+    "spritesheet": "assets/lia-spritesheet.png",
+    "description": ""
+  },
+  "author": {
+    "name": "Alessandro Tesi",
+    "label_prefix": "Appunti di",
+    "github_username": "",
+    "avatar": ""
+  },
+  "professor": {
+    "name": "Claudio Gallicchio e Andrea Ceni",
+    "role": "Docenti del corso",
+    "url": "",
+    "avatar": ""
+  },
+  "github": {
+    "repo": "",
+    "pages_url": "https://alessandrotesi8.github.io/lezioni-hlt/",
+    "show_star_button": false,
+    "enable_issue_reporter": false
+  },
+  "noindex": true,
+  "search": {
+    "suggested_queries": [
+      "BPE",
+      "perplexity",
+      "Viterbi",
+      "attention",
+      "DPO",
+      "Mamba"
+    ]
+  },
+  "math_macros": {},
+  "exam": {
+    "note": "L'esame è uno scritto a libro chiuso sugli argomenti del corso. Qui trovi 8 domande a crocette senza correzione immediata, poi 4 esercizi numerici e 2 domande aperte.",
+    "mc": 8,
+    "num": 4
+  }
+}

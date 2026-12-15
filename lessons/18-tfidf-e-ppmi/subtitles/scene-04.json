@@ -1,0 +1,747 @@
+{
+  "duration": 51.605,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 0.78,
+      "text": "Facciamo i conti.",
+      "words": [
+        {
+          "text": "Facciamo",
+          "start": 0.04,
+          "end": 0.34
+        },
+        {
+          "text": "i",
+          "start": 0.4,
+          "end": 0.44
+        },
+        {
+          "text": "conti.",
+          "start": 0.46,
+          "end": 0.78
+        }
+      ]
+    },
+    {
+      "start": 1.5,
+      "end": 4.16,
+      "text": "È la tabella del capitolo scorso, con i totali.",
+      "words": [
+        {
+          "text": "È",
+          "start": 1.5,
+          "end": 1.54
+        },
+        {
+          "text": "la",
+          "start": 1.62,
+          "end": 1.68
+        },
+        {
+          "text": "tabella",
+          "start": 1.74,
+          "end": 2.16
+        },
+        {
+          "text": "del",
+          "start": 2.28,
+          "end": 2.4
+        },
+        {
+          "text": "capitolo",
+          "start": 2.44,
+          "end": 2.84
+        },
+        {
+          "text": "scorso,",
+          "start": 2.88,
+          "end": 3.32
+        },
+        {
+          "text": "con",
+          "start": 3.58,
+          "end": 3.7
+        },
+        {
+          "text": "i",
+          "start": 3.74,
+          "end": 3.7800000000000002
+        },
+        {
+          "text": "totali.",
+          "start": 3.8,
+          "end": 4.16
+        }
+      ]
+    },
+    {
+      "start": 4.74,
+      "end": 8.981,
+      "text": "In basso a destra la somma di tutto: undicimilasettecentosedici.",
+      "words": [
+        {
+          "text": "In",
+          "start": 4.74,
+          "end": 4.84
+        },
+        {
+          "text": "basso",
+          "start": 4.88,
+          "end": 5.121
+        },
+        {
+          "text": "a",
+          "start": 5.161,
+          "end": 5.201
+        },
+        {
+          "text": "destra",
+          "start": 5.221,
+          "end": 5.581
+        },
+        {
+          "text": "la",
+          "start": 5.781,
+          "end": 5.841
+        },
+        {
+          "text": "somma",
+          "start": 5.921,
+          "end": 6.121
+        },
+        {
+          "text": "di",
+          "start": 6.181,
+          "end": 6.241
+        },
+        {
+          "text": "tutto:",
+          "start": 6.281,
+          "end": 6.581
+        },
+        {
+          "text": "undicimilasettecentosedici.",
+          "start": 7.061,
+          "end": 8.981
+        }
+      ]
+    },
+    {
+      "start": 9.581,
+      "end": 14.381,
+      "text": "Information e data: quasi quattromila incontri, il numero più alto della tabella.",
+      "words": [
+        {
+          "text": "Information",
+          "start": 9.581,
+          "end": 10.161
+        },
+        {
+          "text": "e",
+          "start": 10.321,
+          "end": 10.361
+        },
+        {
+          "text": "data:",
+          "start": 10.441,
+          "end": 10.721
+        },
+        {
+          "text": "quasi",
+          "start": 10.981,
+          "end": 11.221
+        },
+        {
+          "text": "quattromila",
+          "start": 11.441,
+          "end": 11.941
+        },
+        {
+          "text": "incontri,",
+          "start": 12.001,
+          "end": 12.501
+        },
+        {
+          "text": "il",
+          "start": 12.841,
+          "end": 12.901
+        },
+        {
+          "text": "numero",
+          "start": 12.941,
+          "end": 13.161
+        },
+        {
+          "text": "più",
+          "start": 13.261,
+          "end": 13.401
+        },
+        {
+          "text": "alto",
+          "start": 13.521,
+          "end": 13.761
+        },
+        {
+          "text": "della",
+          "start": 13.801,
+          "end": 13.981
+        },
+        {
+          "text": "tabella.",
+          "start": 14.001,
+          "end": 14.381
+        }
+      ]
+    },
+    {
+      "start": 15.082,
+      "end": 17.342,
+      "text": "Dividi per il totale: trentaquattro per cento.",
+      "words": [
+        {
+          "text": "Dividi",
+          "start": 15.082,
+          "end": 15.362
+        },
+        {
+          "text": "per",
+          "start": 15.402,
+          "end": 15.502
+        },
+        {
+          "text": "il",
+          "start": 15.542,
+          "end": 15.602
+        },
+        {
+          "text": "totale:",
+          "start": 15.622,
+          "end": 15.962
+        },
+        {
+          "text": "trentaquattro",
+          "start": 16.382,
+          "end": 16.882
+        },
+        {
+          "text": "per",
+          "start": 16.922,
+          "end": 17.022
+        },
+        {
+          "text": "cento.",
+          "start": 17.062,
+          "end": 17.342
+        }
+      ]
+    },
+    {
+      "start": 18.062,
+      "end": 21.342,
+      "text": "Ma information da sola è il sessantasei per cento delle righe,",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 18.062,
+          "end": 18.122
+        },
+        {
+          "text": "information",
+          "start": 18.302,
+          "end": 18.822
+        },
+        {
+          "text": "da",
+          "start": 19.042,
+          "end": 19.102
+        },
+        {
+          "text": "sola",
+          "start": 19.182,
+          "end": 19.462
+        },
+        {
+          "text": "è",
+          "start": 19.582,
+          "end": 19.622
+        },
+        {
+          "text": "il",
+          "start": 19.682,
+          "end": 19.762
+        },
+        {
+          "text": "sessantasei",
+          "start": 19.842,
+          "end": 20.482
+        },
+        {
+          "text": "per",
+          "start": 20.522,
+          "end": 20.622
+        },
+        {
+          "text": "cento",
+          "start": 20.682,
+          "end": 20.902
+        },
+        {
+          "text": "delle",
+          "start": 20.942,
+          "end": 21.102
+        },
+        {
+          "text": "righe,",
+          "start": 21.122,
+          "end": 21.342
+        }
+      ]
+    },
+    {
+      "start": 21.742,
+      "end": 23.842,
+      "text": "e data il quarantotto delle colonne.",
+      "words": [
+        {
+          "text": "e",
+          "start": 21.742,
+          "end": 21.782
+        },
+        {
+          "text": "data",
+          "start": 21.882,
+          "end": 22.182
+        },
+        {
+          "text": "il",
+          "start": 22.522,
+          "end": 22.602
+        },
+        {
+          "text": "quarantotto",
+          "start": 22.662,
+          "end": 23.242
+        },
+        {
+          "text": "delle",
+          "start": 23.282,
+          "end": 23.442
+        },
+        {
+          "text": "colonne.",
+          "start": 23.482,
+          "end": 23.842
+        }
+      ]
+    },
+    {
+      "start": 24.422,
+      "end": 26.223,
+      "text": "Per puro caso ci aspetteremmo il trentadue.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 24.422,
+          "end": 24.522
+        },
+        {
+          "text": "puro",
+          "start": 24.562,
+          "end": 24.722
+        },
+        {
+          "text": "caso",
+          "start": 24.742,
+          "end": 24.982
+        },
+        {
+          "text": "ci",
+          "start": 25.023,
+          "end": 25.083
+        },
+        {
+          "text": "aspetteremmo",
+          "start": 25.123,
+          "end": 25.563
+        },
+        {
+          "text": "il",
+          "start": 25.623,
+          "end": 25.683
+        },
+        {
+          "text": "trentadue.",
+          "start": 25.723,
+          "end": 26.223
+        }
+      ]
+    },
+    {
+      "start": 26.663,
+      "end": 29.263,
+      "text": "Siamo appena sopra: meno di un decimo di bit.",
+      "words": [
+        {
+          "text": "Siamo",
+          "start": 26.663,
+          "end": 26.823
+        },
+        {
+          "text": "appena",
+          "start": 26.863,
+          "end": 27.103
+        },
+        {
+          "text": "sopra:",
+          "start": 27.143,
+          "end": 27.423
+        },
+        {
+          "text": "meno",
+          "start": 27.963,
+          "end": 28.223
+        },
+        {
+          "text": "di",
+          "start": 28.283,
+          "end": 28.343
+        },
+        {
+          "text": "un",
+          "start": 28.383,
+          "end": 28.463
+        },
+        {
+          "text": "decimo",
+          "start": 28.523,
+          "end": 28.883
+        },
+        {
+          "text": "di",
+          "start": 28.923,
+          "end": 29.003
+        },
+        {
+          "text": "bit.",
+          "start": 29.043,
+          "end": 29.263
+        }
+      ]
+    },
+    {
+      "start": 30.203,
+      "end": 35.304,
+      "text": "Cherry e pie: solo quattrocentoquarantadue incontri, ma venti volte più del caso.",
+      "words": [
+        {
+          "text": "Cherry",
+          "start": 30.203,
+          "end": 30.503
+        },
+        {
+          "text": "e",
+          "start": 30.683,
+          "end": 30.723
+        },
+        {
+          "text": "pie:",
+          "start": 30.803,
+          "end": 31.063
+        },
+        {
+          "text": "solo",
+          "start": 31.323,
+          "end": 31.523
+        },
+        {
+          "text": "quattrocentoquarantadue",
+          "start": 31.663,
+          "end": 32.883
+        },
+        {
+          "text": "incontri,",
+          "start": 32.903,
+          "end": 33.343
+        },
+        {
+          "text": "ma",
+          "start": 33.603,
+          "end": 33.683
+        },
+        {
+          "text": "venti",
+          "start": 33.943,
+          "end": 34.283
+        },
+        {
+          "text": "volte",
+          "start": 34.323,
+          "end": 34.643
+        },
+        {
+          "text": "più",
+          "start": 34.703,
+          "end": 34.803
+        },
+        {
+          "text": "del",
+          "start": 34.843,
+          "end": 34.963
+        },
+        {
+          "text": "caso.",
+          "start": 35.024,
+          "end": 35.304
+        }
+      ]
+    },
+    {
+      "start": 35.824,
+      "end": 37.084,
+      "text": "Quattro bit e quattro.",
+      "words": [
+        {
+          "text": "Quattro",
+          "start": 35.824,
+          "end": 36.184
+        },
+        {
+          "text": "bit",
+          "start": 36.224,
+          "end": 36.424
+        },
+        {
+          "text": "e",
+          "start": 36.604,
+          "end": 36.644
+        },
+        {
+          "text": "quattro.",
+          "start": 36.704,
+          "end": 37.084
+        }
+      ]
+    },
+    {
+      "start": 37.544,
+      "end": 40.784,
+      "text": "Ecco l'associazione vera, e i conteggi grezzi la nascondevano.",
+      "words": [
+        {
+          "text": "Ecco",
+          "start": 37.544,
+          "end": 37.764
+        },
+        {
+          "text": "l'associazione",
+          "start": 37.964,
+          "end": 38.524
+        },
+        {
+          "text": "vera,",
+          "start": 38.544,
+          "end": 38.764
+        },
+        {
+          "text": "e",
+          "start": 39.244,
+          "end": 39.284
+        },
+        {
+          "text": "i",
+          "start": 39.324,
+          "end": 39.364
+        },
+        {
+          "text": "conteggi",
+          "start": 39.384,
+          "end": 39.724
+        },
+        {
+          "text": "grezzi",
+          "start": 39.784,
+          "end": 40.064
+        },
+        {
+          "text": "la",
+          "start": 40.104,
+          "end": 40.184
+        },
+        {
+          "text": "nascondevano.",
+          "start": 40.224,
+          "end": 40.784
+        }
+      ]
+    },
+    {
+      "start": 41.504,
+      "end": 45.004,
+      "text": "Cherry e computer: molto meno del caso, quindi negativa,",
+      "words": [
+        {
+          "text": "Cherry",
+          "start": 41.504,
+          "end": 41.824
+        },
+        {
+          "text": "e",
+          "start": 41.924,
+          "end": 41.964
+        },
+        {
+          "text": "computer:",
+          "start": 42.024,
+          "end": 42.504
+        },
+        {
+          "text": "molto",
+          "start": 42.904,
+          "end": 43.224
+        },
+        {
+          "text": "meno",
+          "start": 43.284,
+          "end": 43.444
+        },
+        {
+          "text": "del",
+          "start": 43.484,
+          "end": 43.584
+        },
+        {
+          "text": "caso,",
+          "start": 43.624,
+          "end": 43.904
+        },
+        {
+          "text": "quindi",
+          "start": 44.104,
+          "end": 44.324
+        },
+        {
+          "text": "negativa,",
+          "start": 44.524,
+          "end": 45.004
+        }
+      ]
+    },
+    {
+      "start": 45.205,
+      "end": 45.905,
+      "text": "quindi zero.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 45.205,
+          "end": 45.465
+        },
+        {
+          "text": "zero.",
+          "start": 45.665,
+          "end": 45.905
+        }
+      ]
+    },
+    {
+      "start": 46.525,
+      "end": 49.725,
+      "text": "Trappola d'esame: i totali si prendono da tutta la tabella,",
+      "words": [
+        {
+          "text": "Trappola",
+          "start": 46.525,
+          "end": 46.925
+        },
+        {
+          "text": "d'esame:",
+          "start": 46.945,
+          "end": 47.285
+        },
+        {
+          "text": "i",
+          "start": 47.625,
+          "end": 47.665
+        },
+        {
+          "text": "totali",
+          "start": 47.705,
+          "end": 48.085
+        },
+        {
+          "text": "si",
+          "start": 48.145,
+          "end": 48.205
+        },
+        {
+          "text": "prendono",
+          "start": 48.245,
+          "end": 48.585
+        },
+        {
+          "text": "da",
+          "start": 48.665,
+          "end": 48.745
+        },
+        {
+          "text": "tutta",
+          "start": 48.885,
+          "end": 49.185
+        },
+        {
+          "text": "la",
+          "start": 49.225,
+          "end": 49.285
+        },
+        {
+          "text": "tabella,",
+          "start": 49.325,
+          "end": 49.725
+        }
+      ]
+    },
+    {
+      "start": 49.865,
+      "end": 51.105,
+      "text": "e il logaritmo è in base due.",
+      "words": [
+        {
+          "text": "e",
+          "start": 49.865,
+          "end": 49.905
+        },
+        {
+          "text": "il",
+          "start": 49.925,
+          "end": 49.985
+        },
+        {
+          "text": "logaritmo",
+          "start": 50.005,
+          "end": 50.465
+        },
+        {
+          "text": "è",
+          "start": 50.565,
+          "end": 50.605
+        },
+        {
+          "text": "in",
+          "start": 50.625,
+          "end": 50.685
+        },
+        {
+          "text": "base",
+          "start": 50.725,
+          "end": 50.885
+        },
+        {
+          "text": "due.",
+          "start": 50.965,
+          "end": 51.105
+        }
+      ]
+    }
+  ]
+}

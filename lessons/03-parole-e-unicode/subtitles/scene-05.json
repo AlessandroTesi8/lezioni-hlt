@@ -1,0 +1,959 @@
+{
+  "duration": 70.76,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 3.061,
+      "text": "Un ultimo dettaglio, di quelli che fanno perdere un pomeriggio.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.02,
+          "end": 0.08
+        },
+        {
+          "text": "ultimo",
+          "start": 0.12,
+          "end": 0.38
+        },
+        {
+          "text": "dettaglio,",
+          "start": 0.42,
+          "end": 0.92
+        },
+        {
+          "text": "di",
+          "start": 1.56,
+          "end": 1.62
+        },
+        {
+          "text": "quelli",
+          "start": 1.66,
+          "end": 1.841
+        },
+        {
+          "text": "che",
+          "start": 1.881,
+          "end": 1.941
+        },
+        {
+          "text": "fanno",
+          "start": 1.981,
+          "end": 2.161
+        },
+        {
+          "text": "perdere",
+          "start": 2.201,
+          "end": 2.481
+        },
+        {
+          "text": "un",
+          "start": 2.521,
+          "end": 2.561
+        },
+        {
+          "text": "pomeriggio.",
+          "start": 2.601,
+          "end": 3.061
+        }
+      ]
+    },
+    {
+      "start": 3.761,
+      "end": 7.142,
+      "text": "In Python una stringa è una sequenza di code point:",
+      "words": [
+        {
+          "text": "In",
+          "start": 3.761,
+          "end": 3.841
+        },
+        {
+          "text": "Python",
+          "start": 3.921,
+          "end": 4.361
+        },
+        {
+          "text": "una",
+          "start": 4.741,
+          "end": 4.881
+        },
+        {
+          "text": "stringa",
+          "start": 4.961,
+          "end": 5.422
+        },
+        {
+          "text": "è",
+          "start": 5.702,
+          "end": 5.742
+        },
+        {
+          "text": "una",
+          "start": 5.782,
+          "end": 5.882
+        },
+        {
+          "text": "sequenza",
+          "start": 5.942,
+          "end": 6.322
+        },
+        {
+          "text": "di",
+          "start": 6.362,
+          "end": 6.442
+        },
+        {
+          "text": "code",
+          "start": 6.502,
+          "end": 6.702
+        },
+        {
+          "text": "point:",
+          "start": 6.782,
+          "end": 7.142
+        }
+      ]
+    },
+    {
+      "start": 7.722,
+      "end": 9.203,
+      "text": "café è lunga quattro.",
+      "words": [
+        {
+          "text": "café",
+          "start": 7.722,
+          "end": 8.002
+        },
+        {
+          "text": "è",
+          "start": 8.382,
+          "end": 8.422
+        },
+        {
+          "text": "lunga",
+          "start": 8.502,
+          "end": 8.762
+        },
+        {
+          "text": "quattro.",
+          "start": 8.823,
+          "end": 9.203
+        }
+      ]
+    },
+    {
+      "start": 10.043,
+      "end": 14.224,
+      "text": "Un file invece è una sequenza di byte, e lì café ne occupa cinque.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 10.043,
+          "end": 10.123
+        },
+        {
+          "text": "file",
+          "start": 10.183,
+          "end": 10.463
+        },
+        {
+          "text": "invece",
+          "start": 10.503,
+          "end": 10.743
+        },
+        {
+          "text": "è",
+          "start": 10.783,
+          "end": 10.823
+        },
+        {
+          "text": "una",
+          "start": 10.843,
+          "end": 10.943
+        },
+        {
+          "text": "sequenza",
+          "start": 11.003,
+          "end": 11.403
+        },
+        {
+          "text": "di",
+          "start": 11.463,
+          "end": 11.543
+        },
+        {
+          "text": "byte,",
+          "start": 11.603,
+          "end": 12.023
+        },
+        {
+          "text": "e",
+          "start": 12.444,
+          "end": 12.484
+        },
+        {
+          "text": "lì",
+          "start": 12.524,
+          "end": 12.624
+        },
+        {
+          "text": "café",
+          "start": 12.884,
+          "end": 13.144
+        },
+        {
+          "text": "ne",
+          "start": 13.344,
+          "end": 13.424
+        },
+        {
+          "text": "occupa",
+          "start": 13.484,
+          "end": 13.764
+        },
+        {
+          "text": "cinque.",
+          "start": 13.844,
+          "end": 14.224
+        }
+      ]
+    },
+    {
+      "start": 15.084,
+      "end": 17.305,
+      "text": "Un file di testo senza codifica non esiste:",
+      "words": [
+        {
+          "text": "Un",
+          "start": 15.084,
+          "end": 15.164
+        },
+        {
+          "text": "file",
+          "start": 15.204,
+          "end": 15.404
+        },
+        {
+          "text": "di",
+          "start": 15.424,
+          "end": 15.464
+        },
+        {
+          "text": "testo",
+          "start": 15.504,
+          "end": 15.784
+        },
+        {
+          "text": "senza",
+          "start": 15.845,
+          "end": 16.085
+        },
+        {
+          "text": "codifica",
+          "start": 16.125,
+          "end": 16.525
+        },
+        {
+          "text": "non",
+          "start": 16.685,
+          "end": 16.845
+        },
+        {
+          "text": "esiste:",
+          "start": 16.905,
+          "end": 17.305
+        }
+      ]
+    },
+    {
+      "start": 17.985,
+      "end": 19.866,
+      "text": "c'è sempre, anche quando non la scrivi.",
+      "words": [
+        {
+          "text": "c'è",
+          "start": 17.985,
+          "end": 18.105
+        },
+        {
+          "text": "sempre,",
+          "start": 18.205,
+          "end": 18.585
+        },
+        {
+          "text": "anche",
+          "start": 18.805,
+          "end": 19.005
+        },
+        {
+          "text": "quando",
+          "start": 19.045,
+          "end": 19.265
+        },
+        {
+          "text": "non",
+          "start": 19.325,
+          "end": 19.426
+        },
+        {
+          "text": "la",
+          "start": 19.446,
+          "end": 19.506
+        },
+        {
+          "text": "scrivi.",
+          "start": 19.566,
+          "end": 19.866
+        }
+      ]
+    },
+    {
+      "start": 20.886,
+      "end": 22.426,
+      "text": "Adesso guarda queste due stringhe.",
+      "words": [
+        {
+          "text": "Adesso",
+          "start": 20.886,
+          "end": 21.186
+        },
+        {
+          "text": "guarda",
+          "start": 21.386,
+          "end": 21.646
+        },
+        {
+          "text": "queste",
+          "start": 21.686,
+          "end": 21.906
+        },
+        {
+          "text": "due",
+          "start": 21.946,
+          "end": 22.046
+        },
+        {
+          "text": "stringhe.",
+          "start": 22.086,
+          "end": 22.426
+        }
+      ]
+    },
+    {
+      "start": 23.107,
+      "end": 24.407,
+      "text": "Sullo schermo sono identiche.",
+      "words": [
+        {
+          "text": "Sullo",
+          "start": 23.107,
+          "end": 23.267
+        },
+        {
+          "text": "schermo",
+          "start": 23.287,
+          "end": 23.547
+        },
+        {
+          "text": "sono",
+          "start": 23.627,
+          "end": 23.827
+        },
+        {
+          "text": "identiche.",
+          "start": 23.887,
+          "end": 24.407
+        }
+      ]
+    },
+    {
+      "start": 24.987,
+      "end": 27.508,
+      "text": "Ma la prima usa la e accentata già pronta,",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 24.987,
+          "end": 25.047
+        },
+        {
+          "text": "la",
+          "start": 25.207,
+          "end": 25.247
+        },
+        {
+          "text": "prima",
+          "start": 25.267,
+          "end": 25.467
+        },
+        {
+          "text": "usa",
+          "start": 25.587,
+          "end": 25.787
+        },
+        {
+          "text": "la",
+          "start": 26.007,
+          "end": 26.107
+        },
+        {
+          "text": "e",
+          "start": 26.287,
+          "end": 26.327
+        },
+        {
+          "text": "accentata",
+          "start": 26.388,
+          "end": 26.948
+        },
+        {
+          "text": "già",
+          "start": 27.008,
+          "end": 27.088
+        },
+        {
+          "text": "pronta,",
+          "start": 27.128,
+          "end": 27.508
+        }
+      ]
+    },
+    {
+      "start": 28.028,
+      "end": 31.169,
+      "text": "la seconda una e normale più un accento che si combina.",
+      "words": [
+        {
+          "text": "la",
+          "start": 28.028,
+          "end": 28.088
+        },
+        {
+          "text": "seconda",
+          "start": 28.148,
+          "end": 28.488
+        },
+        {
+          "text": "una",
+          "start": 28.668,
+          "end": 28.828
+        },
+        {
+          "text": "e",
+          "start": 29.008,
+          "end": 29.048
+        },
+        {
+          "text": "normale",
+          "start": 29.108,
+          "end": 29.608
+        },
+        {
+          "text": "più",
+          "start": 29.728,
+          "end": 29.828
+        },
+        {
+          "text": "un",
+          "start": 29.909,
+          "end": 29.989
+        },
+        {
+          "text": "accento",
+          "start": 30.029,
+          "end": 30.489
+        },
+        {
+          "text": "che",
+          "start": 30.549,
+          "end": 30.629
+        },
+        {
+          "text": "si",
+          "start": 30.669,
+          "end": 30.749
+        },
+        {
+          "text": "combina.",
+          "start": 30.789,
+          "end": 31.169
+        }
+      ]
+    },
+    {
+      "start": 31.849,
+      "end": 32.989,
+      "text": "Per Python sono diverse.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 31.849,
+          "end": 31.949
+        },
+        {
+          "text": "Python",
+          "start": 31.989,
+          "end": 32.289
+        },
+        {
+          "text": "sono",
+          "start": 32.349,
+          "end": 32.509
+        },
+        {
+          "text": "diverse.",
+          "start": 32.549,
+          "end": 32.989
+        }
+      ]
+    },
+    {
+      "start": 33.63,
+      "end": 35.25,
+      "text": "Per un contatore sono due tipi,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 33.63,
+          "end": 33.71
+        },
+        {
+          "text": "un",
+          "start": 33.75,
+          "end": 33.81
+        },
+        {
+          "text": "contatore",
+          "start": 33.85,
+          "end": 34.33
+        },
+        {
+          "text": "sono",
+          "start": 34.55,
+          "end": 34.73
+        },
+        {
+          "text": "due",
+          "start": 34.79,
+          "end": 34.95
+        },
+        {
+          "text": "tipi,",
+          "start": 35.01,
+          "end": 35.25
+        }
+      ]
+    },
+    {
+      "start": 35.83,
+      "end": 38.271,
+      "text": "per un tokenizer due sequenze di token.",
+      "words": [
+        {
+          "text": "per",
+          "start": 35.83,
+          "end": 35.95
+        },
+        {
+          "text": "un",
+          "start": 35.99,
+          "end": 36.07
+        },
+        {
+          "text": "tokenizer",
+          "start": 36.13,
+          "end": 36.75
+        },
+        {
+          "text": "due",
+          "start": 37.131,
+          "end": 37.351
+        },
+        {
+          "text": "sequenze",
+          "start": 37.431,
+          "end": 37.831
+        },
+        {
+          "text": "di",
+          "start": 37.871,
+          "end": 37.931
+        },
+        {
+          "text": "token.",
+          "start": 37.971,
+          "end": 38.271
+        }
+      ]
+    },
+    {
+      "start": 39.271,
+      "end": 40.952,
+      "text": "Si risolve con la normalizzazione:",
+      "words": [
+        {
+          "text": "Si",
+          "start": 39.271,
+          "end": 39.331
+        },
+        {
+          "text": "risolve",
+          "start": 39.371,
+          "end": 39.711
+        },
+        {
+          "text": "con",
+          "start": 39.751,
+          "end": 39.851
+        },
+        {
+          "text": "la",
+          "start": 39.891,
+          "end": 39.971
+        },
+        {
+          "text": "normalizzazione:",
+          "start": 40.051,
+          "end": 40.952
+        }
+      ]
+    },
+    {
+      "start": 41.812,
+      "end": 44.613,
+      "text": "NFC compone, NFD scompone.",
+      "words": [
+        {
+          "text": "NFC",
+          "start": 41.812,
+          "end": 42.212
+        },
+        {
+          "text": "compone,",
+          "start": 42.472,
+          "end": 43.052
+        },
+        {
+          "text": "NFD",
+          "start": 43.592,
+          "end": 43.932
+        },
+        {
+          "text": "scompone.",
+          "start": 44.053,
+          "end": 44.613
+        }
+      ]
+    },
+    {
+      "start": 45.933,
+      "end": 49.594,
+      "text": "La regola pratica è usare la stessa con cui il tokenizer è stato addestrato,",
+      "words": [
+        {
+          "text": "La",
+          "start": 45.933,
+          "end": 45.993
+        },
+        {
+          "text": "regola",
+          "start": 46.033,
+          "end": 46.273
+        },
+        {
+          "text": "pratica",
+          "start": 46.293,
+          "end": 46.713
+        },
+        {
+          "text": "è",
+          "start": 46.953,
+          "end": 46.993
+        },
+        {
+          "text": "usare",
+          "start": 47.073,
+          "end": 47.313
+        },
+        {
+          "text": "la",
+          "start": 47.353,
+          "end": 47.413
+        },
+        {
+          "text": "stessa",
+          "start": 47.453,
+          "end": 47.714
+        },
+        {
+          "text": "con",
+          "start": 47.754,
+          "end": 47.874
+        },
+        {
+          "text": "cui",
+          "start": 47.934,
+          "end": 48.074
+        },
+        {
+          "text": "il",
+          "start": 48.114,
+          "end": 48.174
+        },
+        {
+          "text": "tokenizer",
+          "start": 48.214,
+          "end": 48.774
+        },
+        {
+          "text": "è",
+          "start": 48.794,
+          "end": 48.834
+        },
+        {
+          "text": "stato",
+          "start": 48.834,
+          "end": 49.034
+        },
+        {
+          "text": "addestrato,",
+          "start": 49.074,
+          "end": 49.594
+        }
+      ]
+    },
+    {
+      "start": 49.994,
+      "end": 51.035,
+      "text": "senza inventarne altre.",
+      "words": [
+        {
+          "text": "senza",
+          "start": 49.994,
+          "end": 50.214
+        },
+        {
+          "text": "inventarne",
+          "start": 50.254,
+          "end": 50.674
+        },
+        {
+          "text": "altre.",
+          "start": 50.754,
+          "end": 51.035
+        }
+      ]
+    },
+    {
+      "start": 51.935,
+      "end": 52.495,
+      "text": "Riassumendo.",
+      "words": [
+        {
+          "text": "Riassumendo.",
+          "start": 51.935,
+          "end": 52.495
+        }
+      ]
+    },
+    {
+      "start": 53.255,
+      "end": 55.836,
+      "text": "Tipi e istanze, legati dalla legge di Heaps.",
+      "words": [
+        {
+          "text": "Tipi",
+          "start": 53.255,
+          "end": 53.515
+        },
+        {
+          "text": "e",
+          "start": 53.675,
+          "end": 53.715
+        },
+        {
+          "text": "istanze,",
+          "start": 53.795,
+          "end": 54.275
+        },
+        {
+          "text": "legati",
+          "start": 54.636,
+          "end": 54.936
+        },
+        {
+          "text": "dalla",
+          "start": 54.976,
+          "end": 55.136
+        },
+        {
+          "text": "legge",
+          "start": 55.176,
+          "end": 55.396
+        },
+        {
+          "text": "di",
+          "start": 55.436,
+          "end": 55.496
+        },
+        {
+          "text": "Heaps.",
+          "start": 55.556,
+          "end": 55.836
+        }
+      ]
+    },
+    {
+      "start": 56.736,
+      "end": 60.137,
+      "text": "Morfemi: radici, affissi, clitici.",
+      "words": [
+        {
+          "text": "Morfemi:",
+          "start": 56.736,
+          "end": 57.276
+        },
+        {
+          "text": "radici,",
+          "start": 57.896,
+          "end": 58.297
+        },
+        {
+          "text": "affissi,",
+          "start": 58.757,
+          "end": 59.277
+        },
+        {
+          "text": "clitici.",
+          "start": 59.697,
+          "end": 60.137
+        }
+      ]
+    },
+    {
+      "start": 61.057,
+      "end": 64.578,
+      "text": "Code point, glifo e byte sono tre cose diverse.",
+      "words": [
+        {
+          "text": "Code",
+          "start": 61.057,
+          "end": 61.257
+        },
+        {
+          "text": "point,",
+          "start": 61.297,
+          "end": 61.658
+        },
+        {
+          "text": "glifo",
+          "start": 62.218,
+          "end": 62.578
+        },
+        {
+          "text": "e",
+          "start": 62.798,
+          "end": 62.838
+        },
+        {
+          "text": "byte",
+          "start": 62.918,
+          "end": 63.258
+        },
+        {
+          "text": "sono",
+          "start": 63.358,
+          "end": 63.538
+        },
+        {
+          "text": "tre",
+          "start": 63.638,
+          "end": 63.778
+        },
+        {
+          "text": "cose",
+          "start": 63.898,
+          "end": 64.118
+        },
+        {
+          "text": "diverse.",
+          "start": 64.138,
+          "end": 64.578
+        }
+      ]
+    },
+    {
+      "start": 65.539,
+      "end": 70.26,
+      "text": "E UTF-8 usa da uno a quattro byte, senza rompere il vecchio ASCII.",
+      "words": [
+        {
+          "text": "E",
+          "start": 65.539,
+          "end": 65.57900000000001
+        },
+        {
+          "text": "UTF-8",
+          "start": 65.859,
+          "end": 66.279
+        },
+        {
+          "text": "usa",
+          "start": 67.139,
+          "end": 67.299
+        },
+        {
+          "text": "da",
+          "start": 67.359,
+          "end": 67.419
+        },
+        {
+          "text": "uno",
+          "start": 67.559,
+          "end": 67.699
+        },
+        {
+          "text": "a",
+          "start": 67.739,
+          "end": 67.77900000000001
+        },
+        {
+          "text": "quattro",
+          "start": 67.859,
+          "end": 68.159
+        },
+        {
+          "text": "byte,",
+          "start": 68.199,
+          "end": 68.58
+        },
+        {
+          "text": "senza",
+          "start": 68.96,
+          "end": 69.24
+        },
+        {
+          "text": "rompere",
+          "start": 69.3,
+          "end": 69.58
+        },
+        {
+          "text": "il",
+          "start": 69.62,
+          "end": 69.68
+        },
+        {
+          "text": "vecchio",
+          "start": 69.7,
+          "end": 69.94
+        },
+        {
+          "text": "ASCII.",
+          "start": 70.02,
+          "end": 70.26
+        }
+      ]
+    }
+  ]
+}

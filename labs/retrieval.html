@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cercare e valutare</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Cercare e valutare</h1><p>Lezione 23 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · BM25 su una piccola collezione</h2>
+<p class="lead">Un documento per riga. Cambia testi, domanda e parametri.</p>
+<textarea id="cd" rows="4" style="width:100%">sweet sweet nurse love
+sweet sorrow
+how sweet is love
+nurse</textarea>
+<label class="ctl"><span class="n">domanda</span><input type="text" id="cq" value="sweet love"><output></output></label>
+<label class="ctl"><span class="n">k (saturazione)</span><input type="range" id="ck" min="0" max="5" step="0.1" value="1.2"><output id="cko"></output></label>
+<label class="ctl"><span class="n">b (lunghezza)</span><input type="range" id="cb" min="0" max="1" step="0.05" value="0.75"><output id="cbo"></output></label>
+<table id="ct"></table>
+<div class="calc" id="co"></div>
+<canvas id="cs" width="560" height="200"></canvas>
+</section>
+<section class="card">
+<h2>2 · Ordina e misura: AP e MAP</h2>
+<p class="lead">Clicca una casella per cambiare il giudizio: R pertinente, N no.</p>
+<div id="ma"></div>
+<div class="calc" id="mo"></div>
+</section>
+<section class="card">
+<h2>3 · Quanto costa essere accurati</h2>
+<p class="lead">Passaggi nell'encoder per tre architetture.</p>
+<label class="ctl"><span class="n">domande</span><input type="range" id="rq" min="100" max="10000" step="100" value="1000"><output id="rqo"></output></label>
+<label class="ctl"><span class="n">documenti (migliaia)</span><input type="range" id="rd" min="10" max="5000" step="10" value="1000"><output id="rdo"></output></label>
+<label class="ctl"><span class="n">finalisti da riordinare</span><input type="range" id="rk" min="10" max="1000" step="10" value="100"><output id="rko"></output></label>
+<div class="calc" id="ro"></div>
+</section>
+</main>
+<script>
+const tok = (s) => s.toLowerCase().match(/[\p{L}\p{N}]+/gu) || [];
+on("cd cq ck cb", () => {
+  const D = $("#cd").value.split("\n").map(tok).filter((d) => d.length), q = [...new Set(tok($("#cq").value))], k = val("ck"), b = val("cb"), N = D.length, avg = D.reduce((a, d) => a + d.length, 0) / N;
+  const cnt = (d, t) => d.filter((x) => x === t).length, idf = (t) => { const n = D.filter((d) => d.includes(t)).length; return n ? Math.log10(N / n) : 0; }, tf = (c) => (c ? 1 + Math.log10(c) : 0);
+  const vec = (d) => { const v = {}; for (const t of new Set(d)) v[t] = tf(cnt(d, t)) * idf(t); return v; }, nm = (v) => Math.hypot(...Object.values(v)), qv = vec(q);
+  const R = D.map((d, i) => { const K = k * (1 - b + (b * d.length) / avg), s = q.reduce((a, t) => { const c = cnt(d, t); return a + (c ? (idf(t) * c) / (K + c) : 0); }, 0), v = vec(d), n = nm(v) * nm(qv), c = n ? q.reduce((a, t) => a + (v[t] || 0) * qv[t], 0) / n : 0; return [`D${i + 1}`, d.join(" "), d.length, f2(K, 3), f2(c, 3), s]; }).sort((x, y) => y[5] - x[5]);
+  table($("#ct"), ["", "documento", "parole", "k(1−b+b·|d|/media)", "coseno tf-idf", "BM25"], R.map((r) => [...r.slice(0, 5), f2(r[5], 3)]));
+  $("#co").textContent = q.map((t) => `idf(${t}) = ${f2(idf(t), 3)}`).join("   ") + `\nlunghezza media ${f2(avg)} parole`;
+  const pts = (L) => Array.from({ length: 21 }, (_, c) => [c, c ? c / (k * (1 - b + b * L) + c) : 0]);
+  plot($("#cs"), [{ pts: pts(1), color: "#2a6fdb" }, { pts: pts(0.5), color: "#2e8b57" }, { pts: pts(2), color: "#c24f1c" }], [0, 20, 0, 1.05], { xl: "conteggio (verde: documento corto, arancio: lungo)", yl: "peso" });
+});
+const L = [["sistema A, domanda 1", "RNRNRRNR"], ["sistema A, domanda 2", "NNRNNNNN"], ["sistema B, domanda 1", "NRNRRRRN"], ["sistema B, domanda 2", "RNNNNNNN"]].map(([n, s]) => [n, [...s]]);
+const md = () => {
+  $("#ma").innerHTML = L.map(([n, s], i) => `<p>${n}</p><div class="btns">${s.map((c, j) => `<button data-i="${i}" data-j="${j}" class="${c === "R" ? "on" : ""}">${c}</button>`).join("")}</div>`).join("");
+  $$("#ma button").forEach((b) => (b.onclick = () => { const s = L[b.dataset.i][1], j = b.dataset.j; s[j] = s[j] === "R" ? "N" : "R"; md(); }));
+  const ap = L.map(([, s]) => { let r = 0, t = 0; s.forEach((c, j) => { if (c === "R") t += ++r / (j + 1); }); return r ? t / r : 0; });
+  $("#mo").innerHTML = L.map(([n, s], i) => { let r = 0; return `${n}: P@k ${s.map((c, j) => f2((r += c === "R") / (j + 1))).join(" ")}   AP ${f2(ap[i], 3)}`; }).join("\n") + `\n<b>MAP: A ${f2((ap[0] + ap[1]) / 2, 3)}   B ${f2((ap[2] + ap[3]) / 2, 3)}</b>\nAP divide per i pertinenti trovati nella lista.`;
+}; md();
+on("rq rd rk", () => { const q = val("rq"), d = val("rd") * 1000, k = val("rk"), n = (x) => x.toLocaleString("it"); $("#ro").innerHTML = `solo cross-encoder: ${n(q * d)}\nbi-encoder: ${n(d)} una volta sola, poi ${n(q)}\n<b>riordino dei finalisti: ${n(q * k)} in più, ${n(Math.round(d / k))} volte meno del primo</b>`; });
+</script>
+</body></html>

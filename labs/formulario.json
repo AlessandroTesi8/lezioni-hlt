@@ -1,0 +1,232 @@
+[
+ [
+  "Bigramma",
+  "\\(P(w_n\\mid w_{n-1})=\\frac{C(w_{n-1}w_n)}{C(w_{n-1})}\\)",
+  "si moltiplicano, quindi si sommano i log"
+ ],
+ [
+  "Distanza di edit",
+  "\\(D[i,j]=\\min(D[i-1,j]+1,\\;D[i,j-1]+1,\\;D[i-1,j-1]+\\{0,2\\})\\)",
+  "0 se le lettere sono uguali; O(nm)"
+ ],
+ [
+  "Perplexity",
+  "\\(PP(W)=P(w_{1:N})^{-1/N}=e^{\\bar L}\\)",
+  "più bassa è meglio; media geometrica dell'inverso"
+ ],
+ [
+  "Laplace e add-k",
+  "\\(\\frac{C(w_{n-1}w_n)+k}{C(w_{n-1})+k|V|}\\)",
+  "k = 1 toglie troppa massa"
+ ],
+ [
+  "Interpolazione",
+  "\\(\\lambda_1P(w\\mid uv)+\\lambda_2P(w\\mid v)+\\lambda_3P(w)\\)",
+  "i λ sommano a 1, scelti sul dev set"
+ ],
+ [
+  "Entropia",
+  "\\(H(p)=-\\sum_xp(x)\\log_2p(x)\\)",
+  "massima se uniforme"
+ ],
+ [
+  "Cross-entropy",
+  "\\(H(p,m)=-\\sum_xp(x)\\log_2m(x)\\ge H(p)\\)",
+  "PP = 2^H"
+ ],
+ [
+  "Naive Bayes",
+  "\\(\\hat c=\\arg\\max_c\\log P(c)+\\sum_i\\log P(w_i\\mid c)\\)",
+  "add-1 sulle parole; ignora quelle mai viste"
+ ],
+ [
+  "Regressione logistica",
+  "\\(\\hat y=\\sigma(\\mathbf w\\cdot\\mathbf x+b)\\)",
+  "soglia 0.5 equivale a z = 0"
+ ],
+ [
+  "Loss binaria",
+  "\\(L=-[y\\log\\hat y+(1-y)\\log(1-\\hat y)]\\)",
+  "gradiente: (ŷ − y) x"
+ ],
+ [
+  "Discesa del gradiente",
+  "\\(\\theta\\leftarrow\\theta-\\eta\\nabla L\\)",
+  "un esempio, un mini-batch o tutti"
+ ],
+ [
+  "Softmax",
+  "\\(\\hat y_k=\\frac{e^{z_k}}{\\sum_je^{z_j}}\\)",
+  "gradiente: (ŷ_k − y_k) x"
+ ],
+ [
+  "Precision, recall, F1",
+  "\\(P=\\frac{TP}{TP+FP}\\quad R=\\frac{TP}{TP+FN}\\quad F_1=\\frac{2PR}{P+R}\\)",
+  "macro: media delle classi; micro: conta tutto insieme"
+ ],
+ [
+  "HMM",
+  "\\(\\hat t=\\arg\\max\\prod_iP(w_i\\mid t_i)P(t_i\\mid t_{i-1})\\)",
+  "emissioni per transizioni"
+ ],
+ [
+  "Viterbi",
+  "\\(v_t(j)=\\max_iv_{t-1}(i)\\,a_{ij}\\,b_j(o_t)\\)",
+  "O(N²T), poi i puntatori all'indietro"
+ ],
+ [
+  "Coseno",
+  "\\(\\cos(\\mathbf v,\\mathbf w)=\\frac{\\mathbf v\\cdot\\mathbf w}{|\\mathbf v||\\mathbf w|}\\)",
+  "toglie l'effetto della lunghezza"
+ ],
+ [
+  "tf-idf",
+  "\\((1+\\log_{10}\\text{count})\\cdot\\log_{10}\\frac N{df}\\)",
+  "tf = 0 se il conteggio è 0"
+ ],
+ [
+  "PPMI",
+  "\\(\\max\\left(0,\\log_2\\frac{P(w,c)}{P(w)P(c)}\\right)\\)",
+  "α = 0.75 sui contesti"
+ ],
+ [
+  "Skip-gram",
+  "\\(L=-\\log\\sigma(\\mathbf c_{pos}\\cdot\\mathbf w)-\\sum_i\\log\\sigma(-\\mathbf c_{neg_i}\\cdot\\mathbf w)\\)",
+  "negativi estratti con frequenza^0.75"
+ ],
+ [
+  "Analogia",
+  "\\(\\mathbf b-\\mathbf a+\\mathbf a^*\\)",
+  "poi il vettore più vicino"
+ ],
+ [
+  "Strato nascosto",
+  "\\(\\mathbf h=g(\\mathbf W\\mathbf x+\\mathbf b)\\)",
+  "senza g, tanti strati ne valgono uno"
+ ],
+ [
+  "Attention",
+  "\\(\\text{softmax}\\left(\\frac{\\mathbf Q\\mathbf K^\\top}{\\sqrt{d_k}}+\\mathbf M\\right)\\mathbf V\\)",
+  "M = −∞ sopra la diagonale"
+ ],
+ [
+  "Blocco transformer",
+  "\\(\\mathbf T=\\mathbf X+\\text{MHA}(LN(\\mathbf X)),\\;\\mathbf H=\\mathbf T+\\text{FFN}(LN(\\mathbf T))\\)",
+  "pre-norm; attention mescola i token, FFN le dimensioni"
+ ],
+ [
+  "Testa del modello",
+  "\\(\\mathbf y=\\text{softmax}(\\mathbf h_N^L\\mathbf E^\\top)\\)",
+  "weight tying"
+ ],
+ [
+  "Temperatura",
+  "\\(\\text{softmax}(\\mathbf u/\\tau)\\)",
+  "τ &lt; 1 più deciso, τ &gt; 1 più vario"
+ ],
+ [
+  "Parametri di un LLM",
+  "\\(\\approx12\\,L\\,d^2+|V|d\\)",
+  "GPT-3: 175 miliardi"
+ ],
+ [
+  "Chinchilla",
+  "\\(C\\approx6ND,\\quad D\\approx20N\\)",
+  "modello e dati crescono insieme"
+ ],
+ [
+  "LoRA",
+  "\\(\\mathbf h=\\mathbf x\\mathbf W+\\mathbf x\\mathbf A\\mathbf B\\)",
+  "B = 0 all'inizio; r(k + d) parametri"
+ ],
+ [
+  "Reward model",
+  "\\(L=-\\log\\sigma(r(x,o_w)-r(x,o_l))\\)",
+  "Bradley-Terry: contano le differenze"
+ ],
+ [
+  "RLHF",
+  "\\(\\max\\mathbb E\\left[r(x,o)-\\beta\\log\\frac{\\pi_\\theta(o\\mid x)}{\\pi_{ref}(o\\mid x)}\\right]\\)",
+  "β è il freno"
+ ],
+ [
+  "DPO",
+  "\\(-\\log\\sigma\\left(\\beta\\log\\frac{\\pi_\\theta(o_w)}{\\pi_{ref}(o_w)}-\\beta\\log\\frac{\\pi_\\theta(o_l)}{\\pi_{ref}(o_l)}\\right)\\)",
+  "due modelli, niente campionamento"
+ ],
+ [
+  "GRPO",
+  "\\(A_i=\\frac{r_i-\\bar r}{\\text{std}(r)+\\epsilon}\\)",
+  "la baseline è la media del gruppo"
+ ],
+ [
+  "Masked LM",
+  "\\(L=-\\frac1{|M|}\\sum_{i\\in M}\\log P(x_i\\mid\\mathbf h_i)\\)",
+  "15% scelti: 80% [MASK], 10% a caso, 10% invariati"
+ ],
+ [
+  "BM25",
+  "\\(\\sum_{t\\in q}\\log\\frac N{df_t}\\cdot\\frac{tf}{k(1-b+b|d|/|d_{avg}|)+tf}\\)",
+  "k ≈ 1.2–2, b = 0.75"
+ ],
+ [
+  "Average precision",
+  "\\(AP=\\frac1{|R_r|}\\sum_{d\\in R_r}P@\\text{rango}(d)\\)",
+  "MAP: media sulle domande"
+ ],
+ [
+  "RNN",
+  "\\(\\mathbf h_t=g(\\mathbf U\\mathbf h_{t-1}+\\mathbf W\\mathbf x_t),\\;\\mathbf y_t=f(\\mathbf V\\mathbf h_t)\\)",
+  "pesi condivisi nel tempo"
+ ],
+ [
+  "Gradiente nel tempo",
+  "\\(\\frac{\\partial h_t}{\\partial h_{t-k}}=\\prod u(1-h_j^2)\\)",
+  "&lt; 1 svanisce, &gt; 1 esplode (clipping)"
+ ],
+ [
+  "LSTM",
+  "\\(\\mathbf c_t=\\mathbf f\\odot\\mathbf c_{t-1}+\\mathbf i\\odot\\mathbf g,\\;\\mathbf h_t=\\mathbf o\\odot\\tanh\\mathbf c_t\\)",
+  "la via di c è una somma"
+ ],
+ [
+  "GRU",
+  "\\(\\mathbf h_t=\\mathbf z\\odot\\mathbf h_{t-1}+(1-\\mathbf z)\\odot\\hat{\\mathbf h}_t\\)",
+  "z vicino a 1: conserva"
+ ],
+ [
+  "Attention di Bahdanau",
+  "\\(\\mathbf c_i=\\sum_j\\text{softmax}(\\mathbf h^d_{i-1}\\cdot\\mathbf h^e)_j\\,\\mathbf h^e_j\\)",
+  "un contesto per ogni parola prodotta"
+ ],
+ [
+  "SSM continuo",
+  "\\(\\mathbf h'=\\mathbf A\\mathbf h+\\mathbf Bx,\\;y=\\mathbf C\\mathbf h\\)",
+  "stabile se Re λ &lt; 0"
+ ],
+ [
+  "ZOH",
+  "\\(\\bar{\\mathbf A}=e^{\\Delta\\mathbf A},\\;\\bar{\\mathbf B}=\\mathbf A^{-1}(\\bar{\\mathbf A}-\\mathbf I)\\mathbf B\\)",
+  "stabile per ogni Δ &gt; 0"
+ ],
+ [
+  "Filtro di un SSM",
+  "\\(K_k=\\mathbf C\\bar{\\mathbf A}^k\\bar{\\mathbf B},\\;y=K*x\\)",
+  "FFT per addestrare, ricorrenza per generare"
+ ],
+ [
+  "Mamba",
+  "\\(\\Delta_t=\\text{softplus}(\\mathbf W_\\Delta\\mathbf x_t+\\mathbf b),\\;\\mathbf B_t=\\mathbf W_B\\mathbf x_t,\\;\\mathbf C_t=\\mathbf W_C\\mathbf x_t\\)",
+  "niente filtro unico: si usa lo scan"
+ ],
+ [
+  "Mamba-2",
+  "\\(\\mathbf S_t=a_t\\mathbf S_{t-1}+\\mathbf k_t\\mathbf v_t^\\top\\Leftrightarrow(\\mathbf Q\\mathbf K^\\top\\odot\\Gamma)\\mathbf V\\)",
+  "C = query, B = chiave, x = valore"
+ ],
+ [
+  "Regola delta",
+  "\\(\\mathbf S_t=(\\mathbf I-\\beta\\mathbf k\\mathbf k^\\top)\\mathbf S_{t-1}+\\beta\\mathbf k\\mathbf v^\\top\\)",
+  "sostituisce invece di sommare"
+ ]
+]

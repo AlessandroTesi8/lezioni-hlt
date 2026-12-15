@@ -1,0 +1,789 @@
+{
+  "duration": 56.289,
+  "segments": [
+    {
+      "start": 0.686,
+      "end": 3.925,
+      "text": "Per le parole si usa un altro peso, che risponde a una domanda precisa.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 0.686,
+          "end": 0.805
+        },
+        {
+          "text": "le",
+          "start": 0.865,
+          "end": 0.925
+        },
+        {
+          "text": "parole",
+          "start": 0.966,
+          "end": 1.266
+        },
+        {
+          "text": "si",
+          "start": 1.305,
+          "end": 1.365
+        },
+        {
+          "text": "usa",
+          "start": 1.425,
+          "end": 1.546
+        },
+        {
+          "text": "un",
+          "start": 1.585,
+          "end": 1.665
+        },
+        {
+          "text": "altro",
+          "start": 1.706,
+          "end": 1.906
+        },
+        {
+          "text": "peso,",
+          "start": 1.945,
+          "end": 2.186
+        },
+        {
+          "text": "che",
+          "start": 2.525,
+          "end": 2.585
+        },
+        {
+          "text": "risponde",
+          "start": 2.626,
+          "end": 2.966
+        },
+        {
+          "text": "a",
+          "start": 3.066,
+          "end": 3.106
+        },
+        {
+          "text": "una",
+          "start": 3.145,
+          "end": 3.245
+        },
+        {
+          "text": "domanda",
+          "start": 3.285,
+          "end": 3.525
+        },
+        {
+          "text": "precisa.",
+          "start": 3.566,
+          "end": 3.925
+        }
+      ]
+    },
+    {
+      "start": 4.745,
+      "end": 8.106,
+      "text": "Queste due parole si incontrano più spesso di quanto farebbe il caso?",
+      "words": [
+        {
+          "text": "Queste",
+          "start": 4.745,
+          "end": 4.986
+        },
+        {
+          "text": "due",
+          "start": 5.025,
+          "end": 5.126
+        },
+        {
+          "text": "parole",
+          "start": 5.165,
+          "end": 5.486
+        },
+        {
+          "text": "si",
+          "start": 5.725,
+          "end": 5.785
+        },
+        {
+          "text": "incontrano",
+          "start": 5.826,
+          "end": 6.285
+        },
+        {
+          "text": "più",
+          "start": 6.346,
+          "end": 6.445
+        },
+        {
+          "text": "spesso",
+          "start": 6.525,
+          "end": 6.945
+        },
+        {
+          "text": "di",
+          "start": 7.165,
+          "end": 7.225
+        },
+        {
+          "text": "quanto",
+          "start": 7.266,
+          "end": 7.486
+        },
+        {
+          "text": "farebbe",
+          "start": 7.525,
+          "end": 7.766
+        },
+        {
+          "text": "il",
+          "start": 7.785,
+          "end": 7.846
+        },
+        {
+          "text": "caso?",
+          "start": 7.865,
+          "end": 8.106
+        }
+      ]
+    },
+    {
+      "start": 9.626,
+      "end": 11.546,
+      "text": "Sopra, quanto spesso le ho viste insieme.",
+      "words": [
+        {
+          "text": "Sopra,",
+          "start": 9.626,
+          "end": 9.906
+        },
+        {
+          "text": "quanto",
+          "start": 10.186,
+          "end": 10.445
+        },
+        {
+          "text": "spesso",
+          "start": 10.486,
+          "end": 10.785
+        },
+        {
+          "text": "le",
+          "start": 10.826,
+          "end": 10.885
+        },
+        {
+          "text": "ho",
+          "start": 10.885,
+          "end": 10.945
+        },
+        {
+          "text": "viste",
+          "start": 10.986,
+          "end": 11.165
+        },
+        {
+          "text": "insieme.",
+          "start": 11.206,
+          "end": 11.546
+        }
+      ]
+    },
+    {
+      "start": 12.346,
+      "end": 16.847,
+      "text": "Sotto, quanto spesso si incontrerebbero se si ignorassero: il prodotto delle due probabilità.",
+      "words": [
+        {
+          "text": "Sotto,",
+          "start": 12.346,
+          "end": 12.665
+        },
+        {
+          "text": "quanto",
+          "start": 12.706,
+          "end": 12.986
+        },
+        {
+          "text": "spesso",
+          "start": 13.025,
+          "end": 13.305
+        },
+        {
+          "text": "si",
+          "start": 13.346,
+          "end": 13.406
+        },
+        {
+          "text": "incontrerebbero",
+          "start": 13.445,
+          "end": 14.225
+        },
+        {
+          "text": "se",
+          "start": 14.285,
+          "end": 14.346
+        },
+        {
+          "text": "si",
+          "start": 14.406,
+          "end": 14.486
+        },
+        {
+          "text": "ignorassero:",
+          "start": 14.505,
+          "end": 15.046
+        },
+        {
+          "text": "il",
+          "start": 15.487,
+          "end": 15.567
+        },
+        {
+          "text": "prodotto",
+          "start": 15.606,
+          "end": 16.007
+        },
+        {
+          "text": "delle",
+          "start": 16.046,
+          "end": 16.227
+        },
+        {
+          "text": "due",
+          "start": 16.246,
+          "end": 16.347
+        },
+        {
+          "text": "probabilità.",
+          "start": 16.386,
+          "end": 16.847
+        }
+      ]
+    },
+    {
+      "start": 18.046,
+      "end": 21.166,
+      "text": "Il logaritmo del rapporto è l'informazione mutua puntuale.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 18.046,
+          "end": 18.126
+        },
+        {
+          "text": "logaritmo",
+          "start": 18.147,
+          "end": 18.567
+        },
+        {
+          "text": "del",
+          "start": 18.606,
+          "end": 18.707
+        },
+        {
+          "text": "rapporto",
+          "start": 18.746,
+          "end": 19.166
+        },
+        {
+          "text": "è",
+          "start": 19.287,
+          "end": 19.327
+        },
+        {
+          "text": "l'informazione",
+          "start": 19.386,
+          "end": 20.126
+        },
+        {
+          "text": "mutua",
+          "start": 20.246,
+          "end": 20.567
+        },
+        {
+          "text": "puntuale.",
+          "start": 20.606,
+          "end": 21.166
+        }
+      ]
+    },
+    {
+      "start": 22.166,
+      "end": 23.366,
+      "text": "Positiva: si cercano.",
+      "words": [
+        {
+          "text": "Positiva:",
+          "start": 22.166,
+          "end": 22.627
+        },
+        {
+          "text": "si",
+          "start": 22.866,
+          "end": 22.947
+        },
+        {
+          "text": "cercano.",
+          "start": 22.986,
+          "end": 23.366
+        }
+      ]
+    },
+    {
+      "start": 24.187,
+      "end": 25.567,
+      "text": "Zero: si incontrano per caso.",
+      "words": [
+        {
+          "text": "Zero:",
+          "start": 24.187,
+          "end": 24.386
+        },
+        {
+          "text": "si",
+          "start": 24.646,
+          "end": 24.687
+        },
+        {
+          "text": "incontrano",
+          "start": 24.727,
+          "end": 25.146
+        },
+        {
+          "text": "per",
+          "start": 25.187,
+          "end": 25.287
+        },
+        {
+          "text": "caso.",
+          "start": 25.326,
+          "end": 25.567
+        }
+      ]
+    },
+    {
+      "start": 26.287,
+      "end": 27.507,
+      "text": "Negativa: si evitano.",
+      "words": [
+        {
+          "text": "Negativa:",
+          "start": 26.287,
+          "end": 26.766
+        },
+        {
+          "text": "si",
+          "start": 27.027,
+          "end": 27.106
+        },
+        {
+          "text": "evitano.",
+          "start": 27.187,
+          "end": 27.507
+        }
+      ]
+    },
+    {
+      "start": 28.347,
+      "end": 28.826,
+      "text": "Pensa a the.",
+      "words": [
+        {
+          "text": "Pensa",
+          "start": 28.347,
+          "end": 28.627
+        },
+        {
+          "text": "a",
+          "start": 28.666,
+          "end": 28.706
+        },
+        {
+          "text": "the.",
+          "start": 28.727,
+          "end": 28.826
+        }
+      ]
+    },
+    {
+      "start": 29.606,
+      "end": 33.348,
+      "text": "La trovi accanto a qualsiasi parola, ma proprio perché è ovunque:",
+      "words": [
+        {
+          "text": "La",
+          "start": 29.606,
+          "end": 29.666
+        },
+        {
+          "text": "trovi",
+          "start": 29.727,
+          "end": 29.926
+        },
+        {
+          "text": "accanto",
+          "start": 29.986,
+          "end": 30.326
+        },
+        {
+          "text": "a",
+          "start": 30.366,
+          "end": 30.406
+        },
+        {
+          "text": "qualsiasi",
+          "start": 30.467,
+          "end": 31.027
+        },
+        {
+          "text": "parola,",
+          "start": 31.106,
+          "end": 31.467
+        },
+        {
+          "text": "ma",
+          "start": 31.967,
+          "end": 32.047
+        },
+        {
+          "text": "proprio",
+          "start": 32.128,
+          "end": 32.408
+        },
+        {
+          "text": "perché",
+          "start": 32.587,
+          "end": 32.848
+        },
+        {
+          "text": "è",
+          "start": 32.908,
+          "end": 32.948
+        },
+        {
+          "text": "ovunque:",
+          "start": 32.967,
+          "end": 33.348
+        }
+      ]
+    },
+    {
+      "start": 34.187,
+      "end": 38.047,
+      "text": "il suo denominatore è enorme, e il peso va verso zero.",
+      "words": [
+        {
+          "text": "il",
+          "start": 34.187,
+          "end": 34.267
+        },
+        {
+          "text": "suo",
+          "start": 34.307,
+          "end": 34.427
+        },
+        {
+          "text": "denominatore",
+          "start": 34.467,
+          "end": 35.027
+        },
+        {
+          "text": "è",
+          "start": 35.187,
+          "end": 35.227
+        },
+        {
+          "text": "enorme,",
+          "start": 35.527,
+          "end": 36.047
+        },
+        {
+          "text": "e",
+          "start": 36.508,
+          "end": 36.548
+        },
+        {
+          "text": "il",
+          "start": 36.608,
+          "end": 36.687
+        },
+        {
+          "text": "peso",
+          "start": 36.747,
+          "end": 37.027
+        },
+        {
+          "text": "va",
+          "start": 37.328,
+          "end": 37.388
+        },
+        {
+          "text": "verso",
+          "start": 37.467,
+          "end": 37.707
+        },
+        {
+          "text": "zero.",
+          "start": 37.807,
+          "end": 38.047
+        }
+      ]
+    },
+    {
+      "start": 38.807,
+      "end": 39.587,
+      "text": "Problema risolto.",
+      "words": [
+        {
+          "text": "Problema",
+          "start": 38.807,
+          "end": 39.147
+        },
+        {
+          "text": "risolto.",
+          "start": 39.187,
+          "end": 39.587
+        }
+      ]
+    },
+    {
+      "start": 40.467,
+      "end": 43.068,
+      "text": "I valori negativi però sono poco credibili.",
+      "words": [
+        {
+          "text": "I",
+          "start": 40.467,
+          "end": 40.507
+        },
+        {
+          "text": "valori",
+          "start": 40.547,
+          "end": 40.788
+        },
+        {
+          "text": "negativi",
+          "start": 40.867,
+          "end": 41.367
+        },
+        {
+          "text": "però",
+          "start": 41.448,
+          "end": 41.628
+        },
+        {
+          "text": "sono",
+          "start": 41.967,
+          "end": 42.128
+        },
+        {
+          "text": "poco",
+          "start": 42.267,
+          "end": 42.487
+        },
+        {
+          "text": "credibili.",
+          "start": 42.547,
+          "end": 43.068
+        }
+      ]
+    },
+    {
+      "start": 43.707,
+      "end": 49.088,
+      "text": "Per stabilire che due parole rare si evitano servirebbe leggere miliardi di miliardi di frasi.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 43.707,
+          "end": 43.788
+        },
+        {
+          "text": "stabilire",
+          "start": 43.828,
+          "end": 44.228
+        },
+        {
+          "text": "che",
+          "start": 44.307,
+          "end": 44.388
+        },
+        {
+          "text": "due",
+          "start": 44.547,
+          "end": 44.707
+        },
+        {
+          "text": "parole",
+          "start": 44.767,
+          "end": 45.027
+        },
+        {
+          "text": "rare",
+          "start": 45.108,
+          "end": 45.348
+        },
+        {
+          "text": "si",
+          "start": 45.448,
+          "end": 45.547
+        },
+        {
+          "text": "evitano",
+          "start": 45.668,
+          "end": 46.108
+        },
+        {
+          "text": "servirebbe",
+          "start": 46.568,
+          "end": 46.967
+        },
+        {
+          "text": "leggere",
+          "start": 47.008,
+          "end": 47.267
+        },
+        {
+          "text": "miliardi",
+          "start": 47.348,
+          "end": 48.049
+        },
+        {
+          "text": "di",
+          "start": 48.088,
+          "end": 48.128
+        },
+        {
+          "text": "miliardi",
+          "start": 48.169,
+          "end": 48.568
+        },
+        {
+          "text": "di",
+          "start": 48.609,
+          "end": 48.669
+        },
+        {
+          "text": "frasi.",
+          "start": 48.709,
+          "end": 49.088
+        }
+      ]
+    },
+    {
+      "start": 49.748,
+      "end": 50.989,
+      "text": "Allora li si taglia a zero:",
+      "words": [
+        {
+          "text": "Allora",
+          "start": 49.748,
+          "end": 50.028
+        },
+        {
+          "text": "li",
+          "start": 50.209,
+          "end": 50.289
+        },
+        {
+          "text": "si",
+          "start": 50.308,
+          "end": 50.389
+        },
+        {
+          "text": "taglia",
+          "start": 50.428,
+          "end": 50.628
+        },
+        {
+          "text": "a",
+          "start": 50.669,
+          "end": 50.709
+        },
+        {
+          "text": "zero:",
+          "start": 50.769,
+          "end": 50.989
+        }
+      ]
+    },
+    {
+      "start": 51.549,
+      "end": 53.368,
+      "text": "è la P in più, positiva.",
+      "words": [
+        {
+          "text": "è",
+          "start": 51.549,
+          "end": 51.589
+        },
+        {
+          "text": "la",
+          "start": 51.669,
+          "end": 51.748
+        },
+        {
+          "text": "P",
+          "start": 51.848,
+          "end": 51.888
+        },
+        {
+          "text": "in",
+          "start": 52.169,
+          "end": 52.248
+        },
+        {
+          "text": "più,",
+          "start": 52.329,
+          "end": 52.449
+        },
+        {
+          "text": "positiva.",
+          "start": 52.889,
+          "end": 53.368
+        }
+      ]
+    },
+    {
+      "start": 54.028,
+      "end": 55.789,
+      "text": "Così spariscono anche i logaritmi di zero.",
+      "words": [
+        {
+          "text": "Così",
+          "start": 54.028,
+          "end": 54.229
+        },
+        {
+          "text": "spariscono",
+          "start": 54.308,
+          "end": 54.748
+        },
+        {
+          "text": "anche",
+          "start": 54.789,
+          "end": 54.949
+        },
+        {
+          "text": "i",
+          "start": 54.968,
+          "end": 55.008
+        },
+        {
+          "text": "logaritmi",
+          "start": 55.028,
+          "end": 55.408
+        },
+        {
+          "text": "di",
+          "start": 55.449,
+          "end": 55.509
+        },
+        {
+          "text": "zero.",
+          "start": 55.568,
+          "end": 55.789
+        }
+      ]
+    }
+  ]
+}

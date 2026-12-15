@@ -1,0 +1,880 @@
+{
+  "duration": 56.925,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 2.96,
+      "text": "Hai scritto una parola sbagliata e il telefono la corregge.",
+      "words": [
+        {
+          "text": "Hai",
+          "start": 0.02,
+          "end": 0.14
+        },
+        {
+          "text": "scritto",
+          "start": 0.18,
+          "end": 0.5
+        },
+        {
+          "text": "una",
+          "start": 0.54,
+          "end": 0.64
+        },
+        {
+          "text": "parola",
+          "start": 0.7,
+          "end": 0.96
+        },
+        {
+          "text": "sbagliata",
+          "start": 1.0,
+          "end": 1.52
+        },
+        {
+          "text": "e",
+          "start": 1.78,
+          "end": 1.82
+        },
+        {
+          "text": "il",
+          "start": 1.88,
+          "end": 1.96
+        },
+        {
+          "text": "telefono",
+          "start": 2.0,
+          "end": 2.36
+        },
+        {
+          "text": "la",
+          "start": 2.42,
+          "end": 2.48
+        },
+        {
+          "text": "corregge.",
+          "start": 2.5,
+          "end": 2.96
+        }
+      ]
+    },
+    {
+      "start": 3.78,
+      "end": 5.28,
+      "text": "Come sa quale parola volevi?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 3.78,
+          "end": 4.0
+        },
+        {
+          "text": "sa",
+          "start": 4.08,
+          "end": 4.18
+        },
+        {
+          "text": "quale",
+          "start": 4.36,
+          "end": 4.6
+        },
+        {
+          "text": "parola",
+          "start": 4.64,
+          "end": 4.9
+        },
+        {
+          "text": "volevi?",
+          "start": 4.94,
+          "end": 5.28
+        }
+      ]
+    },
+    {
+      "start": 6.201,
+      "end": 7.461,
+      "text": "Cerca quella più vicina.",
+      "words": [
+        {
+          "text": "Cerca",
+          "start": 6.201,
+          "end": 6.501
+        },
+        {
+          "text": "quella",
+          "start": 6.581,
+          "end": 6.861
+        },
+        {
+          "text": "più",
+          "start": 6.921,
+          "end": 7.001
+        },
+        {
+          "text": "vicina.",
+          "start": 7.061,
+          "end": 7.461
+        }
+      ]
+    },
+    {
+      "start": 8.161,
+      "end": 12.481,
+      "text": "La distanza minima di edit conta il minor numero di mosse per passare da una",
+      "words": [
+        {
+          "text": "La",
+          "start": 8.161,
+          "end": 8.221
+        },
+        {
+          "text": "distanza",
+          "start": 8.261,
+          "end": 8.721
+        },
+        {
+          "text": "minima",
+          "start": 8.801,
+          "end": 9.121
+        },
+        {
+          "text": "di",
+          "start": 9.281,
+          "end": 9.381
+        },
+        {
+          "text": "edit",
+          "start": 9.501,
+          "end": 9.841
+        },
+        {
+          "text": "conta",
+          "start": 10.221,
+          "end": 10.501
+        },
+        {
+          "text": "il",
+          "start": 10.581,
+          "end": 10.641
+        },
+        {
+          "text": "minor",
+          "start": 10.681,
+          "end": 10.941
+        },
+        {
+          "text": "numero",
+          "start": 11.021,
+          "end": 11.261
+        },
+        {
+          "text": "di",
+          "start": 11.301,
+          "end": 11.361
+        },
+        {
+          "text": "mosse",
+          "start": 11.401,
+          "end": 11.681
+        },
+        {
+          "text": "per",
+          "start": 11.721,
+          "end": 11.821
+        },
+        {
+          "text": "passare",
+          "start": 11.861,
+          "end": 12.201
+        },
+        {
+          "text": "da",
+          "start": 12.241,
+          "end": 12.301
+        },
+        {
+          "text": "una",
+          "start": 12.361,
+          "end": 12.481
+        }
+      ]
+    },
+    {
+      "start": 12.561,
+      "end": 13.561,
+      "text": "stringa all'altra.",
+      "words": [
+        {
+          "text": "stringa",
+          "start": 12.561,
+          "end": 12.961
+        },
+        {
+          "text": "all'altra.",
+          "start": 13.021,
+          "end": 13.561
+        }
+      ]
+    },
+    {
+      "start": 14.301,
+      "end": 14.981,
+      "text": "Le mosse sono tre:",
+      "words": [
+        {
+          "text": "Le",
+          "start": 14.301,
+          "end": 14.361
+        },
+        {
+          "text": "mosse",
+          "start": 14.401,
+          "end": 14.621
+        },
+        {
+          "text": "sono",
+          "start": 14.661,
+          "end": 14.821
+        },
+        {
+          "text": "tre:",
+          "start": 14.881,
+          "end": 14.981
+        }
+      ]
+    },
+    {
+      "start": 15.661,
+      "end": 18.682,
+      "text": "inserire una lettera, cancellarla, sostituirla.",
+      "words": [
+        {
+          "text": "inserire",
+          "start": 15.661,
+          "end": 16.041
+        },
+        {
+          "text": "una",
+          "start": 16.081,
+          "end": 16.161
+        },
+        {
+          "text": "lettera,",
+          "start": 16.201,
+          "end": 16.561
+        },
+        {
+          "text": "cancellarla,",
+          "start": 17.061,
+          "end": 17.722
+        },
+        {
+          "text": "sostituirla.",
+          "start": 18.022,
+          "end": 18.682
+        }
+      ]
+    },
+    {
+      "start": 19.582,
+      "end": 22.682,
+      "text": "L'esempio classico va da intention a execution.",
+      "words": [
+        {
+          "text": "L'esempio",
+          "start": 19.582,
+          "end": 19.902
+        },
+        {
+          "text": "classico",
+          "start": 19.942,
+          "end": 20.382
+        },
+        {
+          "text": "va",
+          "start": 20.462,
+          "end": 20.562
+        },
+        {
+          "text": "da",
+          "start": 20.622,
+          "end": 20.722
+        },
+        {
+          "text": "intention",
+          "start": 20.942,
+          "end": 21.642
+        },
+        {
+          "text": "a",
+          "start": 21.862,
+          "end": 21.902
+        },
+        {
+          "text": "execution.",
+          "start": 22.042,
+          "end": 22.682
+        }
+      ]
+    },
+    {
+      "start": 23.382,
+      "end": 26.082,
+      "text": "Cancello la i, sostituisco la enne con la e,",
+      "words": [
+        {
+          "text": "Cancello",
+          "start": 23.382,
+          "end": 23.782
+        },
+        {
+          "text": "la",
+          "start": 23.822,
+          "end": 23.902
+        },
+        {
+          "text": "i,",
+          "start": 23.982,
+          "end": 24.022
+        },
+        {
+          "text": "sostituisco",
+          "start": 24.522,
+          "end": 25.142
+        },
+        {
+          "text": "la",
+          "start": 25.222,
+          "end": 25.302
+        },
+        {
+          "text": "enne",
+          "start": 25.382,
+          "end": 25.642
+        },
+        {
+          "text": "con",
+          "start": 25.722,
+          "end": 25.842
+        },
+        {
+          "text": "la",
+          "start": 25.882,
+          "end": 25.962
+        },
+        {
+          "text": "e,",
+          "start": 26.042,
+          "end": 26.082
+        }
+      ]
+    },
+    {
+      "start": 26.722,
+      "end": 29.042,
+      "text": "la ti con la ics, inserisco una ci,",
+      "words": [
+        {
+          "text": "la",
+          "start": 26.722,
+          "end": 26.802
+        },
+        {
+          "text": "ti",
+          "start": 26.882,
+          "end": 26.982
+        },
+        {
+          "text": "con",
+          "start": 27.122,
+          "end": 27.262
+        },
+        {
+          "text": "la",
+          "start": 27.302,
+          "end": 27.362
+        },
+        {
+          "text": "ics,",
+          "start": 27.462,
+          "end": 27.682
+        },
+        {
+          "text": "inserisco",
+          "start": 28.222,
+          "end": 28.702
+        },
+        {
+          "text": "una",
+          "start": 28.762,
+          "end": 28.862
+        },
+        {
+          "text": "ci,",
+          "start": 28.942,
+          "end": 29.042
+        }
+      ]
+    },
+    {
+      "start": 29.603,
+      "end": 31.123,
+      "text": "sostituisco la enne con la u.",
+      "words": [
+        {
+          "text": "sostituisco",
+          "start": 29.603,
+          "end": 30.203
+        },
+        {
+          "text": "la",
+          "start": 30.283,
+          "end": 30.363
+        },
+        {
+          "text": "enne",
+          "start": 30.443,
+          "end": 30.683
+        },
+        {
+          "text": "con",
+          "start": 30.763,
+          "end": 30.883
+        },
+        {
+          "text": "la",
+          "start": 30.923,
+          "end": 31.003
+        },
+        {
+          "text": "u.",
+          "start": 31.083,
+          "end": 31.123
+        }
+      ]
+    },
+    {
+      "start": 31.663,
+      "end": 32.543,
+      "text": "Il resto coincide.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 31.663,
+          "end": 31.743
+        },
+        {
+          "text": "resto",
+          "start": 31.803,
+          "end": 32.043
+        },
+        {
+          "text": "coincide.",
+          "start": 32.083,
+          "end": 32.543
+        }
+      ]
+    },
+    {
+      "start": 33.383,
+      "end": 36.763,
+      "text": "Questo schema si chiama allineamento: mette a fronte le due stringhe,",
+      "words": [
+        {
+          "text": "Questo",
+          "start": 33.383,
+          "end": 33.603
+        },
+        {
+          "text": "schema",
+          "start": 33.663,
+          "end": 33.883
+        },
+        {
+          "text": "si",
+          "start": 33.943,
+          "end": 34.023
+        },
+        {
+          "text": "chiama",
+          "start": 34.083,
+          "end": 34.283
+        },
+        {
+          "text": "allineamento:",
+          "start": 34.423,
+          "end": 35.203
+        },
+        {
+          "text": "mette",
+          "start": 35.583,
+          "end": 35.763
+        },
+        {
+          "text": "a",
+          "start": 35.783,
+          "end": 35.823
+        },
+        {
+          "text": "fronte",
+          "start": 35.843,
+          "end": 36.103
+        },
+        {
+          "text": "le",
+          "start": 36.143,
+          "end": 36.203
+        },
+        {
+          "text": "due",
+          "start": 36.223,
+          "end": 36.343
+        },
+        {
+          "text": "stringhe,",
+          "start": 36.383,
+          "end": 36.763
+        }
+      ]
+    },
+    {
+      "start": 36.943,
+      "end": 39.043,
+      "text": "con un asterisco dove una delle due non ha niente.",
+      "words": [
+        {
+          "text": "con",
+          "start": 36.943,
+          "end": 37.063
+        },
+        {
+          "text": "un",
+          "start": 37.083,
+          "end": 37.163
+        },
+        {
+          "text": "asterisco",
+          "start": 37.183,
+          "end": 37.663
+        },
+        {
+          "text": "dove",
+          "start": 37.723,
+          "end": 37.883
+        },
+        {
+          "text": "una",
+          "start": 37.963,
+          "end": 38.083
+        },
+        {
+          "text": "delle",
+          "start": 38.123,
+          "end": 38.283
+        },
+        {
+          "text": "due",
+          "start": 38.303,
+          "end": 38.463
+        },
+        {
+          "text": "non",
+          "start": 38.483,
+          "end": 38.603
+        },
+        {
+          "text": "ha",
+          "start": 38.603,
+          "end": 38.643
+        },
+        {
+          "text": "niente.",
+          "start": 38.683,
+          "end": 39.043
+        }
+      ]
+    },
+    {
+      "start": 39.863,
+      "end": 42.204,
+      "text": "Se ogni mossa costa uno, la distanza è cinque.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 39.863,
+          "end": 39.923
+        },
+        {
+          "text": "ogni",
+          "start": 39.963,
+          "end": 40.103
+        },
+        {
+          "text": "mossa",
+          "start": 40.143,
+          "end": 40.383
+        },
+        {
+          "text": "costa",
+          "start": 40.423,
+          "end": 40.663
+        },
+        {
+          "text": "uno,",
+          "start": 40.763,
+          "end": 40.923
+        },
+        {
+          "text": "la",
+          "start": 41.284,
+          "end": 41.344
+        },
+        {
+          "text": "distanza",
+          "start": 41.384,
+          "end": 41.764
+        },
+        {
+          "text": "è",
+          "start": 41.784,
+          "end": 41.824
+        },
+        {
+          "text": "cinque.",
+          "start": 41.844,
+          "end": 42.204
+        }
+      ]
+    },
+    {
+      "start": 42.804,
+      "end": 43.964,
+      "text": "È la versione di Levenshtein.",
+      "words": [
+        {
+          "text": "È",
+          "start": 42.804,
+          "end": 42.844
+        },
+        {
+          "text": "la",
+          "start": 42.884,
+          "end": 42.924
+        },
+        {
+          "text": "versione",
+          "start": 42.964,
+          "end": 43.264
+        },
+        {
+          "text": "di",
+          "start": 43.304,
+          "end": 43.364
+        },
+        {
+          "text": "Levenshtein.",
+          "start": 43.424,
+          "end": 43.964
+        }
+      ]
+    },
+    {
+      "start": 44.724,
+      "end": 47.524,
+      "text": "Spesso si usa una variante in cui la sostituzione costa due,",
+      "words": [
+        {
+          "text": "Spesso",
+          "start": 44.724,
+          "end": 44.984
+        },
+        {
+          "text": "si",
+          "start": 45.044,
+          "end": 45.104
+        },
+        {
+          "text": "usa",
+          "start": 45.184,
+          "end": 45.304
+        },
+        {
+          "text": "una",
+          "start": 45.364,
+          "end": 45.464
+        },
+        {
+          "text": "variante",
+          "start": 45.484,
+          "end": 45.884
+        },
+        {
+          "text": "in",
+          "start": 45.924,
+          "end": 45.984
+        },
+        {
+          "text": "cui",
+          "start": 46.004,
+          "end": 46.164
+        },
+        {
+          "text": "la",
+          "start": 46.204,
+          "end": 46.264
+        },
+        {
+          "text": "sostituzione",
+          "start": 46.304,
+          "end": 46.904
+        },
+        {
+          "text": "costa",
+          "start": 46.944,
+          "end": 47.224
+        },
+        {
+          "text": "due,",
+          "start": 47.284,
+          "end": 47.524
+        }
+      ]
+    },
+    {
+      "start": 47.904,
+      "end": 50.264,
+      "text": "come una cancellazione più un inserimento.",
+      "words": [
+        {
+          "text": "come",
+          "start": 47.904,
+          "end": 48.044
+        },
+        {
+          "text": "una",
+          "start": 48.104,
+          "end": 48.224
+        },
+        {
+          "text": "cancellazione",
+          "start": 48.284,
+          "end": 49.184
+        },
+        {
+          "text": "più",
+          "start": 49.304,
+          "end": 49.424
+        },
+        {
+          "text": "un",
+          "start": 49.484,
+          "end": 49.564
+        },
+        {
+          "text": "inserimento.",
+          "start": 49.604,
+          "end": 50.264
+        }
+      ]
+    },
+    {
+      "start": 50.784,
+      "end": 52.164,
+      "text": "Allora la distanza diventa otto.",
+      "words": [
+        {
+          "text": "Allora",
+          "start": 50.784,
+          "end": 51.044
+        },
+        {
+          "text": "la",
+          "start": 51.164,
+          "end": 51.224
+        },
+        {
+          "text": "distanza",
+          "start": 51.244,
+          "end": 51.564
+        },
+        {
+          "text": "diventa",
+          "start": 51.604,
+          "end": 51.904
+        },
+        {
+          "text": "otto.",
+          "start": 51.964,
+          "end": 52.164
+        }
+      ]
+    },
+    {
+      "start": 52.965,
+      "end": 56.425,
+      "text": "All'esame leggi bene quale costo ti danno, perché cambia tutta la tabella.",
+      "words": [
+        {
+          "text": "All'esame",
+          "start": 52.965,
+          "end": 53.305
+        },
+        {
+          "text": "leggi",
+          "start": 53.345,
+          "end": 53.545
+        },
+        {
+          "text": "bene",
+          "start": 53.605,
+          "end": 53.785
+        },
+        {
+          "text": "quale",
+          "start": 53.885,
+          "end": 54.185
+        },
+        {
+          "text": "costo",
+          "start": 54.245,
+          "end": 54.605
+        },
+        {
+          "text": "ti",
+          "start": 54.645,
+          "end": 54.725
+        },
+        {
+          "text": "danno,",
+          "start": 54.745,
+          "end": 55.085
+        },
+        {
+          "text": "perché",
+          "start": 55.165,
+          "end": 55.345
+        },
+        {
+          "text": "cambia",
+          "start": 55.385,
+          "end": 55.625
+        },
+        {
+          "text": "tutta",
+          "start": 55.705,
+          "end": 55.945
+        },
+        {
+          "text": "la",
+          "start": 55.985,
+          "end": 56.065
+        },
+        {
+          "text": "tabella.",
+          "start": 56.085,
+          "end": 56.425
+        }
+      ]
+    }
+  ]
+}

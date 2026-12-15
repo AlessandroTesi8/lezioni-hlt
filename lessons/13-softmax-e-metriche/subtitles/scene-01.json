@@ -1,0 +1,784 @@
+{
+  "duration": 56.89,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 1.18,
+      "text": "Con più di due classi",
+      "words": [
+        {
+          "text": "Con",
+          "start": 0.02,
+          "end": 0.14
+        },
+        {
+          "text": "più",
+          "start": 0.18,
+          "end": 0.3
+        },
+        {
+          "text": "di",
+          "start": 0.36,
+          "end": 0.44
+        },
+        {
+          "text": "due",
+          "start": 0.52,
+          "end": 0.66
+        },
+        {
+          "text": "classi",
+          "start": 0.7,
+          "end": 1.18
+        }
+      ]
+    },
+    {
+      "start": 1.84,
+      "end": 3.341,
+      "text": "ogni classe riceve un punteggio.",
+      "words": [
+        {
+          "text": "ogni",
+          "start": 1.84,
+          "end": 2.02
+        },
+        {
+          "text": "classe",
+          "start": 2.06,
+          "end": 2.38
+        },
+        {
+          "text": "riceve",
+          "start": 2.42,
+          "end": 2.7
+        },
+        {
+          "text": "un",
+          "start": 2.741,
+          "end": 2.801
+        },
+        {
+          "text": "punteggio.",
+          "start": 2.821,
+          "end": 3.341
+        }
+      ]
+    },
+    {
+      "start": 4.041,
+      "end": 5.441,
+      "text": "Come li trasformo in probabilità?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 4.041,
+          "end": 4.221
+        },
+        {
+          "text": "li",
+          "start": 4.281,
+          "end": 4.341
+        },
+        {
+          "text": "trasformo",
+          "start": 4.381,
+          "end": 4.801
+        },
+        {
+          "text": "in",
+          "start": 4.841,
+          "end": 4.901
+        },
+        {
+          "text": "probabilità?",
+          "start": 4.921,
+          "end": 5.441
+        }
+      ]
+    },
+    {
+      "start": 6.281,
+      "end": 11.782,
+      "text": "Due mosse: elevo e a ogni punteggio, così diventano tutti positivi,",
+      "words": [
+        {
+          "text": "Due",
+          "start": 6.281,
+          "end": 6.441
+        },
+        {
+          "text": "mosse:",
+          "start": 6.461,
+          "end": 6.761
+        },
+        {
+          "text": "elevo",
+          "start": 7.721,
+          "end": 8.021
+        },
+        {
+          "text": "e",
+          "start": 8.262,
+          "end": 8.302
+        },
+        {
+          "text": "a",
+          "start": 8.782,
+          "end": 8.822
+        },
+        {
+          "text": "ogni",
+          "start": 8.882,
+          "end": 9.062
+        },
+        {
+          "text": "punteggio,",
+          "start": 9.102,
+          "end": 9.602
+        },
+        {
+          "text": "così",
+          "start": 10.142,
+          "end": 10.342
+        },
+        {
+          "text": "diventano",
+          "start": 10.522,
+          "end": 10.902
+        },
+        {
+          "text": "tutti",
+          "start": 10.982,
+          "end": 11.202
+        },
+        {
+          "text": "positivi,",
+          "start": 11.282,
+          "end": 11.782
+        }
+      ]
+    },
+    {
+      "start": 12.522,
+      "end": 14.783,
+      "text": "poi divido per la somma, così fanno uno.",
+      "words": [
+        {
+          "text": "poi",
+          "start": 12.522,
+          "end": 12.682
+        },
+        {
+          "text": "divido",
+          "start": 12.762,
+          "end": 13.082
+        },
+        {
+          "text": "per",
+          "start": 13.122,
+          "end": 13.222
+        },
+        {
+          "text": "la",
+          "start": 13.262,
+          "end": 13.322
+        },
+        {
+          "text": "somma,",
+          "start": 13.362,
+          "end": 13.642
+        },
+        {
+          "text": "così",
+          "start": 13.863,
+          "end": 14.043
+        },
+        {
+          "text": "fanno",
+          "start": 14.283,
+          "end": 14.523
+        },
+        {
+          "text": "uno.",
+          "start": 14.603,
+          "end": 14.783
+        }
+      ]
+    },
+    {
+      "start": 15.603,
+      "end": 19.684,
+      "text": "Questa è la softmax, e la troverai in cima a ogni modello linguistico.",
+      "words": [
+        {
+          "text": "Questa",
+          "start": 15.603,
+          "end": 15.843
+        },
+        {
+          "text": "è",
+          "start": 16.003,
+          "end": 16.043
+        },
+        {
+          "text": "la",
+          "start": 16.103,
+          "end": 16.183
+        },
+        {
+          "text": "softmax,",
+          "start": 16.303,
+          "end": 16.763
+        },
+        {
+          "text": "e",
+          "start": 17.303,
+          "end": 17.343
+        },
+        {
+          "text": "la",
+          "start": 17.363,
+          "end": 17.423
+        },
+        {
+          "text": "troverai",
+          "start": 17.463,
+          "end": 17.783
+        },
+        {
+          "text": "in",
+          "start": 17.823,
+          "end": 17.883
+        },
+        {
+          "text": "cima",
+          "start": 17.943,
+          "end": 18.183
+        },
+        {
+          "text": "a",
+          "start": 18.363,
+          "end": 18.403
+        },
+        {
+          "text": "ogni",
+          "start": 18.483,
+          "end": 18.743
+        },
+        {
+          "text": "modello",
+          "start": 18.803,
+          "end": 19.124
+        },
+        {
+          "text": "linguistico.",
+          "start": 19.164,
+          "end": 19.684
+        }
+      ]
+    },
+    {
+      "start": 20.804,
+      "end": 21.324,
+      "text": "Sei punteggi.",
+      "words": [
+        {
+          "text": "Sei",
+          "start": 20.804,
+          "end": 20.924
+        },
+        {
+          "text": "punteggi.",
+          "start": 20.944,
+          "end": 21.324
+        }
+      ]
+    },
+    {
+      "start": 22.304,
+      "end": 27.105,
+      "text": "L'esponenziale allarga le distanze: tre e due diventa ventiquattro e mezzo.",
+      "words": [
+        {
+          "text": "L'esponenziale",
+          "start": 22.304,
+          "end": 22.864
+        },
+        {
+          "text": "allarga",
+          "start": 22.924,
+          "end": 23.264
+        },
+        {
+          "text": "le",
+          "start": 23.284,
+          "end": 23.344
+        },
+        {
+          "text": "distanze:",
+          "start": 23.384,
+          "end": 23.984
+        },
+        {
+          "text": "tre",
+          "start": 24.424,
+          "end": 24.585
+        },
+        {
+          "text": "e",
+          "start": 24.685,
+          "end": 24.725
+        },
+        {
+          "text": "due",
+          "start": 24.825,
+          "end": 25.105
+        },
+        {
+          "text": "diventa",
+          "start": 25.385,
+          "end": 25.705
+        },
+        {
+          "text": "ventiquattro",
+          "start": 25.805,
+          "end": 26.585
+        },
+        {
+          "text": "e",
+          "start": 26.625,
+          "end": 26.665
+        },
+        {
+          "text": "mezzo.",
+          "start": 26.745,
+          "end": 27.105
+        }
+      ]
+    },
+    {
+      "start": 28.045,
+      "end": 31.066,
+      "text": "Dopo la divisione, si prende il settantaquattro per cento.",
+      "words": [
+        {
+          "text": "Dopo",
+          "start": 28.045,
+          "end": 28.205
+        },
+        {
+          "text": "la",
+          "start": 28.225,
+          "end": 28.285
+        },
+        {
+          "text": "divisione,",
+          "start": 28.325,
+          "end": 28.725
+        },
+        {
+          "text": "si",
+          "start": 29.205,
+          "end": 29.265
+        },
+        {
+          "text": "prende",
+          "start": 29.305,
+          "end": 29.525
+        },
+        {
+          "text": "il",
+          "start": 29.565,
+          "end": 29.645
+        },
+        {
+          "text": "settantaquattro",
+          "start": 29.705,
+          "end": 30.466
+        },
+        {
+          "text": "per",
+          "start": 30.486,
+          "end": 30.606
+        },
+        {
+          "text": "cento.",
+          "start": 30.686,
+          "end": 31.066
+        }
+      ]
+    },
+    {
+      "start": 31.686,
+      "end": 35.727,
+      "text": "Non è un massimo secco, ma ci somiglia: per questo si chiama soft max.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 31.686,
+          "end": 31.806
+        },
+        {
+          "text": "è",
+          "start": 31.846,
+          "end": 31.886
+        },
+        {
+          "text": "un",
+          "start": 31.926,
+          "end": 32.006
+        },
+        {
+          "text": "massimo",
+          "start": 32.046,
+          "end": 32.566
+        },
+        {
+          "text": "secco,",
+          "start": 32.666,
+          "end": 33.006
+        },
+        {
+          "text": "ma",
+          "start": 33.046,
+          "end": 33.126
+        },
+        {
+          "text": "ci",
+          "start": 33.186,
+          "end": 33.286
+        },
+        {
+          "text": "somiglia:",
+          "start": 33.346,
+          "end": 33.826
+        },
+        {
+          "text": "per",
+          "start": 34.206,
+          "end": 34.306
+        },
+        {
+          "text": "questo",
+          "start": 34.326,
+          "end": 34.526
+        },
+        {
+          "text": "si",
+          "start": 34.566,
+          "end": 34.626
+        },
+        {
+          "text": "chiama",
+          "start": 34.646,
+          "end": 34.846
+        },
+        {
+          "text": "soft",
+          "start": 35.066,
+          "end": 35.366
+        },
+        {
+          "text": "max.",
+          "start": 35.547,
+          "end": 35.727
+        }
+      ]
+    },
+    {
+      "start": 36.947,
+      "end": 38.887,
+      "text": "Tre proprietà, molto chieste.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 36.947,
+          "end": 37.087
+        },
+        {
+          "text": "proprietà,",
+          "start": 37.207,
+          "end": 37.727
+        },
+        {
+          "text": "molto",
+          "start": 38.287,
+          "end": 38.527
+        },
+        {
+          "text": "chieste.",
+          "start": 38.547,
+          "end": 38.887
+        }
+      ]
+    },
+    {
+      "start": 39.787,
+      "end": 42.368,
+      "text": "Se aggiungi dieci a tutti i punteggi, non cambia nulla:",
+      "words": [
+        {
+          "text": "Se",
+          "start": 39.787,
+          "end": 39.847
+        },
+        {
+          "text": "aggiungi",
+          "start": 39.887,
+          "end": 40.207
+        },
+        {
+          "text": "dieci",
+          "start": 40.287,
+          "end": 40.587
+        },
+        {
+          "text": "a",
+          "start": 40.627,
+          "end": 40.667
+        },
+        {
+          "text": "tutti",
+          "start": 40.727,
+          "end": 40.887
+        },
+        {
+          "text": "i",
+          "start": 40.927,
+          "end": 40.967
+        },
+        {
+          "text": "punteggi,",
+          "start": 40.968,
+          "end": 41.408
+        },
+        {
+          "text": "non",
+          "start": 41.688,
+          "end": 41.788
+        },
+        {
+          "text": "cambia",
+          "start": 41.828,
+          "end": 42.048
+        },
+        {
+          "text": "nulla:",
+          "start": 42.088,
+          "end": 42.368
+        }
+      ]
+    },
+    {
+      "start": 42.748,
+      "end": 43.988,
+      "text": "contano solo le differenze.",
+      "words": [
+        {
+          "text": "contano",
+          "start": 42.748,
+          "end": 43.088
+        },
+        {
+          "text": "solo",
+          "start": 43.148,
+          "end": 43.328
+        },
+        {
+          "text": "le",
+          "start": 43.368,
+          "end": 43.428
+        },
+        {
+          "text": "differenze.",
+          "start": 43.468,
+          "end": 43.988
+        }
+      ]
+    },
+    {
+      "start": 44.888,
+      "end": 48.289,
+      "text": "Se li moltiplichi per due, la distribuzione si fa più appuntita.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 44.888,
+          "end": 44.948
+        },
+        {
+          "text": "li",
+          "start": 45.008,
+          "end": 45.068
+        },
+        {
+          "text": "moltiplichi",
+          "start": 45.128,
+          "end": 45.688
+        },
+        {
+          "text": "per",
+          "start": 45.728,
+          "end": 45.848
+        },
+        {
+          "text": "due,",
+          "start": 45.928,
+          "end": 46.128
+        },
+        {
+          "text": "la",
+          "start": 46.549,
+          "end": 46.609
+        },
+        {
+          "text": "distribuzione",
+          "start": 46.649,
+          "end": 47.209
+        },
+        {
+          "text": "si",
+          "start": 47.249,
+          "end": 47.309
+        },
+        {
+          "text": "fa",
+          "start": 47.349,
+          "end": 47.429
+        },
+        {
+          "text": "più",
+          "start": 47.509,
+          "end": 47.609
+        },
+        {
+          "text": "appuntita.",
+          "start": 47.649,
+          "end": 48.289
+        }
+      ]
+    },
+    {
+      "start": 48.689,
+      "end": 51.689,
+      "text": "È la temperatura, e la useremo per generare testo.",
+      "words": [
+        {
+          "text": "È",
+          "start": 48.689,
+          "end": 48.729
+        },
+        {
+          "text": "la",
+          "start": 48.809,
+          "end": 48.889
+        },
+        {
+          "text": "temperatura,",
+          "start": 48.969,
+          "end": 49.829
+        },
+        {
+          "text": "e",
+          "start": 50.149,
+          "end": 50.189
+        },
+        {
+          "text": "la",
+          "start": 50.229,
+          "end": 50.289
+        },
+        {
+          "text": "useremo",
+          "start": 50.329,
+          "end": 50.649
+        },
+        {
+          "text": "per",
+          "start": 50.689,
+          "end": 50.829
+        },
+        {
+          "text": "generare",
+          "start": 50.889,
+          "end": 51.289
+        },
+        {
+          "text": "testo.",
+          "start": 51.349,
+          "end": 51.689
+        }
+      ]
+    },
+    {
+      "start": 52.63,
+      "end": 55.27,
+      "text": "E con due classi ritrovi la sigmoide della differenza.",
+      "words": [
+        {
+          "text": "E",
+          "start": 52.63,
+          "end": 52.67
+        },
+        {
+          "text": "con",
+          "start": 52.79,
+          "end": 52.93
+        },
+        {
+          "text": "due",
+          "start": 52.97,
+          "end": 53.07
+        },
+        {
+          "text": "classi",
+          "start": 53.11,
+          "end": 53.45
+        },
+        {
+          "text": "ritrovi",
+          "start": 53.53,
+          "end": 53.81
+        },
+        {
+          "text": "la",
+          "start": 53.87,
+          "end": 53.93
+        },
+        {
+          "text": "sigmoide",
+          "start": 53.99,
+          "end": 54.51
+        },
+        {
+          "text": "della",
+          "start": 54.55,
+          "end": 54.73
+        },
+        {
+          "text": "differenza.",
+          "start": 54.75,
+          "end": 55.27
+        }
+      ]
+    },
+    {
+      "start": 55.77,
+      "end": 56.39,
+      "text": "Stessa famiglia.",
+      "words": [
+        {
+          "text": "Stessa",
+          "start": 55.77,
+          "end": 56.01
+        },
+        {
+          "text": "famiglia.",
+          "start": 56.05,
+          "end": 56.39
+        }
+      ]
+    }
+  ]
+}

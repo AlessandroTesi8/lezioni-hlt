@@ -1,0 +1,781 @@
+{
+  "duration": 47.443,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 2.32,
+      "text": "L'esempio più famoso di tutta la materia.",
+      "words": [
+        {
+          "text": "L'esempio",
+          "start": 0.06,
+          "end": 0.46
+        },
+        {
+          "text": "più",
+          "start": 0.56,
+          "end": 0.68
+        },
+        {
+          "text": "famoso",
+          "start": 0.78,
+          "end": 1.2
+        },
+        {
+          "text": "di",
+          "start": 1.3,
+          "end": 1.38
+        },
+        {
+          "text": "tutta",
+          "start": 1.48,
+          "end": 1.74
+        },
+        {
+          "text": "la",
+          "start": 1.8,
+          "end": 1.86
+        },
+        {
+          "text": "materia.",
+          "start": 1.88,
+          "end": 2.32
+        }
+      ]
+    },
+    {
+      "start": 3.04,
+      "end": 5.24,
+      "text": "Da man a king c'è una freccia.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 3.04,
+          "end": 3.12
+        },
+        {
+          "text": "man",
+          "start": 3.26,
+          "end": 3.5
+        },
+        {
+          "text": "a",
+          "start": 3.88,
+          "end": 3.92
+        },
+        {
+          "text": "king",
+          "start": 4.02,
+          "end": 4.34
+        },
+        {
+          "text": "c'è",
+          "start": 4.7,
+          "end": 4.8
+        },
+        {
+          "text": "una",
+          "start": 4.82,
+          "end": 4.92
+        },
+        {
+          "text": "freccia.",
+          "start": 4.94,
+          "end": 5.24
+        }
+      ]
+    },
+    {
+      "start": 5.92,
+      "end": 7.36,
+      "text": "Prendila, e falla partire da woman.",
+      "words": [
+        {
+          "text": "Prendila,",
+          "start": 5.92,
+          "end": 6.22
+        },
+        {
+          "text": "e",
+          "start": 6.26,
+          "end": 6.3
+        },
+        {
+          "text": "falla",
+          "start": 6.3,
+          "end": 6.48
+        },
+        {
+          "text": "partire",
+          "start": 6.52,
+          "end": 6.84
+        },
+        {
+          "text": "da",
+          "start": 6.88,
+          "end": 6.94
+        },
+        {
+          "text": "woman.",
+          "start": 7.02,
+          "end": 7.36
+        }
+      ]
+    },
+    {
+      "start": 7.801,
+      "end": 8.321,
+      "text": "Dove arrivi?",
+      "words": [
+        {
+          "text": "Dove",
+          "start": 7.801,
+          "end": 7.981
+        },
+        {
+          "text": "arrivi?",
+          "start": 8.021,
+          "end": 8.321
+        }
+      ]
+    },
+    {
+      "start": 8.961,
+      "end": 9.541,
+      "text": "Vicino a queen.",
+      "words": [
+        {
+          "text": "Vicino",
+          "start": 8.961,
+          "end": 9.241
+        },
+        {
+          "text": "a",
+          "start": 9.261,
+          "end": 9.301
+        },
+        {
+          "text": "queen.",
+          "start": 9.321,
+          "end": 9.541
+        }
+      ]
+    },
+    {
+      "start": 10.381,
+      "end": 12.101,
+      "text": "Si chiama metodo del parallelogramma:",
+      "words": [
+        {
+          "text": "Si",
+          "start": 10.381,
+          "end": 10.441
+        },
+        {
+          "text": "chiama",
+          "start": 10.481,
+          "end": 10.661
+        },
+        {
+          "text": "metodo",
+          "start": 10.801,
+          "end": 11.141
+        },
+        {
+          "text": "del",
+          "start": 11.181,
+          "end": 11.301
+        },
+        {
+          "text": "parallelogramma:",
+          "start": 11.341,
+          "end": 12.101
+        }
+      ]
+    },
+    {
+      "start": 12.681,
+      "end": 16.401,
+      "text": "b meno a più a asterisco, e cerchi la parola più vicina.",
+      "words": [
+        {
+          "text": "b",
+          "start": 12.681,
+          "end": 12.721
+        },
+        {
+          "text": "meno",
+          "start": 13.201,
+          "end": 13.381
+        },
+        {
+          "text": "a",
+          "start": 13.441,
+          "end": 13.481
+        },
+        {
+          "text": "più",
+          "start": 13.901,
+          "end": 14.001
+        },
+        {
+          "text": "a",
+          "start": 14.141,
+          "end": 14.181
+        },
+        {
+          "text": "asterisco,",
+          "start": 14.261,
+          "end": 14.761
+        },
+        {
+          "text": "e",
+          "start": 15.201,
+          "end": 15.241
+        },
+        {
+          "text": "cerchi",
+          "start": 15.281,
+          "end": 15.561
+        },
+        {
+          "text": "la",
+          "start": 15.601,
+          "end": 15.661
+        },
+        {
+          "text": "parola",
+          "start": 15.701,
+          "end": 15.941
+        },
+        {
+          "text": "più",
+          "start": 15.981,
+          "end": 16.041
+        },
+        {
+          "text": "vicina.",
+          "start": 16.081,
+          "end": 16.401
+        }
+      ]
+    },
+    {
+      "start": 17.061,
+      "end": 20.681,
+      "text": "Funziona anche con le capitali: Parigi, meno Francia, più Italia,",
+      "words": [
+        {
+          "text": "Funziona",
+          "start": 17.061,
+          "end": 17.381
+        },
+        {
+          "text": "anche",
+          "start": 17.421,
+          "end": 17.581
+        },
+        {
+          "text": "con",
+          "start": 17.621,
+          "end": 17.701
+        },
+        {
+          "text": "le",
+          "start": 17.741,
+          "end": 17.801
+        },
+        {
+          "text": "capitali:",
+          "start": 17.821,
+          "end": 18.241
+        },
+        {
+          "text": "Parigi,",
+          "start": 18.721,
+          "end": 19.121
+        },
+        {
+          "text": "meno",
+          "start": 19.401,
+          "end": 19.561
+        },
+        {
+          "text": "Francia,",
+          "start": 19.601,
+          "end": 19.981
+        },
+        {
+          "text": "più",
+          "start": 20.181,
+          "end": 20.281
+        },
+        {
+          "text": "Italia,",
+          "start": 20.341,
+          "end": 20.681
+        }
+      ]
+    },
+    {
+      "start": 21.121,
+      "end": 21.541,
+      "text": "fa Roma.",
+      "words": [
+        {
+          "text": "fa",
+          "start": 21.121,
+          "end": 21.201
+        },
+        {
+          "text": "Roma.",
+          "start": 21.321,
+          "end": 21.541
+        }
+      ]
+    },
+    {
+      "start": 22.182,
+      "end": 23.922,
+      "text": "Nessuno ha insegnato al modello la geografia.",
+      "words": [
+        {
+          "text": "Nessuno",
+          "start": 22.182,
+          "end": 22.542
+        },
+        {
+          "text": "ha",
+          "start": 22.542,
+          "end": 22.582
+        },
+        {
+          "text": "insegnato",
+          "start": 22.602,
+          "end": 22.942
+        },
+        {
+          "text": "al",
+          "start": 22.962,
+          "end": 23.022
+        },
+        {
+          "text": "modello",
+          "start": 23.042,
+          "end": 23.282
+        },
+        {
+          "text": "la",
+          "start": 23.362,
+          "end": 23.402
+        },
+        {
+          "text": "geografia.",
+          "start": 23.422,
+          "end": 23.922
+        }
+      ]
+    },
+    {
+      "start": 24.302,
+      "end": 25.982,
+      "text": "Quelle direzioni sono emerse dai vicini.",
+      "words": [
+        {
+          "text": "Quelle",
+          "start": 24.302,
+          "end": 24.482
+        },
+        {
+          "text": "direzioni",
+          "start": 24.522,
+          "end": 24.922
+        },
+        {
+          "text": "sono",
+          "start": 25.042,
+          "end": 25.162
+        },
+        {
+          "text": "emerse",
+          "start": 25.182,
+          "end": 25.462
+        },
+        {
+          "text": "dai",
+          "start": 25.482,
+          "end": 25.582
+        },
+        {
+          "text": "vicini.",
+          "start": 25.622,
+          "end": 25.982
+        }
+      ]
+    },
+    {
+      "start": 27.182,
+      "end": 28.502,
+      "text": "Ora la parte che si racconta meno.",
+      "words": [
+        {
+          "text": "Ora",
+          "start": 27.182,
+          "end": 27.302
+        },
+        {
+          "text": "la",
+          "start": 27.442,
+          "end": 27.502
+        },
+        {
+          "text": "parte",
+          "start": 27.542,
+          "end": 27.742
+        },
+        {
+          "text": "che",
+          "start": 27.782,
+          "end": 27.842
+        },
+        {
+          "text": "si",
+          "start": 27.882,
+          "end": 27.922
+        },
+        {
+          "text": "racconta",
+          "start": 27.982,
+          "end": 28.282
+        },
+        {
+          "text": "meno.",
+          "start": 28.302,
+          "end": 28.502
+        }
+      ]
+    },
+    {
+      "start": 29.142,
+      "end": 33.322,
+      "text": "Il punto più vicino al risultato, di solito, è una delle tre parole di partenza.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 29.142,
+          "end": 29.222
+        },
+        {
+          "text": "punto",
+          "start": 29.282,
+          "end": 29.522
+        },
+        {
+          "text": "più",
+          "start": 29.602,
+          "end": 29.702
+        },
+        {
+          "text": "vicino",
+          "start": 29.762,
+          "end": 30.022
+        },
+        {
+          "text": "al",
+          "start": 30.062,
+          "end": 30.122
+        },
+        {
+          "text": "risultato,",
+          "start": 30.142,
+          "end": 30.662
+        },
+        {
+          "text": "di",
+          "start": 30.902,
+          "end": 30.962
+        },
+        {
+          "text": "solito,",
+          "start": 31.022,
+          "end": 31.342
+        },
+        {
+          "text": "è",
+          "start": 31.542,
+          "end": 31.582
+        },
+        {
+          "text": "una",
+          "start": 31.762,
+          "end": 31.942
+        },
+        {
+          "text": "delle",
+          "start": 31.982,
+          "end": 32.182
+        },
+        {
+          "text": "tre",
+          "start": 32.222,
+          "end": 32.342
+        },
+        {
+          "text": "parole",
+          "start": 32.402,
+          "end": 32.682
+        },
+        {
+          "text": "di",
+          "start": 32.722,
+          "end": 32.782
+        },
+        {
+          "text": "partenza.",
+          "start": 32.822,
+          "end": 33.322
+        }
+      ]
+    },
+    {
+      "start": 33.782,
+      "end": 35.962,
+      "text": "Il trucco funziona perché le escludiamo a mano.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 33.782,
+          "end": 33.842
+        },
+        {
+          "text": "trucco",
+          "start": 33.882,
+          "end": 34.122
+        },
+        {
+          "text": "funziona",
+          "start": 34.202,
+          "end": 34.622
+        },
+        {
+          "text": "perché",
+          "start": 34.702,
+          "end": 34.962
+        },
+        {
+          "text": "le",
+          "start": 35.022,
+          "end": 35.062
+        },
+        {
+          "text": "escludiamo",
+          "start": 35.122,
+          "end": 35.562
+        },
+        {
+          "text": "a",
+          "start": 35.602,
+          "end": 35.642
+        },
+        {
+          "text": "mano.",
+          "start": 35.702,
+          "end": 35.962
+        }
+      ]
+    },
+    {
+      "start": 36.822,
+      "end": 39.603,
+      "text": "Va bene per parole frequenti e per certe relazioni regolari,",
+      "words": [
+        {
+          "text": "Va",
+          "start": 36.822,
+          "end": 36.862
+        },
+        {
+          "text": "bene",
+          "start": 36.902,
+          "end": 37.063
+        },
+        {
+          "text": "per",
+          "start": 37.163,
+          "end": 37.263
+        },
+        {
+          "text": "parole",
+          "start": 37.303,
+          "end": 37.563
+        },
+        {
+          "text": "frequenti",
+          "start": 37.583,
+          "end": 38.043
+        },
+        {
+          "text": "e",
+          "start": 38.163,
+          "end": 38.203
+        },
+        {
+          "text": "per",
+          "start": 38.243,
+          "end": 38.363
+        },
+        {
+          "text": "certe",
+          "start": 38.423,
+          "end": 38.663
+        },
+        {
+          "text": "relazioni",
+          "start": 38.703,
+          "end": 39.103
+        },
+        {
+          "text": "regolari,",
+          "start": 39.183,
+          "end": 39.603
+        }
+      ]
+    },
+    {
+      "start": 39.943,
+      "end": 41.183,
+      "text": "molto meno per le altre.",
+      "words": [
+        {
+          "text": "molto",
+          "start": 39.943,
+          "end": 40.303
+        },
+        {
+          "text": "meno",
+          "start": 40.363,
+          "end": 40.563
+        },
+        {
+          "text": "per",
+          "start": 40.603,
+          "end": 40.703
+        },
+        {
+          "text": "le",
+          "start": 40.743,
+          "end": 40.823
+        },
+        {
+          "text": "altre.",
+          "start": 40.903,
+          "end": 41.183
+        }
+      ]
+    },
+    {
+      "start": 41.603,
+      "end": 43.283,
+      "text": "E non è così che ragiona una persona.",
+      "words": [
+        {
+          "text": "E",
+          "start": 41.603,
+          "end": 41.643
+        },
+        {
+          "text": "non",
+          "start": 41.723,
+          "end": 41.863
+        },
+        {
+          "text": "è",
+          "start": 41.903,
+          "end": 41.943
+        },
+        {
+          "text": "così",
+          "start": 42.023,
+          "end": 42.223
+        },
+        {
+          "text": "che",
+          "start": 42.303,
+          "end": 42.383
+        },
+        {
+          "text": "ragiona",
+          "start": 42.423,
+          "end": 42.683
+        },
+        {
+          "text": "una",
+          "start": 42.723,
+          "end": 42.823
+        },
+        {
+          "text": "persona.",
+          "start": 42.843,
+          "end": 43.283
+        }
+      ]
+    },
+    {
+      "start": 43.743,
+      "end": 46.943,
+      "text": "È una bella regolarità geometrica, non una prova di intelligenza.",
+      "words": [
+        {
+          "text": "È",
+          "start": 43.743,
+          "end": 43.783
+        },
+        {
+          "text": "una",
+          "start": 43.863,
+          "end": 43.983
+        },
+        {
+          "text": "bella",
+          "start": 44.043,
+          "end": 44.303
+        },
+        {
+          "text": "regolarità",
+          "start": 44.383,
+          "end": 44.803
+        },
+        {
+          "text": "geometrica,",
+          "start": 44.863,
+          "end": 45.403
+        },
+        {
+          "text": "non",
+          "start": 45.763,
+          "end": 45.883
+        },
+        {
+          "text": "una",
+          "start": 45.923,
+          "end": 46.023
+        },
+        {
+          "text": "prova",
+          "start": 46.063,
+          "end": 46.263
+        },
+        {
+          "text": "di",
+          "start": 46.283,
+          "end": 46.323
+        },
+        {
+          "text": "intelligenza.",
+          "start": 46.363,
+          "end": 46.943
+        }
+      ]
+    }
+  ]
+}

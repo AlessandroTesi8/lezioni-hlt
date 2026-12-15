@@ -1,0 +1,750 @@
+{
+  "duration": 49.987,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 3.901,
+      "text": "Se mostri al classificatore solo coppie vere, impara una cosa sola:",
+      "words": [
+        {
+          "text": "Se",
+          "start": 0.06,
+          "end": 0.14
+        },
+        {
+          "text": "mostri",
+          "start": 0.18,
+          "end": 0.46
+        },
+        {
+          "text": "al",
+          "start": 0.58,
+          "end": 0.66
+        },
+        {
+          "text": "classificatore",
+          "start": 0.7,
+          "end": 1.44
+        },
+        {
+          "text": "solo",
+          "start": 1.58,
+          "end": 1.82
+        },
+        {
+          "text": "coppie",
+          "start": 1.9,
+          "end": 2.28
+        },
+        {
+          "text": "vere,",
+          "start": 2.32,
+          "end": 2.66
+        },
+        {
+          "text": "impara",
+          "start": 2.94,
+          "end": 3.24
+        },
+        {
+          "text": "una",
+          "start": 3.26,
+          "end": 3.36
+        },
+        {
+          "text": "cosa",
+          "start": 3.4,
+          "end": 3.6
+        },
+        {
+          "text": "sola:",
+          "start": 3.661,
+          "end": 3.901
+        }
+      ]
+    },
+    {
+      "start": 4.281,
+      "end": 5.301,
+      "text": "rispondere sempre sì.",
+      "words": [
+        {
+          "text": "rispondere",
+          "start": 4.281,
+          "end": 4.781
+        },
+        {
+          "text": "sempre",
+          "start": 4.841,
+          "end": 5.141
+        },
+        {
+          "text": "sì.",
+          "start": 5.221,
+          "end": 5.301
+        }
+      ]
+    },
+    {
+      "start": 6.041,
+      "end": 7.541,
+      "text": "Le coppie vere le prendi dal testo.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 6.041,
+          "end": 6.101
+        },
+        {
+          "text": "coppie",
+          "start": 6.141,
+          "end": 6.401
+        },
+        {
+          "text": "vere",
+          "start": 6.421,
+          "end": 6.621
+        },
+        {
+          "text": "le",
+          "start": 6.661,
+          "end": 6.741
+        },
+        {
+          "text": "prendi",
+          "start": 6.761,
+          "end": 7.001
+        },
+        {
+          "text": "dal",
+          "start": 7.021,
+          "end": 7.141
+        },
+        {
+          "text": "testo.",
+          "start": 7.201,
+          "end": 7.541
+        }
+      ]
+    },
+    {
+      "start": 7.821,
+      "end": 10.761,
+      "text": "Quelle false te le inventi: per ogni coppia vera,",
+      "words": [
+        {
+          "text": "Quelle",
+          "start": 7.821,
+          "end": 8.021
+        },
+        {
+          "text": "false",
+          "start": 8.061,
+          "end": 8.381
+        },
+        {
+          "text": "te",
+          "start": 8.561,
+          "end": 8.641
+        },
+        {
+          "text": "le",
+          "start": 8.681,
+          "end": 8.741
+        },
+        {
+          "text": "inventi:",
+          "start": 8.781,
+          "end": 9.261
+        },
+        {
+          "text": "per",
+          "start": 9.661,
+          "end": 9.781
+        },
+        {
+          "text": "ogni",
+          "start": 9.841,
+          "end": 10.021
+        },
+        {
+          "text": "coppia",
+          "start": 10.101,
+          "end": 10.421
+        },
+        {
+          "text": "vera,",
+          "start": 10.481,
+          "end": 10.761
+        }
+      ]
+    },
+    {
+      "start": 11.102,
+      "end": 13.982,
+      "text": "k parole pescate a caso dal vocabolario.",
+      "words": [
+        {
+          "text": "k",
+          "start": 11.102,
+          "end": 11.142
+        },
+        {
+          "text": "parole",
+          "start": 11.742,
+          "end": 12.142
+        },
+        {
+          "text": "pescate",
+          "start": 12.182,
+          "end": 12.642
+        },
+        {
+          "text": "a",
+          "start": 12.682,
+          "end": 12.722
+        },
+        {
+          "text": "caso",
+          "start": 12.822,
+          "end": 13.122
+        },
+        {
+          "text": "dal",
+          "start": 13.162,
+          "end": 13.302
+        },
+        {
+          "text": "vocabolario.",
+          "start": 13.322,
+          "end": 13.982
+        }
+      ]
+    },
+    {
+      "start": 14.582,
+      "end": 17.382,
+      "text": "Aardvark, vicino ad apricot, quasi certamente non ci sta.",
+      "words": [
+        {
+          "text": "Aardvark,",
+          "start": 14.582,
+          "end": 15.122
+        },
+        {
+          "text": "vicino",
+          "start": 15.242,
+          "end": 15.502
+        },
+        {
+          "text": "ad",
+          "start": 15.542,
+          "end": 15.602
+        },
+        {
+          "text": "apricot,",
+          "start": 15.662,
+          "end": 16.102
+        },
+        {
+          "text": "quasi",
+          "start": 16.182,
+          "end": 16.402
+        },
+        {
+          "text": "certamente",
+          "start": 16.442,
+          "end": 16.922
+        },
+        {
+          "text": "non",
+          "start": 16.962,
+          "end": 17.082
+        },
+        {
+          "text": "ci",
+          "start": 17.102,
+          "end": 17.202
+        },
+        {
+          "text": "sta.",
+          "start": 17.242,
+          "end": 17.382
+        }
+      ]
+    },
+    {
+      "start": 18.122,
+      "end": 19.623,
+      "text": "Si chiama negative sampling.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 18.122,
+          "end": 18.202
+        },
+        {
+          "text": "chiama",
+          "start": 18.222,
+          "end": 18.423
+        },
+        {
+          "text": "negative",
+          "start": 18.623,
+          "end": 19.083
+        },
+        {
+          "text": "sampling.",
+          "start": 19.163,
+          "end": 19.623
+        }
+      ]
+    },
+    {
+      "start": 20.503,
+      "end": 22.403,
+      "text": "A caso, ma non in modo uniforme.",
+      "words": [
+        {
+          "text": "A",
+          "start": 20.503,
+          "end": 20.543
+        },
+        {
+          "text": "caso,",
+          "start": 20.583,
+          "end": 20.843
+        },
+        {
+          "text": "ma",
+          "start": 21.003,
+          "end": 21.103
+        },
+        {
+          "text": "non",
+          "start": 21.243,
+          "end": 21.403
+        },
+        {
+          "text": "in",
+          "start": 21.443,
+          "end": 21.503
+        },
+        {
+          "text": "modo",
+          "start": 21.563,
+          "end": 21.783
+        },
+        {
+          "text": "uniforme.",
+          "start": 21.843,
+          "end": 22.403
+        }
+      ]
+    },
+    {
+      "start": 22.863,
+      "end": 26.184,
+      "text": "Si pesca secondo la frequenza, elevata a zero virgola settantacinque.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 22.863,
+          "end": 22.923
+        },
+        {
+          "text": "pesca",
+          "start": 22.963,
+          "end": 23.183
+        },
+        {
+          "text": "secondo",
+          "start": 23.243,
+          "end": 23.543
+        },
+        {
+          "text": "la",
+          "start": 23.583,
+          "end": 23.643
+        },
+        {
+          "text": "frequenza,",
+          "start": 23.683,
+          "end": 24.203
+        },
+        {
+          "text": "elevata",
+          "start": 24.263,
+          "end": 24.603
+        },
+        {
+          "text": "a",
+          "start": 24.623,
+          "end": 24.663
+        },
+        {
+          "text": "zero",
+          "start": 24.783,
+          "end": 25.003
+        },
+        {
+          "text": "virgola",
+          "start": 25.043,
+          "end": 25.383
+        },
+        {
+          "text": "settantacinque.",
+          "start": 25.423,
+          "end": 26.184
+        }
+      ]
+    },
+    {
+      "start": 26.844,
+      "end": 31.124,
+      "text": "Te lo ricordi dalla PPMI: serve a dare qualche possibilità in più alle parole rare.",
+      "words": [
+        {
+          "text": "Te",
+          "start": 26.844,
+          "end": 26.904
+        },
+        {
+          "text": "lo",
+          "start": 26.944,
+          "end": 26.984
+        },
+        {
+          "text": "ricordi",
+          "start": 27.024,
+          "end": 27.324
+        },
+        {
+          "text": "dalla",
+          "start": 27.364,
+          "end": 27.544
+        },
+        {
+          "text": "PPMI:",
+          "start": 27.564,
+          "end": 28.244
+        },
+        {
+          "text": "serve",
+          "start": 28.504,
+          "end": 28.764
+        },
+        {
+          "text": "a",
+          "start": 28.844,
+          "end": 28.884
+        },
+        {
+          "text": "dare",
+          "start": 28.924,
+          "end": 29.124
+        },
+        {
+          "text": "qualche",
+          "start": 29.204,
+          "end": 29.504
+        },
+        {
+          "text": "possibilità",
+          "start": 29.524,
+          "end": 30.024
+        },
+        {
+          "text": "in",
+          "start": 30.084,
+          "end": 30.164
+        },
+        {
+          "text": "più",
+          "start": 30.204,
+          "end": 30.324
+        },
+        {
+          "text": "alle",
+          "start": 30.384,
+          "end": 30.544
+        },
+        {
+          "text": "parole",
+          "start": 30.584,
+          "end": 30.844
+        },
+        {
+          "text": "rare.",
+          "start": 30.884,
+          "end": 31.124
+        }
+      ]
+    },
+    {
+      "start": 31.624,
+      "end": 33.825,
+      "text": "Altrimenti i falsi vicini sarebbero quasi sempre the.",
+      "words": [
+        {
+          "text": "Altrimenti",
+          "start": 31.624,
+          "end": 32.004
+        },
+        {
+          "text": "i",
+          "start": 32.044,
+          "end": 32.084
+        },
+        {
+          "text": "falsi",
+          "start": 32.104,
+          "end": 32.364
+        },
+        {
+          "text": "vicini",
+          "start": 32.444,
+          "end": 32.724
+        },
+        {
+          "text": "sarebbero",
+          "start": 32.784,
+          "end": 33.125
+        },
+        {
+          "text": "quasi",
+          "start": 33.165,
+          "end": 33.345
+        },
+        {
+          "text": "sempre",
+          "start": 33.405,
+          "end": 33.685
+        },
+        {
+          "text": "the.",
+          "start": 33.745,
+          "end": 33.825
+        }
+      ]
+    },
+    {
+      "start": 35.565,
+      "end": 36.665,
+      "text": "La loss ha due pezzi.",
+      "words": [
+        {
+          "text": "La",
+          "start": 35.565,
+          "end": 35.625
+        },
+        {
+          "text": "loss",
+          "start": 35.665,
+          "end": 35.865
+        },
+        {
+          "text": "ha",
+          "start": 36.045,
+          "end": 36.105
+        },
+        {
+          "text": "due",
+          "start": 36.185,
+          "end": 36.305
+        },
+        {
+          "text": "pezzi.",
+          "start": 36.345,
+          "end": 36.665
+        }
+      ]
+    },
+    {
+      "start": 37.205,
+      "end": 39.345,
+      "text": "La coppia vera deve avere sigmoide alta.",
+      "words": [
+        {
+          "text": "La",
+          "start": 37.205,
+          "end": 37.285
+        },
+        {
+          "text": "coppia",
+          "start": 37.345,
+          "end": 37.645
+        },
+        {
+          "text": "vera",
+          "start": 37.705,
+          "end": 37.945
+        },
+        {
+          "text": "deve",
+          "start": 38.125,
+          "end": 38.265
+        },
+        {
+          "text": "avere",
+          "start": 38.305,
+          "end": 38.485
+        },
+        {
+          "text": "sigmoide",
+          "start": 38.565,
+          "end": 39.005
+        },
+        {
+          "text": "alta.",
+          "start": 39.065,
+          "end": 39.345
+        }
+      ]
+    },
+    {
+      "start": 39.845,
+      "end": 45.066,
+      "text": "Le coppie false, con il meno dentro, devono avere sigmoide alta di non essere vicine.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 39.845,
+          "end": 39.925
+        },
+        {
+          "text": "coppie",
+          "start": 39.965,
+          "end": 40.185
+        },
+        {
+          "text": "false,",
+          "start": 40.226,
+          "end": 40.686
+        },
+        {
+          "text": "con",
+          "start": 40.866,
+          "end": 40.986
+        },
+        {
+          "text": "il",
+          "start": 41.026,
+          "end": 41.106
+        },
+        {
+          "text": "meno",
+          "start": 41.146,
+          "end": 41.306
+        },
+        {
+          "text": "dentro,",
+          "start": 41.346,
+          "end": 41.726
+        },
+        {
+          "text": "devono",
+          "start": 42.146,
+          "end": 42.346
+        },
+        {
+          "text": "avere",
+          "start": 42.366,
+          "end": 42.546
+        },
+        {
+          "text": "sigmoide",
+          "start": 42.646,
+          "end": 43.326
+        },
+        {
+          "text": "alta",
+          "start": 43.406,
+          "end": 43.706
+        },
+        {
+          "text": "di",
+          "start": 43.866,
+          "end": 43.946
+        },
+        {
+          "text": "non",
+          "start": 44.066,
+          "end": 44.246
+        },
+        {
+          "text": "essere",
+          "start": 44.326,
+          "end": 44.646
+        },
+        {
+          "text": "vicine.",
+          "start": 44.686,
+          "end": 45.066
+        }
+      ]
+    },
+    {
+      "start": 45.726,
+      "end": 49.487,
+      "text": "In una frase: avvicina chi sta insieme davvero, allontana gli estranei.",
+      "words": [
+        {
+          "text": "In",
+          "start": 45.726,
+          "end": 45.806
+        },
+        {
+          "text": "una",
+          "start": 45.826,
+          "end": 45.946
+        },
+        {
+          "text": "frase:",
+          "start": 45.966,
+          "end": 46.226
+        },
+        {
+          "text": "avvicina",
+          "start": 46.466,
+          "end": 46.966
+        },
+        {
+          "text": "chi",
+          "start": 47.026,
+          "end": 47.126
+        },
+        {
+          "text": "sta",
+          "start": 47.166,
+          "end": 47.286
+        },
+        {
+          "text": "insieme",
+          "start": 47.326,
+          "end": 47.647
+        },
+        {
+          "text": "davvero,",
+          "start": 47.687,
+          "end": 48.087
+        },
+        {
+          "text": "allontana",
+          "start": 48.507,
+          "end": 48.967
+        },
+        {
+          "text": "gli",
+          "start": 48.967,
+          "end": 49.067
+        },
+        {
+          "text": "estranei.",
+          "start": 49.067,
+          "end": 49.487
+        }
+      ]
+    }
+  ]
+}

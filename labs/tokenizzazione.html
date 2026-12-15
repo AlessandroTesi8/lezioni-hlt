@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tokenizzazione</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Tokenizzazione</h1><p>Lezioni 2 e 3 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Da carattere a byte</h2>
+<p class="lead">Ogni carattere ha un code point. UTF-8 lo scrive in uno, due, tre o quattro byte: i primi bit dicono quanti.</p>
+<input type="text" id="ut" value="café 日本 😀" aria-label="Testo">
+<div class="btns"><button id="nfd">Scomponi (NFD)</button><button id="nfc">Componi (NFC)</button></div>
+<div class="calc" id="us"></div>
+<div class="scroll" id="utab"></div>
+</section>
+<section class="card">
+<h2>2 · BPE passo per passo</h2>
+<p class="lead">Lo spazio è scritto _ e resta davanti alla parola. A ogni passo si fonde la coppia adiacente più frequente, contata dentro le parole.</p>
+<textarea id="bc" aria-label="Corpus">set new new renew reset renew</textarea>
+<div class="btns"><button id="b1">Una fusione</button><button id="b8">Otto fusioni</button><button id="b0">Ricomincia</button></div>
+<div class="row"><div class="col"><b>Corpus</b><div id="bw"></div></div><div class="col"><b>Coppie più frequenti</b><div id="bp"></div></div></div>
+<div class="calc" id="bm"></div>
+<label class="ctl" style="margin-top:12px"><span class="n">Codifica una parola</span><input type="text" id="be" value="newer"></label>
+<div class="calc" id="bo"></div>
+</section>
+<section class="card">
+<h2>3 · Prova la tua regex</h2>
+<p class="lead">La sintassi è quella di JavaScript, quasi identica a Python per tutto ciò che c'è nel capitolo.</p>
+<label class="ctl"><span class="n">Pattern</span><input type="text" id="rx" value="[tT]he"></label>
+<div class="btns" id="rb"></div>
+<textarea id="rt" aria-label="Testo di prova">The other day they saw the theatre. There was 1,250 euros in the box, baaa! <a> x <b> 10/15/2011 the the end</textarea>
+<div class="calc" id="ro"></div>
+</section>
+</main>
+<script>
+// 1
+const utf = () => {
+  const s = $("#ut").value, enc = new TextEncoder();
+  const ch = [...s];
+  $("#us").innerHTML = `<b>${ch.length}</b> code point · <b>${enc.encode(s).length}</b> byte in UTF-8 · ${4 * ch.length} in UTF-32`;
+  table($("#utab"), ["carattere", "code point", "byte", "bit"], ch.map((c) => {
+    const b = [...enc.encode(c)];
+    return [c === " " ? "␣" : /\p{M}/u.test(c) ? "◌" + c : esc(c), "U+" + c.codePointAt(0).toString(16).toUpperCase().padStart(4, "0"), b.map((x) => x.toString(16).toUpperCase().padStart(2, "0")).join(" "),
+      b.map((x, i) => { const t = x.toString(2).padStart(8, "0"), n = i ? 2 : x < 128 ? 1 : b.length + 1; return `<b style="color:var(--acc)">${t.slice(0, n)}</b>${t.slice(n)}`; }).join(" ")];
+  }));
+};
+on("ut", utf);
+$("#nfd").onclick = () => { $("#ut").value = $("#ut").value.normalize("NFD"); utf(); };
+$("#nfc").onclick = () => { $("#ut").value = $("#ut").value.normalize("NFC"); utf(); };
+// 2
+let words, merges, vocab, last;
+const mergeSeq = (seq, a, b) => { const o = []; for (let i = 0; i < seq.length; i++) if (seq[i] === a && seq[i + 1] === b) { o.push(a + b); i++; } else o.push(seq[i]); return o; };
+const pairs = () => { const m = new Map(); words.forEach(([s, n]) => s.slice(1).forEach((t, i) => { const k = s[i] + " " + t; m.set(k, (m.get(k) || 0) + n); })); return [...m].sort((x, y) => y[1] - x[1]); };
+const reset = () => {
+  const c = new Map();
+  ($("#bc").value.match(/\S+/g) || []).forEach((w, i) => { const k = (i ? "_" : "") + w; c.set(k, (c.get(k) || 0) + 1); });
+  words = [...c].map(([w, n]) => [[...w], n]);
+  vocab = new Set(words.flatMap((w) => w[0])); merges = []; last = ""; draw();
+};
+const step = () => { const p = pairs()[0]; if (!p) return; const [a, b] = p[0].split(" "); words = words.map(([s, n]) => [mergeSeq(s, a, b), n]); merges.push([a, b, p[1]]); vocab.add(a + b); last = a + b; draw(); };
+const draw = () => {
+  $("#bw").innerHTML = words.map(([s, n]) => `<div>${s.map((t) => `<span class="tok${t === last ? " n" : ""}">${esc(t)}</span>`).join("")} <small>× ${n}</small></div>`).join("");
+  const p = pairs().slice(0, 6);
+  bars($("#bp"), p.map(([k, n], i) => [k, n, i ? "" : "var(--acc)", n]), p[0]?.[1] || 1);
+  $("#bm").innerHTML = `Vocabolario: <b>${vocab.size}</b> voci\nFusioni: ${merges.map((m, i) => `${i + 1}) ${esc(m[0])} ${esc(m[1])} → ${esc(m[0] + m[1])} (${m[2]})`).join("   ") || "nessuna"}`;
+  encode();
+};
+const encode = () => {
+  let s = [..."_" + $("#be").value.trim()];
+  const out = [s.join(" ")];
+  merges.forEach(([a, b], i) => { const t = mergeSeq(s, a, b); if (t.length < s.length) { s = t; out.push(`${s.join(" ")}      regola ${i + 1}`); } });
+  $("#bo").innerHTML = out.map(esc).join("\n") + `\n<b>${s.length} token</b>: [${s.map(esc).join(", ")}]`;
+};
+$("#b1").onclick = step; $("#b8").onclick = () => { for (let i = 0; i < 8; i++) step(); }; $("#b0").onclick = reset;
+$("#bc").addEventListener("input", reset); $("#be").addEventListener("input", encode); reset();
+// 3
+const EX = ["[tT]he", "\\b[tT]he\\b", "\\d+(,\\d+)*", "baa+!", "<.*>", "<.*?>", "\\b([A-Za-z]+)\\s+\\1\\b", "(\\d{2})/(\\d{2})/(\\d{4})"];
+const rx = () => {
+  const t = $("#rt").value;
+  let re;
+  try { re = new RegExp($("#rx").value, "gu"); } catch (e) { $("#ro").textContent = "Pattern non valido: " + e.message; return; }
+  const m = [...t.matchAll(re)].filter((x) => x[0]);
+  let o = "", i = 0;
+  m.forEach((x) => { o += esc(t.slice(i, x.index)) + `<mark>${esc(x[0])}</mark>`; i = x.index + x[0].length; });
+  $("#ro").innerHTML = o + esc(t.slice(i)) + `\n\n<b>${m.length}</b> corrispondenze${m[0]?.length > 1 ? ` · gruppi della prima: ${m[0].slice(1).map((g, k) => `\\${k + 1} = ${esc(g ?? "")}`).join(", ")}` : ""}`;
+};
+EX.forEach((e) => { const b = document.createElement("button"); b.textContent = e; b.onclick = () => { $("#rx").value = e; rx(); }; $("#rb").append(b); });
+on("rx rt", rx);
+</script>
+</body></html>

@@ -1,0 +1,766 @@
+{
+  "duration": 45.527,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 2.02,
+      "text": "Il metodo più semplice: contare.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.04,
+          "end": 0.12
+        },
+        {
+          "text": "metodo",
+          "start": 0.16,
+          "end": 0.46
+        },
+        {
+          "text": "più",
+          "start": 0.5,
+          "end": 0.58
+        },
+        {
+          "text": "semplice:",
+          "start": 0.68,
+          "end": 1.12
+        },
+        {
+          "text": "contare.",
+          "start": 1.42,
+          "end": 2.02
+        }
+      ]
+    },
+    {
+      "start": 2.52,
+      "end": 6.081,
+      "text": "Per ogni occorrenza di cherry, guarda quattro parole prima e quattro dopo,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 2.52,
+          "end": 2.62
+        },
+        {
+          "text": "ogni",
+          "start": 2.68,
+          "end": 2.8
+        },
+        {
+          "text": "occorrenza",
+          "start": 2.84,
+          "end": 3.28
+        },
+        {
+          "text": "di",
+          "start": 3.34,
+          "end": 3.4
+        },
+        {
+          "text": "cherry,",
+          "start": 3.501,
+          "end": 3.881
+        },
+        {
+          "text": "guarda",
+          "start": 4.061,
+          "end": 4.341
+        },
+        {
+          "text": "quattro",
+          "start": 4.521,
+          "end": 4.801
+        },
+        {
+          "text": "parole",
+          "start": 4.841,
+          "end": 5.081
+        },
+        {
+          "text": "prima",
+          "start": 5.121,
+          "end": 5.361
+        },
+        {
+          "text": "e",
+          "start": 5.481,
+          "end": 5.521
+        },
+        {
+          "text": "quattro",
+          "start": 5.561,
+          "end": 5.821
+        },
+        {
+          "text": "dopo,",
+          "start": 5.861,
+          "end": 6.081
+        }
+      ]
+    },
+    {
+      "start": 6.221,
+      "end": 6.941,
+      "text": "e segna chi c'è.",
+      "words": [
+        {
+          "text": "e",
+          "start": 6.221,
+          "end": 6.261
+        },
+        {
+          "text": "segna",
+          "start": 6.401,
+          "end": 6.641
+        },
+        {
+          "text": "chi",
+          "start": 6.681,
+          "end": 6.761
+        },
+        {
+          "text": "c'è.",
+          "start": 6.821,
+          "end": 6.941
+        }
+      ]
+    },
+    {
+      "start": 7.381,
+      "end": 8.701,
+      "text": "Ripeti su tutta Wikipedia.",
+      "words": [
+        {
+          "text": "Ripeti",
+          "start": 7.381,
+          "end": 7.661
+        },
+        {
+          "text": "su",
+          "start": 7.801,
+          "end": 7.861
+        },
+        {
+          "text": "tutta",
+          "start": 7.961,
+          "end": 8.181
+        },
+        {
+          "text": "Wikipedia.",
+          "start": 8.221,
+          "end": 8.701
+        }
+      ]
+    },
+    {
+      "start": 9.481,
+      "end": 10.221,
+      "text": "Ne esce una tabella.",
+      "words": [
+        {
+          "text": "Ne",
+          "start": 9.481,
+          "end": 9.561
+        },
+        {
+          "text": "esce",
+          "start": 9.581,
+          "end": 9.741
+        },
+        {
+          "text": "una",
+          "start": 9.781,
+          "end": 9.861
+        },
+        {
+          "text": "tabella.",
+          "start": 9.901,
+          "end": 10.221
+        }
+      ]
+    },
+    {
+      "start": 10.642,
+      "end": 13.782,
+      "text": "Ogni riga è una parola, ogni colonna un possibile vicino.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 10.642,
+          "end": 10.822
+        },
+        {
+          "text": "riga",
+          "start": 10.922,
+          "end": 11.062
+        },
+        {
+          "text": "è",
+          "start": 11.102,
+          "end": 11.142
+        },
+        {
+          "text": "una",
+          "start": 11.142,
+          "end": 11.242
+        },
+        {
+          "text": "parola,",
+          "start": 11.282,
+          "end": 11.622
+        },
+        {
+          "text": "ogni",
+          "start": 11.982,
+          "end": 12.182
+        },
+        {
+          "text": "colonna",
+          "start": 12.242,
+          "end": 12.642
+        },
+        {
+          "text": "un",
+          "start": 12.802,
+          "end": 12.882
+        },
+        {
+          "text": "possibile",
+          "start": 12.922,
+          "end": 13.382
+        },
+        {
+          "text": "vicino.",
+          "start": 13.422,
+          "end": 13.782
+        }
+      ]
+    },
+    {
+      "start": 14.282,
+      "end": 16.822,
+      "text": "Cherry sta spesso vicino a pie e a sugar,",
+      "words": [
+        {
+          "text": "Cherry",
+          "start": 14.282,
+          "end": 14.602
+        },
+        {
+          "text": "sta",
+          "start": 14.742,
+          "end": 14.842
+        },
+        {
+          "text": "spesso",
+          "start": 14.902,
+          "end": 15.182
+        },
+        {
+          "text": "vicino",
+          "start": 15.222,
+          "end": 15.482
+        },
+        {
+          "text": "a",
+          "start": 15.522,
+          "end": 15.562
+        },
+        {
+          "text": "pie",
+          "start": 15.642,
+          "end": 15.942
+        },
+        {
+          "text": "e",
+          "start": 16.282,
+          "end": 16.322
+        },
+        {
+          "text": "a",
+          "start": 16.382,
+          "end": 16.422
+        },
+        {
+          "text": "sugar,",
+          "start": 16.462,
+          "end": 16.822
+        }
+      ]
+    },
+    {
+      "start": 17.243,
+      "end": 18.063,
+      "text": "e strawberry pure.",
+      "words": [
+        {
+          "text": "e",
+          "start": 17.243,
+          "end": 17.283
+        },
+        {
+          "text": "strawberry",
+          "start": 17.423,
+          "end": 17.823
+        },
+        {
+          "text": "pure.",
+          "start": 17.843,
+          "end": 18.063
+        }
+      ]
+    },
+    {
+      "start": 18.743,
+      "end": 21.983,
+      "text": "Digital sta con computer e data, e così information.",
+      "words": [
+        {
+          "text": "Digital",
+          "start": 18.743,
+          "end": 19.183
+        },
+        {
+          "text": "sta",
+          "start": 19.383,
+          "end": 19.483
+        },
+        {
+          "text": "con",
+          "start": 19.543,
+          "end": 19.683
+        },
+        {
+          "text": "computer",
+          "start": 19.723,
+          "end": 20.243
+        },
+        {
+          "text": "e",
+          "start": 20.363,
+          "end": 20.403
+        },
+        {
+          "text": "data,",
+          "start": 20.443,
+          "end": 20.703
+        },
+        {
+          "text": "e",
+          "start": 21.063,
+          "end": 21.103
+        },
+        {
+          "text": "così",
+          "start": 21.163,
+          "end": 21.343
+        },
+        {
+          "text": "information.",
+          "start": 21.443,
+          "end": 21.983
+        }
+      ]
+    },
+    {
+      "start": 22.663,
+      "end": 24.844,
+      "text": "Guarda le righe a coppie: hanno la stessa forma.",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 22.663,
+          "end": 22.923
+        },
+        {
+          "text": "le",
+          "start": 22.963,
+          "end": 23.023
+        },
+        {
+          "text": "righe",
+          "start": 23.083,
+          "end": 23.243
+        },
+        {
+          "text": "a",
+          "start": 23.283,
+          "end": 23.323
+        },
+        {
+          "text": "coppie:",
+          "start": 23.383,
+          "end": 23.683
+        },
+        {
+          "text": "hanno",
+          "start": 24.003,
+          "end": 24.184
+        },
+        {
+          "text": "la",
+          "start": 24.224,
+          "end": 24.284
+        },
+        {
+          "text": "stessa",
+          "start": 24.304,
+          "end": 24.524
+        },
+        {
+          "text": "forma.",
+          "start": 24.564,
+          "end": 24.844
+        }
+      ]
+    },
+    {
+      "start": 25.424,
+      "end": 29.044,
+      "text": "Nessuno ha detto al programma che cosa sono frutta e informatica.",
+      "words": [
+        {
+          "text": "Nessuno",
+          "start": 25.424,
+          "end": 25.944
+        },
+        {
+          "text": "ha",
+          "start": 25.984,
+          "end": 26.024
+        },
+        {
+          "text": "detto",
+          "start": 26.124,
+          "end": 26.344
+        },
+        {
+          "text": "al",
+          "start": 26.384,
+          "end": 26.444
+        },
+        {
+          "text": "programma",
+          "start": 26.484,
+          "end": 26.904
+        },
+        {
+          "text": "che",
+          "start": 27.064,
+          "end": 27.144
+        },
+        {
+          "text": "cosa",
+          "start": 27.224,
+          "end": 27.384
+        },
+        {
+          "text": "sono",
+          "start": 27.444,
+          "end": 27.624
+        },
+        {
+          "text": "frutta",
+          "start": 27.704,
+          "end": 28.044
+        },
+        {
+          "text": "e",
+          "start": 28.224,
+          "end": 28.264
+        },
+        {
+          "text": "informatica.",
+          "start": 28.344,
+          "end": 29.044
+        }
+      ]
+    },
+    {
+      "start": 29.324,
+      "end": 30.364,
+      "text": "È emerso dai conteggi.",
+      "words": [
+        {
+          "text": "È",
+          "start": 29.324,
+          "end": 29.364
+        },
+        {
+          "text": "emerso",
+          "start": 29.444,
+          "end": 29.744
+        },
+        {
+          "text": "dai",
+          "start": 29.764,
+          "end": 29.884
+        },
+        {
+          "text": "conteggi.",
+          "start": 29.904,
+          "end": 30.364
+        }
+      ]
+    },
+    {
+      "start": 31.065,
+      "end": 32.985,
+      "text": "Qui vedi cinque colonne scelte a mano.",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 31.065,
+          "end": 31.165
+        },
+        {
+          "text": "vedi",
+          "start": 31.205,
+          "end": 31.385
+        },
+        {
+          "text": "cinque",
+          "start": 31.445,
+          "end": 31.745
+        },
+        {
+          "text": "colonne",
+          "start": 31.805,
+          "end": 32.165
+        },
+        {
+          "text": "scelte",
+          "start": 32.285,
+          "end": 32.625
+        },
+        {
+          "text": "a",
+          "start": 32.665,
+          "end": 32.705
+        },
+        {
+          "text": "mano.",
+          "start": 32.745,
+          "end": 32.985
+        }
+      ]
+    },
+    {
+      "start": 33.365,
+      "end": 37.085,
+      "text": "Quelle vere sono decine di migliaia, e quasi tutte le celle valgono zero.",
+      "words": [
+        {
+          "text": "Quelle",
+          "start": 33.365,
+          "end": 33.545
+        },
+        {
+          "text": "vere",
+          "start": 33.565,
+          "end": 33.705
+        },
+        {
+          "text": "sono",
+          "start": 33.745,
+          "end": 33.925
+        },
+        {
+          "text": "decine",
+          "start": 34.025,
+          "end": 34.405
+        },
+        {
+          "text": "di",
+          "start": 34.445,
+          "end": 34.505
+        },
+        {
+          "text": "migliaia,",
+          "start": 34.545,
+          "end": 35.025
+        },
+        {
+          "text": "e",
+          "start": 35.425,
+          "end": 35.465
+        },
+        {
+          "text": "quasi",
+          "start": 35.565,
+          "end": 35.825
+        },
+        {
+          "text": "tutte",
+          "start": 35.865,
+          "end": 36.085
+        },
+        {
+          "text": "le",
+          "start": 36.105,
+          "end": 36.165
+        },
+        {
+          "text": "celle",
+          "start": 36.205,
+          "end": 36.445
+        },
+        {
+          "text": "valgono",
+          "start": 36.465,
+          "end": 36.765
+        },
+        {
+          "text": "zero.",
+          "start": 36.845,
+          "end": 37.085
+        }
+      ]
+    },
+    {
+      "start": 37.765,
+      "end": 38.566,
+      "text": "E nota un problema:",
+      "words": [
+        {
+          "text": "E",
+          "start": 37.765,
+          "end": 37.805
+        },
+        {
+          "text": "nota",
+          "start": 37.865,
+          "end": 38.066
+        },
+        {
+          "text": "un",
+          "start": 38.106,
+          "end": 38.166
+        },
+        {
+          "text": "problema:",
+          "start": 38.186,
+          "end": 38.566
+        }
+      ]
+    },
+    {
+      "start": 39.166,
+      "end": 41.666,
+      "text": "information ha numeri molto più grandi di strawberry.",
+      "words": [
+        {
+          "text": "information",
+          "start": 39.166,
+          "end": 39.746
+        },
+        {
+          "text": "ha",
+          "start": 39.886,
+          "end": 39.946
+        },
+        {
+          "text": "numeri",
+          "start": 40.046,
+          "end": 40.286
+        },
+        {
+          "text": "molto",
+          "start": 40.366,
+          "end": 40.626
+        },
+        {
+          "text": "più",
+          "start": 40.646,
+          "end": 40.726
+        },
+        {
+          "text": "grandi",
+          "start": 40.766,
+          "end": 41.006
+        },
+        {
+          "text": "di",
+          "start": 41.046,
+          "end": 41.126
+        },
+        {
+          "text": "strawberry.",
+          "start": 41.166,
+          "end": 41.666
+        }
+      ]
+    },
+    {
+      "start": 42.106,
+      "end": 43.186,
+      "text": "Non perché significhi di più.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 42.106,
+          "end": 42.206
+        },
+        {
+          "text": "perché",
+          "start": 42.226,
+          "end": 42.406
+        },
+        {
+          "text": "significhi",
+          "start": 42.466,
+          "end": 42.906
+        },
+        {
+          "text": "di",
+          "start": 42.946,
+          "end": 43.026
+        },
+        {
+          "text": "più.",
+          "start": 43.066,
+          "end": 43.186
+        }
+      ]
+    },
+    {
+      "start": 43.686,
+      "end": 45.027,
+      "text": "È solo una parola più frequente.",
+      "words": [
+        {
+          "text": "È",
+          "start": 43.686,
+          "end": 43.726
+        },
+        {
+          "text": "solo",
+          "start": 43.786,
+          "end": 43.966
+        },
+        {
+          "text": "una",
+          "start": 44.026,
+          "end": 44.106
+        },
+        {
+          "text": "parola",
+          "start": 44.146,
+          "end": 44.386
+        },
+        {
+          "text": "più",
+          "start": 44.406,
+          "end": 44.506
+        },
+        {
+          "text": "frequente.",
+          "start": 44.546,
+          "end": 45.027
+        }
+      ]
+    }
+  ]
+}

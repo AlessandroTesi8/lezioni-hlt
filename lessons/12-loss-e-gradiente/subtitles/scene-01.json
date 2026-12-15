@@ -1,0 +1,836 @@
+{
+  "duration": 51.105,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.32,
+      "text": "Per imparare i pesi serve un giudice che dica quanto hai sbagliato.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 0.0,
+          "end": 0.12
+        },
+        {
+          "text": "imparare",
+          "start": 0.16,
+          "end": 0.58
+        },
+        {
+          "text": "i",
+          "start": 0.64,
+          "end": 0.68
+        },
+        {
+          "text": "pesi",
+          "start": 0.72,
+          "end": 1.08
+        },
+        {
+          "text": "serve",
+          "start": 1.42,
+          "end": 1.68
+        },
+        {
+          "text": "un",
+          "start": 1.86,
+          "end": 2.0
+        },
+        {
+          "text": "giudice",
+          "start": 2.12,
+          "end": 2.58
+        },
+        {
+          "text": "che",
+          "start": 2.88,
+          "end": 2.94
+        },
+        {
+          "text": "dica",
+          "start": 2.98,
+          "end": 3.18
+        },
+        {
+          "text": "quanto",
+          "start": 3.28,
+          "end": 3.64
+        },
+        {
+          "text": "hai",
+          "start": 3.66,
+          "end": 3.74
+        },
+        {
+          "text": "sbagliato.",
+          "start": 3.78,
+          "end": 4.32
+        }
+      ]
+    },
+    {
+      "start": 5.061,
+      "end": 6.421,
+      "text": "Partiamo da un desiderio semplice:",
+      "words": [
+        {
+          "text": "Partiamo",
+          "start": 5.061,
+          "end": 5.341
+        },
+        {
+          "text": "da",
+          "start": 5.381,
+          "end": 5.441
+        },
+        {
+          "text": "un",
+          "start": 5.461,
+          "end": 5.521
+        },
+        {
+          "text": "desiderio",
+          "start": 5.521,
+          "end": 5.941
+        },
+        {
+          "text": "semplice:",
+          "start": 5.981,
+          "end": 6.421
+        }
+      ]
+    },
+    {
+      "start": 6.981,
+      "end": 9.861,
+      "text": "voglio che il modello dia alta probabilità all'etichetta vera.",
+      "words": [
+        {
+          "text": "voglio",
+          "start": 6.981,
+          "end": 7.181
+        },
+        {
+          "text": "che",
+          "start": 7.201,
+          "end": 7.281
+        },
+        {
+          "text": "il",
+          "start": 7.321,
+          "end": 7.381
+        },
+        {
+          "text": "modello",
+          "start": 7.461,
+          "end": 7.821
+        },
+        {
+          "text": "dia",
+          "start": 7.861,
+          "end": 7.981
+        },
+        {
+          "text": "alta",
+          "start": 8.101,
+          "end": 8.361
+        },
+        {
+          "text": "probabilità",
+          "start": 8.421,
+          "end": 8.921
+        },
+        {
+          "text": "all'etichetta",
+          "start": 9.061,
+          "end": 9.601
+        },
+        {
+          "text": "vera.",
+          "start": 9.641,
+          "end": 9.861
+        }
+      ]
+    },
+    {
+      "start": 10.261,
+      "end": 13.301,
+      "text": "Se l'etichetta è uno, quella probabilità è y cappello.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 10.261,
+          "end": 10.321
+        },
+        {
+          "text": "l'etichetta",
+          "start": 10.361,
+          "end": 10.801
+        },
+        {
+          "text": "è",
+          "start": 10.861,
+          "end": 10.901
+        },
+        {
+          "text": "uno,",
+          "start": 10.961,
+          "end": 11.161
+        },
+        {
+          "text": "quella",
+          "start": 11.521,
+          "end": 11.701
+        },
+        {
+          "text": "probabilità",
+          "start": 11.741,
+          "end": 12.221
+        },
+        {
+          "text": "è",
+          "start": 12.401,
+          "end": 12.441
+        },
+        {
+          "text": "y",
+          "start": 12.681,
+          "end": 12.721
+        },
+        {
+          "text": "cappello.",
+          "start": 12.881,
+          "end": 13.301
+        }
+      ]
+    },
+    {
+      "start": 13.801,
+      "end": 16.142,
+      "text": "Se è zero, è uno meno y cappello.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 13.801,
+          "end": 13.861
+        },
+        {
+          "text": "è",
+          "start": 13.921,
+          "end": 13.961
+        },
+        {
+          "text": "zero,",
+          "start": 14.061,
+          "end": 14.341
+        },
+        {
+          "text": "è",
+          "start": 14.501,
+          "end": 14.541
+        },
+        {
+          "text": "uno",
+          "start": 14.741,
+          "end": 14.942
+        },
+        {
+          "text": "meno",
+          "start": 15.162,
+          "end": 15.322
+        },
+        {
+          "text": "y",
+          "start": 15.402,
+          "end": 15.442
+        },
+        {
+          "text": "cappello.",
+          "start": 15.742,
+          "end": 16.142
+        }
+      ]
+    },
+    {
+      "start": 16.822,
+      "end": 19.842,
+      "text": "Questa formula con gli esponenti è solo un modo elegante di scrivere i due casi",
+      "words": [
+        {
+          "text": "Questa",
+          "start": 16.822,
+          "end": 17.022
+        },
+        {
+          "text": "formula",
+          "start": 17.062,
+          "end": 17.362
+        },
+        {
+          "text": "con",
+          "start": 17.382,
+          "end": 17.442
+        },
+        {
+          "text": "gli",
+          "start": 17.442,
+          "end": 17.522
+        },
+        {
+          "text": "esponenti",
+          "start": 17.542,
+          "end": 18.002
+        },
+        {
+          "text": "è",
+          "start": 18.082,
+          "end": 18.122
+        },
+        {
+          "text": "solo",
+          "start": 18.182,
+          "end": 18.342
+        },
+        {
+          "text": "un",
+          "start": 18.382,
+          "end": 18.422
+        },
+        {
+          "text": "modo",
+          "start": 18.462,
+          "end": 18.622
+        },
+        {
+          "text": "elegante",
+          "start": 18.662,
+          "end": 19.042
+        },
+        {
+          "text": "di",
+          "start": 19.062,
+          "end": 19.122
+        },
+        {
+          "text": "scrivere",
+          "start": 19.162,
+          "end": 19.482
+        },
+        {
+          "text": "i",
+          "start": 19.502,
+          "end": 19.542
+        },
+        {
+          "text": "due",
+          "start": 19.542,
+          "end": 19.642
+        },
+        {
+          "text": "casi",
+          "start": 19.662,
+          "end": 19.842
+        }
+      ]
+    },
+    {
+      "start": 19.902,
+      "end": 20.282,
+      "text": "insieme.",
+      "words": [
+        {
+          "text": "insieme.",
+          "start": 19.902,
+          "end": 20.282
+        }
+      ]
+    },
+    {
+      "start": 21.042,
+      "end": 24.522,
+      "text": "Prendi il logaritmo, cambia segno perché una loss si minimizza,",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 21.042,
+          "end": 21.302
+        },
+        {
+          "text": "il",
+          "start": 21.342,
+          "end": 21.382
+        },
+        {
+          "text": "logaritmo,",
+          "start": 21.422,
+          "end": 21.902
+        },
+        {
+          "text": "cambia",
+          "start": 22.242,
+          "end": 22.482
+        },
+        {
+          "text": "segno",
+          "start": 22.542,
+          "end": 22.882
+        },
+        {
+          "text": "perché",
+          "start": 23.222,
+          "end": 23.422
+        },
+        {
+          "text": "una",
+          "start": 23.482,
+          "end": 23.562
+        },
+        {
+          "text": "loss",
+          "start": 23.602,
+          "end": 23.802
+        },
+        {
+          "text": "si",
+          "start": 23.922,
+          "end": 23.982
+        },
+        {
+          "text": "minimizza,",
+          "start": 24.022,
+          "end": 24.522
+        }
+      ]
+    },
+    {
+      "start": 24.903,
+      "end": 25.883,
+      "text": "e hai la cross-entropy.",
+      "words": [
+        {
+          "text": "e",
+          "start": 24.903,
+          "end": 24.943
+        },
+        {
+          "text": "hai",
+          "start": 25.003,
+          "end": 25.143
+        },
+        {
+          "text": "la",
+          "start": 25.183,
+          "end": 25.243
+        },
+        {
+          "text": "cross-entropy.",
+          "start": 25.303,
+          "end": 25.883
+        }
+      ]
+    },
+    {
+      "start": 26.603,
+      "end": 29.323,
+      "text": "Sembra avere due termini, ma ne sopravvive sempre uno solo.",
+      "words": [
+        {
+          "text": "Sembra",
+          "start": 26.603,
+          "end": 26.783
+        },
+        {
+          "text": "avere",
+          "start": 26.823,
+          "end": 27.003
+        },
+        {
+          "text": "due",
+          "start": 27.083,
+          "end": 27.243
+        },
+        {
+          "text": "termini,",
+          "start": 27.283,
+          "end": 27.723
+        },
+        {
+          "text": "ma",
+          "start": 27.843,
+          "end": 27.903
+        },
+        {
+          "text": "ne",
+          "start": 27.963,
+          "end": 28.023
+        },
+        {
+          "text": "sopravvive",
+          "start": 28.063,
+          "end": 28.443
+        },
+        {
+          "text": "sempre",
+          "start": 28.523,
+          "end": 28.843
+        },
+        {
+          "text": "uno",
+          "start": 28.903,
+          "end": 29.003
+        },
+        {
+          "text": "solo.",
+          "start": 29.063,
+          "end": 29.323
+        }
+      ]
+    },
+    {
+      "start": 30.083,
+      "end": 32.883,
+      "text": "Il nostro modello aveva detto settanta per cento positivo.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 30.083,
+          "end": 30.143
+        },
+        {
+          "text": "nostro",
+          "start": 30.183,
+          "end": 30.403
+        },
+        {
+          "text": "modello",
+          "start": 30.423,
+          "end": 30.723
+        },
+        {
+          "text": "aveva",
+          "start": 30.803,
+          "end": 30.983
+        },
+        {
+          "text": "detto",
+          "start": 31.023,
+          "end": 31.243
+        },
+        {
+          "text": "settanta",
+          "start": 31.323,
+          "end": 31.863
+        },
+        {
+          "text": "per",
+          "start": 31.903,
+          "end": 32.023
+        },
+        {
+          "text": "cento",
+          "start": 32.083,
+          "end": 32.343
+        },
+        {
+          "text": "positivo.",
+          "start": 32.383,
+          "end": 32.883
+        }
+      ]
+    },
+    {
+      "start": 33.483,
+      "end": 36.344,
+      "text": "Se la recensione era positiva, la loss è zero e trentasei:",
+      "words": [
+        {
+          "text": "Se",
+          "start": 33.483,
+          "end": 33.543
+        },
+        {
+          "text": "la",
+          "start": 33.603,
+          "end": 33.643
+        },
+        {
+          "text": "recensione",
+          "start": 33.683,
+          "end": 34.083
+        },
+        {
+          "text": "era",
+          "start": 34.123,
+          "end": 34.223
+        },
+        {
+          "text": "positiva,",
+          "start": 34.283,
+          "end": 34.804
+        },
+        {
+          "text": "la",
+          "start": 35.064,
+          "end": 35.124
+        },
+        {
+          "text": "loss",
+          "start": 35.164,
+          "end": 35.344
+        },
+        {
+          "text": "è",
+          "start": 35.424,
+          "end": 35.464
+        },
+        {
+          "text": "zero",
+          "start": 35.564,
+          "end": 35.744
+        },
+        {
+          "text": "e",
+          "start": 35.784,
+          "end": 35.824
+        },
+        {
+          "text": "trentasei:",
+          "start": 35.844,
+          "end": 36.344
+        }
+      ]
+    },
+    {
+      "start": 36.624,
+      "end": 36.984,
+      "text": "piccola.",
+      "words": [
+        {
+          "text": "piccola.",
+          "start": 36.624,
+          "end": 36.984
+        }
+      ]
+    },
+    {
+      "start": 37.504,
+      "end": 40.164,
+      "text": "Se invece era negativa, uno e venti: più del triplo.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 37.504,
+          "end": 37.564
+        },
+        {
+          "text": "invece",
+          "start": 37.584,
+          "end": 37.784
+        },
+        {
+          "text": "era",
+          "start": 37.824,
+          "end": 37.884
+        },
+        {
+          "text": "negativa,",
+          "start": 37.944,
+          "end": 38.384
+        },
+        {
+          "text": "uno",
+          "start": 38.584,
+          "end": 38.744
+        },
+        {
+          "text": "e",
+          "start": 38.784,
+          "end": 38.824
+        },
+        {
+          "text": "venti:",
+          "start": 38.864,
+          "end": 39.264
+        },
+        {
+          "text": "più",
+          "start": 39.444,
+          "end": 39.604
+        },
+        {
+          "text": "del",
+          "start": 39.664,
+          "end": 39.784
+        },
+        {
+          "text": "triplo.",
+          "start": 39.824,
+          "end": 40.164
+        }
+      ]
+    },
+    {
+      "start": 40.744,
+      "end": 41.604,
+      "text": "E nota l'asimmetria.",
+      "words": [
+        {
+          "text": "E",
+          "start": 40.744,
+          "end": 40.784
+        },
+        {
+          "text": "nota",
+          "start": 40.864,
+          "end": 41.064
+        },
+        {
+          "text": "l'asimmetria.",
+          "start": 41.104,
+          "end": 41.604
+        }
+      ]
+    },
+    {
+      "start": 42.124,
+      "end": 44.264,
+      "text": "Se sei sicuro e hai ragione, paghi zero.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 42.124,
+          "end": 42.204
+        },
+        {
+          "text": "sei",
+          "start": 42.284,
+          "end": 42.404
+        },
+        {
+          "text": "sicuro",
+          "start": 42.424,
+          "end": 42.824
+        },
+        {
+          "text": "e",
+          "start": 42.964,
+          "end": 43.004
+        },
+        {
+          "text": "hai",
+          "start": 43.024,
+          "end": 43.104
+        },
+        {
+          "text": "ragione,",
+          "start": 43.144,
+          "end": 43.504
+        },
+        {
+          "text": "paghi",
+          "start": 43.664,
+          "end": 43.884
+        },
+        {
+          "text": "zero.",
+          "start": 44.004,
+          "end": 44.264
+        }
+      ]
+    },
+    {
+      "start": 44.785,
+      "end": 47.765,
+      "text": "Se sei sicuro e hai torto, il prezzo va all'infinito.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 44.785,
+          "end": 44.845
+        },
+        {
+          "text": "sei",
+          "start": 44.925,
+          "end": 45.065
+        },
+        {
+          "text": "sicuro",
+          "start": 45.105,
+          "end": 45.485
+        },
+        {
+          "text": "e",
+          "start": 45.665,
+          "end": 45.705
+        },
+        {
+          "text": "hai",
+          "start": 45.725,
+          "end": 45.865
+        },
+        {
+          "text": "torto,",
+          "start": 45.925,
+          "end": 46.345
+        },
+        {
+          "text": "il",
+          "start": 46.625,
+          "end": 46.685
+        },
+        {
+          "text": "prezzo",
+          "start": 46.725,
+          "end": 46.965
+        },
+        {
+          "text": "va",
+          "start": 47.005,
+          "end": 47.045
+        },
+        {
+          "text": "all'infinito.",
+          "start": 47.065,
+          "end": 47.765
+        }
+      ]
+    },
+    {
+      "start": 48.405,
+      "end": 50.605,
+      "text": "Questa loss insegna, fra l'altro, l'umiltà.",
+      "words": [
+        {
+          "text": "Questa",
+          "start": 48.405,
+          "end": 48.605
+        },
+        {
+          "text": "loss",
+          "start": 48.625,
+          "end": 48.765
+        },
+        {
+          "text": "insegna,",
+          "start": 48.885,
+          "end": 49.445
+        },
+        {
+          "text": "fra",
+          "start": 49.505,
+          "end": 49.605
+        },
+        {
+          "text": "l'altro,",
+          "start": 49.685,
+          "end": 50.005
+        },
+        {
+          "text": "l'umiltà.",
+          "start": 50.205,
+          "end": 50.605
+        }
+      ]
+    }
+  ]
+}

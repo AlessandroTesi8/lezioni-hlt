@@ -1,0 +1,711 @@
+{
+  "duration": 47.331,
+  "segments": [
+    {
+      "start": 0.764,
+      "end": 1.904,
+      "text": "Ricapitoliamo la ricetta.",
+      "words": [
+        {
+          "text": "Ricapitoliamo",
+          "start": 0.764,
+          "end": 1.364
+        },
+        {
+          "text": "la",
+          "start": 1.404,
+          "end": 1.464
+        },
+        {
+          "text": "ricetta.",
+          "start": 1.504,
+          "end": 1.904
+        }
+      ]
+    },
+    {
+      "start": 2.425,
+      "end": 5.705,
+      "text": "Prendi un testo, fai scorrere una finestra, conta,",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 2.425,
+          "end": 2.665
+        },
+        {
+          "text": "un",
+          "start": 2.705,
+          "end": 2.765
+        },
+        {
+          "text": "testo,",
+          "start": 2.805,
+          "end": 3.105
+        },
+        {
+          "text": "fai",
+          "start": 3.485,
+          "end": 3.645
+        },
+        {
+          "text": "scorrere",
+          "start": 3.685,
+          "end": 4.145
+        },
+        {
+          "text": "una",
+          "start": 4.205,
+          "end": 4.305
+        },
+        {
+          "text": "finestra,",
+          "start": 4.325,
+          "end": 4.765
+        },
+        {
+          "text": "conta,",
+          "start": 5.285,
+          "end": 5.705
+        }
+      ]
+    },
+    {
+      "start": 6.445,
+      "end": 7.725,
+      "text": "e confronta con il coseno.",
+      "words": [
+        {
+          "text": "e",
+          "start": 6.445,
+          "end": 6.485
+        },
+        {
+          "text": "confronta",
+          "start": 6.625,
+          "end": 7.125
+        },
+        {
+          "text": "con",
+          "start": 7.165,
+          "end": 7.265
+        },
+        {
+          "text": "il",
+          "start": 7.285,
+          "end": 7.365
+        },
+        {
+          "text": "coseno.",
+          "start": 7.385,
+          "end": 7.725
+        }
+      ]
+    },
+    {
+      "start": 8.285,
+      "end": 10.306,
+      "text": "Somiglianza e correlazione sono due cose diverse.",
+      "words": [
+        {
+          "text": "Somiglianza",
+          "start": 8.285,
+          "end": 8.685
+        },
+        {
+          "text": "e",
+          "start": 8.685,
+          "end": 8.725
+        },
+        {
+          "text": "correlazione",
+          "start": 8.765,
+          "end": 9.286
+        },
+        {
+          "text": "sono",
+          "start": 9.326,
+          "end": 9.486
+        },
+        {
+          "text": "due",
+          "start": 9.546,
+          "end": 9.666
+        },
+        {
+          "text": "cose",
+          "start": 9.686,
+          "end": 9.866
+        },
+        {
+          "text": "diverse.",
+          "start": 9.906,
+          "end": 10.306
+        }
+      ]
+    },
+    {
+      "start": 10.846,
+      "end": 12.846,
+      "text": "Contesti simili, significati simili.",
+      "words": [
+        {
+          "text": "Contesti",
+          "start": 10.846,
+          "end": 11.286
+        },
+        {
+          "text": "simili,",
+          "start": 11.326,
+          "end": 11.646
+        },
+        {
+          "text": "significati",
+          "start": 11.866,
+          "end": 12.446
+        },
+        {
+          "text": "simili.",
+          "start": 12.526,
+          "end": 12.846
+        }
+      ]
+    },
+    {
+      "start": 13.346,
+      "end": 15.907,
+      "text": "E il coseno guarda la direzione, non la lunghezza,",
+      "words": [
+        {
+          "text": "E",
+          "start": 13.346,
+          "end": 13.386
+        },
+        {
+          "text": "il",
+          "start": 13.426,
+          "end": 13.486
+        },
+        {
+          "text": "coseno",
+          "start": 13.506,
+          "end": 13.786
+        },
+        {
+          "text": "guarda",
+          "start": 13.846,
+          "end": 14.106
+        },
+        {
+          "text": "la",
+          "start": 14.166,
+          "end": 14.206
+        },
+        {
+          "text": "direzione,",
+          "start": 14.246,
+          "end": 14.886
+        },
+        {
+          "text": "non",
+          "start": 15.186,
+          "end": 15.326
+        },
+        {
+          "text": "la",
+          "start": 15.346,
+          "end": 15.406
+        },
+        {
+          "text": "lunghezza,",
+          "start": 15.446,
+          "end": 15.907
+        }
+      ]
+    },
+    {
+      "start": 16.147,
+      "end": 18.407,
+      "text": "quindi non si fa impressionare dalle parole frequenti.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 16.147,
+          "end": 16.347
+        },
+        {
+          "text": "non",
+          "start": 16.427,
+          "end": 16.547
+        },
+        {
+          "text": "si",
+          "start": 16.567,
+          "end": 16.627
+        },
+        {
+          "text": "fa",
+          "start": 16.667,
+          "end": 16.727
+        },
+        {
+          "text": "impressionare",
+          "start": 16.787,
+          "end": 17.387
+        },
+        {
+          "text": "dalle",
+          "start": 17.427,
+          "end": 17.627
+        },
+        {
+          "text": "parole",
+          "start": 17.667,
+          "end": 17.907
+        },
+        {
+          "text": "frequenti.",
+          "start": 17.927,
+          "end": 18.407
+        }
+      ]
+    },
+    {
+      "start": 19.187,
+      "end": 20.307,
+      "text": "Manca però il passo due.",
+      "words": [
+        {
+          "text": "Manca",
+          "start": 19.187,
+          "end": 19.387
+        },
+        {
+          "text": "però",
+          "start": 19.407,
+          "end": 19.527
+        },
+        {
+          "text": "il",
+          "start": 19.587,
+          "end": 19.667
+        },
+        {
+          "text": "passo",
+          "start": 19.727,
+          "end": 20.027
+        },
+        {
+          "text": "due.",
+          "start": 20.087,
+          "end": 20.307
+        }
+      ]
+    },
+    {
+      "start": 20.867,
+      "end": 23.688,
+      "text": "Il coseno corregge la frequenza della parola di cui parli,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 20.867,
+          "end": 20.947
+        },
+        {
+          "text": "coseno",
+          "start": 20.987,
+          "end": 21.267
+        },
+        {
+          "text": "corregge",
+          "start": 21.307,
+          "end": 21.607
+        },
+        {
+          "text": "la",
+          "start": 21.687,
+          "end": 21.747
+        },
+        {
+          "text": "frequenza",
+          "start": 21.807,
+          "end": 22.387
+        },
+        {
+          "text": "della",
+          "start": 22.447,
+          "end": 22.627
+        },
+        {
+          "text": "parola",
+          "start": 22.667,
+          "end": 22.928
+        },
+        {
+          "text": "di",
+          "start": 22.968,
+          "end": 23.028
+        },
+        {
+          "text": "cui",
+          "start": 23.068,
+          "end": 23.228
+        },
+        {
+          "text": "parli,",
+          "start": 23.268,
+          "end": 23.688
+        }
+      ]
+    },
+    {
+      "start": 24.008,
+      "end": 25.208,
+      "text": "non quella dei suoi vicini.",
+      "words": [
+        {
+          "text": "non",
+          "start": 24.008,
+          "end": 24.168
+        },
+        {
+          "text": "quella",
+          "start": 24.248,
+          "end": 24.468
+        },
+        {
+          "text": "dei",
+          "start": 24.508,
+          "end": 24.608
+        },
+        {
+          "text": "suoi",
+          "start": 24.648,
+          "end": 24.788
+        },
+        {
+          "text": "vicini.",
+          "start": 24.828,
+          "end": 25.208
+        }
+      ]
+    },
+    {
+      "start": 25.788,
+      "end": 28.588,
+      "text": "E fra i vicini di tutti c'è sempre lo stesso ospite:",
+      "words": [
+        {
+          "text": "E",
+          "start": 25.788,
+          "end": 25.828
+        },
+        {
+          "text": "fra",
+          "start": 25.928,
+          "end": 26.048
+        },
+        {
+          "text": "i",
+          "start": 26.088,
+          "end": 26.128
+        },
+        {
+          "text": "vicini",
+          "start": 26.148,
+          "end": 26.428
+        },
+        {
+          "text": "di",
+          "start": 26.468,
+          "end": 26.548
+        },
+        {
+          "text": "tutti",
+          "start": 26.588,
+          "end": 26.888
+        },
+        {
+          "text": "c'è",
+          "start": 27.208,
+          "end": 27.308
+        },
+        {
+          "text": "sempre",
+          "start": 27.388,
+          "end": 27.688
+        },
+        {
+          "text": "lo",
+          "start": 27.768,
+          "end": 27.828
+        },
+        {
+          "text": "stesso",
+          "start": 27.868,
+          "end": 28.148
+        },
+        {
+          "text": "ospite:",
+          "start": 28.248,
+          "end": 28.588
+        }
+      ]
+    },
+    {
+      "start": 29.348,
+      "end": 29.428,
+      "text": "the.",
+      "words": [
+        {
+          "text": "the.",
+          "start": 29.348,
+          "end": 29.428
+        }
+      ]
+    },
+    {
+      "start": 30.149,
+      "end": 33.669,
+      "text": "Compare accanto a cherry, a digital, a qualunque cosa.",
+      "words": [
+        {
+          "text": "Compare",
+          "start": 30.149,
+          "end": 30.609
+        },
+        {
+          "text": "accanto",
+          "start": 30.649,
+          "end": 31.029
+        },
+        {
+          "text": "a",
+          "start": 31.069,
+          "end": 31.109
+        },
+        {
+          "text": "cherry,",
+          "start": 31.209,
+          "end": 31.709
+        },
+        {
+          "text": "a",
+          "start": 31.949,
+          "end": 31.989
+        },
+        {
+          "text": "digital,",
+          "start": 32.149,
+          "end": 32.709
+        },
+        {
+          "text": "a",
+          "start": 32.889,
+          "end": 32.929
+        },
+        {
+          "text": "qualunque",
+          "start": 32.989,
+          "end": 33.329
+        },
+        {
+          "text": "cosa.",
+          "start": 33.369,
+          "end": 33.669
+        }
+      ]
+    },
+    {
+      "start": 34.269,
+      "end": 36.189,
+      "text": "I suoi conteggi sono enormi,",
+      "words": [
+        {
+          "text": "I",
+          "start": 34.269,
+          "end": 34.309
+        },
+        {
+          "text": "suoi",
+          "start": 34.369,
+          "end": 34.529
+        },
+        {
+          "text": "conteggi",
+          "start": 34.589,
+          "end": 35.089
+        },
+        {
+          "text": "sono",
+          "start": 35.169,
+          "end": 35.389
+        },
+        {
+          "text": "enormi,",
+          "start": 35.669,
+          "end": 36.189
+        }
+      ]
+    },
+    {
+      "start": 36.79,
+      "end": 37.67,
+      "text": "e non dicono niente.",
+      "words": [
+        {
+          "text": "e",
+          "start": 36.79,
+          "end": 36.83
+        },
+        {
+          "text": "non",
+          "start": 36.89,
+          "end": 36.99
+        },
+        {
+          "text": "dicono",
+          "start": 37.03,
+          "end": 37.29
+        },
+        {
+          "text": "niente.",
+          "start": 37.33,
+          "end": 37.67
+        }
+      ]
+    },
+    {
+      "start": 38.31,
+      "end": 41.19,
+      "text": "Contare non basta: bisogna pesare.",
+      "words": [
+        {
+          "text": "Contare",
+          "start": 38.31,
+          "end": 38.87
+        },
+        {
+          "text": "non",
+          "start": 39.13,
+          "end": 39.27
+        },
+        {
+          "text": "basta:",
+          "start": 39.35,
+          "end": 39.69
+        },
+        {
+          "text": "bisogna",
+          "start": 40.15,
+          "end": 40.57
+        },
+        {
+          "text": "pesare.",
+          "start": 40.69,
+          "end": 41.19
+        }
+      ]
+    },
+    {
+      "start": 42.03,
+      "end": 46.411,
+      "text": "Nel prossimo capitolo vediamo due modi per farlo, uno per i documenti e uno per",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 42.03,
+          "end": 42.15
+        },
+        {
+          "text": "prossimo",
+          "start": 42.19,
+          "end": 42.47
+        },
+        {
+          "text": "capitolo",
+          "start": 42.51,
+          "end": 42.89
+        },
+        {
+          "text": "vediamo",
+          "start": 43.07,
+          "end": 43.35
+        },
+        {
+          "text": "due",
+          "start": 43.39,
+          "end": 43.531
+        },
+        {
+          "text": "modi",
+          "start": 43.571,
+          "end": 43.751
+        },
+        {
+          "text": "per",
+          "start": 43.791,
+          "end": 43.891
+        },
+        {
+          "text": "farlo,",
+          "start": 43.951,
+          "end": 44.291
+        },
+        {
+          "text": "uno",
+          "start": 44.651,
+          "end": 44.871
+        },
+        {
+          "text": "per",
+          "start": 44.951,
+          "end": 45.051
+        },
+        {
+          "text": "i",
+          "start": 45.091,
+          "end": 45.131
+        },
+        {
+          "text": "documenti",
+          "start": 45.151,
+          "end": 45.651
+        },
+        {
+          "text": "e",
+          "start": 45.911,
+          "end": 45.951
+        },
+        {
+          "text": "uno",
+          "start": 46.051,
+          "end": 46.231
+        },
+        {
+          "text": "per",
+          "start": 46.291,
+          "end": 46.411
+        }
+      ]
+    },
+    {
+      "start": 46.451,
+      "end": 46.831,
+      "text": "le parole.",
+      "words": [
+        {
+          "text": "le",
+          "start": 46.451,
+          "end": 46.531
+        },
+        {
+          "text": "parole.",
+          "start": 46.551,
+          "end": 46.831
+        }
+      ]
+    }
+  ]
+}

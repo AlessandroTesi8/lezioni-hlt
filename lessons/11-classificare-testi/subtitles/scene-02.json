@@ -1,0 +1,846 @@
+{
+  "duration": 54.753,
+  "segments": [
+    {
+      "start": 0.688,
+      "end": 2.988,
+      "text": "Voglio la classe più probabile dato il documento.",
+      "words": [
+        {
+          "text": "Voglio",
+          "start": 0.688,
+          "end": 0.928
+        },
+        {
+          "text": "la",
+          "start": 0.968,
+          "end": 1.028
+        },
+        {
+          "text": "classe",
+          "start": 1.048,
+          "end": 1.408
+        },
+        {
+          "text": "più",
+          "start": 1.468,
+          "end": 1.568
+        },
+        {
+          "text": "probabile",
+          "start": 1.648,
+          "end": 2.108
+        },
+        {
+          "text": "dato",
+          "start": 2.188,
+          "end": 2.368
+        },
+        {
+          "text": "il",
+          "start": 2.408,
+          "end": 2.468
+        },
+        {
+          "text": "documento.",
+          "start": 2.488,
+          "end": 2.988
+        }
+      ]
+    },
+    {
+      "start": 3.489,
+      "end": 7.649,
+      "text": "Con la regola di Bayes giro la domanda: probabilità del documento data la classe,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 3.489,
+          "end": 3.609
+        },
+        {
+          "text": "la",
+          "start": 3.629,
+          "end": 3.689
+        },
+        {
+          "text": "regola",
+          "start": 3.729,
+          "end": 3.949
+        },
+        {
+          "text": "di",
+          "start": 3.989,
+          "end": 4.049
+        },
+        {
+          "text": "Bayes",
+          "start": 4.089,
+          "end": 4.389
+        },
+        {
+          "text": "giro",
+          "start": 4.549,
+          "end": 4.729
+        },
+        {
+          "text": "la",
+          "start": 4.789,
+          "end": 4.849
+        },
+        {
+          "text": "domanda:",
+          "start": 4.869,
+          "end": 5.229
+        },
+        {
+          "text": "probabilità",
+          "start": 5.509,
+          "end": 6.029
+        },
+        {
+          "text": "del",
+          "start": 6.089,
+          "end": 6.209
+        },
+        {
+          "text": "documento",
+          "start": 6.249,
+          "end": 6.809
+        },
+        {
+          "text": "data",
+          "start": 6.889,
+          "end": 7.109
+        },
+        {
+          "text": "la",
+          "start": 7.149,
+          "end": 7.209
+        },
+        {
+          "text": "classe,",
+          "start": 7.229,
+          "end": 7.649
+        }
+      ]
+    },
+    {
+      "start": 7.829,
+      "end": 9.229,
+      "text": "per la probabilità della classe.",
+      "words": [
+        {
+          "text": "per",
+          "start": 7.829,
+          "end": 7.969
+        },
+        {
+          "text": "la",
+          "start": 8.029,
+          "end": 8.089
+        },
+        {
+          "text": "probabilità",
+          "start": 8.149,
+          "end": 8.629
+        },
+        {
+          "text": "della",
+          "start": 8.689,
+          "end": 8.849
+        },
+        {
+          "text": "classe.",
+          "start": 8.869,
+          "end": 9.229
+        }
+      ]
+    },
+    {
+      "start": 9.909,
+      "end": 12.529,
+      "text": "Il denominatore è uguale per tutte, quindi lo butto.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 9.909,
+          "end": 9.989
+        },
+        {
+          "text": "denominatore",
+          "start": 10.049,
+          "end": 10.669
+        },
+        {
+          "text": "è",
+          "start": 10.849,
+          "end": 10.889
+        },
+        {
+          "text": "uguale",
+          "start": 10.969,
+          "end": 11.209
+        },
+        {
+          "text": "per",
+          "start": 11.249,
+          "end": 11.369
+        },
+        {
+          "text": "tutte,",
+          "start": 11.409,
+          "end": 11.709
+        },
+        {
+          "text": "quindi",
+          "start": 11.909,
+          "end": 12.109
+        },
+        {
+          "text": "lo",
+          "start": 12.169,
+          "end": 12.229
+        },
+        {
+          "text": "butto.",
+          "start": 12.249,
+          "end": 12.529
+        }
+      ]
+    },
+    {
+      "start": 13.109,
+      "end": 15.95,
+      "text": "Ma la probabilità di un intero documento non la so contare.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 13.109,
+          "end": 13.169
+        },
+        {
+          "text": "la",
+          "start": 13.329,
+          "end": 13.389
+        },
+        {
+          "text": "probabilità",
+          "start": 13.429,
+          "end": 13.949
+        },
+        {
+          "text": "di",
+          "start": 14.009,
+          "end": 14.089
+        },
+        {
+          "text": "un",
+          "start": 14.129,
+          "end": 14.209
+        },
+        {
+          "text": "intero",
+          "start": 14.249,
+          "end": 14.609
+        },
+        {
+          "text": "documento",
+          "start": 14.65,
+          "end": 15.09
+        },
+        {
+          "text": "non",
+          "start": 15.17,
+          "end": 15.27
+        },
+        {
+          "text": "la",
+          "start": 15.29,
+          "end": 15.35
+        },
+        {
+          "text": "so",
+          "start": 15.37,
+          "end": 15.45
+        },
+        {
+          "text": "contare.",
+          "start": 15.53,
+          "end": 15.95
+        }
+      ]
+    },
+    {
+      "start": 16.45,
+      "end": 17.89,
+      "text": "Servono due semplificazioni.",
+      "words": [
+        {
+          "text": "Servono",
+          "start": 16.45,
+          "end": 16.75
+        },
+        {
+          "text": "due",
+          "start": 16.89,
+          "end": 17.05
+        },
+        {
+          "text": "semplificazioni.",
+          "start": 17.11,
+          "end": 17.89
+        }
+      ]
+    },
+    {
+      "start": 18.45,
+      "end": 20.85,
+      "text": "La prima: un testo è un sacchetto di parole,",
+      "words": [
+        {
+          "text": "La",
+          "start": 18.45,
+          "end": 18.51
+        },
+        {
+          "text": "prima:",
+          "start": 18.53,
+          "end": 18.75
+        },
+        {
+          "text": "un",
+          "start": 19.17,
+          "end": 19.25
+        },
+        {
+          "text": "testo",
+          "start": 19.31,
+          "end": 19.57
+        },
+        {
+          "text": "è",
+          "start": 19.63,
+          "end": 19.67
+        },
+        {
+          "text": "un",
+          "start": 19.71,
+          "end": 19.79
+        },
+        {
+          "text": "sacchetto",
+          "start": 19.87,
+          "end": 20.39
+        },
+        {
+          "text": "di",
+          "start": 20.43,
+          "end": 20.49
+        },
+        {
+          "text": "parole,",
+          "start": 20.53,
+          "end": 20.85
+        }
+      ]
+    },
+    {
+      "start": 21.17,
+      "end": 22.05,
+      "text": "l'ordine non conta.",
+      "words": [
+        {
+          "text": "l'ordine",
+          "start": 21.17,
+          "end": 21.51
+        },
+        {
+          "text": "non",
+          "start": 21.57,
+          "end": 21.69
+        },
+        {
+          "text": "conta.",
+          "start": 21.75,
+          "end": 22.05
+        }
+      ]
+    },
+    {
+      "start": 22.77,
+      "end": 27.051,
+      "text": "La seconda, quella ingenua: data la classe, le parole sono indipendenti.",
+      "words": [
+        {
+          "text": "La",
+          "start": 22.77,
+          "end": 22.83
+        },
+        {
+          "text": "seconda,",
+          "start": 22.87,
+          "end": 23.29
+        },
+        {
+          "text": "quella",
+          "start": 23.45,
+          "end": 23.69
+        },
+        {
+          "text": "ingenua:",
+          "start": 23.75,
+          "end": 24.31
+        },
+        {
+          "text": "data",
+          "start": 24.77,
+          "end": 24.99
+        },
+        {
+          "text": "la",
+          "start": 25.05,
+          "end": 25.11
+        },
+        {
+          "text": "classe,",
+          "start": 25.13,
+          "end": 25.51
+        },
+        {
+          "text": "le",
+          "start": 25.67,
+          "end": 25.75
+        },
+        {
+          "text": "parole",
+          "start": 25.79,
+          "end": 26.071
+        },
+        {
+          "text": "sono",
+          "start": 26.111,
+          "end": 26.271
+        },
+        {
+          "text": "indipendenti.",
+          "start": 26.351,
+          "end": 27.051
+        }
+      ]
+    },
+    {
+      "start": 27.571,
+      "end": 31.071,
+      "text": "È falso, perché dopo effetti arriva spesso speciali.",
+      "words": [
+        {
+          "text": "È",
+          "start": 27.571,
+          "end": 27.611
+        },
+        {
+          "text": "falso,",
+          "start": 27.691,
+          "end": 28.071
+        },
+        {
+          "text": "perché",
+          "start": 28.271,
+          "end": 28.471
+        },
+        {
+          "text": "dopo",
+          "start": 28.571,
+          "end": 28.771
+        },
+        {
+          "text": "effetti",
+          "start": 28.951,
+          "end": 29.491
+        },
+        {
+          "text": "arriva",
+          "start": 29.711,
+          "end": 29.991
+        },
+        {
+          "text": "spesso",
+          "start": 30.031,
+          "end": 30.331
+        },
+        {
+          "text": "speciali.",
+          "start": 30.491,
+          "end": 31.071
+        }
+      ]
+    },
+    {
+      "start": 31.511,
+      "end": 32.091,
+      "text": "Ma funziona.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 31.511,
+          "end": 31.571
+        },
+        {
+          "text": "funziona.",
+          "start": 31.611,
+          "end": 32.091
+        }
+      ]
+    },
+    {
+      "start": 32.791,
+      "end": 35.471,
+      "text": "Il documento diventa un prodotto di probabilità di parole,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 32.791,
+          "end": 32.871
+        },
+        {
+          "text": "documento",
+          "start": 32.911,
+          "end": 33.271
+        },
+        {
+          "text": "diventa",
+          "start": 33.311,
+          "end": 33.611
+        },
+        {
+          "text": "un",
+          "start": 33.651,
+          "end": 33.731
+        },
+        {
+          "text": "prodotto",
+          "start": 33.771,
+          "end": 34.191
+        },
+        {
+          "text": "di",
+          "start": 34.231,
+          "end": 34.291
+        },
+        {
+          "text": "probabilità",
+          "start": 34.371,
+          "end": 34.951
+        },
+        {
+          "text": "di",
+          "start": 35.011,
+          "end": 35.071
+        },
+        {
+          "text": "parole,",
+          "start": 35.111,
+          "end": 35.471
+        }
+      ]
+    },
+    {
+      "start": 35.871,
+      "end": 37.672,
+      "text": "cioè una somma di logaritmi.",
+      "words": [
+        {
+          "text": "cioè",
+          "start": 35.871,
+          "end": 36.031
+        },
+        {
+          "text": "una",
+          "start": 36.191,
+          "end": 36.371
+        },
+        {
+          "text": "somma",
+          "start": 36.511,
+          "end": 36.871
+        },
+        {
+          "text": "di",
+          "start": 37.031,
+          "end": 37.111
+        },
+        {
+          "text": "logaritmi.",
+          "start": 37.171,
+          "end": 37.672
+        }
+      ]
+    },
+    {
+      "start": 38.352,
+      "end": 42.752,
+      "text": "E ogni probabilità si stima contando, con il più uno di Laplace che conosci già.",
+      "words": [
+        {
+          "text": "E",
+          "start": 38.352,
+          "end": 38.392
+        },
+        {
+          "text": "ogni",
+          "start": 38.452,
+          "end": 38.652
+        },
+        {
+          "text": "probabilità",
+          "start": 38.712,
+          "end": 39.232
+        },
+        {
+          "text": "si",
+          "start": 39.312,
+          "end": 39.392
+        },
+        {
+          "text": "stima",
+          "start": 39.432,
+          "end": 39.632
+        },
+        {
+          "text": "contando,",
+          "start": 39.692,
+          "end": 40.272
+        },
+        {
+          "text": "con",
+          "start": 40.612,
+          "end": 40.732
+        },
+        {
+          "text": "il",
+          "start": 40.792,
+          "end": 40.892
+        },
+        {
+          "text": "più",
+          "start": 40.972,
+          "end": 41.092
+        },
+        {
+          "text": "uno",
+          "start": 41.272,
+          "end": 41.452
+        },
+        {
+          "text": "di",
+          "start": 41.492,
+          "end": 41.572
+        },
+        {
+          "text": "Laplace",
+          "start": 41.632,
+          "end": 42.072
+        },
+        {
+          "text": "che",
+          "start": 42.172,
+          "end": 42.252
+        },
+        {
+          "text": "conosci",
+          "start": 42.292,
+          "end": 42.592
+        },
+        {
+          "text": "già.",
+          "start": 42.652,
+          "end": 42.752
+        }
+      ]
+    },
+    {
+      "start": 43.272,
+      "end": 46.852,
+      "text": "Senza, una sola parola mai vista in una classe azzererebbe tutto.",
+      "words": [
+        {
+          "text": "Senza,",
+          "start": 43.272,
+          "end": 43.512
+        },
+        {
+          "text": "una",
+          "start": 43.792,
+          "end": 43.932
+        },
+        {
+          "text": "sola",
+          "start": 44.032,
+          "end": 44.252
+        },
+        {
+          "text": "parola",
+          "start": 44.292,
+          "end": 44.592
+        },
+        {
+          "text": "mai",
+          "start": 44.712,
+          "end": 44.852
+        },
+        {
+          "text": "vista",
+          "start": 44.912,
+          "end": 45.172
+        },
+        {
+          "text": "in",
+          "start": 45.212,
+          "end": 45.272
+        },
+        {
+          "text": "una",
+          "start": 45.292,
+          "end": 45.412
+        },
+        {
+          "text": "classe",
+          "start": 45.432,
+          "end": 45.792
+        },
+        {
+          "text": "azzererebbe",
+          "start": 45.992,
+          "end": 46.532
+        },
+        {
+          "text": "tutto.",
+          "start": 46.572,
+          "end": 46.852
+        }
+      ]
+    },
+    {
+      "start": 47.652,
+      "end": 48.873,
+      "text": "Guarda che cosa abbiamo ottenuto:",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 47.652,
+          "end": 47.892
+        },
+        {
+          "text": "che",
+          "start": 47.932,
+          "end": 48.012
+        },
+        {
+          "text": "cosa",
+          "start": 48.032,
+          "end": 48.192
+        },
+        {
+          "text": "abbiamo",
+          "start": 48.232,
+          "end": 48.432
+        },
+        {
+          "text": "ottenuto:",
+          "start": 48.472,
+          "end": 48.873
+        }
+      ]
+    },
+    {
+      "start": 49.433,
+      "end": 51.673,
+      "text": "un modello a unigrammi per ogni classe.",
+      "words": [
+        {
+          "text": "un",
+          "start": 49.433,
+          "end": 49.513
+        },
+        {
+          "text": "modello",
+          "start": 49.573,
+          "end": 49.933
+        },
+        {
+          "text": "a",
+          "start": 49.973,
+          "end": 50.013
+        },
+        {
+          "text": "unigrammi",
+          "start": 50.073,
+          "end": 50.713
+        },
+        {
+          "text": "per",
+          "start": 50.893,
+          "end": 51.033
+        },
+        {
+          "text": "ogni",
+          "start": 51.073,
+          "end": 51.233
+        },
+        {
+          "text": "classe.",
+          "start": 51.273,
+          "end": 51.673
+        }
+      ]
+    },
+    {
+      "start": 52.213,
+      "end": 54.253,
+      "text": "Vince quello che è meno sorpreso dal testo.",
+      "words": [
+        {
+          "text": "Vince",
+          "start": 52.213,
+          "end": 52.453
+        },
+        {
+          "text": "quello",
+          "start": 52.493,
+          "end": 52.693
+        },
+        {
+          "text": "che",
+          "start": 52.733,
+          "end": 52.813
+        },
+        {
+          "text": "è",
+          "start": 52.853,
+          "end": 52.893
+        },
+        {
+          "text": "meno",
+          "start": 52.953,
+          "end": 53.133
+        },
+        {
+          "text": "sorpreso",
+          "start": 53.213,
+          "end": 53.733
+        },
+        {
+          "text": "dal",
+          "start": 53.773,
+          "end": 53.893
+        },
+        {
+          "text": "testo.",
+          "start": 53.953,
+          "end": 54.253
+        }
+      ]
+    }
+  ]
+}

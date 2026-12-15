@@ -1,0 +1,846 @@
+{
+  "duration": 56.646,
+  "segments": [
+    {
+      "start": 0.776,
+      "end": 1.916,
+      "text": "La tabella ti dà un numero.",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.776,
+          "end": 0.856
+        },
+        {
+          "text": "tabella",
+          "start": 0.896,
+          "end": 1.216
+        },
+        {
+          "text": "ti",
+          "start": 1.296,
+          "end": 1.376
+        },
+        {
+          "text": "dà",
+          "start": 1.416,
+          "end": 1.476
+        },
+        {
+          "text": "un",
+          "start": 1.516,
+          "end": 1.576
+        },
+        {
+          "text": "numero.",
+          "start": 1.636,
+          "end": 1.916
+        }
+      ]
+    },
+    {
+      "start": 2.356,
+      "end": 6.957,
+      "text": "Per sapere quali mosse, mentre la riempi segni in ogni cella da dove sei arrivato.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 2.356,
+          "end": 2.456
+        },
+        {
+          "text": "sapere",
+          "start": 2.496,
+          "end": 2.776
+        },
+        {
+          "text": "quali",
+          "start": 2.856,
+          "end": 3.076
+        },
+        {
+          "text": "mosse,",
+          "start": 3.136,
+          "end": 3.477
+        },
+        {
+          "text": "mentre",
+          "start": 3.737,
+          "end": 4.057
+        },
+        {
+          "text": "la",
+          "start": 4.117,
+          "end": 4.177
+        },
+        {
+          "text": "riempi",
+          "start": 4.217,
+          "end": 4.657
+        },
+        {
+          "text": "segni",
+          "start": 4.797,
+          "end": 5.057
+        },
+        {
+          "text": "in",
+          "start": 5.077,
+          "end": 5.157
+        },
+        {
+          "text": "ogni",
+          "start": 5.217,
+          "end": 5.457
+        },
+        {
+          "text": "cella",
+          "start": 5.557,
+          "end": 5.917
+        },
+        {
+          "text": "da",
+          "start": 6.097,
+          "end": 6.157
+        },
+        {
+          "text": "dove",
+          "start": 6.197,
+          "end": 6.357
+        },
+        {
+          "text": "sei",
+          "start": 6.397,
+          "end": 6.477
+        },
+        {
+          "text": "arrivato.",
+          "start": 6.537,
+          "end": 6.957
+        }
+      ]
+    },
+    {
+      "start": 7.557,
+      "end": 9.018,
+      "text": "Freccia in su, hai cancellato.",
+      "words": [
+        {
+          "text": "Freccia",
+          "start": 7.557,
+          "end": 7.797
+        },
+        {
+          "text": "in",
+          "start": 7.837,
+          "end": 7.897
+        },
+        {
+          "text": "su,",
+          "start": 7.937,
+          "end": 8.037
+        },
+        {
+          "text": "hai",
+          "start": 8.277,
+          "end": 8.417
+        },
+        {
+          "text": "cancellato.",
+          "start": 8.457,
+          "end": 9.018
+        }
+      ]
+    },
+    {
+      "start": 9.518,
+      "end": 11.198,
+      "text": "Freccia a sinistra, hai inserito.",
+      "words": [
+        {
+          "text": "Freccia",
+          "start": 9.518,
+          "end": 9.758
+        },
+        {
+          "text": "a",
+          "start": 9.778,
+          "end": 9.818
+        },
+        {
+          "text": "sinistra,",
+          "start": 9.878,
+          "end": 10.298
+        },
+        {
+          "text": "hai",
+          "start": 10.418,
+          "end": 10.578
+        },
+        {
+          "text": "inserito.",
+          "start": 10.638,
+          "end": 11.198
+        }
+      ]
+    },
+    {
+      "start": 11.758,
+      "end": 14.919,
+      "text": "In diagonale, hai sostituito oppure le lettere coincidevano.",
+      "words": [
+        {
+          "text": "In",
+          "start": 11.758,
+          "end": 11.818
+        },
+        {
+          "text": "diagonale,",
+          "start": 11.838,
+          "end": 12.338
+        },
+        {
+          "text": "hai",
+          "start": 12.458,
+          "end": 12.618
+        },
+        {
+          "text": "sostituito",
+          "start": 12.678,
+          "end": 13.278
+        },
+        {
+          "text": "oppure",
+          "start": 13.318,
+          "end": 13.658
+        },
+        {
+          "text": "le",
+          "start": 13.798,
+          "end": 13.858
+        },
+        {
+          "text": "lettere",
+          "start": 13.898,
+          "end": 14.198
+        },
+        {
+          "text": "coincidevano.",
+          "start": 14.238,
+          "end": 14.919
+        }
+      ]
+    },
+    {
+      "start": 15.699,
+      "end": 18.879,
+      "text": "Poi parti dall'angolo finale e segui le frecce all'indietro,",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 15.699,
+          "end": 15.859
+        },
+        {
+          "text": "parti",
+          "start": 15.939,
+          "end": 16.159
+        },
+        {
+          "text": "dall'angolo",
+          "start": 16.199,
+          "end": 16.639
+        },
+        {
+          "text": "finale",
+          "start": 16.659,
+          "end": 17.019
+        },
+        {
+          "text": "e",
+          "start": 17.399,
+          "end": 17.439
+        },
+        {
+          "text": "segui",
+          "start": 17.499,
+          "end": 17.739
+        },
+        {
+          "text": "le",
+          "start": 17.779,
+          "end": 17.839
+        },
+        {
+          "text": "frecce",
+          "start": 17.879,
+          "end": 18.159
+        },
+        {
+          "text": "all'indietro,",
+          "start": 18.199,
+          "end": 18.879
+        }
+      ]
+    },
+    {
+      "start": 19.099,
+      "end": 19.719,
+      "text": "fino allo zero.",
+      "words": [
+        {
+          "text": "fino",
+          "start": 19.099,
+          "end": 19.259
+        },
+        {
+          "text": "allo",
+          "start": 19.299,
+          "end": 19.419
+        },
+        {
+          "text": "zero.",
+          "start": 19.499,
+          "end": 19.719
+        }
+      ]
+    },
+    {
+      "start": 20.92,
+      "end": 22.34,
+      "text": "Da sunday a saturday:",
+      "words": [
+        {
+          "text": "Da",
+          "start": 20.92,
+          "end": 21.0
+        },
+        {
+          "text": "sunday",
+          "start": 21.12,
+          "end": 21.52
+        },
+        {
+          "text": "a",
+          "start": 21.7,
+          "end": 21.74
+        },
+        {
+          "text": "saturday:",
+          "start": 21.86,
+          "end": 22.34
+        }
+      ]
+    },
+    {
+      "start": 22.92,
+      "end": 25.721,
+      "text": "la esse resta, inserisco a e ti,",
+      "words": [
+        {
+          "text": "la",
+          "start": 22.92,
+          "end": 22.98
+        },
+        {
+          "text": "esse",
+          "start": 23.06,
+          "end": 23.28
+        },
+        {
+          "text": "resta,",
+          "start": 23.34,
+          "end": 23.7
+        },
+        {
+          "text": "inserisco",
+          "start": 24.22,
+          "end": 24.74
+        },
+        {
+          "text": "a",
+          "start": 25.04,
+          "end": 25.08
+        },
+        {
+          "text": "e",
+          "start": 25.42,
+          "end": 25.46
+        },
+        {
+          "text": "ti,",
+          "start": 25.6,
+          "end": 25.721
+        }
+      ]
+    },
+    {
+      "start": 26.441,
+      "end": 30.161,
+      "text": "la u resta, la enne diventa erre, e il resto coincide.",
+      "words": [
+        {
+          "text": "la",
+          "start": 26.441,
+          "end": 26.521
+        },
+        {
+          "text": "u",
+          "start": 26.621,
+          "end": 26.661
+        },
+        {
+          "text": "resta,",
+          "start": 26.781,
+          "end": 27.141
+        },
+        {
+          "text": "la",
+          "start": 27.841,
+          "end": 27.921
+        },
+        {
+          "text": "enne",
+          "start": 27.981,
+          "end": 28.161
+        },
+        {
+          "text": "diventa",
+          "start": 28.201,
+          "end": 28.561
+        },
+        {
+          "text": "erre,",
+          "start": 28.661,
+          "end": 28.861
+        },
+        {
+          "text": "e",
+          "start": 29.181,
+          "end": 29.221
+        },
+        {
+          "text": "il",
+          "start": 29.321,
+          "end": 29.381
+        },
+        {
+          "text": "resto",
+          "start": 29.441,
+          "end": 29.661
+        },
+        {
+          "text": "coincide.",
+          "start": 29.701,
+          "end": 30.161
+        }
+      ]
+    },
+    {
+      "start": 30.841,
+      "end": 32.802,
+      "text": "Uno più uno più due, quattro.",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 30.841,
+          "end": 31.021
+        },
+        {
+          "text": "più",
+          "start": 31.181,
+          "end": 31.282
+        },
+        {
+          "text": "uno",
+          "start": 31.382,
+          "end": 31.542
+        },
+        {
+          "text": "più",
+          "start": 31.702,
+          "end": 31.822
+        },
+        {
+          "text": "due,",
+          "start": 31.862,
+          "end": 32.022
+        },
+        {
+          "text": "quattro.",
+          "start": 32.462,
+          "end": 32.802
+        }
+      ]
+    },
+    {
+      "start": 33.962,
+      "end": 35.442,
+      "text": "E i costi cambiano la classifica.",
+      "words": [
+        {
+          "text": "E",
+          "start": 33.962,
+          "end": 34.002
+        },
+        {
+          "text": "i",
+          "start": 34.042,
+          "end": 34.082
+        },
+        {
+          "text": "costi",
+          "start": 34.122,
+          "end": 34.402
+        },
+        {
+          "text": "cambiano",
+          "start": 34.462,
+          "end": 34.782
+        },
+        {
+          "text": "la",
+          "start": 34.822,
+          "end": 34.882
+        },
+        {
+          "text": "classifica.",
+          "start": 34.902,
+          "end": 35.442
+        }
+      ]
+    },
+    {
+      "start": 36.022,
+      "end": 38.323,
+      "text": "Drive è più vicino a brief o a divers?",
+      "words": [
+        {
+          "text": "Drive",
+          "start": 36.022,
+          "end": 36.362
+        },
+        {
+          "text": "è",
+          "start": 36.402,
+          "end": 36.442
+        },
+        {
+          "text": "più",
+          "start": 36.462,
+          "end": 36.542
+        },
+        {
+          "text": "vicino",
+          "start": 36.582,
+          "end": 36.883
+        },
+        {
+          "text": "a",
+          "start": 36.923,
+          "end": 36.963
+        },
+        {
+          "text": "brief",
+          "start": 37.043,
+          "end": 37.303
+        },
+        {
+          "text": "o",
+          "start": 37.683,
+          "end": 37.723
+        },
+        {
+          "text": "a",
+          "start": 37.783,
+          "end": 37.823
+        },
+        {
+          "text": "divers?",
+          "start": 37.883,
+          "end": 38.323
+        }
+      ]
+    },
+    {
+      "start": 39.083,
+      "end": 41.543,
+      "text": "Se tutto costa uno, sono pari: tre e tre.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 39.083,
+          "end": 39.143
+        },
+        {
+          "text": "tutto",
+          "start": 39.203,
+          "end": 39.403
+        },
+        {
+          "text": "costa",
+          "start": 39.443,
+          "end": 39.703
+        },
+        {
+          "text": "uno,",
+          "start": 39.803,
+          "end": 39.963
+        },
+        {
+          "text": "sono",
+          "start": 40.043,
+          "end": 40.203
+        },
+        {
+          "text": "pari:",
+          "start": 40.243,
+          "end": 40.483
+        },
+        {
+          "text": "tre",
+          "start": 40.843,
+          "end": 41.003
+        },
+        {
+          "text": "e",
+          "start": 41.263,
+          "end": 41.303
+        },
+        {
+          "text": "tre.",
+          "start": 41.403,
+          "end": 41.543
+        }
+      ]
+    },
+    {
+      "start": 42.143,
+      "end": 46.664,
+      "text": "Se la sostituzione costa due, brief sale a quattro e divers resta a tre,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 42.143,
+          "end": 42.203
+        },
+        {
+          "text": "la",
+          "start": 42.263,
+          "end": 42.324
+        },
+        {
+          "text": "sostituzione",
+          "start": 42.364,
+          "end": 42.924
+        },
+        {
+          "text": "costa",
+          "start": 42.984,
+          "end": 43.224
+        },
+        {
+          "text": "due,",
+          "start": 43.284,
+          "end": 43.484
+        },
+        {
+          "text": "brief",
+          "start": 43.884,
+          "end": 44.144
+        },
+        {
+          "text": "sale",
+          "start": 44.404,
+          "end": 44.584
+        },
+        {
+          "text": "a",
+          "start": 44.624,
+          "end": 44.664
+        },
+        {
+          "text": "quattro",
+          "start": 44.704,
+          "end": 45.084
+        },
+        {
+          "text": "e",
+          "start": 45.384,
+          "end": 45.424
+        },
+        {
+          "text": "divers",
+          "start": 45.484,
+          "end": 45.904
+        },
+        {
+          "text": "resta",
+          "start": 46.124,
+          "end": 46.364
+        },
+        {
+          "text": "a",
+          "start": 46.424,
+          "end": 46.464
+        },
+        {
+          "text": "tre,",
+          "start": 46.524,
+          "end": 46.664
+        }
+      ]
+    },
+    {
+      "start": 46.964,
+      "end": 49.125,
+      "text": "perché il suo percorso non usa sostituzioni.",
+      "words": [
+        {
+          "text": "perché",
+          "start": 46.964,
+          "end": 47.184
+        },
+        {
+          "text": "il",
+          "start": 47.204,
+          "end": 47.264
+        },
+        {
+          "text": "suo",
+          "start": 47.284,
+          "end": 47.384
+        },
+        {
+          "text": "percorso",
+          "start": 47.404,
+          "end": 47.804
+        },
+        {
+          "text": "non",
+          "start": 48.005,
+          "end": 48.165
+        },
+        {
+          "text": "usa",
+          "start": 48.205,
+          "end": 48.365
+        },
+        {
+          "text": "sostituzioni.",
+          "start": 48.425,
+          "end": 49.125
+        }
+      ]
+    },
+    {
+      "start": 49.925,
+      "end": 53.245,
+      "text": "Quindi la domanda quale parola è più simile non ha risposta,",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 49.925,
+          "end": 50.125
+        },
+        {
+          "text": "la",
+          "start": 50.205,
+          "end": 50.265
+        },
+        {
+          "text": "domanda",
+          "start": 50.285,
+          "end": 50.585
+        },
+        {
+          "text": "quale",
+          "start": 51.005,
+          "end": 51.225
+        },
+        {
+          "text": "parola",
+          "start": 51.265,
+          "end": 51.505
+        },
+        {
+          "text": "è",
+          "start": 51.565,
+          "end": 51.605
+        },
+        {
+          "text": "più",
+          "start": 51.625,
+          "end": 51.725
+        },
+        {
+          "text": "simile",
+          "start": 51.845,
+          "end": 52.245
+        },
+        {
+          "text": "non",
+          "start": 52.505,
+          "end": 52.645
+        },
+        {
+          "text": "ha",
+          "start": 52.665,
+          "end": 52.705
+        },
+        {
+          "text": "risposta,",
+          "start": 52.785,
+          "end": 53.245
+        }
+      ]
+    },
+    {
+      "start": 53.566,
+      "end": 56.146,
+      "text": "finché non hai deciso quanto costa ogni mossa.",
+      "words": [
+        {
+          "text": "finché",
+          "start": 53.566,
+          "end": 53.786
+        },
+        {
+          "text": "non",
+          "start": 53.826,
+          "end": 53.926
+        },
+        {
+          "text": "hai",
+          "start": 53.926,
+          "end": 54.026
+        },
+        {
+          "text": "deciso",
+          "start": 54.066,
+          "end": 54.446
+        },
+        {
+          "text": "quanto",
+          "start": 54.606,
+          "end": 55.006
+        },
+        {
+          "text": "costa",
+          "start": 55.066,
+          "end": 55.406
+        },
+        {
+          "text": "ogni",
+          "start": 55.586,
+          "end": 55.786
+        },
+        {
+          "text": "mossa.",
+          "start": 55.846,
+          "end": 56.146
+        }
+      ]
+    }
+  ]
+}

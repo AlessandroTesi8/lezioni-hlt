@@ -1,0 +1,871 @@
+{
+  "duration": 60.98,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 0.68,
+      "text": "Dove si usa?",
+      "words": [
+        {
+          "text": "Dove",
+          "start": 0.04,
+          "end": 0.22
+        },
+        {
+          "text": "si",
+          "start": 0.28,
+          "end": 0.36
+        },
+        {
+          "text": "usa?",
+          "start": 0.48,
+          "end": 0.68
+        }
+      ]
+    },
+    {
+      "start": 1.38,
+      "end": 5.602,
+      "text": "Nella correzione ortografica ordini le parole candidate per distanza.",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 1.38,
+          "end": 1.621
+        },
+        {
+          "text": "correzione",
+          "start": 1.701,
+          "end": 2.181
+        },
+        {
+          "text": "ortografica",
+          "start": 2.221,
+          "end": 2.821
+        },
+        {
+          "text": "ordini",
+          "start": 3.301,
+          "end": 3.621
+        },
+        {
+          "text": "le",
+          "start": 3.681,
+          "end": 3.741
+        },
+        {
+          "text": "parole",
+          "start": 3.781,
+          "end": 4.021
+        },
+        {
+          "text": "candidate",
+          "start": 4.081,
+          "end": 4.682
+        },
+        {
+          "text": "per",
+          "start": 4.822,
+          "end": 4.962
+        },
+        {
+          "text": "distanza.",
+          "start": 5.022,
+          "end": 5.602
+        }
+      ]
+    },
+    {
+      "start": 6.002,
+      "end": 7.162,
+      "text": "E puoi pesare i costi:",
+      "words": [
+        {
+          "text": "E",
+          "start": 6.002,
+          "end": 6.042
+        },
+        {
+          "text": "puoi",
+          "start": 6.082,
+          "end": 6.242
+        },
+        {
+          "text": "pesare",
+          "start": 6.322,
+          "end": 6.662
+        },
+        {
+          "text": "i",
+          "start": 6.702,
+          "end": 6.742
+        },
+        {
+          "text": "costi:",
+          "start": 6.762,
+          "end": 7.162
+        }
+      ]
+    },
+    {
+      "start": 7.723,
+      "end": 11.064,
+      "text": "sbagliare la a con la esse, che sulla tastiera sono vicine,",
+      "words": [
+        {
+          "text": "sbagliare",
+          "start": 7.723,
+          "end": 8.183
+        },
+        {
+          "text": "la",
+          "start": 8.283,
+          "end": 8.383
+        },
+        {
+          "text": "a",
+          "start": 8.483,
+          "end": 8.523
+        },
+        {
+          "text": "con",
+          "start": 8.803,
+          "end": 8.943
+        },
+        {
+          "text": "la",
+          "start": 8.983,
+          "end": 9.063
+        },
+        {
+          "text": "esse,",
+          "start": 9.163,
+          "end": 9.443
+        },
+        {
+          "text": "che",
+          "start": 9.723,
+          "end": 9.823
+        },
+        {
+          "text": "sulla",
+          "start": 9.923,
+          "end": 10.103
+        },
+        {
+          "text": "tastiera",
+          "start": 10.143,
+          "end": 10.463
+        },
+        {
+          "text": "sono",
+          "start": 10.503,
+          "end": 10.644
+        },
+        {
+          "text": "vicine,",
+          "start": 10.684,
+          "end": 11.064
+        }
+      ]
+    },
+    {
+      "start": 11.284,
+      "end": 12.064,
+      "text": "deve costare meno.",
+      "words": [
+        {
+          "text": "deve",
+          "start": 11.284,
+          "end": 11.444
+        },
+        {
+          "text": "costare",
+          "start": 11.484,
+          "end": 11.824
+        },
+        {
+          "text": "meno.",
+          "start": 11.844,
+          "end": 12.064
+        }
+      ]
+    },
+    {
+      "start": 13.064,
+      "end": 17.046,
+      "text": "Nel riconoscimento vocale applichi lo stesso algoritmo non alle lettere,",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 13.064,
+          "end": 13.204
+        },
+        {
+          "text": "riconoscimento",
+          "start": 13.284,
+          "end": 13.865
+        },
+        {
+          "text": "vocale",
+          "start": 13.905,
+          "end": 14.285
+        },
+        {
+          "text": "applichi",
+          "start": 14.545,
+          "end": 14.885
+        },
+        {
+          "text": "lo",
+          "start": 14.945,
+          "end": 15.025
+        },
+        {
+          "text": "stesso",
+          "start": 15.045,
+          "end": 15.285
+        },
+        {
+          "text": "algoritmo",
+          "start": 15.325,
+          "end": 15.805
+        },
+        {
+          "text": "non",
+          "start": 15.985,
+          "end": 16.125
+        },
+        {
+          "text": "alle",
+          "start": 16.325,
+          "end": 16.525
+        },
+        {
+          "text": "lettere,",
+          "start": 16.585,
+          "end": 17.046
+        }
+      ]
+    },
+    {
+      "start": 17.346,
+      "end": 18.086,
+      "text": "ma alle parole.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 17.346,
+          "end": 17.406
+        },
+        {
+          "text": "alle",
+          "start": 17.486,
+          "end": 17.666
+        },
+        {
+          "text": "parole.",
+          "start": 17.706,
+          "end": 18.086
+        }
+      ]
+    },
+    {
+      "start": 18.606,
+      "end": 23.328,
+      "text": "È il word error rate: inserimenti, cancellazioni e sostituzioni,",
+      "words": [
+        {
+          "text": "È",
+          "start": 18.606,
+          "end": 18.646
+        },
+        {
+          "text": "il",
+          "start": 18.706,
+          "end": 18.806
+        },
+        {
+          "text": "word",
+          "start": 18.886,
+          "end": 19.206
+        },
+        {
+          "text": "error",
+          "start": 19.426,
+          "end": 19.707
+        },
+        {
+          "text": "rate:",
+          "start": 19.787,
+          "end": 20.167
+        },
+        {
+          "text": "inserimenti,",
+          "start": 20.627,
+          "end": 21.267
+        },
+        {
+          "text": "cancellazioni",
+          "start": 21.447,
+          "end": 22.227
+        },
+        {
+          "text": "e",
+          "start": 22.547,
+          "end": 22.587
+        },
+        {
+          "text": "sostituzioni,",
+          "start": 22.647,
+          "end": 23.328
+        }
+      ]
+    },
+    {
+      "start": 23.688,
+      "end": 25.688,
+      "text": "divisi per le parole del riferimento.",
+      "words": [
+        {
+          "text": "divisi",
+          "start": 23.688,
+          "end": 24.008
+        },
+        {
+          "text": "per",
+          "start": 24.168,
+          "end": 24.308
+        },
+        {
+          "text": "le",
+          "start": 24.368,
+          "end": 24.448
+        },
+        {
+          "text": "parole",
+          "start": 24.488,
+          "end": 24.828
+        },
+        {
+          "text": "del",
+          "start": 24.888,
+          "end": 25.008
+        },
+        {
+          "text": "riferimento.",
+          "start": 25.088,
+          "end": 25.688
+        }
+      ]
+    },
+    {
+      "start": 26.269,
+      "end": 29.67,
+      "text": "Può anche superare il cento per cento, se il sistema inventa molte parole.",
+      "words": [
+        {
+          "text": "Può",
+          "start": 26.269,
+          "end": 26.369
+        },
+        {
+          "text": "anche",
+          "start": 26.409,
+          "end": 26.569
+        },
+        {
+          "text": "superare",
+          "start": 26.629,
+          "end": 26.989
+        },
+        {
+          "text": "il",
+          "start": 27.029,
+          "end": 27.069
+        },
+        {
+          "text": "cento",
+          "start": 27.089,
+          "end": 27.309
+        },
+        {
+          "text": "per",
+          "start": 27.329,
+          "end": 27.449
+        },
+        {
+          "text": "cento,",
+          "start": 27.509,
+          "end": 27.829
+        },
+        {
+          "text": "se",
+          "start": 28.029,
+          "end": 28.089
+        },
+        {
+          "text": "il",
+          "start": 28.149,
+          "end": 28.209
+        },
+        {
+          "text": "sistema",
+          "start": 28.229,
+          "end": 28.529
+        },
+        {
+          "text": "inventa",
+          "start": 28.589,
+          "end": 28.99
+        },
+        {
+          "text": "molte",
+          "start": 29.05,
+          "end": 29.29
+        },
+        {
+          "text": "parole.",
+          "start": 29.33,
+          "end": 29.67
+        }
+      ]
+    },
+    {
+      "start": 30.65,
+      "end": 33.591,
+      "text": "Nella traduzione aiuta ad allineare testi paralleli.",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 30.65,
+          "end": 30.85
+        },
+        {
+          "text": "traduzione",
+          "start": 30.91,
+          "end": 31.55
+        },
+        {
+          "text": "aiuta",
+          "start": 31.791,
+          "end": 32.131
+        },
+        {
+          "text": "ad",
+          "start": 32.171,
+          "end": 32.251
+        },
+        {
+          "text": "allineare",
+          "start": 32.271,
+          "end": 32.711
+        },
+        {
+          "text": "testi",
+          "start": 32.791,
+          "end": 33.031
+        },
+        {
+          "text": "paralleli.",
+          "start": 33.091,
+          "end": 33.591
+        }
+      ]
+    },
+    {
+      "start": 34.191,
+      "end": 37.512,
+      "text": "E poi c'è il regalo più grande: l'idea della tabella.",
+      "words": [
+        {
+          "text": "E",
+          "start": 34.191,
+          "end": 34.231
+        },
+        {
+          "text": "poi",
+          "start": 34.311,
+          "end": 34.491
+        },
+        {
+          "text": "c'è",
+          "start": 34.531,
+          "end": 34.651
+        },
+        {
+          "text": "il",
+          "start": 34.691,
+          "end": 34.771
+        },
+        {
+          "text": "regalo",
+          "start": 34.812,
+          "end": 35.092
+        },
+        {
+          "text": "più",
+          "start": 35.132,
+          "end": 35.212
+        },
+        {
+          "text": "grande:",
+          "start": 35.252,
+          "end": 35.632
+        },
+        {
+          "text": "l'idea",
+          "start": 36.172,
+          "end": 36.592
+        },
+        {
+          "text": "della",
+          "start": 36.792,
+          "end": 37.032
+        },
+        {
+          "text": "tabella.",
+          "start": 37.092,
+          "end": 37.512
+        }
+      ]
+    },
+    {
+      "start": 38.093,
+      "end": 41.194,
+      "text": "Nel capitolo sulle etichette grammaticali la ritroverai quasi identica,",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 38.093,
+          "end": 38.213
+        },
+        {
+          "text": "capitolo",
+          "start": 38.233,
+          "end": 38.593
+        },
+        {
+          "text": "sulle",
+          "start": 38.633,
+          "end": 38.833
+        },
+        {
+          "text": "etichette",
+          "start": 38.873,
+          "end": 39.213
+        },
+        {
+          "text": "grammaticali",
+          "start": 39.253,
+          "end": 39.833
+        },
+        {
+          "text": "la",
+          "start": 39.953,
+          "end": 40.013
+        },
+        {
+          "text": "ritroverai",
+          "start": 40.073,
+          "end": 40.473
+        },
+        {
+          "text": "quasi",
+          "start": 40.493,
+          "end": 40.693
+        },
+        {
+          "text": "identica,",
+          "start": 40.733,
+          "end": 41.194
+        }
+      ]
+    },
+    {
+      "start": 41.594,
+      "end": 45.215,
+      "text": "con il massimo di una probabilità al posto del minimo di un costo.",
+      "words": [
+        {
+          "text": "con",
+          "start": 41.594,
+          "end": 41.714
+        },
+        {
+          "text": "il",
+          "start": 41.774,
+          "end": 41.874
+        },
+        {
+          "text": "massimo",
+          "start": 41.974,
+          "end": 42.434
+        },
+        {
+          "text": "di",
+          "start": 42.494,
+          "end": 42.534
+        },
+        {
+          "text": "una",
+          "start": 42.554,
+          "end": 42.654
+        },
+        {
+          "text": "probabilità",
+          "start": 42.694,
+          "end": 43.214
+        },
+        {
+          "text": "al",
+          "start": 43.534,
+          "end": 43.634
+        },
+        {
+          "text": "posto",
+          "start": 43.694,
+          "end": 43.975
+        },
+        {
+          "text": "del",
+          "start": 44.035,
+          "end": 44.175
+        },
+        {
+          "text": "minimo",
+          "start": 44.275,
+          "end": 44.595
+        },
+        {
+          "text": "di",
+          "start": 44.635,
+          "end": 44.695
+        },
+        {
+          "text": "un",
+          "start": 44.735,
+          "end": 44.815
+        },
+        {
+          "text": "costo.",
+          "start": 44.855,
+          "end": 45.215
+        }
+      ]
+    },
+    {
+      "start": 45.795,
+      "end": 46.956,
+      "text": "Si chiamerà Viterbi.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 45.795,
+          "end": 45.875
+        },
+        {
+          "text": "chiamerà",
+          "start": 45.895,
+          "end": 46.195
+        },
+        {
+          "text": "Viterbi.",
+          "start": 46.435,
+          "end": 46.956
+        }
+      ]
+    },
+    {
+      "start": 47.736,
+      "end": 51.997,
+      "text": "Ricorda quindi: ogni cella è il minimo di tre vicini già calcolati.",
+      "words": [
+        {
+          "text": "Ricorda",
+          "start": 47.736,
+          "end": 48.076
+        },
+        {
+          "text": "quindi:",
+          "start": 48.116,
+          "end": 48.356
+        },
+        {
+          "text": "ogni",
+          "start": 48.896,
+          "end": 49.076
+        },
+        {
+          "text": "cella",
+          "start": 49.136,
+          "end": 49.476
+        },
+        {
+          "text": "è",
+          "start": 49.796,
+          "end": 49.836
+        },
+        {
+          "text": "il",
+          "start": 49.916,
+          "end": 49.997
+        },
+        {
+          "text": "minimo",
+          "start": 50.057,
+          "end": 50.377
+        },
+        {
+          "text": "di",
+          "start": 50.437,
+          "end": 50.517
+        },
+        {
+          "text": "tre",
+          "start": 50.597,
+          "end": 50.737
+        },
+        {
+          "text": "vicini",
+          "start": 50.837,
+          "end": 51.197
+        },
+        {
+          "text": "già",
+          "start": 51.277,
+          "end": 51.357
+        },
+        {
+          "text": "calcolati.",
+          "start": 51.437,
+          "end": 51.997
+        }
+      ]
+    },
+    {
+      "start": 52.577,
+      "end": 56.619,
+      "text": "La tabella costa n per m, il ritorno n più m.",
+      "words": [
+        {
+          "text": "La",
+          "start": 52.577,
+          "end": 52.637
+        },
+        {
+          "text": "tabella",
+          "start": 52.657,
+          "end": 52.978
+        },
+        {
+          "text": "costa",
+          "start": 53.038,
+          "end": 53.338
+        },
+        {
+          "text": "n",
+          "start": 53.778,
+          "end": 53.818
+        },
+        {
+          "text": "per",
+          "start": 53.958,
+          "end": 54.078
+        },
+        {
+          "text": "m,",
+          "start": 54.278,
+          "end": 54.318
+        },
+        {
+          "text": "il",
+          "start": 54.798,
+          "end": 54.898
+        },
+        {
+          "text": "ritorno",
+          "start": 54.938,
+          "end": 55.338
+        },
+        {
+          "text": "n",
+          "start": 55.858,
+          "end": 55.898
+        },
+        {
+          "text": "più",
+          "start": 56.139,
+          "end": 56.259
+        },
+        {
+          "text": "m.",
+          "start": 56.579,
+          "end": 56.619
+        }
+      ]
+    },
+    {
+      "start": 57.219,
+      "end": 60.48,
+      "text": "E sono i costi a decidere che cosa vuol dire simile.",
+      "words": [
+        {
+          "text": "E",
+          "start": 57.219,
+          "end": 57.259
+        },
+        {
+          "text": "sono",
+          "start": 57.359,
+          "end": 57.519
+        },
+        {
+          "text": "i",
+          "start": 57.559,
+          "end": 57.599
+        },
+        {
+          "text": "costi",
+          "start": 57.599,
+          "end": 57.959
+        },
+        {
+          "text": "a",
+          "start": 58.259,
+          "end": 58.299
+        },
+        {
+          "text": "decidere",
+          "start": 58.339,
+          "end": 58.759
+        },
+        {
+          "text": "che",
+          "start": 58.879,
+          "end": 58.959
+        },
+        {
+          "text": "cosa",
+          "start": 59.08,
+          "end": 59.36
+        },
+        {
+          "text": "vuol",
+          "start": 59.4,
+          "end": 59.56
+        },
+        {
+          "text": "dire",
+          "start": 59.62,
+          "end": 59.84
+        },
+        {
+          "text": "simile.",
+          "start": 60.12,
+          "end": 60.48
+        }
+      ]
+    }
+  ]
+}

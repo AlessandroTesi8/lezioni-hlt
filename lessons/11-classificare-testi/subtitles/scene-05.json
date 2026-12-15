@@ -1,0 +1,779 @@
+{
+  "duration": 55.47,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 2.22,
+      "text": "Mettiamo insieme i pezzi su una recensione vera.",
+      "words": [
+        {
+          "text": "Mettiamo",
+          "start": 0.02,
+          "end": 0.28
+        },
+        {
+          "text": "insieme",
+          "start": 0.32,
+          "end": 0.58
+        },
+        {
+          "text": "i",
+          "start": 0.62,
+          "end": 0.66
+        },
+        {
+          "text": "pezzi",
+          "start": 0.68,
+          "end": 0.98
+        },
+        {
+          "text": "su",
+          "start": 1.12,
+          "end": 1.18
+        },
+        {
+          "text": "una",
+          "start": 1.24,
+          "end": 1.36
+        },
+        {
+          "text": "recensione",
+          "start": 1.46,
+          "end": 1.96
+        },
+        {
+          "text": "vera.",
+          "start": 2.0,
+          "end": 2.22
+        }
+      ]
+    },
+    {
+      "start": 2.801,
+      "end": 5.801,
+      "text": "Tre parole positive, peso due e mezzo: sette e mezzo.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 2.801,
+          "end": 2.941
+        },
+        {
+          "text": "parole",
+          "start": 3.021,
+          "end": 3.301
+        },
+        {
+          "text": "positive,",
+          "start": 3.341,
+          "end": 3.801
+        },
+        {
+          "text": "peso",
+          "start": 4.121,
+          "end": 4.341
+        },
+        {
+          "text": "due",
+          "start": 4.401,
+          "end": 4.501
+        },
+        {
+          "text": "e",
+          "start": 4.521,
+          "end": 4.561
+        },
+        {
+          "text": "mezzo:",
+          "start": 4.581,
+          "end": 4.901
+        },
+        {
+          "text": "sette",
+          "start": 5.261,
+          "end": 5.481
+        },
+        {
+          "text": "e",
+          "start": 5.501,
+          "end": 5.541
+        },
+        {
+          "text": "mezzo.",
+          "start": 5.521,
+          "end": 5.801
+        }
+      ]
+    },
+    {
+      "start": 6.721,
+      "end": 9.442,
+      "text": "Due negative, peso meno cinque: meno dieci.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 6.721,
+          "end": 6.881
+        },
+        {
+          "text": "negative,",
+          "start": 6.921,
+          "end": 7.361
+        },
+        {
+          "text": "peso",
+          "start": 7.521,
+          "end": 7.781
+        },
+        {
+          "text": "meno",
+          "start": 7.901,
+          "end": 8.081
+        },
+        {
+          "text": "cinque:",
+          "start": 8.141,
+          "end": 8.502
+        },
+        {
+          "text": "meno",
+          "start": 8.902,
+          "end": 9.082
+        },
+        {
+          "text": "dieci.",
+          "start": 9.122,
+          "end": 9.442
+        }
+      ]
+    },
+    {
+      "start": 10.062,
+      "end": 12.602,
+      "text": "Una parola negativa vale quanto due positive.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 10.062,
+          "end": 10.222
+        },
+        {
+          "text": "parola",
+          "start": 10.282,
+          "end": 10.602
+        },
+        {
+          "text": "negativa",
+          "start": 10.642,
+          "end": 11.102
+        },
+        {
+          "text": "vale",
+          "start": 11.302,
+          "end": 11.522
+        },
+        {
+          "text": "quanto",
+          "start": 11.562,
+          "end": 11.862
+        },
+        {
+          "text": "due",
+          "start": 11.962,
+          "end": 12.102
+        },
+        {
+          "text": "positive.",
+          "start": 12.142,
+          "end": 12.602
+        }
+      ]
+    },
+    {
+      "start": 13.462,
+      "end": 18.683,
+      "text": "C'è un no, tre pronomi, nessun punto esclamativo, e il logaritmo della lunghezza.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 13.462,
+          "end": 13.562
+        },
+        {
+          "text": "un",
+          "start": 13.622,
+          "end": 13.702
+        },
+        {
+          "text": "no,",
+          "start": 13.722,
+          "end": 13.823
+        },
+        {
+          "text": "tre",
+          "start": 14.423,
+          "end": 14.563
+        },
+        {
+          "text": "pronomi,",
+          "start": 14.643,
+          "end": 15.123
+        },
+        {
+          "text": "nessun",
+          "start": 15.503,
+          "end": 15.863
+        },
+        {
+          "text": "punto",
+          "start": 15.923,
+          "end": 16.163
+        },
+        {
+          "text": "esclamativo,",
+          "start": 16.203,
+          "end": 16.763
+        },
+        {
+          "text": "e",
+          "start": 17.303,
+          "end": 17.343
+        },
+        {
+          "text": "il",
+          "start": 17.443,
+          "end": 17.523
+        },
+        {
+          "text": "logaritmo",
+          "start": 17.563,
+          "end": 18.003
+        },
+        {
+          "text": "della",
+          "start": 18.063,
+          "end": 18.243
+        },
+        {
+          "text": "lunghezza.",
+          "start": 18.283,
+          "end": 18.683
+        }
+      ]
+    },
+    {
+      "start": 19.524,
+      "end": 22.144,
+      "text": "Il logaritmo evita che un testo lungo domini tutto.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 19.524,
+          "end": 19.604
+        },
+        {
+          "text": "logaritmo",
+          "start": 19.624,
+          "end": 20.024
+        },
+        {
+          "text": "evita",
+          "start": 20.184,
+          "end": 20.444
+        },
+        {
+          "text": "che",
+          "start": 20.484,
+          "end": 20.584
+        },
+        {
+          "text": "un",
+          "start": 20.604,
+          "end": 20.684
+        },
+        {
+          "text": "testo",
+          "start": 20.724,
+          "end": 21.024
+        },
+        {
+          "text": "lungo",
+          "start": 21.084,
+          "end": 21.364
+        },
+        {
+          "text": "domini",
+          "start": 21.464,
+          "end": 21.824
+        },
+        {
+          "text": "tutto.",
+          "start": 21.864,
+          "end": 22.144
+        }
+      ]
+    },
+    {
+      "start": 22.764,
+      "end": 23.544,
+      "text": "Infine il bias.",
+      "words": [
+        {
+          "text": "Infine",
+          "start": 22.764,
+          "end": 23.044
+        },
+        {
+          "text": "il",
+          "start": 23.084,
+          "end": 23.124
+        },
+        {
+          "text": "bias.",
+          "start": 23.164,
+          "end": 23.544
+        }
+      ]
+    },
+    {
+      "start": 24.264,
+      "end": 29.665,
+      "text": "Totale zero virgola ottantatré, sigmoide zero virgola settanta: positiva,",
+      "words": [
+        {
+          "text": "Totale",
+          "start": 24.264,
+          "end": 24.624
+        },
+        {
+          "text": "zero",
+          "start": 25.105,
+          "end": 25.325
+        },
+        {
+          "text": "virgola",
+          "start": 25.365,
+          "end": 25.665
+        },
+        {
+          "text": "ottantatré,",
+          "start": 25.705,
+          "end": 26.125
+        },
+        {
+          "text": "sigmoide",
+          "start": 26.665,
+          "end": 27.225
+        },
+        {
+          "text": "zero",
+          "start": 27.665,
+          "end": 27.885
+        },
+        {
+          "text": "virgola",
+          "start": 27.945,
+          "end": 28.245
+        },
+        {
+          "text": "settanta:",
+          "start": 28.285,
+          "end": 28.725
+        },
+        {
+          "text": "positiva,",
+          "start": 29.225,
+          "end": 29.665
+        }
+      ]
+    },
+    {
+      "start": 29.785,
+      "end": 30.746,
+      "text": "al settanta per cento.",
+      "words": [
+        {
+          "text": "al",
+          "start": 29.785,
+          "end": 29.885
+        },
+        {
+          "text": "settanta",
+          "start": 29.925,
+          "end": 30.245
+        },
+        {
+          "text": "per",
+          "start": 30.286,
+          "end": 30.386
+        },
+        {
+          "text": "cento.",
+          "start": 30.446,
+          "end": 30.746
+        }
+      ]
+    },
+    {
+      "start": 31.946,
+      "end": 33.866,
+      "text": "Prova a immaginare un'altra parola negativa:",
+      "words": [
+        {
+          "text": "Prova",
+          "start": 31.946,
+          "end": 32.146
+        },
+        {
+          "text": "a",
+          "start": 32.166,
+          "end": 32.206
+        },
+        {
+          "text": "immaginare",
+          "start": 32.206,
+          "end": 32.686
+        },
+        {
+          "text": "un'altra",
+          "start": 32.746,
+          "end": 33.106
+        },
+        {
+          "text": "parola",
+          "start": 33.146,
+          "end": 33.406
+        },
+        {
+          "text": "negativa:",
+          "start": 33.466,
+          "end": 33.866
+        }
+      ]
+    },
+    {
+      "start": 34.666,
+      "end": 39.167,
+      "text": "z scende di cinque, la probabilità crolla a uno e mezzo per cento.",
+      "words": [
+        {
+          "text": "z",
+          "start": 34.666,
+          "end": 34.706
+        },
+        {
+          "text": "scende",
+          "start": 35.006,
+          "end": 35.386
+        },
+        {
+          "text": "di",
+          "start": 35.426,
+          "end": 35.506
+        },
+        {
+          "text": "cinque,",
+          "start": 35.566,
+          "end": 36.007
+        },
+        {
+          "text": "la",
+          "start": 36.507,
+          "end": 36.567
+        },
+        {
+          "text": "probabilità",
+          "start": 36.587,
+          "end": 37.107
+        },
+        {
+          "text": "crolla",
+          "start": 37.307,
+          "end": 37.607
+        },
+        {
+          "text": "a",
+          "start": 37.807,
+          "end": 37.847
+        },
+        {
+          "text": "uno",
+          "start": 38.027,
+          "end": 38.207
+        },
+        {
+          "text": "e",
+          "start": 38.267,
+          "end": 38.307
+        },
+        {
+          "text": "mezzo",
+          "start": 38.387,
+          "end": 38.647
+        },
+        {
+          "text": "per",
+          "start": 38.687,
+          "end": 38.787
+        },
+        {
+          "text": "cento.",
+          "start": 38.847,
+          "end": 39.167
+        }
+      ]
+    },
+    {
+      "start": 40.347,
+      "end": 41.047,
+      "text": "Due note pratiche.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 40.347,
+          "end": 40.467
+        },
+        {
+          "text": "note",
+          "start": 40.487,
+          "end": 40.647
+        },
+        {
+          "text": "pratiche.",
+          "start": 40.687,
+          "end": 41.047
+        }
+      ]
+    },
+    {
+      "start": 41.868,
+      "end": 45.568,
+      "text": "Le feature vanno portate su scale simili, e i conteggi in logaritmo.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 41.868,
+          "end": 41.928
+        },
+        {
+          "text": "feature",
+          "start": 41.988,
+          "end": 42.268
+        },
+        {
+          "text": "vanno",
+          "start": 42.268,
+          "end": 42.448
+        },
+        {
+          "text": "portate",
+          "start": 42.468,
+          "end": 42.788
+        },
+        {
+          "text": "su",
+          "start": 42.828,
+          "end": 42.888
+        },
+        {
+          "text": "scale",
+          "start": 42.948,
+          "end": 43.188
+        },
+        {
+          "text": "simili,",
+          "start": 43.228,
+          "end": 43.548
+        },
+        {
+          "text": "e",
+          "start": 43.948,
+          "end": 43.988
+        },
+        {
+          "text": "i",
+          "start": 44.068,
+          "end": 44.108
+        },
+        {
+          "text": "conteggi",
+          "start": 44.148,
+          "end": 44.748
+        },
+        {
+          "text": "in",
+          "start": 44.948,
+          "end": 45.028
+        },
+        {
+          "text": "logaritmo.",
+          "start": 45.088,
+          "end": 45.568
+        }
+      ]
+    },
+    {
+      "start": 46.348,
+      "end": 49.269,
+      "text": "E con molti testi insieme basta una moltiplicazione fra matrici,",
+      "words": [
+        {
+          "text": "E",
+          "start": 46.348,
+          "end": 46.388
+        },
+        {
+          "text": "con",
+          "start": 46.448,
+          "end": 46.548
+        },
+        {
+          "text": "molti",
+          "start": 46.588,
+          "end": 46.789
+        },
+        {
+          "text": "testi",
+          "start": 46.829,
+          "end": 47.049
+        },
+        {
+          "text": "insieme",
+          "start": 47.109,
+          "end": 47.449
+        },
+        {
+          "text": "basta",
+          "start": 47.589,
+          "end": 47.829
+        },
+        {
+          "text": "una",
+          "start": 47.869,
+          "end": 47.949
+        },
+        {
+          "text": "moltiplicazione",
+          "start": 47.989,
+          "end": 48.669
+        },
+        {
+          "text": "fra",
+          "start": 48.709,
+          "end": 48.809
+        },
+        {
+          "text": "matrici,",
+          "start": 48.869,
+          "end": 49.269
+        }
+      ]
+    },
+    {
+      "start": 49.689,
+      "end": 51.729,
+      "text": "che i processori moderni fanno in un lampo.",
+      "words": [
+        {
+          "text": "che",
+          "start": 49.689,
+          "end": 49.789
+        },
+        {
+          "text": "i",
+          "start": 49.849,
+          "end": 49.889
+        },
+        {
+          "text": "processori",
+          "start": 49.889,
+          "end": 50.369
+        },
+        {
+          "text": "moderni",
+          "start": 50.409,
+          "end": 50.729
+        },
+        {
+          "text": "fanno",
+          "start": 50.789,
+          "end": 51.009
+        },
+        {
+          "text": "in",
+          "start": 51.069,
+          "end": 51.149
+        },
+        {
+          "text": "un",
+          "start": 51.209,
+          "end": 51.289
+        },
+        {
+          "text": "lampo.",
+          "start": 51.369,
+          "end": 51.729
+        }
+      ]
+    },
+    {
+      "start": 52.51,
+      "end": 53.37,
+      "text": "Resta la domanda vera:",
+      "words": [
+        {
+          "text": "Resta",
+          "start": 52.51,
+          "end": 52.75
+        },
+        {
+          "text": "la",
+          "start": 52.79,
+          "end": 52.85
+        },
+        {
+          "text": "domanda",
+          "start": 52.87,
+          "end": 53.15
+        },
+        {
+          "text": "vera:",
+          "start": 53.19,
+          "end": 53.37
+        }
+      ]
+    },
+    {
+      "start": 53.97,
+      "end": 54.97,
+      "text": "chi ha scelto quei pesi?",
+      "words": [
+        {
+          "text": "chi",
+          "start": 53.97,
+          "end": 54.05
+        },
+        {
+          "text": "ha",
+          "start": 54.09,
+          "end": 54.15
+        },
+        {
+          "text": "scelto",
+          "start": 54.19,
+          "end": 54.53
+        },
+        {
+          "text": "quei",
+          "start": 54.57,
+          "end": 54.71
+        },
+        {
+          "text": "pesi?",
+          "start": 54.73,
+          "end": 54.97
+        }
+      ]
+    }
+  ]
+}

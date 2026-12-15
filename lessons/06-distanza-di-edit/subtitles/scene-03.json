@@ -1,0 +1,865 @@
+{
+  "duration": 55.13,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 1.68,
+      "text": "Facciamola davvero, come all'esame.",
+      "words": [
+        {
+          "text": "Facciamola",
+          "start": 0.04,
+          "end": 0.46
+        },
+        {
+          "text": "davvero,",
+          "start": 0.5,
+          "end": 0.84
+        },
+        {
+          "text": "come",
+          "start": 1.06,
+          "end": 1.24
+        },
+        {
+          "text": "all'esame.",
+          "start": 1.26,
+          "end": 1.68
+        }
+      ]
+    },
+    {
+      "start": 2.22,
+      "end": 5.141,
+      "text": "Da leda a deal, e tutte le mosse costano uno.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 2.22,
+          "end": 2.3
+        },
+        {
+          "text": "leda",
+          "start": 2.42,
+          "end": 2.7
+        },
+        {
+          "text": "a",
+          "start": 3.041,
+          "end": 3.081
+        },
+        {
+          "text": "deal,",
+          "start": 3.201,
+          "end": 3.441
+        },
+        {
+          "text": "e",
+          "start": 3.841,
+          "end": 3.8810000000000002
+        },
+        {
+          "text": "tutte",
+          "start": 4.001,
+          "end": 4.241
+        },
+        {
+          "text": "le",
+          "start": 4.281,
+          "end": 4.341
+        },
+        {
+          "text": "mosse",
+          "start": 4.361,
+          "end": 4.601
+        },
+        {
+          "text": "costano",
+          "start": 4.641,
+          "end": 4.941
+        },
+        {
+          "text": "uno.",
+          "start": 4.981,
+          "end": 5.141
+        }
+      ]
+    },
+    {
+      "start": 5.841,
+      "end": 7.321,
+      "text": "Prima riga e prima colonna:",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 5.841,
+          "end": 6.101
+        },
+        {
+          "text": "riga",
+          "start": 6.181,
+          "end": 6.401
+        },
+        {
+          "text": "e",
+          "start": 6.561,
+          "end": 6.601
+        },
+        {
+          "text": "prima",
+          "start": 6.681,
+          "end": 6.881
+        },
+        {
+          "text": "colonna:",
+          "start": 6.941,
+          "end": 7.321
+        }
+      ]
+    },
+    {
+      "start": 8.001,
+      "end": 10.702,
+      "text": "zero, uno, due, tre, quattro.",
+      "words": [
+        {
+          "text": "zero,",
+          "start": 8.001,
+          "end": 8.281
+        },
+        {
+          "text": "uno,",
+          "start": 8.642,
+          "end": 8.842
+        },
+        {
+          "text": "due,",
+          "start": 9.202,
+          "end": 9.402
+        },
+        {
+          "text": "tre,",
+          "start": 9.742,
+          "end": 9.882
+        },
+        {
+          "text": "quattro.",
+          "start": 10.302,
+          "end": 10.702
+        }
+      ]
+    },
+    {
+      "start": 11.382,
+      "end": 12.742,
+      "text": "Poi si va riga per riga.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 11.382,
+          "end": 11.502
+        },
+        {
+          "text": "si",
+          "start": 11.542,
+          "end": 11.602
+        },
+        {
+          "text": "va",
+          "start": 11.642,
+          "end": 11.722
+        },
+        {
+          "text": "riga",
+          "start": 11.982,
+          "end": 12.262
+        },
+        {
+          "text": "per",
+          "start": 12.322,
+          "end": 12.442
+        },
+        {
+          "text": "riga.",
+          "start": 12.522,
+          "end": 12.742
+        }
+      ]
+    },
+    {
+      "start": 13.542,
+      "end": 15.243,
+      "text": "Elle contro d: sono diverse.",
+      "words": [
+        {
+          "text": "Elle",
+          "start": 13.542,
+          "end": 13.782
+        },
+        {
+          "text": "contro",
+          "start": 13.842,
+          "end": 14.143
+        },
+        {
+          "text": "d:",
+          "start": 14.243,
+          "end": 14.283
+        },
+        {
+          "text": "sono",
+          "start": 14.623,
+          "end": 14.783
+        },
+        {
+          "text": "diverse.",
+          "start": 14.823,
+          "end": 15.243
+        }
+      ]
+    },
+    {
+      "start": 15.723,
+      "end": 19.263,
+      "text": "Sopra uno più uno, sinistra uno più uno, diagonale zero più uno.",
+      "words": [
+        {
+          "text": "Sopra",
+          "start": 15.723,
+          "end": 15.963
+        },
+        {
+          "text": "uno",
+          "start": 16.063,
+          "end": 16.183
+        },
+        {
+          "text": "più",
+          "start": 16.223,
+          "end": 16.323
+        },
+        {
+          "text": "uno,",
+          "start": 16.423,
+          "end": 16.603
+        },
+        {
+          "text": "sinistra",
+          "start": 16.823,
+          "end": 17.203
+        },
+        {
+          "text": "uno",
+          "start": 17.263,
+          "end": 17.383
+        },
+        {
+          "text": "più",
+          "start": 17.423,
+          "end": 17.523
+        },
+        {
+          "text": "uno,",
+          "start": 17.663,
+          "end": 17.843
+        },
+        {
+          "text": "diagonale",
+          "start": 18.043,
+          "end": 18.583
+        },
+        {
+          "text": "zero",
+          "start": 18.743,
+          "end": 18.903
+        },
+        {
+          "text": "più",
+          "start": 18.943,
+          "end": 19.023
+        },
+        {
+          "text": "uno.",
+          "start": 19.123,
+          "end": 19.263
+        }
+      ]
+    },
+    {
+      "start": 19.724,
+      "end": 20.584,
+      "text": "Il minimo è uno.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 19.724,
+          "end": 19.804
+        },
+        {
+          "text": "minimo",
+          "start": 19.824,
+          "end": 20.084
+        },
+        {
+          "text": "è",
+          "start": 20.284,
+          "end": 20.324
+        },
+        {
+          "text": "uno.",
+          "start": 20.424,
+          "end": 20.584
+        }
+      ]
+    },
+    {
+      "start": 21.464,
+      "end": 24.424,
+      "text": "A fine riga elle incontra elle, e la diagonale è gratis.",
+      "words": [
+        {
+          "text": "A",
+          "start": 21.464,
+          "end": 21.504
+        },
+        {
+          "text": "fine",
+          "start": 21.564,
+          "end": 21.744
+        },
+        {
+          "text": "riga",
+          "start": 21.784,
+          "end": 21.984
+        },
+        {
+          "text": "elle",
+          "start": 22.184,
+          "end": 22.384
+        },
+        {
+          "text": "incontra",
+          "start": 22.444,
+          "end": 22.804
+        },
+        {
+          "text": "elle,",
+          "start": 22.864,
+          "end": 23.064
+        },
+        {
+          "text": "e",
+          "start": 23.324,
+          "end": 23.364
+        },
+        {
+          "text": "la",
+          "start": 23.424,
+          "end": 23.484
+        },
+        {
+          "text": "diagonale",
+          "start": 23.504,
+          "end": 23.944
+        },
+        {
+          "text": "è",
+          "start": 23.964,
+          "end": 24.004
+        },
+        {
+          "text": "gratis.",
+          "start": 24.024,
+          "end": 24.424
+        }
+      ]
+    },
+    {
+      "start": 25.165,
+      "end": 29.925,
+      "text": "Nella riga della e c'è una coincidenza: la diagonale vale uno e non costa niente,",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 25.165,
+          "end": 25.345
+        },
+        {
+          "text": "riga",
+          "start": 25.385,
+          "end": 25.585
+        },
+        {
+          "text": "della",
+          "start": 25.685,
+          "end": 25.905
+        },
+        {
+          "text": "e",
+          "start": 26.045,
+          "end": 26.085
+        },
+        {
+          "text": "c'è",
+          "start": 26.565,
+          "end": 26.685
+        },
+        {
+          "text": "una",
+          "start": 26.725,
+          "end": 26.825
+        },
+        {
+          "text": "coincidenza:",
+          "start": 26.865,
+          "end": 27.565
+        },
+        {
+          "text": "la",
+          "start": 27.985,
+          "end": 28.065
+        },
+        {
+          "text": "diagonale",
+          "start": 28.105,
+          "end": 28.525
+        },
+        {
+          "text": "vale",
+          "start": 28.565,
+          "end": 28.725
+        },
+        {
+          "text": "uno",
+          "start": 28.825,
+          "end": 28.985
+        },
+        {
+          "text": "e",
+          "start": 29.185,
+          "end": 29.225
+        },
+        {
+          "text": "non",
+          "start": 29.245,
+          "end": 29.325
+        },
+        {
+          "text": "costa",
+          "start": 29.365,
+          "end": 29.565
+        },
+        {
+          "text": "niente,",
+          "start": 29.605,
+          "end": 29.925
+        }
+      ]
+    },
+    {
+      "start": 30.205,
+      "end": 31.146,
+      "text": "quindi resta uno.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 30.205,
+          "end": 30.405
+        },
+        {
+          "text": "resta",
+          "start": 30.666,
+          "end": 30.886
+        },
+        {
+          "text": "uno.",
+          "start": 30.986,
+          "end": 31.146
+        }
+      ]
+    },
+    {
+      "start": 31.946,
+      "end": 34.986,
+      "text": "Nella riga della d, sotto la e, conviene scendere:",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 31.946,
+          "end": 32.106
+        },
+        {
+          "text": "riga",
+          "start": 32.166,
+          "end": 32.346
+        },
+        {
+          "text": "della",
+          "start": 32.446,
+          "end": 32.666
+        },
+        {
+          "text": "d,",
+          "start": 32.766,
+          "end": 32.806
+        },
+        {
+          "text": "sotto",
+          "start": 33.206,
+          "end": 33.506
+        },
+        {
+          "text": "la",
+          "start": 33.546,
+          "end": 33.606
+        },
+        {
+          "text": "e,",
+          "start": 33.726,
+          "end": 33.766
+        },
+        {
+          "text": "conviene",
+          "start": 34.206,
+          "end": 34.546
+        },
+        {
+          "text": "scendere:",
+          "start": 34.586,
+          "end": 34.986
+        }
+      ]
+    },
+    {
+      "start": 35.366,
+      "end": 36.327,
+      "text": "uno più uno, due.",
+      "words": [
+        {
+          "text": "uno",
+          "start": 35.366,
+          "end": 35.506
+        },
+        {
+          "text": "più",
+          "start": 35.546,
+          "end": 35.666
+        },
+        {
+          "text": "uno,",
+          "start": 35.726,
+          "end": 35.886
+        },
+        {
+          "text": "due.",
+          "start": 36.167,
+          "end": 36.327
+        }
+      ]
+    },
+    {
+      "start": 37.107,
+      "end": 40.547,
+      "text": "E nell'ultima riga, la a incontra la a: di nuovo gratis,",
+      "words": [
+        {
+          "text": "E",
+          "start": 37.107,
+          "end": 37.147
+        },
+        {
+          "text": "nell'ultima",
+          "start": 37.187,
+          "end": 37.567
+        },
+        {
+          "text": "riga,",
+          "start": 37.627,
+          "end": 37.807
+        },
+        {
+          "text": "la",
+          "start": 38.247,
+          "end": 38.327
+        },
+        {
+          "text": "a",
+          "start": 38.407,
+          "end": 38.447
+        },
+        {
+          "text": "incontra",
+          "start": 38.727,
+          "end": 39.167
+        },
+        {
+          "text": "la",
+          "start": 39.227,
+          "end": 39.307
+        },
+        {
+          "text": "a:",
+          "start": 39.367,
+          "end": 39.407
+        },
+        {
+          "text": "di",
+          "start": 39.827,
+          "end": 39.887
+        },
+        {
+          "text": "nuovo",
+          "start": 39.947,
+          "end": 40.127
+        },
+        {
+          "text": "gratis,",
+          "start": 40.187,
+          "end": 40.547
+        }
+      ]
+    },
+    {
+      "start": 40.827,
+      "end": 41.007,
+      "text": "due.",
+      "words": [
+        {
+          "text": "due.",
+          "start": 40.827,
+          "end": 41.007
+        }
+      ]
+    },
+    {
+      "start": 41.788,
+      "end": 44.648,
+      "text": "Poi manca la elle, un inserimento, e arriviamo a tre.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 41.788,
+          "end": 41.928
+        },
+        {
+          "text": "manca",
+          "start": 41.968,
+          "end": 42.208
+        },
+        {
+          "text": "la",
+          "start": 42.248,
+          "end": 42.308
+        },
+        {
+          "text": "elle,",
+          "start": 42.388,
+          "end": 42.608
+        },
+        {
+          "text": "un",
+          "start": 42.848,
+          "end": 42.928
+        },
+        {
+          "text": "inserimento,",
+          "start": 42.968,
+          "end": 43.568
+        },
+        {
+          "text": "e",
+          "start": 43.948,
+          "end": 43.988
+        },
+        {
+          "text": "arriviamo",
+          "start": 44.028,
+          "end": 44.388
+        },
+        {
+          "text": "a",
+          "start": 44.448,
+          "end": 44.488
+        },
+        {
+          "text": "tre.",
+          "start": 44.508,
+          "end": 44.648
+        }
+      ]
+    },
+    {
+      "start": 45.448,
+      "end": 47.989,
+      "text": "La risposta sta sempre nell'angolo in basso a destra.",
+      "words": [
+        {
+          "text": "La",
+          "start": 45.448,
+          "end": 45.508
+        },
+        {
+          "text": "risposta",
+          "start": 45.548,
+          "end": 45.948
+        },
+        {
+          "text": "sta",
+          "start": 46.108,
+          "end": 46.228
+        },
+        {
+          "text": "sempre",
+          "start": 46.348,
+          "end": 46.668
+        },
+        {
+          "text": "nell'angolo",
+          "start": 46.728,
+          "end": 47.228
+        },
+        {
+          "text": "in",
+          "start": 47.269,
+          "end": 47.309
+        },
+        {
+          "text": "basso",
+          "start": 47.349,
+          "end": 47.549
+        },
+        {
+          "text": "a",
+          "start": 47.589,
+          "end": 47.629
+        },
+        {
+          "text": "destra.",
+          "start": 47.669,
+          "end": 47.989
+        }
+      ]
+    },
+    {
+      "start": 48.549,
+      "end": 48.689,
+      "text": "Tre.",
+      "words": [
+        {
+          "text": "Tre.",
+          "start": 48.549,
+          "end": 48.689
+        }
+      ]
+    },
+    {
+      "start": 49.589,
+      "end": 51.889,
+      "text": "Le celle in grassetto sono uno dei percorsi minimi:",
+      "words": [
+        {
+          "text": "Le",
+          "start": 49.589,
+          "end": 49.649
+        },
+        {
+          "text": "celle",
+          "start": 49.689,
+          "end": 49.909
+        },
+        {
+          "text": "in",
+          "start": 49.929,
+          "end": 49.989
+        },
+        {
+          "text": "grassetto",
+          "start": 50.009,
+          "end": 50.429
+        },
+        {
+          "text": "sono",
+          "start": 50.469,
+          "end": 50.669
+        },
+        {
+          "text": "uno",
+          "start": 50.829,
+          "end": 50.989
+        },
+        {
+          "text": "dei",
+          "start": 51.049,
+          "end": 51.149
+        },
+        {
+          "text": "percorsi",
+          "start": 51.169,
+          "end": 51.569
+        },
+        {
+          "text": "minimi:",
+          "start": 51.609,
+          "end": 51.889
+        }
+      ]
+    },
+    {
+      "start": 52.269,
+      "end": 54.63,
+      "text": "ce ne può essere più d'uno, e sono tutti giusti.",
+      "words": [
+        {
+          "text": "ce",
+          "start": 52.269,
+          "end": 52.349
+        },
+        {
+          "text": "ne",
+          "start": 52.389,
+          "end": 52.449
+        },
+        {
+          "text": "può",
+          "start": 52.469,
+          "end": 52.549
+        },
+        {
+          "text": "essere",
+          "start": 52.589,
+          "end": 52.83
+        },
+        {
+          "text": "più",
+          "start": 52.89,
+          "end": 52.99
+        },
+        {
+          "text": "d'uno,",
+          "start": 53.05,
+          "end": 53.29
+        },
+        {
+          "text": "e",
+          "start": 53.51,
+          "end": 53.55
+        },
+        {
+          "text": "sono",
+          "start": 53.61,
+          "end": 53.79
+        },
+        {
+          "text": "tutti",
+          "start": 53.97,
+          "end": 54.25
+        },
+        {
+          "text": "giusti.",
+          "start": 54.33,
+          "end": 54.63
+        }
+      ]
+    }
+  ]
+}

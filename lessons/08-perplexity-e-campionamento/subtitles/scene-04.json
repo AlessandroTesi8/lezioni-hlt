@@ -1,0 +1,811 @@
+{
+  "duration": 51.13,
+  "segments": [
+    {
+      "start": 0.225,
+      "end": 1.686,
+      "text": "Un modello puoi anche farlo parlare.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.225,
+          "end": 0.305
+        },
+        {
+          "text": "modello",
+          "start": 0.325,
+          "end": 0.645
+        },
+        {
+          "text": "puoi",
+          "start": 0.685,
+          "end": 0.825
+        },
+        {
+          "text": "anche",
+          "start": 0.885,
+          "end": 1.045
+        },
+        {
+          "text": "farlo",
+          "start": 1.065,
+          "end": 1.285
+        },
+        {
+          "text": "parlare.",
+          "start": 1.325,
+          "end": 1.686
+        }
+      ]
+    },
+    {
+      "start": 2.246,
+      "end": 4.846,
+      "text": "Metti le parole in fila su un segmento da zero a uno,",
+      "words": [
+        {
+          "text": "Metti",
+          "start": 2.246,
+          "end": 2.446
+        },
+        {
+          "text": "le",
+          "start": 2.566,
+          "end": 2.646
+        },
+        {
+          "text": "parole",
+          "start": 2.666,
+          "end": 2.946
+        },
+        {
+          "text": "in",
+          "start": 2.986,
+          "end": 3.046
+        },
+        {
+          "text": "fila",
+          "start": 3.106,
+          "end": 3.326
+        },
+        {
+          "text": "su",
+          "start": 3.406,
+          "end": 3.446
+        },
+        {
+          "text": "un",
+          "start": 3.506,
+          "end": 3.566
+        },
+        {
+          "text": "segmento",
+          "start": 3.606,
+          "end": 4.026
+        },
+        {
+          "text": "da",
+          "start": 4.086,
+          "end": 4.146
+        },
+        {
+          "text": "zero",
+          "start": 4.266,
+          "end": 4.466
+        },
+        {
+          "text": "a",
+          "start": 4.526,
+          "end": 4.566
+        },
+        {
+          "text": "uno,",
+          "start": 4.666,
+          "end": 4.846
+        }
+      ]
+    },
+    {
+      "start": 5.266,
+      "end": 7.926,
+      "text": "ognuna con uno spazio grande quanto la sua probabilità.",
+      "words": [
+        {
+          "text": "ognuna",
+          "start": 5.266,
+          "end": 5.586
+        },
+        {
+          "text": "con",
+          "start": 5.646,
+          "end": 5.766
+        },
+        {
+          "text": "uno",
+          "start": 5.806,
+          "end": 5.906
+        },
+        {
+          "text": "spazio",
+          "start": 5.946,
+          "end": 6.266
+        },
+        {
+          "text": "grande",
+          "start": 6.326,
+          "end": 6.706
+        },
+        {
+          "text": "quanto",
+          "start": 6.866,
+          "end": 7.106
+        },
+        {
+          "text": "la",
+          "start": 7.146,
+          "end": 7.206
+        },
+        {
+          "text": "sua",
+          "start": 7.246,
+          "end": 7.346
+        },
+        {
+          "text": "probabilità.",
+          "start": 7.386,
+          "end": 7.926
+        }
+      ]
+    },
+    {
+      "start": 8.546,
+      "end": 11.986,
+      "text": "Peschi un numero a caso, guardi dove cade, scrivi quella parola.",
+      "words": [
+        {
+          "text": "Peschi",
+          "start": 8.546,
+          "end": 8.786
+        },
+        {
+          "text": "un",
+          "start": 8.826,
+          "end": 8.886
+        },
+        {
+          "text": "numero",
+          "start": 8.906,
+          "end": 9.106
+        },
+        {
+          "text": "a",
+          "start": 9.146,
+          "end": 9.186
+        },
+        {
+          "text": "caso,",
+          "start": 9.206,
+          "end": 9.526
+        },
+        {
+          "text": "guardi",
+          "start": 9.986,
+          "end": 10.246
+        },
+        {
+          "text": "dove",
+          "start": 10.286,
+          "end": 10.426
+        },
+        {
+          "text": "cade,",
+          "start": 10.466,
+          "end": 10.746
+        },
+        {
+          "text": "scrivi",
+          "start": 11.166,
+          "end": 11.426
+        },
+        {
+          "text": "quella",
+          "start": 11.466,
+          "end": 11.666
+        },
+        {
+          "text": "parola.",
+          "start": 11.686,
+          "end": 11.986
+        }
+      ]
+    },
+    {
+      "start": 12.587,
+      "end": 15.667,
+      "text": "Con i bigrammi ripeti, usando la riga della parola appena scritta,",
+      "words": [
+        {
+          "text": "Con",
+          "start": 12.587,
+          "end": 12.707
+        },
+        {
+          "text": "i",
+          "start": 12.727,
+          "end": 12.767
+        },
+        {
+          "text": "bigrammi",
+          "start": 12.787,
+          "end": 13.147
+        },
+        {
+          "text": "ripeti,",
+          "start": 13.267,
+          "end": 13.647
+        },
+        {
+          "text": "usando",
+          "start": 14.027,
+          "end": 14.287
+        },
+        {
+          "text": "la",
+          "start": 14.307,
+          "end": 14.367
+        },
+        {
+          "text": "riga",
+          "start": 14.407,
+          "end": 14.567
+        },
+        {
+          "text": "della",
+          "start": 14.607,
+          "end": 14.767
+        },
+        {
+          "text": "parola",
+          "start": 14.807,
+          "end": 15.027
+        },
+        {
+          "text": "appena",
+          "start": 15.047,
+          "end": 15.267
+        },
+        {
+          "text": "scritta,",
+          "start": 15.307,
+          "end": 15.667
+        }
+      ]
+    },
+    {
+      "start": 16.147,
+      "end": 17.707,
+      "text": "finché esce il simbolo di fine.",
+      "words": [
+        {
+          "text": "finché",
+          "start": 16.147,
+          "end": 16.407
+        },
+        {
+          "text": "esce",
+          "start": 16.467,
+          "end": 16.707
+        },
+        {
+          "text": "il",
+          "start": 16.867,
+          "end": 16.947
+        },
+        {
+          "text": "simbolo",
+          "start": 17.007,
+          "end": 17.327
+        },
+        {
+          "text": "di",
+          "start": 17.367,
+          "end": 17.407
+        },
+        {
+          "text": "fine.",
+          "start": 17.447,
+          "end": 17.707
+        }
+      ]
+    },
+    {
+      "start": 18.407,
+      "end": 19.227,
+      "text": "Ti ricorda qualcosa?",
+      "words": [
+        {
+          "text": "Ti",
+          "start": 18.407,
+          "end": 18.467
+        },
+        {
+          "text": "ricorda",
+          "start": 18.507,
+          "end": 18.787
+        },
+        {
+          "text": "qualcosa?",
+          "start": 18.827,
+          "end": 19.227
+        }
+      ]
+    },
+    {
+      "start": 19.887,
+      "end": 21.667,
+      "text": "È lo stesso ciclo dei modelli di oggi.",
+      "words": [
+        {
+          "text": "È",
+          "start": 19.887,
+          "end": 19.927
+        },
+        {
+          "text": "lo",
+          "start": 20.007,
+          "end": 20.067
+        },
+        {
+          "text": "stesso",
+          "start": 20.127,
+          "end": 20.447
+        },
+        {
+          "text": "ciclo",
+          "start": 20.527,
+          "end": 20.827
+        },
+        {
+          "text": "dei",
+          "start": 20.867,
+          "end": 20.987
+        },
+        {
+          "text": "modelli",
+          "start": 21.007,
+          "end": 21.287
+        },
+        {
+          "text": "di",
+          "start": 21.327,
+          "end": 21.367
+        },
+        {
+          "text": "oggi.",
+          "start": 21.447,
+          "end": 21.667
+        }
+      ]
+    },
+    {
+      "start": 22.647,
+      "end": 23.768,
+      "text": "Addestriamo su Shakespeare.",
+      "words": [
+        {
+          "text": "Addestriamo",
+          "start": 22.647,
+          "end": 23.087
+        },
+        {
+          "text": "su",
+          "start": 23.147,
+          "end": 23.207
+        },
+        {
+          "text": "Shakespeare.",
+          "start": 23.287,
+          "end": 23.768
+        }
+      ]
+    },
+    {
+      "start": 24.508,
+      "end": 26.308,
+      "text": "L'unigramma produce parole sciolte.",
+      "words": [
+        {
+          "text": "L'unigramma",
+          "start": 24.508,
+          "end": 25.028
+        },
+        {
+          "text": "produce",
+          "start": 25.088,
+          "end": 25.428
+        },
+        {
+          "text": "parole",
+          "start": 25.508,
+          "end": 25.788
+        },
+        {
+          "text": "sciolte.",
+          "start": 25.848,
+          "end": 26.308
+        }
+      ]
+    },
+    {
+      "start": 26.808,
+      "end": 29.388,
+      "text": "Il bigramma mette vicino parole che stanno bene vicine.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 26.808,
+          "end": 26.888
+        },
+        {
+          "text": "bigramma",
+          "start": 26.928,
+          "end": 27.308
+        },
+        {
+          "text": "mette",
+          "start": 27.388,
+          "end": 27.588
+        },
+        {
+          "text": "vicino",
+          "start": 27.628,
+          "end": 27.928
+        },
+        {
+          "text": "parole",
+          "start": 27.968,
+          "end": 28.248
+        },
+        {
+          "text": "che",
+          "start": 28.288,
+          "end": 28.348
+        },
+        {
+          "text": "stanno",
+          "start": 28.428,
+          "end": 28.768
+        },
+        {
+          "text": "bene",
+          "start": 28.808,
+          "end": 28.988
+        },
+        {
+          "text": "vicine.",
+          "start": 29.028,
+          "end": 29.388
+        }
+      ]
+    },
+    {
+      "start": 29.948,
+      "end": 32.348,
+      "text": "Il trigramma comincia a suonare come Shakespeare.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 29.948,
+          "end": 30.048
+        },
+        {
+          "text": "trigramma",
+          "start": 30.088,
+          "end": 30.528
+        },
+        {
+          "text": "comincia",
+          "start": 30.588,
+          "end": 30.928
+        },
+        {
+          "text": "a",
+          "start": 30.988,
+          "end": 31.028
+        },
+        {
+          "text": "suonare",
+          "start": 31.108,
+          "end": 31.528
+        },
+        {
+          "text": "come",
+          "start": 31.548,
+          "end": 31.708
+        },
+        {
+          "text": "Shakespeare.",
+          "start": 31.808,
+          "end": 32.348
+        }
+      ]
+    },
+    {
+      "start": 32.848,
+      "end": 34.389,
+      "text": "Il quadrigramma suona benissimo.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 32.848,
+          "end": 32.928
+        },
+        {
+          "text": "quadrigramma",
+          "start": 32.968,
+          "end": 33.468
+        },
+        {
+          "text": "suona",
+          "start": 33.528,
+          "end": 33.748
+        },
+        {
+          "text": "benissimo.",
+          "start": 33.828,
+          "end": 34.389
+        }
+      ]
+    },
+    {
+      "start": 34.769,
+      "end": 39.289,
+      "text": "Troppo bene: it cannot be but so è copiato di peso dal King John.",
+      "words": [
+        {
+          "text": "Troppo",
+          "start": 34.769,
+          "end": 35.049
+        },
+        {
+          "text": "bene:",
+          "start": 35.089,
+          "end": 35.309
+        },
+        {
+          "text": "it",
+          "start": 35.929,
+          "end": 36.029
+        },
+        {
+          "text": "cannot",
+          "start": 36.149,
+          "end": 36.529
+        },
+        {
+          "text": "be",
+          "start": 36.629,
+          "end": 36.729
+        },
+        {
+          "text": "but",
+          "start": 36.889,
+          "end": 37.049
+        },
+        {
+          "text": "so",
+          "start": 37.189,
+          "end": 37.309
+        },
+        {
+          "text": "è",
+          "start": 37.809,
+          "end": 37.849
+        },
+        {
+          "text": "copiato",
+          "start": 37.889,
+          "end": 38.189
+        },
+        {
+          "text": "di",
+          "start": 38.249,
+          "end": 38.309
+        },
+        {
+          "text": "peso",
+          "start": 38.369,
+          "end": 38.589
+        },
+        {
+          "text": "dal",
+          "start": 38.629,
+          "end": 38.749
+        },
+        {
+          "text": "King",
+          "start": 38.809,
+          "end": 39.029
+        },
+        {
+          "text": "John.",
+          "start": 39.069,
+          "end": 39.289
+        }
+      ]
+    },
+    {
+      "start": 39.849,
+      "end": 40.089,
+      "text": "Perché?",
+      "words": [
+        {
+          "text": "Perché?",
+          "start": 39.849,
+          "end": 40.089
+        }
+      ]
+    },
+    {
+      "start": 40.769,
+      "end": 45.59,
+      "text": "Perché dopo it cannot be, nell'intera opera, ci sono solo sei continuazioni possibili.",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 40.769,
+          "end": 40.949
+        },
+        {
+          "text": "dopo",
+          "start": 40.989,
+          "end": 41.169
+        },
+        {
+          "text": "it",
+          "start": 41.309,
+          "end": 41.409
+        },
+        {
+          "text": "cannot",
+          "start": 41.469,
+          "end": 41.789
+        },
+        {
+          "text": "be,",
+          "start": 41.849,
+          "end": 41.949
+        },
+        {
+          "text": "nell'intera",
+          "start": 42.269,
+          "end": 42.749
+        },
+        {
+          "text": "opera,",
+          "start": 42.829,
+          "end": 43.089
+        },
+        {
+          "text": "ci",
+          "start": 43.389,
+          "end": 43.469
+        },
+        {
+          "text": "sono",
+          "start": 43.529,
+          "end": 43.669
+        },
+        {
+          "text": "solo",
+          "start": 43.709,
+          "end": 43.869
+        },
+        {
+          "text": "sei",
+          "start": 44.049,
+          "end": 44.289
+        },
+        {
+          "text": "continuazioni",
+          "start": 44.409,
+          "end": 45.029
+        },
+        {
+          "text": "possibili.",
+          "start": 45.089,
+          "end": 45.59
+        }
+      ]
+    },
+    {
+      "start": 46.07,
+      "end": 48.07,
+      "text": "Quando il contesto è lungo e i dati sono pochi,",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 46.07,
+          "end": 46.29
+        },
+        {
+          "text": "il",
+          "start": 46.31,
+          "end": 46.39
+        },
+        {
+          "text": "contesto",
+          "start": 46.41,
+          "end": 46.75
+        },
+        {
+          "text": "è",
+          "start": 46.79,
+          "end": 46.83
+        },
+        {
+          "text": "lungo",
+          "start": 46.87,
+          "end": 47.15
+        },
+        {
+          "text": "e",
+          "start": 47.21,
+          "end": 47.25
+        },
+        {
+          "text": "i",
+          "start": 47.29,
+          "end": 47.33
+        },
+        {
+          "text": "dati",
+          "start": 47.33,
+          "end": 47.53
+        },
+        {
+          "text": "sono",
+          "start": 47.59,
+          "end": 47.73
+        },
+        {
+          "text": "pochi,",
+          "start": 47.77,
+          "end": 48.07
+        }
+      ]
+    },
+    {
+      "start": 48.55,
+      "end": 50.63,
+      "text": "il modello non genera: ricorda.",
+      "words": [
+        {
+          "text": "il",
+          "start": 48.55,
+          "end": 48.63
+        },
+        {
+          "text": "modello",
+          "start": 48.67,
+          "end": 48.99
+        },
+        {
+          "text": "non",
+          "start": 49.07,
+          "end": 49.23
+        },
+        {
+          "text": "genera:",
+          "start": 49.29,
+          "end": 49.67
+        },
+        {
+          "text": "ricorda.",
+          "start": 50.21,
+          "end": 50.63
+        }
+      ]
+    }
+  ]
+}

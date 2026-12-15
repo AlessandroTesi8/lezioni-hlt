@@ -1,0 +1,911 @@
+{
+  "duration": 59.544,
+  "segments": [
+    {
+      "start": 0.574,
+      "end": 3.715,
+      "text": "Laplace dà a tutte le parole mai viste la stessa fetta.",
+      "words": [
+        {
+          "text": "Laplace",
+          "start": 0.574,
+          "end": 1.035
+        },
+        {
+          "text": "dà",
+          "start": 1.215,
+          "end": 1.315
+        },
+        {
+          "text": "a",
+          "start": 1.375,
+          "end": 1.415
+        },
+        {
+          "text": "tutte",
+          "start": 1.515,
+          "end": 1.855
+        },
+        {
+          "text": "le",
+          "start": 1.895,
+          "end": 1.975
+        },
+        {
+          "text": "parole",
+          "start": 1.995,
+          "end": 2.275
+        },
+        {
+          "text": "mai",
+          "start": 2.315,
+          "end": 2.435
+        },
+        {
+          "text": "viste",
+          "start": 2.455,
+          "end": 2.735
+        },
+        {
+          "text": "la",
+          "start": 2.895,
+          "end": 2.975
+        },
+        {
+          "text": "stessa",
+          "start": 3.035,
+          "end": 3.335
+        },
+        {
+          "text": "fetta.",
+          "start": 3.375,
+          "end": 3.715
+        }
+      ]
+    },
+    {
+      "start": 4.275,
+      "end": 5.475,
+      "text": "Ma non sono tutte uguali.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 4.275,
+          "end": 4.335
+        },
+        {
+          "text": "non",
+          "start": 4.515,
+          "end": 4.635
+        },
+        {
+          "text": "sono",
+          "start": 4.695,
+          "end": 4.895
+        },
+        {
+          "text": "tutte",
+          "start": 4.935,
+          "end": 5.115
+        },
+        {
+          "text": "uguali.",
+          "start": 5.175,
+          "end": 5.475
+        }
+      ]
+    },
+    {
+      "start": 6.395,
+      "end": 10.536,
+      "text": "L'interpolazione mescola gli ordini: un po' di trigramma, un po' di bigramma,",
+      "words": [
+        {
+          "text": "L'interpolazione",
+          "start": 6.395,
+          "end": 7.096
+        },
+        {
+          "text": "mescola",
+          "start": 7.236,
+          "end": 7.576
+        },
+        {
+          "text": "gli",
+          "start": 7.576,
+          "end": 7.676
+        },
+        {
+          "text": "ordini:",
+          "start": 7.716,
+          "end": 8.016
+        },
+        {
+          "text": "un",
+          "start": 8.556,
+          "end": 8.636
+        },
+        {
+          "text": "po'",
+          "start": 8.676,
+          "end": 8.756
+        },
+        {
+          "text": "di",
+          "start": 8.796,
+          "end": 8.856
+        },
+        {
+          "text": "trigramma,",
+          "start": 8.916,
+          "end": 9.436
+        },
+        {
+          "text": "un",
+          "start": 9.656,
+          "end": 9.736
+        },
+        {
+          "text": "po'",
+          "start": 9.796,
+          "end": 9.876
+        },
+        {
+          "text": "di",
+          "start": 9.936,
+          "end": 9.996
+        },
+        {
+          "text": "bigramma,",
+          "start": 10.056,
+          "end": 10.536
+        }
+      ]
+    },
+    {
+      "start": 10.776,
+      "end": 13.737,
+      "text": "un po' di unigramma, con pesi che sommano a uno.",
+      "words": [
+        {
+          "text": "un",
+          "start": 10.776,
+          "end": 10.856
+        },
+        {
+          "text": "po'",
+          "start": 10.936,
+          "end": 11.036
+        },
+        {
+          "text": "di",
+          "start": 11.136,
+          "end": 11.216
+        },
+        {
+          "text": "unigramma,",
+          "start": 11.296,
+          "end": 11.856
+        },
+        {
+          "text": "con",
+          "start": 12.256,
+          "end": 12.416
+        },
+        {
+          "text": "pesi",
+          "start": 12.476,
+          "end": 12.756
+        },
+        {
+          "text": "che",
+          "start": 12.896,
+          "end": 12.996
+        },
+        {
+          "text": "sommano",
+          "start": 13.056,
+          "end": 13.397
+        },
+        {
+          "text": "a",
+          "start": 13.457,
+          "end": 13.497
+        },
+        {
+          "text": "uno.",
+          "start": 13.557,
+          "end": 13.737
+        }
+      ]
+    },
+    {
+      "start": 14.557,
+      "end": 17.297,
+      "text": "Se il trigramma non ha mai visto niente, parlano gli altri.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 14.557,
+          "end": 14.617
+        },
+        {
+          "text": "il",
+          "start": 14.657,
+          "end": 14.717
+        },
+        {
+          "text": "trigramma",
+          "start": 14.757,
+          "end": 15.117
+        },
+        {
+          "text": "non",
+          "start": 15.177,
+          "end": 15.297
+        },
+        {
+          "text": "ha",
+          "start": 15.317,
+          "end": 15.377
+        },
+        {
+          "text": "mai",
+          "start": 15.477,
+          "end": 15.597
+        },
+        {
+          "text": "visto",
+          "start": 15.637,
+          "end": 15.877
+        },
+        {
+          "text": "niente,",
+          "start": 15.917,
+          "end": 16.297
+        },
+        {
+          "text": "parlano",
+          "start": 16.597,
+          "end": 16.917
+        },
+        {
+          "text": "gli",
+          "start": 16.937,
+          "end": 17.037
+        },
+        {
+          "text": "altri.",
+          "start": 17.077,
+          "end": 17.297
+        }
+      ]
+    },
+    {
+      "start": 18.077,
+      "end": 21.838,
+      "text": "Con metà unigramma e metà bigramma, sul corpus di Sam.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 18.077,
+          "end": 18.197
+        },
+        {
+          "text": "metà",
+          "start": 18.217,
+          "end": 18.437
+        },
+        {
+          "text": "unigramma",
+          "start": 18.657,
+          "end": 19.257
+        },
+        {
+          "text": "e",
+          "start": 19.598,
+          "end": 19.638
+        },
+        {
+          "text": "metà",
+          "start": 19.698,
+          "end": 19.878
+        },
+        {
+          "text": "bigramma,",
+          "start": 20.018,
+          "end": 20.558
+        },
+        {
+          "text": "sul",
+          "start": 20.958,
+          "end": 21.078
+        },
+        {
+          "text": "corpus",
+          "start": 21.118,
+          "end": 21.438
+        },
+        {
+          "text": "di",
+          "start": 21.498,
+          "end": 21.558
+        },
+        {
+          "text": "Sam.",
+          "start": 21.618,
+          "end": 21.838
+        }
+      ]
+    },
+    {
+      "start": 22.558,
+      "end": 24.738,
+      "text": "Sam dopo am vale zero trentuno:",
+      "words": [
+        {
+          "text": "Sam",
+          "start": 22.558,
+          "end": 22.738
+        },
+        {
+          "text": "dopo",
+          "start": 22.798,
+          "end": 22.978
+        },
+        {
+          "text": "am",
+          "start": 23.058,
+          "end": 23.158
+        },
+        {
+          "text": "vale",
+          "start": 23.278,
+          "end": 23.478
+        },
+        {
+          "text": "zero",
+          "start": 23.698,
+          "end": 23.918
+        },
+        {
+          "text": "trentuno:",
+          "start": 24.298,
+          "end": 24.738
+        }
+      ]
+    },
+    {
+      "start": 25.358,
+      "end": 29.599,
+      "text": "meno del cinquanta originale, molto più del quindici di Laplace.",
+      "words": [
+        {
+          "text": "meno",
+          "start": 25.358,
+          "end": 25.639
+        },
+        {
+          "text": "del",
+          "start": 25.699,
+          "end": 25.799
+        },
+        {
+          "text": "cinquanta",
+          "start": 25.839,
+          "end": 26.659
+        },
+        {
+          "text": "originale,",
+          "start": 26.679,
+          "end": 27.199
+        },
+        {
+          "text": "molto",
+          "start": 27.679,
+          "end": 27.919
+        },
+        {
+          "text": "più",
+          "start": 27.959,
+          "end": 28.079
+        },
+        {
+          "text": "del",
+          "start": 28.239,
+          "end": 28.359
+        },
+        {
+          "text": "quindici",
+          "start": 28.399,
+          "end": 28.799
+        },
+        {
+          "text": "di",
+          "start": 28.979,
+          "end": 29.059
+        },
+        {
+          "text": "Laplace.",
+          "start": 29.119,
+          "end": 29.599
+        }
+      ]
+    },
+    {
+      "start": 30.659,
+      "end": 32.5,
+      "text": "I dopo am non l'abbiamo mai visto,",
+      "words": [
+        {
+          "text": "I",
+          "start": 30.659,
+          "end": 30.699
+        },
+        {
+          "text": "dopo",
+          "start": 30.879,
+          "end": 31.079
+        },
+        {
+          "text": "am",
+          "start": 31.179,
+          "end": 31.319
+        },
+        {
+          "text": "non",
+          "start": 31.7,
+          "end": 31.78
+        },
+        {
+          "text": "l'abbiamo",
+          "start": 31.8,
+          "end": 32.06
+        },
+        {
+          "text": "mai",
+          "start": 32.1,
+          "end": 32.2
+        },
+        {
+          "text": "visto,",
+          "start": 32.22,
+          "end": 32.5
+        }
+      ]
+    },
+    {
+      "start": 33.24,
+      "end": 36.34,
+      "text": "ma I è una parola frequente, e prende il nove per cento.",
+      "words": [
+        {
+          "text": "ma",
+          "start": 33.24,
+          "end": 33.3
+        },
+        {
+          "text": "I",
+          "start": 33.66,
+          "end": 33.7
+        },
+        {
+          "text": "è",
+          "start": 33.86,
+          "end": 33.9
+        },
+        {
+          "text": "una",
+          "start": 33.94,
+          "end": 34.02
+        },
+        {
+          "text": "parola",
+          "start": 34.06,
+          "end": 34.28
+        },
+        {
+          "text": "frequente,",
+          "start": 34.32,
+          "end": 34.8
+        },
+        {
+          "text": "e",
+          "start": 35.06,
+          "end": 35.1
+        },
+        {
+          "text": "prende",
+          "start": 35.16,
+          "end": 35.42
+        },
+        {
+          "text": "il",
+          "start": 35.52,
+          "end": 35.6
+        },
+        {
+          "text": "nove",
+          "start": 35.64,
+          "end": 35.82
+        },
+        {
+          "text": "per",
+          "start": 35.86,
+          "end": 35.96
+        },
+        {
+          "text": "cento.",
+          "start": 36.02,
+          "end": 36.34
+        }
+      ]
+    },
+    {
+      "start": 37.1,
+      "end": 38.581,
+      "text": "Like, più rara, solo il tre.",
+      "words": [
+        {
+          "text": "Like,",
+          "start": 37.1,
+          "end": 37.46
+        },
+        {
+          "text": "più",
+          "start": 37.56,
+          "end": 37.64
+        },
+        {
+          "text": "rara,",
+          "start": 37.741,
+          "end": 37.981
+        },
+        {
+          "text": "solo",
+          "start": 38.201,
+          "end": 38.361
+        },
+        {
+          "text": "il",
+          "start": 38.401,
+          "end": 38.441
+        },
+        {
+          "text": "tre.",
+          "start": 38.461,
+          "end": 38.581
+        }
+      ]
+    },
+    {
+      "start": 39.261,
+      "end": 40.701,
+      "text": "La massa va a chi la merita.",
+      "words": [
+        {
+          "text": "La",
+          "start": 39.261,
+          "end": 39.321
+        },
+        {
+          "text": "massa",
+          "start": 39.361,
+          "end": 39.661
+        },
+        {
+          "text": "va",
+          "start": 39.861,
+          "end": 39.961
+        },
+        {
+          "text": "a",
+          "start": 40.001,
+          "end": 40.041
+        },
+        {
+          "text": "chi",
+          "start": 40.101,
+          "end": 40.201
+        },
+        {
+          "text": "la",
+          "start": 40.261,
+          "end": 40.321
+        },
+        {
+          "text": "merita.",
+          "start": 40.361,
+          "end": 40.701
+        }
+      ]
+    },
+    {
+      "start": 41.581,
+      "end": 41.921,
+      "text": "E i pesi?",
+      "words": [
+        {
+          "text": "E",
+          "start": 41.581,
+          "end": 41.621
+        },
+        {
+          "text": "i",
+          "start": 41.661,
+          "end": 41.701
+        },
+        {
+          "text": "pesi?",
+          "start": 41.721,
+          "end": 41.921
+        }
+      ]
+    },
+    {
+      "start": 42.761,
+      "end": 45.202,
+      "text": "Si scelgono su dati messi da parte, non sul training.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 42.761,
+          "end": 42.841
+        },
+        {
+          "text": "scelgono",
+          "start": 42.901,
+          "end": 43.301
+        },
+        {
+          "text": "su",
+          "start": 43.341,
+          "end": 43.401
+        },
+        {
+          "text": "dati",
+          "start": 43.461,
+          "end": 43.641
+        },
+        {
+          "text": "messi",
+          "start": 43.681,
+          "end": 43.882
+        },
+        {
+          "text": "da",
+          "start": 43.902,
+          "end": 43.962
+        },
+        {
+          "text": "parte,",
+          "start": 44.002,
+          "end": 44.322
+        },
+        {
+          "text": "non",
+          "start": 44.542,
+          "end": 44.662
+        },
+        {
+          "text": "sul",
+          "start": 44.682,
+          "end": 44.822
+        },
+        {
+          "text": "training.",
+          "start": 44.842,
+          "end": 45.202
+        }
+      ]
+    },
+    {
+      "start": 45.942,
+      "end": 49.242,
+      "text": "Pensaci: sul training il trigramma è perfetto per costruzione,",
+      "words": [
+        {
+          "text": "Pensaci:",
+          "start": 45.942,
+          "end": 46.282
+        },
+        {
+          "text": "sul",
+          "start": 46.522,
+          "end": 46.682
+        },
+        {
+          "text": "training",
+          "start": 46.742,
+          "end": 47.222
+        },
+        {
+          "text": "il",
+          "start": 47.382,
+          "end": 47.462
+        },
+        {
+          "text": "trigramma",
+          "start": 47.482,
+          "end": 47.882
+        },
+        {
+          "text": "è",
+          "start": 47.942,
+          "end": 47.982
+        },
+        {
+          "text": "perfetto",
+          "start": 48.022,
+          "end": 48.462
+        },
+        {
+          "text": "per",
+          "start": 48.482,
+          "end": 48.582
+        },
+        {
+          "text": "costruzione,",
+          "start": 48.622,
+          "end": 49.242
+        }
+      ]
+    },
+    {
+      "start": 49.522,
+      "end": 50.943,
+      "text": "e si prenderebbe tutto il peso.",
+      "words": [
+        {
+          "text": "e",
+          "start": 49.522,
+          "end": 49.562
+        },
+        {
+          "text": "si",
+          "start": 49.642,
+          "end": 49.702
+        },
+        {
+          "text": "prenderebbe",
+          "start": 49.742,
+          "end": 50.183
+        },
+        {
+          "text": "tutto",
+          "start": 50.323,
+          "end": 50.543
+        },
+        {
+          "text": "il",
+          "start": 50.563,
+          "end": 50.623
+        },
+        {
+          "text": "peso.",
+          "start": 50.663,
+          "end": 50.943
+        }
+      ]
+    },
+    {
+      "start": 51.683,
+      "end": 53.823,
+      "text": "È sui dati nuovi che scopri quanto fidarti.",
+      "words": [
+        {
+          "text": "È",
+          "start": 51.683,
+          "end": 51.723
+        },
+        {
+          "text": "sui",
+          "start": 51.783,
+          "end": 51.903
+        },
+        {
+          "text": "dati",
+          "start": 51.923,
+          "end": 52.103
+        },
+        {
+          "text": "nuovi",
+          "start": 52.163,
+          "end": 52.463
+        },
+        {
+          "text": "che",
+          "start": 52.723,
+          "end": 52.803
+        },
+        {
+          "text": "scopri",
+          "start": 52.843,
+          "end": 53.103
+        },
+        {
+          "text": "quanto",
+          "start": 53.143,
+          "end": 53.383
+        },
+        {
+          "text": "fidarti.",
+          "start": 53.423,
+          "end": 53.823
+        }
+      ]
+    },
+    {
+      "start": 54.443,
+      "end": 59.044,
+      "text": "È esattamente il ragionamento degli iperparametri, e vale per qualunque modello del corso.",
+      "words": [
+        {
+          "text": "È",
+          "start": 54.443,
+          "end": 54.483
+        },
+        {
+          "text": "esattamente",
+          "start": 54.563,
+          "end": 55.043
+        },
+        {
+          "text": "il",
+          "start": 55.083,
+          "end": 55.143
+        },
+        {
+          "text": "ragionamento",
+          "start": 55.183,
+          "end": 55.683
+        },
+        {
+          "text": "degli",
+          "start": 55.763,
+          "end": 56.003
+        },
+        {
+          "text": "iperparametri,",
+          "start": 56.023,
+          "end": 56.744
+        },
+        {
+          "text": "e",
+          "start": 57.064,
+          "end": 57.104
+        },
+        {
+          "text": "vale",
+          "start": 57.164,
+          "end": 57.344
+        },
+        {
+          "text": "per",
+          "start": 57.424,
+          "end": 57.544
+        },
+        {
+          "text": "qualunque",
+          "start": 57.624,
+          "end": 58.124
+        },
+        {
+          "text": "modello",
+          "start": 58.244,
+          "end": 58.544
+        },
+        {
+          "text": "del",
+          "start": 58.584,
+          "end": 58.684
+        },
+        {
+          "text": "corso.",
+          "start": 58.744,
+          "end": 59.044
+        }
+      ]
+    }
+  ]
+}

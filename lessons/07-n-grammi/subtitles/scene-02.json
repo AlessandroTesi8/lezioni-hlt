@@ -1,0 +1,782 @@
+{
+  "duration": 55.33,
+  "segments": [
+    {
+      "start": 0.68,
+      "end": 2.741,
+      "text": "L'approssimazione è brutale, e funziona.",
+      "words": [
+        {
+          "text": "L'approssimazione",
+          "start": 0.68,
+          "end": 1.38
+        },
+        {
+          "text": "è",
+          "start": 1.42,
+          "end": 1.46
+        },
+        {
+          "text": "brutale,",
+          "start": 1.5,
+          "end": 2.001
+        },
+        {
+          "text": "e",
+          "start": 2.221,
+          "end": 2.261
+        },
+        {
+          "text": "funziona.",
+          "start": 2.321,
+          "end": 2.741
+        }
+      ]
+    },
+    {
+      "start": 3.541,
+      "end": 7.822,
+      "text": "L'ipotesi di Markov dice: la prossima parola dipende solo dalle ultime poche.",
+      "words": [
+        {
+          "text": "L'ipotesi",
+          "start": 3.541,
+          "end": 3.961
+        },
+        {
+          "text": "di",
+          "start": 4.001,
+          "end": 4.061
+        },
+        {
+          "text": "Markov",
+          "start": 4.101,
+          "end": 4.481
+        },
+        {
+          "text": "dice:",
+          "start": 4.541,
+          "end": 4.781
+        },
+        {
+          "text": "la",
+          "start": 5.301,
+          "end": 5.361
+        },
+        {
+          "text": "prossima",
+          "start": 5.401,
+          "end": 5.761
+        },
+        {
+          "text": "parola",
+          "start": 5.801,
+          "end": 6.061
+        },
+        {
+          "text": "dipende",
+          "start": 6.121,
+          "end": 6.461
+        },
+        {
+          "text": "solo",
+          "start": 6.601,
+          "end": 6.901
+        },
+        {
+          "text": "dalle",
+          "start": 7.061,
+          "end": 7.261
+        },
+        {
+          "text": "ultime",
+          "start": 7.281,
+          "end": 7.522
+        },
+        {
+          "text": "poche.",
+          "start": 7.582,
+          "end": 7.822
+        }
+      ]
+    },
+    {
+      "start": 8.422,
+      "end": 10.202,
+      "text": "Nel modello a bigrammi, solo dall'ultima.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 8.422,
+          "end": 8.522
+        },
+        {
+          "text": "modello",
+          "start": 8.562,
+          "end": 8.802
+        },
+        {
+          "text": "a",
+          "start": 8.822,
+          "end": 8.862
+        },
+        {
+          "text": "bigrammi,",
+          "start": 8.882,
+          "end": 9.302
+        },
+        {
+          "text": "solo",
+          "start": 9.502,
+          "end": 9.662
+        },
+        {
+          "text": "dall'ultima.",
+          "start": 9.702,
+          "end": 10.202
+        }
+      ]
+    },
+    {
+      "start": 10.602,
+      "end": 13.803,
+      "text": "In un modello a n-grammi, dalle ultime N meno uno.",
+      "words": [
+        {
+          "text": "In",
+          "start": 10.602,
+          "end": 10.682
+        },
+        {
+          "text": "un",
+          "start": 10.682,
+          "end": 10.742
+        },
+        {
+          "text": "modello",
+          "start": 10.762,
+          "end": 11.102
+        },
+        {
+          "text": "a",
+          "start": 11.162,
+          "end": 11.202
+        },
+        {
+          "text": "n-grammi,",
+          "start": 11.502,
+          "end": 12.042
+        },
+        {
+          "text": "dalle",
+          "start": 12.342,
+          "end": 12.562
+        },
+        {
+          "text": "ultime",
+          "start": 12.602,
+          "end": 12.902
+        },
+        {
+          "text": "N",
+          "start": 13.243,
+          "end": 13.283
+        },
+        {
+          "text": "meno",
+          "start": 13.383,
+          "end": 13.543
+        },
+        {
+          "text": "uno.",
+          "start": 13.643,
+          "end": 13.803
+        }
+      ]
+    },
+    {
+      "start": 14.543,
+      "end": 16.943,
+      "text": "L'unigramma non guarda niente: conosce solo le frequenze.",
+      "words": [
+        {
+          "text": "L'unigramma",
+          "start": 14.543,
+          "end": 14.963
+        },
+        {
+          "text": "non",
+          "start": 15.003,
+          "end": 15.083
+        },
+        {
+          "text": "guarda",
+          "start": 15.123,
+          "end": 15.343
+        },
+        {
+          "text": "niente:",
+          "start": 15.383,
+          "end": 15.743
+        },
+        {
+          "text": "conosce",
+          "start": 15.863,
+          "end": 16.143
+        },
+        {
+          "text": "solo",
+          "start": 16.183,
+          "end": 16.363
+        },
+        {
+          "text": "le",
+          "start": 16.403,
+          "end": 16.463
+        },
+        {
+          "text": "frequenze.",
+          "start": 16.483,
+          "end": 16.943
+        }
+      ]
+    },
+    {
+      "start": 17.483,
+      "end": 19.184,
+      "text": "Il bigramma guarda beautifully.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 17.483,
+          "end": 17.543
+        },
+        {
+          "text": "bigramma",
+          "start": 17.583,
+          "end": 18.023
+        },
+        {
+          "text": "guarda",
+          "start": 18.203,
+          "end": 18.463
+        },
+        {
+          "text": "beautifully.",
+          "start": 18.664,
+          "end": 19.184
+        }
+      ]
+    },
+    {
+      "start": 19.824,
+      "end": 21.584,
+      "text": "Il trigramma guarda so beautifully.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 19.824,
+          "end": 19.904
+        },
+        {
+          "text": "trigramma",
+          "start": 19.924,
+          "end": 20.344
+        },
+        {
+          "text": "guarda",
+          "start": 20.384,
+          "end": 20.644
+        },
+        {
+          "text": "so",
+          "start": 20.884,
+          "end": 20.964
+        },
+        {
+          "text": "beautifully.",
+          "start": 21.084,
+          "end": 21.584
+        }
+      ]
+    },
+    {
+      "start": 22.284,
+      "end": 25.185,
+      "text": "Tutto il resto della frase, per loro, non è mai esistito.",
+      "words": [
+        {
+          "text": "Tutto",
+          "start": 22.284,
+          "end": 22.484
+        },
+        {
+          "text": "il",
+          "start": 22.524,
+          "end": 22.564
+        },
+        {
+          "text": "resto",
+          "start": 22.584,
+          "end": 22.784
+        },
+        {
+          "text": "della",
+          "start": 22.804,
+          "end": 22.964
+        },
+        {
+          "text": "frase,",
+          "start": 23.004,
+          "end": 23.324
+        },
+        {
+          "text": "per",
+          "start": 23.384,
+          "end": 23.504
+        },
+        {
+          "text": "loro,",
+          "start": 23.564,
+          "end": 23.784
+        },
+        {
+          "text": "non",
+          "start": 24.165,
+          "end": 24.285
+        },
+        {
+          "text": "è",
+          "start": 24.325,
+          "end": 24.365
+        },
+        {
+          "text": "mai",
+          "start": 24.465,
+          "end": 24.645
+        },
+        {
+          "text": "esistito.",
+          "start": 24.705,
+          "end": 25.185
+        }
+      ]
+    },
+    {
+      "start": 26.345,
+      "end": 31.626,
+      "text": "Mettendo l'approssimazione dentro la regola della catena, la probabilità di una frase diventa un prodotto",
+      "words": [
+        {
+          "text": "Mettendo",
+          "start": 26.345,
+          "end": 26.665
+        },
+        {
+          "text": "l'approssimazione",
+          "start": 26.705,
+          "end": 27.445
+        },
+        {
+          "text": "dentro",
+          "start": 27.525,
+          "end": 27.805
+        },
+        {
+          "text": "la",
+          "start": 27.865,
+          "end": 27.905
+        },
+        {
+          "text": "regola",
+          "start": 27.965,
+          "end": 28.205
+        },
+        {
+          "text": "della",
+          "start": 28.225,
+          "end": 28.405
+        },
+        {
+          "text": "catena,",
+          "start": 28.425,
+          "end": 28.785
+        },
+        {
+          "text": "la",
+          "start": 29.285,
+          "end": 29.345
+        },
+        {
+          "text": "probabilità",
+          "start": 29.385,
+          "end": 29.886
+        },
+        {
+          "text": "di",
+          "start": 29.946,
+          "end": 29.986
+        },
+        {
+          "text": "una",
+          "start": 30.006,
+          "end": 30.106
+        },
+        {
+          "text": "frase",
+          "start": 30.146,
+          "end": 30.366
+        },
+        {
+          "text": "diventa",
+          "start": 30.406,
+          "end": 30.786
+        },
+        {
+          "text": "un",
+          "start": 31.006,
+          "end": 31.086
+        },
+        {
+          "text": "prodotto",
+          "start": 31.166,
+          "end": 31.626
+        }
+      ]
+    },
+    {
+      "start": 31.686,
+      "end": 32.286,
+      "text": "di bigrammi.",
+      "words": [
+        {
+          "text": "di",
+          "start": 31.686,
+          "end": 31.746
+        },
+        {
+          "text": "bigrammi.",
+          "start": 31.806,
+          "end": 32.286
+        }
+      ]
+    },
+    {
+      "start": 33.086,
+      "end": 35.006,
+      "text": "Coppie vicine, una dopo l'altra.",
+      "words": [
+        {
+          "text": "Coppie",
+          "start": 33.086,
+          "end": 33.346
+        },
+        {
+          "text": "vicine,",
+          "start": 33.386,
+          "end": 33.766
+        },
+        {
+          "text": "una",
+          "start": 34.066,
+          "end": 34.246
+        },
+        {
+          "text": "dopo",
+          "start": 34.486,
+          "end": 34.666
+        },
+        {
+          "text": "l'altra.",
+          "start": 34.686,
+          "end": 35.006
+        }
+      ]
+    },
+    {
+      "start": 35.927,
+      "end": 38.027,
+      "text": "È chiaramente falso che la lingua funzioni così.",
+      "words": [
+        {
+          "text": "È",
+          "start": 35.927,
+          "end": 35.967
+        },
+        {
+          "text": "chiaramente",
+          "start": 36.027,
+          "end": 36.447
+        },
+        {
+          "text": "falso",
+          "start": 36.487,
+          "end": 36.907
+        },
+        {
+          "text": "che",
+          "start": 36.967,
+          "end": 37.027
+        },
+        {
+          "text": "la",
+          "start": 37.067,
+          "end": 37.127
+        },
+        {
+          "text": "lingua",
+          "start": 37.167,
+          "end": 37.387
+        },
+        {
+          "text": "funzioni",
+          "start": 37.427,
+          "end": 37.787
+        },
+        {
+          "text": "così.",
+          "start": 37.827,
+          "end": 38.027
+        }
+      ]
+    },
+    {
+      "start": 38.547,
+      "end": 42.148,
+      "text": "Nella frase il cane che i miei vicini hanno adottato abbaia,",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 38.547,
+          "end": 38.707
+        },
+        {
+          "text": "frase",
+          "start": 38.747,
+          "end": 39.007
+        },
+        {
+          "text": "il",
+          "start": 39.367,
+          "end": 39.467
+        },
+        {
+          "text": "cane",
+          "start": 39.567,
+          "end": 39.847
+        },
+        {
+          "text": "che",
+          "start": 39.907,
+          "end": 39.987
+        },
+        {
+          "text": "i",
+          "start": 40.027,
+          "end": 40.067
+        },
+        {
+          "text": "miei",
+          "start": 40.067,
+          "end": 40.207
+        },
+        {
+          "text": "vicini",
+          "start": 40.227,
+          "end": 40.647
+        },
+        {
+          "text": "hanno",
+          "start": 40.687,
+          "end": 40.887
+        },
+        {
+          "text": "adottato",
+          "start": 40.928,
+          "end": 41.428
+        },
+        {
+          "text": "abbaia,",
+          "start": 41.608,
+          "end": 42.148
+        }
+      ]
+    },
+    {
+      "start": 42.708,
+      "end": 45.108,
+      "text": "il verbo dipende da cane, che sta lontanissimo.",
+      "words": [
+        {
+          "text": "il",
+          "start": 42.708,
+          "end": 42.788
+        },
+        {
+          "text": "verbo",
+          "start": 42.808,
+          "end": 43.048
+        },
+        {
+          "text": "dipende",
+          "start": 43.088,
+          "end": 43.428
+        },
+        {
+          "text": "da",
+          "start": 43.528,
+          "end": 43.588
+        },
+        {
+          "text": "cane,",
+          "start": 43.668,
+          "end": 43.948
+        },
+        {
+          "text": "che",
+          "start": 44.228,
+          "end": 44.308
+        },
+        {
+          "text": "sta",
+          "start": 44.328,
+          "end": 44.448
+        },
+        {
+          "text": "lontanissimo.",
+          "start": 44.528,
+          "end": 45.108
+        }
+      ]
+    },
+    {
+      "start": 45.848,
+      "end": 50.649,
+      "text": "Ma è un modello semplice, trasparente, e ci servirà a introdurre tutte le idee che",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 45.848,
+          "end": 45.908
+        },
+        {
+          "text": "è",
+          "start": 45.968,
+          "end": 46.008
+        },
+        {
+          "text": "un",
+          "start": 46.008,
+          "end": 46.068
+        },
+        {
+          "text": "modello",
+          "start": 46.088,
+          "end": 46.388
+        },
+        {
+          "text": "semplice,",
+          "start": 46.468,
+          "end": 47.009
+        },
+        {
+          "text": "trasparente,",
+          "start": 47.329,
+          "end": 48.089
+        },
+        {
+          "text": "e",
+          "start": 48.629,
+          "end": 48.669
+        },
+        {
+          "text": "ci",
+          "start": 48.709,
+          "end": 48.769
+        },
+        {
+          "text": "servirà",
+          "start": 48.809,
+          "end": 49.129
+        },
+        {
+          "text": "a",
+          "start": 49.169,
+          "end": 49.209
+        },
+        {
+          "text": "introdurre",
+          "start": 49.229,
+          "end": 49.709
+        },
+        {
+          "text": "tutte",
+          "start": 49.829,
+          "end": 50.129
+        },
+        {
+          "text": "le",
+          "start": 50.149,
+          "end": 50.209
+        },
+        {
+          "text": "idee",
+          "start": 50.269,
+          "end": 50.489
+        },
+        {
+          "text": "che",
+          "start": 50.569,
+          "end": 50.649
+        }
+      ]
+    },
+    {
+      "start": 50.669,
+      "end": 54.83,
+      "text": "useremo poi con i transformer: training, perplexity, campionamento.",
+      "words": [
+        {
+          "text": "useremo",
+          "start": 50.669,
+          "end": 50.969
+        },
+        {
+          "text": "poi",
+          "start": 51.009,
+          "end": 51.169
+        },
+        {
+          "text": "con",
+          "start": 51.189,
+          "end": 51.309
+        },
+        {
+          "text": "i",
+          "start": 51.329,
+          "end": 51.369
+        },
+        {
+          "text": "transformer:",
+          "start": 51.389,
+          "end": 51.989
+        },
+        {
+          "text": "training,",
+          "start": 52.41,
+          "end": 52.89
+        },
+        {
+          "text": "perplexity,",
+          "start": 53.17,
+          "end": 53.89
+        },
+        {
+          "text": "campionamento.",
+          "start": 54.23,
+          "end": 54.83
+        }
+      ]
+    }
+  ]
+}

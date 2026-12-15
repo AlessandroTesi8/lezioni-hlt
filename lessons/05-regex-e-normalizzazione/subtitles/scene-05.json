@@ -1,0 +1,885 @@
+{
+  "duration": 64.02,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 3.221,
+      "text": "Ultimo passo, mettere le parole in una forma standard.",
+      "words": [
+        {
+          "text": "Ultimo",
+          "start": 0.08,
+          "end": 0.38
+        },
+        {
+          "text": "passo,",
+          "start": 0.42,
+          "end": 0.76
+        },
+        {
+          "text": "mettere",
+          "start": 1.28,
+          "end": 1.601
+        },
+        {
+          "text": "le",
+          "start": 1.641,
+          "end": 1.721
+        },
+        {
+          "text": "parole",
+          "start": 1.741,
+          "end": 2.061
+        },
+        {
+          "text": "in",
+          "start": 2.201,
+          "end": 2.281
+        },
+        {
+          "text": "una",
+          "start": 2.321,
+          "end": 2.421
+        },
+        {
+          "text": "forma",
+          "start": 2.461,
+          "end": 2.701
+        },
+        {
+          "text": "standard.",
+          "start": 2.761,
+          "end": 3.221
+        }
+      ]
+    },
+    {
+      "start": 3.701,
+      "end": 5.582,
+      "text": "La più semplice: tutto minuscolo.",
+      "words": [
+        {
+          "text": "La",
+          "start": 3.701,
+          "end": 3.761
+        },
+        {
+          "text": "più",
+          "start": 3.801,
+          "end": 3.901
+        },
+        {
+          "text": "semplice:",
+          "start": 3.981,
+          "end": 4.441
+        },
+        {
+          "text": "tutto",
+          "start": 4.762,
+          "end": 5.022
+        },
+        {
+          "text": "minuscolo.",
+          "start": 5.082,
+          "end": 5.582
+        }
+      ]
+    },
+    {
+      "start": 5.962,
+      "end": 8.563,
+      "text": "Aiuta la ricerca, dove la gente scrive in minuscolo.",
+      "words": [
+        {
+          "text": "Aiuta",
+          "start": 5.962,
+          "end": 6.222
+        },
+        {
+          "text": "la",
+          "start": 6.282,
+          "end": 6.342
+        },
+        {
+          "text": "ricerca,",
+          "start": 6.382,
+          "end": 6.902
+        },
+        {
+          "text": "dove",
+          "start": 7.042,
+          "end": 7.182
+        },
+        {
+          "text": "la",
+          "start": 7.222,
+          "end": 7.282
+        },
+        {
+          "text": "gente",
+          "start": 7.322,
+          "end": 7.542
+        },
+        {
+          "text": "scrive",
+          "start": 7.622,
+          "end": 7.902
+        },
+        {
+          "text": "in",
+          "start": 7.943,
+          "end": 8.003
+        },
+        {
+          "text": "minuscolo.",
+          "start": 8.043,
+          "end": 8.563
+        }
+      ]
+    },
+    {
+      "start": 9.003,
+      "end": 10.283,
+      "text": "Ma cancella differenze vere:",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 9.003,
+          "end": 9.063
+        },
+        {
+          "text": "cancella",
+          "start": 9.103,
+          "end": 9.503
+        },
+        {
+          "text": "differenze",
+          "start": 9.543,
+          "end": 10.003
+        },
+        {
+          "text": "vere:",
+          "start": 10.063,
+          "end": 10.283
+        }
+      ]
+    },
+    {
+      "start": 10.883,
+      "end": 13.844,
+      "text": "US, gli Stati Uniti, e us, noi.",
+      "words": [
+        {
+          "text": "US,",
+          "start": 10.883,
+          "end": 11.244
+        },
+        {
+          "text": "gli",
+          "start": 11.624,
+          "end": 11.764
+        },
+        {
+          "text": "Stati",
+          "start": 11.784,
+          "end": 11.964
+        },
+        {
+          "text": "Uniti,",
+          "start": 12.004,
+          "end": 12.304
+        },
+        {
+          "text": "e",
+          "start": 12.684,
+          "end": 12.724
+        },
+        {
+          "text": "us,",
+          "start": 13.004,
+          "end": 13.204
+        },
+        {
+          "text": "noi.",
+          "start": 13.644,
+          "end": 13.844
+        }
+      ]
+    },
+    {
+      "start": 14.605,
+      "end": 17.626,
+      "text": "Per traduzione e analisi del sentimento è spesso un danno.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 14.605,
+          "end": 14.725
+        },
+        {
+          "text": "traduzione",
+          "start": 14.765,
+          "end": 15.425
+        },
+        {
+          "text": "e",
+          "start": 15.545,
+          "end": 15.585
+        },
+        {
+          "text": "analisi",
+          "start": 15.665,
+          "end": 16.105
+        },
+        {
+          "text": "del",
+          "start": 16.145,
+          "end": 16.265
+        },
+        {
+          "text": "sentimento",
+          "start": 16.325,
+          "end": 16.845
+        },
+        {
+          "text": "è",
+          "start": 16.905,
+          "end": 16.945
+        },
+        {
+          "text": "spesso",
+          "start": 16.985,
+          "end": 17.225
+        },
+        {
+          "text": "un",
+          "start": 17.245,
+          "end": 17.305
+        },
+        {
+          "text": "danno.",
+          "start": 17.325,
+          "end": 17.626
+        }
+      ]
+    },
+    {
+      "start": 18.466,
+      "end": 22.127,
+      "text": "La lemmatizzazione riporta ogni parola alla voce del dizionario:",
+      "words": [
+        {
+          "text": "La",
+          "start": 18.466,
+          "end": 18.546
+        },
+        {
+          "text": "lemmatizzazione",
+          "start": 18.626,
+          "end": 19.526
+        },
+        {
+          "text": "riporta",
+          "start": 19.746,
+          "end": 20.126
+        },
+        {
+          "text": "ogni",
+          "start": 20.206,
+          "end": 20.386
+        },
+        {
+          "text": "parola",
+          "start": 20.466,
+          "end": 20.827
+        },
+        {
+          "text": "alla",
+          "start": 20.927,
+          "end": 21.107
+        },
+        {
+          "text": "voce",
+          "start": 21.147,
+          "end": 21.367
+        },
+        {
+          "text": "del",
+          "start": 21.407,
+          "end": 21.507
+        },
+        {
+          "text": "dizionario:",
+          "start": 21.547,
+          "end": 22.127
+        }
+      ]
+    },
+    {
+      "start": 22.647,
+      "end": 24.768,
+      "text": "voglio e vuoi diventano volere.",
+      "words": [
+        {
+          "text": "voglio",
+          "start": 22.647,
+          "end": 23.067
+        },
+        {
+          "text": "e",
+          "start": 23.207,
+          "end": 23.247
+        },
+        {
+          "text": "vuoi",
+          "start": 23.347,
+          "end": 23.627
+        },
+        {
+          "text": "diventano",
+          "start": 23.747,
+          "end": 24.168
+        },
+        {
+          "text": "volere.",
+          "start": 24.408,
+          "end": 24.768
+        }
+      ]
+    },
+    {
+      "start": 25.428,
+      "end": 27.809,
+      "text": "È precisa, ma richiede un'analisi morfologica.",
+      "words": [
+        {
+          "text": "È",
+          "start": 25.428,
+          "end": 25.468
+        },
+        {
+          "text": "precisa,",
+          "start": 25.528,
+          "end": 26.008
+        },
+        {
+          "text": "ma",
+          "start": 26.208,
+          "end": 26.268
+        },
+        {
+          "text": "richiede",
+          "start": 26.308,
+          "end": 26.588
+        },
+        {
+          "text": "un'analisi",
+          "start": 26.648,
+          "end": 27.109
+        },
+        {
+          "text": "morfologica.",
+          "start": 27.149,
+          "end": 27.809
+        }
+      ]
+    },
+    {
+      "start": 28.789,
+      "end": 33.05,
+      "text": "Lo stemming è la versione sbrigativa: taglia i finali con una cascata di regole,",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 28.789,
+          "end": 28.869
+        },
+        {
+          "text": "stemming",
+          "start": 28.949,
+          "end": 29.489
+        },
+        {
+          "text": "è",
+          "start": 29.709,
+          "end": 29.749
+        },
+        {
+          "text": "la",
+          "start": 29.789,
+          "end": 29.849
+        },
+        {
+          "text": "versione",
+          "start": 29.869,
+          "end": 30.19
+        },
+        {
+          "text": "sbrigativa:",
+          "start": 30.23,
+          "end": 30.75
+        },
+        {
+          "text": "taglia",
+          "start": 31.15,
+          "end": 31.41
+        },
+        {
+          "text": "i",
+          "start": 31.45,
+          "end": 31.49
+        },
+        {
+          "text": "finali",
+          "start": 31.49,
+          "end": 31.85
+        },
+        {
+          "text": "con",
+          "start": 31.89,
+          "end": 32.01
+        },
+        {
+          "text": "una",
+          "start": 32.05,
+          "end": 32.17
+        },
+        {
+          "text": "cascata",
+          "start": 32.21,
+          "end": 32.57
+        },
+        {
+          "text": "di",
+          "start": 32.59,
+          "end": 32.65
+        },
+        {
+          "text": "regole,",
+          "start": 32.71,
+          "end": 33.05
+        }
+      ]
+    },
+    {
+      "start": 33.351,
+      "end": 35.531,
+      "text": "come fa Porter dal millenovecentottanta.",
+      "words": [
+        {
+          "text": "come",
+          "start": 33.351,
+          "end": 33.511
+        },
+        {
+          "text": "fa",
+          "start": 33.571,
+          "end": 33.631
+        },
+        {
+          "text": "Porter",
+          "start": 33.751,
+          "end": 34.151
+        },
+        {
+          "text": "dal",
+          "start": 34.231,
+          "end": 34.371
+        },
+        {
+          "text": "millenovecentottanta.",
+          "start": 34.431,
+          "end": 35.531
+        }
+      ]
+    },
+    {
+      "start": 36.111,
+      "end": 37.692,
+      "text": "Veloce, e grossolano.",
+      "words": [
+        {
+          "text": "Veloce,",
+          "start": 36.111,
+          "end": 36.511
+        },
+        {
+          "text": "e",
+          "start": 37.032,
+          "end": 37.072
+        },
+        {
+          "text": "grossolano.",
+          "start": 37.152,
+          "end": 37.692
+        }
+      ]
+    },
+    {
+      "start": 38.112,
+      "end": 42.473,
+      "text": "A volte taglia troppo: organization diventa organ, e si confonde con l'organo.",
+      "words": [
+        {
+          "text": "A",
+          "start": 38.112,
+          "end": 38.152
+        },
+        {
+          "text": "volte",
+          "start": 38.172,
+          "end": 38.392
+        },
+        {
+          "text": "taglia",
+          "start": 38.432,
+          "end": 38.672
+        },
+        {
+          "text": "troppo:",
+          "start": 38.712,
+          "end": 39.032
+        },
+        {
+          "text": "organization",
+          "start": 39.492,
+          "end": 40.213
+        },
+        {
+          "text": "diventa",
+          "start": 40.273,
+          "end": 40.593
+        },
+        {
+          "text": "organ,",
+          "start": 40.833,
+          "end": 41.153
+        },
+        {
+          "text": "e",
+          "start": 41.393,
+          "end": 41.433
+        },
+        {
+          "text": "si",
+          "start": 41.453,
+          "end": 41.533
+        },
+        {
+          "text": "confonde",
+          "start": 41.573,
+          "end": 41.913
+        },
+        {
+          "text": "con",
+          "start": 41.953,
+          "end": 42.053
+        },
+        {
+          "text": "l'organo.",
+          "start": 42.073,
+          "end": 42.473
+        }
+      ]
+    },
+    {
+      "start": 42.954,
+      "end": 46.575,
+      "text": "A volte troppo poco: Europe ed European restano estranei.",
+      "words": [
+        {
+          "text": "A",
+          "start": 42.954,
+          "end": 42.994
+        },
+        {
+          "text": "volte",
+          "start": 43.054,
+          "end": 43.274
+        },
+        {
+          "text": "troppo",
+          "start": 43.314,
+          "end": 43.534
+        },
+        {
+          "text": "poco:",
+          "start": 43.594,
+          "end": 43.834
+        },
+        {
+          "text": "Europe",
+          "start": 44.254,
+          "end": 44.674
+        },
+        {
+          "text": "ed",
+          "start": 44.834,
+          "end": 44.954
+        },
+        {
+          "text": "European",
+          "start": 45.054,
+          "end": 45.594
+        },
+        {
+          "text": "restano",
+          "start": 45.814,
+          "end": 46.115
+        },
+        {
+          "text": "estranei.",
+          "start": 46.155,
+          "end": 46.575
+        }
+      ]
+    },
+    {
+      "start": 47.255,
+      "end": 50.136,
+      "text": "Per un motore di ricerca va bene, per un'analisi linguistica no.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 47.255,
+          "end": 47.355
+        },
+        {
+          "text": "un",
+          "start": 47.395,
+          "end": 47.455
+        },
+        {
+          "text": "motore",
+          "start": 47.475,
+          "end": 47.735
+        },
+        {
+          "text": "di",
+          "start": 47.775,
+          "end": 47.815
+        },
+        {
+          "text": "ricerca",
+          "start": 47.855,
+          "end": 48.195
+        },
+        {
+          "text": "va",
+          "start": 48.235,
+          "end": 48.295
+        },
+        {
+          "text": "bene,",
+          "start": 48.355,
+          "end": 48.615
+        },
+        {
+          "text": "per",
+          "start": 48.815,
+          "end": 48.935
+        },
+        {
+          "text": "un'analisi",
+          "start": 48.975,
+          "end": 49.456
+        },
+        {
+          "text": "linguistica",
+          "start": 49.496,
+          "end": 49.996
+        },
+        {
+          "text": "no.",
+          "start": 50.056,
+          "end": 50.136
+        }
+      ]
+    },
+    {
+      "start": 51.096,
+      "end": 52.376,
+      "text": "Porta con te tre cose.",
+      "words": [
+        {
+          "text": "Porta",
+          "start": 51.096,
+          "end": 51.396
+        },
+        {
+          "text": "con",
+          "start": 51.456,
+          "end": 51.596
+        },
+        {
+          "text": "te",
+          "start": 51.636,
+          "end": 51.736
+        },
+        {
+          "text": "tre",
+          "start": 51.876,
+          "end": 52.016
+        },
+        {
+          "text": "cose.",
+          "start": 52.096,
+          "end": 52.376
+        }
+      ]
+    },
+    {
+      "start": 53.077,
+      "end": 54.757,
+      "text": "L'ordine di precedenza degli operatori.",
+      "words": [
+        {
+          "text": "L'ordine",
+          "start": 53.077,
+          "end": 53.457
+        },
+        {
+          "text": "di",
+          "start": 53.497,
+          "end": 53.557
+        },
+        {
+          "text": "precedenza",
+          "start": 53.577,
+          "end": 54.057
+        },
+        {
+          "text": "degli",
+          "start": 54.097,
+          "end": 54.257
+        },
+        {
+          "text": "operatori.",
+          "start": 54.277,
+          "end": 54.757
+        }
+      ]
+    },
+    {
+      "start": 55.337,
+      "end": 57.098,
+      "text": "La golosità dei contatori.",
+      "words": [
+        {
+          "text": "La",
+          "start": 55.337,
+          "end": 55.417
+        },
+        {
+          "text": "golosità",
+          "start": 55.477,
+          "end": 55.998
+        },
+        {
+          "text": "dei",
+          "start": 56.298,
+          "end": 56.458
+        },
+        {
+          "text": "contatori.",
+          "start": 56.498,
+          "end": 57.098
+        }
+      ]
+    },
+    {
+      "start": 57.658,
+      "end": 61.079,
+      "text": "E il fatto che sotto ogni tokenizer moderno, prima di BPE,",
+      "words": [
+        {
+          "text": "E",
+          "start": 57.658,
+          "end": 57.698
+        },
+        {
+          "text": "il",
+          "start": 57.738,
+          "end": 57.778
+        },
+        {
+          "text": "fatto",
+          "start": 57.818,
+          "end": 58.018
+        },
+        {
+          "text": "che",
+          "start": 58.078,
+          "end": 58.158
+        },
+        {
+          "text": "sotto",
+          "start": 58.298,
+          "end": 58.618
+        },
+        {
+          "text": "ogni",
+          "start": 58.718,
+          "end": 58.919
+        },
+        {
+          "text": "tokenizer",
+          "start": 58.979,
+          "end": 59.539
+        },
+        {
+          "text": "moderno,",
+          "start": 59.599,
+          "end": 60.099
+        },
+        {
+          "text": "prima",
+          "start": 60.259,
+          "end": 60.479
+        },
+        {
+          "text": "di",
+          "start": 60.519,
+          "end": 60.599
+        },
+        {
+          "text": "BPE,",
+          "start": 60.679,
+          "end": 61.079
+        }
+      ]
+    },
+    {
+      "start": 61.479,
+      "end": 63.52,
+      "text": "c'è ancora una espressione regolare.",
+      "words": [
+        {
+          "text": "c'è",
+          "start": 61.479,
+          "end": 61.599
+        },
+        {
+          "text": "ancora",
+          "start": 61.659,
+          "end": 62.1
+        },
+        {
+          "text": "una",
+          "start": 62.32,
+          "end": 62.46
+        },
+        {
+          "text": "espressione",
+          "start": 62.52,
+          "end": 63.1
+        },
+        {
+          "text": "regolare.",
+          "start": 63.14,
+          "end": 63.52
+        }
+      ]
+    }
+  ]
+}

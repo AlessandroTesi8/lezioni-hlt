@@ -1,0 +1,786 @@
+{
+  "duration": 50.396,
+  "segments": [
+    {
+      "start": 0.929,
+      "end": 4.93,
+      "text": "Per addestrare serve il gradiente di ogni peso, anche di quelli sepolti in fondo.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 0.929,
+          "end": 1.049
+        },
+        {
+          "text": "addestrare",
+          "start": 1.069,
+          "end": 1.569
+        },
+        {
+          "text": "serve",
+          "start": 1.709,
+          "end": 1.949
+        },
+        {
+          "text": "il",
+          "start": 1.989,
+          "end": 2.049
+        },
+        {
+          "text": "gradiente",
+          "start": 2.069,
+          "end": 2.529
+        },
+        {
+          "text": "di",
+          "start": 2.569,
+          "end": 2.609
+        },
+        {
+          "text": "ogni",
+          "start": 2.669,
+          "end": 2.809
+        },
+        {
+          "text": "peso,",
+          "start": 2.849,
+          "end": 3.089
+        },
+        {
+          "text": "anche",
+          "start": 3.59,
+          "end": 3.77
+        },
+        {
+          "text": "di",
+          "start": 3.79,
+          "end": 3.85
+        },
+        {
+          "text": "quelli",
+          "start": 3.87,
+          "end": 4.09
+        },
+        {
+          "text": "sepolti",
+          "start": 4.13,
+          "end": 4.47
+        },
+        {
+          "text": "in",
+          "start": 4.51,
+          "end": 4.57
+        },
+        {
+          "text": "fondo.",
+          "start": 4.63,
+          "end": 4.93
+        }
+      ]
+    },
+    {
+      "start": 5.79,
+      "end": 6.99,
+      "text": "Prendiamo una funzione piccola.",
+      "words": [
+        {
+          "text": "Prendiamo",
+          "start": 5.79,
+          "end": 6.11
+        },
+        {
+          "text": "una",
+          "start": 6.19,
+          "end": 6.29
+        },
+        {
+          "text": "funzione",
+          "start": 6.33,
+          "end": 6.65
+        },
+        {
+          "text": "piccola.",
+          "start": 6.67,
+          "end": 6.99
+        }
+      ]
+    },
+    {
+      "start": 7.75,
+      "end": 10.69,
+      "text": "L uguale c, per a più due b.",
+      "words": [
+        {
+          "text": "L",
+          "start": 7.75,
+          "end": 7.79
+        },
+        {
+          "text": "uguale",
+          "start": 8.27,
+          "end": 8.57
+        },
+        {
+          "text": "c,",
+          "start": 8.89,
+          "end": 8.93
+        },
+        {
+          "text": "per",
+          "start": 9.57,
+          "end": 9.77
+        },
+        {
+          "text": "a",
+          "start": 10.03,
+          "end": 10.07
+        },
+        {
+          "text": "più",
+          "start": 10.33,
+          "end": 10.43
+        },
+        {
+          "text": "due",
+          "start": 10.49,
+          "end": 10.61
+        },
+        {
+          "text": "b.",
+          "start": 10.65,
+          "end": 10.69
+        }
+      ]
+    },
+    {
+      "start": 11.791,
+      "end": 15.251,
+      "text": "La spezzi in operazioni elementari, e calcoli da sinistra a destra:",
+      "words": [
+        {
+          "text": "La",
+          "start": 11.791,
+          "end": 11.851
+        },
+        {
+          "text": "spezzi",
+          "start": 11.871,
+          "end": 12.111
+        },
+        {
+          "text": "in",
+          "start": 12.131,
+          "end": 12.231
+        },
+        {
+          "text": "operazioni",
+          "start": 12.271,
+          "end": 12.671
+        },
+        {
+          "text": "elementari,",
+          "start": 12.711,
+          "end": 13.251
+        },
+        {
+          "text": "e",
+          "start": 13.651,
+          "end": 13.691
+        },
+        {
+          "text": "calcoli",
+          "start": 13.731,
+          "end": 14.071
+        },
+        {
+          "text": "da",
+          "start": 14.111,
+          "end": 14.171
+        },
+        {
+          "text": "sinistra",
+          "start": 14.251,
+          "end": 14.691
+        },
+        {
+          "text": "a",
+          "start": 14.831,
+          "end": 14.871
+        },
+        {
+          "text": "destra:",
+          "start": 14.931,
+          "end": 15.251
+        }
+      ]
+    },
+    {
+      "start": 15.871,
+      "end": 18.031,
+      "text": "due, cinque, meno dieci.",
+      "words": [
+        {
+          "text": "due,",
+          "start": 15.871,
+          "end": 16.171
+        },
+        {
+          "text": "cinque,",
+          "start": 16.711,
+          "end": 17.131
+        },
+        {
+          "text": "meno",
+          "start": 17.571,
+          "end": 17.711
+        },
+        {
+          "text": "dieci.",
+          "start": 17.751,
+          "end": 18.031
+        }
+      ]
+    },
+    {
+      "start": 18.672,
+      "end": 19.492,
+      "text": "È il passo in avanti.",
+      "words": [
+        {
+          "text": "È",
+          "start": 18.672,
+          "end": 18.712
+        },
+        {
+          "text": "il",
+          "start": 18.752,
+          "end": 18.832
+        },
+        {
+          "text": "passo",
+          "start": 18.872,
+          "end": 19.072
+        },
+        {
+          "text": "in",
+          "start": 19.092,
+          "end": 19.152
+        },
+        {
+          "text": "avanti.",
+          "start": 19.172,
+          "end": 19.492
+        }
+      ]
+    },
+    {
+      "start": 20.292,
+      "end": 23.332,
+      "text": "Poi torni indietro, e a ogni nodo fai sempre la stessa cosa.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 20.292,
+          "end": 20.432
+        },
+        {
+          "text": "torni",
+          "start": 20.452,
+          "end": 20.672
+        },
+        {
+          "text": "indietro,",
+          "start": 20.712,
+          "end": 21.132
+        },
+        {
+          "text": "e",
+          "start": 21.312,
+          "end": 21.352
+        },
+        {
+          "text": "a",
+          "start": 21.392,
+          "end": 21.432
+        },
+        {
+          "text": "ogni",
+          "start": 21.472,
+          "end": 21.652
+        },
+        {
+          "text": "nodo",
+          "start": 21.712,
+          "end": 21.952
+        },
+        {
+          "text": "fai",
+          "start": 22.012,
+          "end": 22.152
+        },
+        {
+          "text": "sempre",
+          "start": 22.272,
+          "end": 22.652
+        },
+        {
+          "text": "la",
+          "start": 22.712,
+          "end": 22.772
+        },
+        {
+          "text": "stessa",
+          "start": 22.792,
+          "end": 23.052
+        },
+        {
+          "text": "cosa.",
+          "start": 23.092,
+          "end": 23.332
+        }
+      ]
+    },
+    {
+      "start": 23.792,
+      "end": 25.432,
+      "text": "Prendi il gradiente che arriva da destra,",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 23.792,
+          "end": 24.032
+        },
+        {
+          "text": "il",
+          "start": 24.072,
+          "end": 24.132
+        },
+        {
+          "text": "gradiente",
+          "start": 24.152,
+          "end": 24.572
+        },
+        {
+          "text": "che",
+          "start": 24.592,
+          "end": 24.672
+        },
+        {
+          "text": "arriva",
+          "start": 24.692,
+          "end": 24.912
+        },
+        {
+          "text": "da",
+          "start": 24.972,
+          "end": 25.012
+        },
+        {
+          "text": "destra,",
+          "start": 25.072,
+          "end": 25.432
+        }
+      ]
+    },
+    {
+      "start": 26.033,
+      "end": 28.873,
+      "text": "moltiplica per la tua derivata locale, passalo a sinistra.",
+      "words": [
+        {
+          "text": "moltiplica",
+          "start": 26.033,
+          "end": 26.533
+        },
+        {
+          "text": "per",
+          "start": 26.573,
+          "end": 26.693
+        },
+        {
+          "text": "la",
+          "start": 26.733,
+          "end": 26.793
+        },
+        {
+          "text": "tua",
+          "start": 26.833,
+          "end": 26.953
+        },
+        {
+          "text": "derivata",
+          "start": 26.973,
+          "end": 27.293
+        },
+        {
+          "text": "locale,",
+          "start": 27.333,
+          "end": 27.693
+        },
+        {
+          "text": "passalo",
+          "start": 28.093,
+          "end": 28.413
+        },
+        {
+          "text": "a",
+          "start": 28.413,
+          "end": 28.453
+        },
+        {
+          "text": "sinistra.",
+          "start": 28.493,
+          "end": 28.873
+        }
+      ]
+    },
+    {
+      "start": 29.753,
+      "end": 32.493,
+      "text": "Il prodotto: la derivata rispetto a uno è l'altro.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 29.753,
+          "end": 29.833
+        },
+        {
+          "text": "prodotto:",
+          "start": 29.873,
+          "end": 30.333
+        },
+        {
+          "text": "la",
+          "start": 30.753,
+          "end": 30.813
+        },
+        {
+          "text": "derivata",
+          "start": 30.853,
+          "end": 31.193
+        },
+        {
+          "text": "rispetto",
+          "start": 31.233,
+          "end": 31.553
+        },
+        {
+          "text": "a",
+          "start": 31.593,
+          "end": 31.633
+        },
+        {
+          "text": "uno",
+          "start": 31.713,
+          "end": 31.853
+        },
+        {
+          "text": "è",
+          "start": 32.033,
+          "end": 32.073
+        },
+        {
+          "text": "l'altro.",
+          "start": 32.133,
+          "end": 32.493
+        }
+      ]
+    },
+    {
+      "start": 33.133,
+      "end": 34.114,
+      "text": "Meno due, e cinque.",
+      "words": [
+        {
+          "text": "Meno",
+          "start": 33.133,
+          "end": 33.293
+        },
+        {
+          "text": "due,",
+          "start": 33.333,
+          "end": 33.474
+        },
+        {
+          "text": "e",
+          "start": 33.754,
+          "end": 33.794
+        },
+        {
+          "text": "cinque.",
+          "start": 33.834,
+          "end": 34.114
+        }
+      ]
+    },
+    {
+      "start": 34.914,
+      "end": 37.994,
+      "text": "La somma ha derivata uno: lascia passare tutto, uguale,",
+      "words": [
+        {
+          "text": "La",
+          "start": 34.914,
+          "end": 34.954
+        },
+        {
+          "text": "somma",
+          "start": 34.994,
+          "end": 35.234
+        },
+        {
+          "text": "ha",
+          "start": 35.314,
+          "end": 35.354
+        },
+        {
+          "text": "derivata",
+          "start": 35.414,
+          "end": 35.754
+        },
+        {
+          "text": "uno:",
+          "start": 35.834,
+          "end": 35.974
+        },
+        {
+          "text": "lascia",
+          "start": 36.374,
+          "end": 36.554
+        },
+        {
+          "text": "passare",
+          "start": 36.594,
+          "end": 36.874
+        },
+        {
+          "text": "tutto,",
+          "start": 36.974,
+          "end": 37.334
+        },
+        {
+          "text": "uguale,",
+          "start": 37.654,
+          "end": 37.994
+        }
+      ]
+    },
+    {
+      "start": 38.094,
+      "end": 38.534,
+      "text": "ai due rami.",
+      "words": [
+        {
+          "text": "ai",
+          "start": 38.094,
+          "end": 38.174
+        },
+        {
+          "text": "due",
+          "start": 38.194,
+          "end": 38.314
+        },
+        {
+          "text": "rami.",
+          "start": 38.334,
+          "end": 38.534
+        }
+      ]
+    },
+    {
+      "start": 39.334,
+      "end": 40.534,
+      "text": "Il due volte b raddoppia:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 39.334,
+          "end": 39.414
+        },
+        {
+          "text": "due",
+          "start": 39.474,
+          "end": 39.594
+        },
+        {
+          "text": "volte",
+          "start": 39.634,
+          "end": 39.854
+        },
+        {
+          "text": "b",
+          "start": 39.894,
+          "end": 39.934
+        },
+        {
+          "text": "raddoppia:",
+          "start": 40.154,
+          "end": 40.534
+        }
+      ]
+    },
+    {
+      "start": 41.155,
+      "end": 41.635,
+      "text": "meno quattro.",
+      "words": [
+        {
+          "text": "meno",
+          "start": 41.155,
+          "end": 41.315
+        },
+        {
+          "text": "quattro.",
+          "start": 41.355,
+          "end": 41.635
+        }
+      ]
+    },
+    {
+      "start": 42.295,
+      "end": 44.275,
+      "text": "Nessun nodo deve conoscere tutto il grafo.",
+      "words": [
+        {
+          "text": "Nessun",
+          "start": 42.295,
+          "end": 42.595
+        },
+        {
+          "text": "nodo",
+          "start": 42.655,
+          "end": 42.895
+        },
+        {
+          "text": "deve",
+          "start": 42.935,
+          "end": 43.095
+        },
+        {
+          "text": "conoscere",
+          "start": 43.135,
+          "end": 43.535
+        },
+        {
+          "text": "tutto",
+          "start": 43.615,
+          "end": 43.855
+        },
+        {
+          "text": "il",
+          "start": 43.895,
+          "end": 43.935
+        },
+        {
+          "text": "grafo.",
+          "start": 43.975,
+          "end": 44.275
+        }
+      ]
+    },
+    {
+      "start": 44.635,
+      "end": 47.115,
+      "text": "Gli bastano ciò che arriva da destra e la sua operazione.",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 44.635,
+          "end": 44.755
+        },
+        {
+          "text": "bastano",
+          "start": 44.795,
+          "end": 45.075
+        },
+        {
+          "text": "ciò",
+          "start": 45.135,
+          "end": 45.235
+        },
+        {
+          "text": "che",
+          "start": 45.275,
+          "end": 45.355
+        },
+        {
+          "text": "arriva",
+          "start": 45.375,
+          "end": 45.615
+        },
+        {
+          "text": "da",
+          "start": 45.655,
+          "end": 45.715
+        },
+        {
+          "text": "destra",
+          "start": 45.755,
+          "end": 46.115
+        },
+        {
+          "text": "e",
+          "start": 46.295,
+          "end": 46.335
+        },
+        {
+          "text": "la",
+          "start": 46.395,
+          "end": 46.435
+        },
+        {
+          "text": "sua",
+          "start": 46.475,
+          "end": 46.575
+        },
+        {
+          "text": "operazione.",
+          "start": 46.595,
+          "end": 47.115
+        }
+      ]
+    },
+    {
+      "start": 47.775,
+      "end": 49.896,
+      "text": "Per questo funziona con miliardi di parametri.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 47.775,
+          "end": 47.895
+        },
+        {
+          "text": "questo",
+          "start": 47.915,
+          "end": 48.135
+        },
+        {
+          "text": "funziona",
+          "start": 48.195,
+          "end": 48.556
+        },
+        {
+          "text": "con",
+          "start": 48.596,
+          "end": 48.736
+        },
+        {
+          "text": "miliardi",
+          "start": 48.776,
+          "end": 49.276
+        },
+        {
+          "text": "di",
+          "start": 49.336,
+          "end": 49.396
+        },
+        {
+          "text": "parametri.",
+          "start": 49.416,
+          "end": 49.896
+        }
+      ]
+    }
+  ]
+}

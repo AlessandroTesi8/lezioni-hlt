@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>State space models</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>State space models</h1><p>Lezioni 25 e 26 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Discretizzare: ZOH contro Eulero</h2>
+<p class="lead">h′ = −a·h + x, con x = 0 e h(0) = 1. Curva grigia: la soluzione esatta.</p>
+<label class="ctl"><span class="n">velocità di decadimento a</span><input type="range" id="da" min="0.1" max="3" step="0.1" value="1"><output id="dao"></output></label>
+<label class="ctl"><span class="n">passo Δ</span><input type="range" id="dd" min="0.05" max="3" step="0.05" value="0.7"><output id="ddo"></output></label>
+<canvas id="dc" width="560" height="230"></canvas>
+<div class="calc" id="do_"></div>
+</section>
+<section class="card">
+<h2>2 · Ricorrenza e convoluzione: stesso risultato</h2>
+<p class="lead">Scrivi l'ingresso. L'uscita si calcola nei due modi.</p>
+<label class="ctl"><span class="n">ingresso x</span><input type="text" id="kx" value="1 0 2 0 0 -1 0 0"><output></output></label>
+<label class="ctl"><span class="n">a</span><input type="range" id="ka" min="0.1" max="3" step="0.1" value="1"><output id="kao"></output></label>
+<label class="ctl"><span class="n">Δ</span><input type="range" id="kd" min="0.05" max="3" step="0.05" value="0.7"><output id="kdo"></output></label>
+<table id="kt"></table>
+<div class="calc" id="ko"></div>
+</section>
+<section class="card">
+<h2>3 · Selezione: un Δ per ogni parola</h2>
+<p class="lead">Δ piccolo: ignora la parola. Δ grande: azzera e scrivi. Le barre dicono di che cosa è fatto lo stato finale.</p>
+<div id="sl"></div>
+<div class="btns"><button id="s1">Tutti uguali (S4)</button><button id="s2">Salta i riempitivi (Mamba)</button></div>
+<div class="row"><div class="col" id="sb"></div><div class="col"><div class="calc" id="so"></div></div></div>
+</section>
+<section class="card">
+<h2>4 · Scrivere due volte la stessa chiave</h2>
+<p class="lead">Memoria a matrice S. Chiave A: prima valore 3, poi 5. Chiave B: valore 2.</p>
+<label class="ctl"><span class="n">angolo fra le chiavi A e B</span><input type="range" id="qa" min="0" max="90" step="5" value="90"><output id="qao"></output></label>
+<label class="ctl"><span class="n">decadimento α</span><input type="range" id="ql" min="0" max="1" step="0.05" value="0.5"><output id="qlo"></output></label>
+<table id="qt"></table>
+<div class="calc" id="qo"></div>
+</section>
+</main>
+<script>
+on("da dd", () => {
+  const a = val("da"), D = val("dd"), T = 8, n = Math.floor(T / D), ex = Array.from({ length: 161 }, (_, i) => [(i * T) / 160, Math.exp((-a * i * T) / 160)]), E = 1 - a * D, z = Math.exp(-a * D), c = (x) => Math.max(-3, Math.min(3, x));
+  plot($("#dc"), [{ pts: ex, color: "#999" }, { pts: Array.from({ length: n + 1 }, (_, k) => [k * D, z ** k]), color: "#2a6fdb" }, { pts: Array.from({ length: n + 1 }, (_, k) => [k * D, c(E ** k)]), color: "#c24f1c" }], [0, T, -3, 3], { xl: "tempo (blu: ZOH, arancio: Eulero)", yl: "h" });
+  $("#do_").innerHTML = `ZOH: Ā = e^(−aΔ) = <b>${f2(z, 3)}</b>   B̄ = (1 − Ā)/a = ${f2((1 - z) / a, 3)}   sempre stabile\nEulero: Ā = 1 − aΔ = <b>${f2(E, 3)}</b>   ${Math.abs(E) < 1 ? (E < 0 ? "stabile, ma oscilla" : "stabile") : "INSTABILE: |Ā| ≥ 1"}\nmemoria a metà dopo ${f2(Math.log(2) / (a * D), 1)} passi`;
+});
+on("kx ka kd", () => {
+  const x = $("#kx").value.trim().split(/[\s,]+/).map(Number).filter(Number.isFinite).slice(0, 12), a = val("ka"), D = val("kd"), A = Math.exp(-a * D), B = (1 - A) / a, K = x.map((_, k) => A ** k * B); let h = 0;
+  const r = x.map((v) => (h = A * h + B * v)), c = x.map((_, t) => { let s = 0; for (let k = 0; k <= t; k++) s += K[k] * x[t - k]; return s; });
+  table($("#kt"), ["t", ...x.map((_, i) => i)], [["x", ...x], ["filtro K", ...K.map((v) => f2(v, 3))], ["ricorrenza", ...r.map((v) => f2(v, 3))], ["convoluzione", ...c.map((v) => f2(v, 3))]]);
+  $("#ko").innerHTML = `Ā = ${f2(A, 3)}, B̄ = ${f2(B, 3)}, C = 1.  K_k = C·Ā^k·B̄\ndifferenza massima fra i due modi: ${x.length ? Math.max(...r.map((v, i) => Math.abs(v - c[i]))).toExponential(1) : "—"}`;
+});
+const W = ["the", "um", "cat", "uh", "sat"], S0 = [0.7, 0.7, 0.7, 0.7, 0.7], S1 = [0.3, 0, 1.6, 0, 0.9];
+$("#sl").innerHTML = W.map((w, i) => `<label class="ctl"><span class="n">Δ di «${w}»</span><input type="range" id="sd${i}" min="0" max="4" step="0.05" value="${S0[i]}"><output id="sd${i}o"></output></label>`).join("");
+const sdr = () => {
+  const D = W.map((_, i) => val("sd" + i)), w = W.map(() => 0), L = []; D.forEach((d, i) => { const k = Math.exp(-d); for (let j = 0; j < i; j++) w[j] *= k; w[i] = 1 - k; L.push(`${W[i]}: conserva ${f2(k)}, scrive ${f2(1 - k)}`); });
+  bars($("#sb"), W.map((x, i) => [x, w[i], i % 2 ? "#999" : "var(--acc)"])); $("#so").textContent = L.join("\n") + "\n\nA = −1, B = 1: conserva e^(−Δ), scrive 1 − e^(−Δ)";
+};
+on(W.map((_, i) => "sd" + i).join(" "), sdr);
+const st = (v) => { v.forEach((x, i) => { const e = $("#sd" + i); e.value = x; e.dispatchEvent(new Event("input")); }); }; $("#s1").onclick = () => st(S0); $("#s2").onclick = () => st(S1);
+on("qa ql", () => {
+  const t = (val("qa") * Math.PI) / 180, A = [1, 0], B = [Math.cos(t), Math.sin(t)], al = val("ql"), dot = (a, b) => a[0] * b[0] + a[1] * b[1], W = [[A, 3], [B, 2], [A, 5]];
+  const run = (f) => W.reduce((S, [k, v]) => f(S, k, v), [0, 0]), add = (S, k, v) => S.map((s, i) => s + k[i] * v), dec = (S, k, v) => S.map((s, i) => al * s + k[i] * v), del = (S, k, v) => { const e = v - dot(S, k); return S.map((s, i) => s + k[i] * e); };
+  table($("#qt"), ["regola", "leggo A (vorrei 5)", "leggo B (vorrei 2)"], [["somma: attention lineare", add], ["decadimento: Mamba-2", dec], ["regola delta, β = 1", del]].map(([n, f]) => { const S = run(f); return [n, f2(dot(S, A)), f2(dot(S, B))]; }));
+  $("#qo").textContent = `ordine delle scritture: A→3, B→2, A→5\nA·B = ${f2(dot(A, B))}. Chiavi non ortogonali: i valori si sporcano a vicenda.`;
+});
+</script>
+</body></html>

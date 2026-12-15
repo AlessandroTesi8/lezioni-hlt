@@ -1,0 +1,851 @@
+{
+  "duration": 57.13,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 2.42,
+      "text": "A un modello linguistico puoi chiedere due cose.",
+      "words": [
+        {
+          "text": "A",
+          "start": 0.08,
+          "end": 0.12
+        },
+        {
+          "text": "un",
+          "start": 0.14,
+          "end": 0.2
+        },
+        {
+          "text": "modello",
+          "start": 0.24,
+          "end": 0.58
+        },
+        {
+          "text": "linguistico",
+          "start": 0.62,
+          "end": 1.24
+        },
+        {
+          "text": "puoi",
+          "start": 1.4,
+          "end": 1.54
+        },
+        {
+          "text": "chiedere",
+          "start": 1.58,
+          "end": 1.9
+        },
+        {
+          "text": "due",
+          "start": 1.96,
+          "end": 2.1
+        },
+        {
+          "text": "cose.",
+          "start": 2.14,
+          "end": 2.42
+        }
+      ]
+    },
+    {
+      "start": 2.981,
+      "end": 6.161,
+      "text": "Quanto è probabile che dopo questo contesto venga blue?",
+      "words": [
+        {
+          "text": "Quanto",
+          "start": 2.981,
+          "end": 3.221
+        },
+        {
+          "text": "è",
+          "start": 3.261,
+          "end": 3.301
+        },
+        {
+          "text": "probabile",
+          "start": 3.301,
+          "end": 3.841
+        },
+        {
+          "text": "che",
+          "start": 4.001,
+          "end": 4.081
+        },
+        {
+          "text": "dopo",
+          "start": 4.141,
+          "end": 4.341
+        },
+        {
+          "text": "questo",
+          "start": 4.421,
+          "end": 4.721
+        },
+        {
+          "text": "contesto",
+          "start": 4.761,
+          "end": 5.301
+        },
+        {
+          "text": "venga",
+          "start": 5.381,
+          "end": 5.641
+        },
+        {
+          "text": "blue?",
+          "start": 5.861,
+          "end": 6.161
+        }
+      ]
+    },
+    {
+      "start": 6.881,
+      "end": 9.262,
+      "text": "Oppure: quanto è probabile questa frase intera?",
+      "words": [
+        {
+          "text": "Oppure:",
+          "start": 6.881,
+          "end": 7.201
+        },
+        {
+          "text": "quanto",
+          "start": 7.681,
+          "end": 7.881
+        },
+        {
+          "text": "è",
+          "start": 7.901,
+          "end": 7.941
+        },
+        {
+          "text": "probabile",
+          "start": 7.961,
+          "end": 8.361
+        },
+        {
+          "text": "questa",
+          "start": 8.422,
+          "end": 8.642
+        },
+        {
+          "text": "frase",
+          "start": 8.662,
+          "end": 8.882
+        },
+        {
+          "text": "intera?",
+          "start": 8.942,
+          "end": 9.262
+        }
+      ]
+    },
+    {
+      "start": 10.122,
+      "end": 12.142,
+      "text": "Sembrano due domande diverse, ma sono la stessa.",
+      "words": [
+        {
+          "text": "Sembrano",
+          "start": 10.122,
+          "end": 10.502
+        },
+        {
+          "text": "due",
+          "start": 10.562,
+          "end": 10.682
+        },
+        {
+          "text": "domande",
+          "start": 10.702,
+          "end": 10.982
+        },
+        {
+          "text": "diverse,",
+          "start": 11.022,
+          "end": 11.342
+        },
+        {
+          "text": "ma",
+          "start": 11.382,
+          "end": 11.422
+        },
+        {
+          "text": "sono",
+          "start": 11.482,
+          "end": 11.642
+        },
+        {
+          "text": "la",
+          "start": 11.682,
+          "end": 11.742
+        },
+        {
+          "text": "stessa.",
+          "start": 11.782,
+          "end": 12.142
+        }
+      ]
+    },
+    {
+      "start": 12.982,
+      "end": 17.283,
+      "text": "La regola della catena dice che la probabilità di una sequenza è il prodotto delle",
+      "words": [
+        {
+          "text": "La",
+          "start": 12.982,
+          "end": 13.062
+        },
+        {
+          "text": "regola",
+          "start": 13.102,
+          "end": 13.342
+        },
+        {
+          "text": "della",
+          "start": 13.382,
+          "end": 13.562
+        },
+        {
+          "text": "catena",
+          "start": 13.582,
+          "end": 13.962
+        },
+        {
+          "text": "dice",
+          "start": 14.203,
+          "end": 14.423
+        },
+        {
+          "text": "che",
+          "start": 14.463,
+          "end": 14.543
+        },
+        {
+          "text": "la",
+          "start": 14.603,
+          "end": 14.683
+        },
+        {
+          "text": "probabilità",
+          "start": 14.743,
+          "end": 15.323
+        },
+        {
+          "text": "di",
+          "start": 15.383,
+          "end": 15.443
+        },
+        {
+          "text": "una",
+          "start": 15.463,
+          "end": 15.563
+        },
+        {
+          "text": "sequenza",
+          "start": 15.623,
+          "end": 16.163
+        },
+        {
+          "text": "è",
+          "start": 16.383,
+          "end": 16.423
+        },
+        {
+          "text": "il",
+          "start": 16.503,
+          "end": 16.563
+        },
+        {
+          "text": "prodotto",
+          "start": 16.603,
+          "end": 17.043
+        },
+        {
+          "text": "delle",
+          "start": 17.083,
+          "end": 17.283
+        }
+      ]
+    },
+    {
+      "start": 17.323,
+      "end": 20.404,
+      "text": "probabilità di ogni parola, dato tutto ciò che la precede.",
+      "words": [
+        {
+          "text": "probabilità",
+          "start": 17.323,
+          "end": 17.903
+        },
+        {
+          "text": "di",
+          "start": 18.003,
+          "end": 18.063
+        },
+        {
+          "text": "ogni",
+          "start": 18.143,
+          "end": 18.343
+        },
+        {
+          "text": "parola,",
+          "start": 18.403,
+          "end": 18.803
+        },
+        {
+          "text": "dato",
+          "start": 19.063,
+          "end": 19.263
+        },
+        {
+          "text": "tutto",
+          "start": 19.363,
+          "end": 19.624
+        },
+        {
+          "text": "ciò",
+          "start": 19.684,
+          "end": 19.784
+        },
+        {
+          "text": "che",
+          "start": 19.824,
+          "end": 19.904
+        },
+        {
+          "text": "la",
+          "start": 19.924,
+          "end": 19.984
+        },
+        {
+          "text": "precede.",
+          "start": 20.024,
+          "end": 20.404
+        }
+      ]
+    },
+    {
+      "start": 21.004,
+      "end": 22.964,
+      "text": "Non è un'approssimazione: è esatta.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 21.004,
+          "end": 21.124
+        },
+        {
+          "text": "è",
+          "start": 21.164,
+          "end": 21.204
+        },
+        {
+          "text": "un'approssimazione:",
+          "start": 21.244,
+          "end": 22.044
+        },
+        {
+          "text": "è",
+          "start": 22.364,
+          "end": 22.404
+        },
+        {
+          "text": "esatta.",
+          "start": 22.484,
+          "end": 22.964
+        }
+      ]
+    },
+    {
+      "start": 23.684,
+      "end": 26.565,
+      "text": "Se sai rispondere alla prima domanda, sai rispondere anche alla seconda.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 23.684,
+          "end": 23.744
+        },
+        {
+          "text": "sai",
+          "start": 23.824,
+          "end": 23.964
+        },
+        {
+          "text": "rispondere",
+          "start": 24.004,
+          "end": 24.444
+        },
+        {
+          "text": "alla",
+          "start": 24.464,
+          "end": 24.584
+        },
+        {
+          "text": "prima",
+          "start": 24.604,
+          "end": 24.784
+        },
+        {
+          "text": "domanda,",
+          "start": 24.824,
+          "end": 25.144
+        },
+        {
+          "text": "sai",
+          "start": 25.245,
+          "end": 25.365
+        },
+        {
+          "text": "rispondere",
+          "start": 25.385,
+          "end": 25.805
+        },
+        {
+          "text": "anche",
+          "start": 25.845,
+          "end": 26.005
+        },
+        {
+          "text": "alla",
+          "start": 26.025,
+          "end": 26.145
+        },
+        {
+          "text": "seconda.",
+          "start": 26.185,
+          "end": 26.565
+        }
+      ]
+    },
+    {
+      "start": 27.585,
+      "end": 29.445,
+      "text": "A che serve la probabilità di una frase?",
+      "words": [
+        {
+          "text": "A",
+          "start": 27.585,
+          "end": 27.625
+        },
+        {
+          "text": "che",
+          "start": 27.685,
+          "end": 27.765
+        },
+        {
+          "text": "serve",
+          "start": 27.865,
+          "end": 28.185
+        },
+        {
+          "text": "la",
+          "start": 28.265,
+          "end": 28.325
+        },
+        {
+          "text": "probabilità",
+          "start": 28.385,
+          "end": 28.885
+        },
+        {
+          "text": "di",
+          "start": 28.925,
+          "end": 28.985
+        },
+        {
+          "text": "una",
+          "start": 29.005,
+          "end": 29.085
+        },
+        {
+          "text": "frase?",
+          "start": 29.125,
+          "end": 29.445
+        }
+      ]
+    },
+    {
+      "start": 30.165,
+      "end": 30.665,
+      "text": "A scegliere.",
+      "words": [
+        {
+          "text": "A",
+          "start": 30.165,
+          "end": 30.205
+        },
+        {
+          "text": "scegliere.",
+          "start": 30.245,
+          "end": 30.665
+        }
+      ]
+    },
+    {
+      "start": 31.346,
+      "end": 34.846,
+      "text": "Un correttore preferisce there are a their are.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 31.346,
+          "end": 31.426
+        },
+        {
+          "text": "correttore",
+          "start": 31.466,
+          "end": 31.886
+        },
+        {
+          "text": "preferisce",
+          "start": 31.906,
+          "end": 32.426
+        },
+        {
+          "text": "there",
+          "start": 32.826,
+          "end": 33.066
+        },
+        {
+          "text": "are",
+          "start": 33.146,
+          "end": 33.326
+        },
+        {
+          "text": "a",
+          "start": 33.566,
+          "end": 33.606
+        },
+        {
+          "text": "their",
+          "start": 34.006,
+          "end": 34.326
+        },
+        {
+          "text": "are.",
+          "start": 34.626,
+          "end": 34.846
+        }
+      ]
+    },
+    {
+      "start": 35.646,
+      "end": 38.187,
+      "text": "Un riconoscitore vocale, fra due frasi che suonano uguali,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 35.646,
+          "end": 35.726
+        },
+        {
+          "text": "riconoscitore",
+          "start": 35.766,
+          "end": 36.326
+        },
+        {
+          "text": "vocale,",
+          "start": 36.347,
+          "end": 36.707
+        },
+        {
+          "text": "fra",
+          "start": 36.747,
+          "end": 36.847
+        },
+        {
+          "text": "due",
+          "start": 36.887,
+          "end": 37.007
+        },
+        {
+          "text": "frasi",
+          "start": 37.047,
+          "end": 37.347
+        },
+        {
+          "text": "che",
+          "start": 37.387,
+          "end": 37.467
+        },
+        {
+          "text": "suonano",
+          "start": 37.527,
+          "end": 37.827
+        },
+        {
+          "text": "uguali,",
+          "start": 37.847,
+          "end": 38.187
+        }
+      ]
+    },
+    {
+      "start": 38.467,
+      "end": 40.147,
+      "text": "tiene quella che qualcuno direbbe davvero.",
+      "words": [
+        {
+          "text": "tiene",
+          "start": 38.467,
+          "end": 38.687
+        },
+        {
+          "text": "quella",
+          "start": 38.727,
+          "end": 38.947
+        },
+        {
+          "text": "che",
+          "start": 38.987,
+          "end": 39.067
+        },
+        {
+          "text": "qualcuno",
+          "start": 39.107,
+          "end": 39.487
+        },
+        {
+          "text": "direbbe",
+          "start": 39.527,
+          "end": 39.807
+        },
+        {
+          "text": "davvero.",
+          "start": 39.827,
+          "end": 40.147
+        }
+      ]
+    },
+    {
+      "start": 40.987,
+      "end": 42.308,
+      "text": "Resta il problema di stimarla.",
+      "words": [
+        {
+          "text": "Resta",
+          "start": 40.987,
+          "end": 41.287
+        },
+        {
+          "text": "il",
+          "start": 41.307,
+          "end": 41.367
+        },
+        {
+          "text": "problema",
+          "start": 41.387,
+          "end": 41.687
+        },
+        {
+          "text": "di",
+          "start": 41.767,
+          "end": 41.827
+        },
+        {
+          "text": "stimarla.",
+          "start": 41.867,
+          "end": 42.308
+        }
+      ]
+    },
+    {
+      "start": 42.988,
+      "end": 47.709,
+      "text": "Potrei contare quante volte compare l'intera storia, e quante volte è seguita da blue.",
+      "words": [
+        {
+          "text": "Potrei",
+          "start": 42.988,
+          "end": 43.248
+        },
+        {
+          "text": "contare",
+          "start": 43.288,
+          "end": 43.728
+        },
+        {
+          "text": "quante",
+          "start": 43.788,
+          "end": 44.068
+        },
+        {
+          "text": "volte",
+          "start": 44.108,
+          "end": 44.348
+        },
+        {
+          "text": "compare",
+          "start": 44.388,
+          "end": 44.808
+        },
+        {
+          "text": "l'intera",
+          "start": 44.868,
+          "end": 45.248
+        },
+        {
+          "text": "storia,",
+          "start": 45.308,
+          "end": 45.688
+        },
+        {
+          "text": "e",
+          "start": 46.128,
+          "end": 46.168
+        },
+        {
+          "text": "quante",
+          "start": 46.208,
+          "end": 46.428
+        },
+        {
+          "text": "volte",
+          "start": 46.468,
+          "end": 46.668
+        },
+        {
+          "text": "è",
+          "start": 46.688,
+          "end": 46.728
+        },
+        {
+          "text": "seguita",
+          "start": 46.748,
+          "end": 47.068
+        },
+        {
+          "text": "da",
+          "start": 47.108,
+          "end": 47.188
+        },
+        {
+          "text": "blue.",
+          "start": 47.468,
+          "end": 47.709
+        }
+      ]
+    },
+    {
+      "start": 48.409,
+      "end": 52.029,
+      "text": "Ma quasi ogni frase lunga è nuova, nemmeno l'intero web basta.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 48.409,
+          "end": 48.469
+        },
+        {
+          "text": "quasi",
+          "start": 48.569,
+          "end": 48.769
+        },
+        {
+          "text": "ogni",
+          "start": 48.829,
+          "end": 48.969
+        },
+        {
+          "text": "frase",
+          "start": 49.009,
+          "end": 49.249
+        },
+        {
+          "text": "lunga",
+          "start": 49.289,
+          "end": 49.529
+        },
+        {
+          "text": "è",
+          "start": 49.569,
+          "end": 49.609
+        },
+        {
+          "text": "nuova,",
+          "start": 49.669,
+          "end": 50.049
+        },
+        {
+          "text": "nemmeno",
+          "start": 50.429,
+          "end": 50.689
+        },
+        {
+          "text": "l'intero",
+          "start": 50.749,
+          "end": 51.129
+        },
+        {
+          "text": "web",
+          "start": 51.229,
+          "end": 51.469
+        },
+        {
+          "text": "basta.",
+          "start": 51.649,
+          "end": 52.029
+        }
+      ]
+    },
+    {
+      "start": 52.649,
+      "end": 54.57,
+      "text": "I conteggi sarebbero quasi tutti zero.",
+      "words": [
+        {
+          "text": "I",
+          "start": 52.649,
+          "end": 52.689
+        },
+        {
+          "text": "conteggi",
+          "start": 52.709,
+          "end": 53.049
+        },
+        {
+          "text": "sarebbero",
+          "start": 53.109,
+          "end": 53.45
+        },
+        {
+          "text": "quasi",
+          "start": 53.55,
+          "end": 53.91
+        },
+        {
+          "text": "tutti",
+          "start": 53.97,
+          "end": 54.19
+        },
+        {
+          "text": "zero.",
+          "start": 54.33,
+          "end": 54.57
+        }
+      ]
+    },
+    {
+      "start": 55.27,
+      "end": 56.63,
+      "text": "Serve un'approssimazione.",
+      "words": [
+        {
+          "text": "Serve",
+          "start": 55.27,
+          "end": 55.59
+        },
+        {
+          "text": "un'approssimazione.",
+          "start": 55.83,
+          "end": 56.63
+        }
+      ]
+    }
+  ]
+}

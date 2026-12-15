@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Vettori di parole</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Vettori di parole e documenti</h1><p>Lezioni 10 e 11 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Coseno fra righe</h2>
+<p class="lead">La matrice parola-contesto delle slide. Cambia i conteggi e scegli il peso.</p>
+<div class="btns" id="pw"><button data-w="raw">Conteggi</button><button data-w="ppmi">PPMI</button><button data-w="alpha">PPMI, α = 0.75</button><button id="px">Strawberry × 10</button></div>
+<div class="scroll" id="pt"></div>
+<div class="row"><div class="col scroll"><b>Pesi</b><div id="pp"></div></div><div class="col scroll"><b>Coseni</b><div id="pc"></div></div></div>
+</section>
+<section class="card">
+<h2>2 · Pesa le opere con tf-idf</h2>
+<p class="lead">Quattro opere di Shakespeare su 37. La query è confrontata con ognuna.</p>
+<div class="btns" id="tw"><button data-w="raw">Conteggi</button><button data-w="tfidf">tf-idf</button></div>
+<div class="scroll" id="tt"></div>
+<label class="ctl"><span class="n">query</span><input type="text" id="tq" value="battle" aria-label="Query"></label>
+<div class="row"><div class="col scroll"><b>Coseni fra opere</b><div id="tc"></div></div><div class="col"><b>Coseno con la query</b><div id="tr"></div></div></div>
+</section>
+<section class="card">
+<h2>3 · Addestra skip-gram in due dimensioni</h2>
+<p class="lead">Un corpus giocattolo su cucina e computer. Ogni passo è un giro completo sulle coppie. Punti: i vettori W.</p>
+<label class="ctl"><span class="n">negativi k</span><input type="range" id="sk" min="0" max="6" step="1" value="4"><output id="sko"></output></label>
+<label class="ctl"><span class="n">learning rate</span><input type="range" id="se" min="0.01" max="0.3" step="0.01" value="0.08"><output id="seo"></output></label>
+<div class="btns"><button id="s1">1 passo</button><button id="s100">100 passi</button><button id="s0">Da capo</button></div>
+<div class="row"><div class="col"><canvas id="sc" width="460" height="400"></canvas></div><div class="col"><div class="calc" id="so"></div><p class="lead">Clic su una parola per i suoi vicini.</p><div class="btns" id="sw"></div><div id="sn"></div></div></div>
+</section>
+</main>
+<script>
+const dot = (a, b) => a.reduce((s, x, i) => s + x * b[i], 0), cos = (a, b) => dot(a, b) / (Math.sqrt(dot(a, a) * dot(b, b)) || 1);
+const pick = (box, b) => $$("button[data-w]", $(box)).forEach((x) => x.classList.toggle("on", x === b));
+const simT = (el, n, M) => table(el, ["", ...n], M.map((r, i) => [n[i], ...M.map((q, j) => (i === j ? "·" : `<span${cos(r, q) > 0.9 ? " style='font-weight:700'" : ""}>${f2(cos(r, q), 3)}</span>`))]));
+const cell = (v, k) => `<input type="number" min="0" value="${v}" data-k="${k}" style="width:74px">`;
+// 1
+const R = ["cherry", "strawberry", "digital", "information"], C = ["computer", "data", "result", "pie", "sugar"];
+const M0 = [[2, 8, 9, 442, 25], [0, 0, 1, 60, 19], [1670, 1683, 85, 5, 4], [3325, 3982, 378, 5, 13]];
+table($("#pt"), ["", ...C], M0.map((r, i) => [R[i], ...r.map((v, j) => cell(v, `p${i}${j}`))]));
+let pm = "raw";
+const pd = () => {
+  const M = R.map((_, i) => C.map((_, j) => Number($(`[data-k=p${i}${j}]`).value) || 0)), N = M.flat().reduce((a, b) => a + b, 0) || 1;
+  const rs = M.map((r) => r.reduce((a, b) => a + b, 0)), cs = C.map((_, j) => M.reduce((a, r) => a + r[j], 0)), ca = cs.map((c) => c ** (pm === "alpha" ? 0.75 : 1)), cS = ca.reduce((a, b) => a + b, 0);
+  const W = pm === "raw" ? M : M.map((r, i) => r.map((v, j) => (v ? Math.max(0, Math.log2(v / N / ((rs[i] / N) * (ca[j] / cS)))) : 0)));
+  table($("#pp"), ["", ...C], W.map((r, i) => [R[i], ...r.map((v) => (pm === "raw" ? v : f2(v)))])); simT($("#pc"), R, W);
+};
+$$("#pw button[data-w]").forEach((b) => (b.onclick = () => { pm = b.dataset.w; pick("#pw", b); pd(); }));
+$("#px").onclick = () => { C.forEach((_, j) => ($(`[data-k=p1${j}]`).value *= 10)); pd(); };
+$$("#pt input").forEach((e) => e.addEventListener("input", pd)); pick("#pw", $("#pw button")); pd();
+// 2
+const T = ["battle", "good", "fool", "wit"], D = ["As You Like It", "Twelfth Night", "Julius Caesar", "Henry V"], K0 = [[1, 0, 7, 13], [114, 80, 62, 89], [36, 58, 1, 4], [20, 15, 2, 3]], DF = [21, 37, 36, 34];
+table($("#tt"), ["", ...D, "df su 37", "idf"], K0.map((r, i) => [T[i], ...r.map((v, j) => cell(v, `t${i}${j}`)), cell(DF[i], `d${i}`), `<span id="idf${i}"></span>`]));
+let tm = "raw";
+const td = () => {
+  const idf = T.map((_, i) => { const v = Math.log10(37 / Math.min(37, Math.max(1, Number($(`[data-k=d${i}]`).value)))); $(`#idf${i}`).textContent = f2(v, 3); return v; });
+  const w = (n, i) => (tm === "raw" ? n : n > 0 ? (1 + Math.log10(n)) * idf[i] : 0);
+  const V = D.map((_, j) => T.map((_, i) => w(Number($(`[data-k=t${i}${j}]`).value) || 0, i))); simT($("#tc"), D, V);
+  const q = $("#tq").value.toLowerCase().split(/\W+/), Q = T.map((t, i) => w(q.filter((x) => x === t).length, i));
+  bars($("#tr"), D.map((d, j) => [d, cos(Q, V[j])]).sort((a, b) => b[1] - a[1]));
+};
+$$("#tw button").forEach((b) => (b.onclick = () => { tm = b.dataset.w; pick("#tw", b); td(); }));
+$$("#tt input, #tq").forEach((e) => e.addEventListener("input", td)); pick("#tw", $("#tw button")); td();
+// 3
+const S = ["torta ciliegia zucchero", "torta fragola zucchero", "ciliegia fragola torta", "zucchero fragola ciliegia", "computer dati programma", "dati digitale computer", "programma digitale dati", "computer digitale programma"].map((s) => s.split(" "));
+const V = [...new Set(S.flat())], P = []; S.forEach((s) => s.forEach((w, i) => s.forEach((c, j) => i !== j && P.push([V.indexOf(w), V.indexOf(c)]))));
+let W, G, n, sel = 0; const sg = (z) => 1 / (1 + Math.exp(-z)), rnd = () => V.map(() => [Math.random() - 0.5, Math.random() - 0.5]);
+const sdraw = () => {
+  const k = val("sk"); val("se"); let L = 0; P.forEach(([w, c]) => { L -= Math.log(sg(dot(W[w], G[c]))); V.forEach((_, x) => { if (x !== w) L -= (k / (V.length - 1)) * Math.log(Math.max(1e-12, sg(-dot(W[w], G[x])))); }); });
+  const r = Math.max(1, ...W.flat().map(Math.abs)) * 1.25;
+  plot($("#sc"), W.map((v, i) => ({ pts: [[0, 0], v], color: i === sel ? "#c24f1c" : "#c9ccd1", w: 1 })), [-r, r, -r, r], { marks: W.map((v, i) => [...v, i < 4 ? "#c24f1c" : "#2a6fdb", V[i]]) });
+  $("#so").innerHTML = `passi ${n}\n<b>loss attesa per coppia ${f2(L / P.length, 3)}</b>\nprodotti con i contesti:\n${V.map((c, i) => `${V[sel]} · ${c} = ${f2(dot(W[sel], G[i]))}`).join("\n")}`;
+  $$("#sw button").forEach((b, i) => b.classList.toggle("on", i === sel));
+  bars($("#sn"), V.map((w, i) => [w, cos(W[sel], W[i])]).filter((_, i) => i !== sel).sort((a, b) => b[1] - a[1]).map(([w, c]) => [w, Math.max(0, c), null, f2(c)]));
+};
+const sstep = () => { const k = val("sk"), e = val("se"); P.forEach(([w, c]) => { const ex = [[c, 1]]; for (let i = 0; i < k; i++) { let x; do x = Math.floor(Math.random() * V.length); while (x === w); ex.push([x, 0]); } const g = [0, 0], old = [...W[w]]; ex.map(([x, y]) => [x, sg(dot(old, G[x])) - y]).forEach(([x, d]) => { [0, 1].forEach((a) => { g[a] += d * G[x][a]; G[x][a] -= e * d * old[a]; }); }); [0, 1].forEach((a) => (W[w][a] -= e * g[a])); }); n++; };
+$("#sw").innerHTML = V.map((w) => `<button>${w}</button>`).join(""); $$("#sw button").forEach((b, i) => (b.onclick = () => { sel = i; sdraw(); }));
+$("#s1").onclick = () => { sstep(); sdraw(); }; $("#s100").onclick = () => { for (let i = 0; i < 100; i++) sstep(); sdraw(); }; $("#s0").onclick = () => { W = rnd(); G = rnd(); n = 0; sdraw(); }; $("#s0").click();
+$$("#sk, #se").forEach((e) => e.addEventListener("input", sdraw));
+</script>
+</body></html>

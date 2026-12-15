@@ -1,0 +1,973 @@
+{
+  "duration": 60.358,
+  "segments": [
+    {
+      "start": 0.988,
+      "end": 3.368,
+      "text": "A che serve tutto questo, se abbiamo BPE?",
+      "words": [
+        {
+          "text": "A",
+          "start": 0.988,
+          "end": 1.028
+        },
+        {
+          "text": "che",
+          "start": 1.088,
+          "end": 1.168
+        },
+        {
+          "text": "serve",
+          "start": 1.328,
+          "end": 1.668
+        },
+        {
+          "text": "tutto",
+          "start": 1.728,
+          "end": 1.988
+        },
+        {
+          "text": "questo,",
+          "start": 2.048,
+          "end": 2.428
+        },
+        {
+          "text": "se",
+          "start": 2.488,
+          "end": 2.548
+        },
+        {
+          "text": "abbiamo",
+          "start": 2.588,
+          "end": 2.868
+        },
+        {
+          "text": "BPE?",
+          "start": 2.968,
+          "end": 3.368
+        }
+      ]
+    },
+    {
+      "start": 4.108,
+      "end": 5.509,
+      "text": "Serve prima di BPE.",
+      "words": [
+        {
+          "text": "Serve",
+          "start": 4.108,
+          "end": 4.348
+        },
+        {
+          "text": "prima",
+          "start": 4.448,
+          "end": 4.808
+        },
+        {
+          "text": "di",
+          "start": 5.088,
+          "end": 5.148
+        },
+        {
+          "text": "BPE.",
+          "start": 5.188,
+          "end": 5.509
+        }
+      ]
+    },
+    {
+      "start": 6.289,
+      "end": 9.189,
+      "text": "GPT-2 divide il testo con una sola espressione regolare:",
+      "words": [
+        {
+          "text": "GPT-2",
+          "start": 6.289,
+          "end": 6.549
+        },
+        {
+          "text": "divide",
+          "start": 6.989,
+          "end": 7.249
+        },
+        {
+          "text": "il",
+          "start": 7.289,
+          "end": 7.329
+        },
+        {
+          "text": "testo",
+          "start": 7.369,
+          "end": 7.609
+        },
+        {
+          "text": "con",
+          "start": 7.669,
+          "end": 7.789
+        },
+        {
+          "text": "una",
+          "start": 7.829,
+          "end": 7.949
+        },
+        {
+          "text": "sola",
+          "start": 8.049,
+          "end": 8.249
+        },
+        {
+          "text": "espressione",
+          "start": 8.289,
+          "end": 8.749
+        },
+        {
+          "text": "regolare:",
+          "start": 8.789,
+          "end": 9.189
+        }
+      ]
+    },
+    {
+      "start": 9.649,
+      "end": 13.03,
+      "text": "contrazioni, parole, numeri, punteggiatura, spazi.",
+      "words": [
+        {
+          "text": "contrazioni,",
+          "start": 9.649,
+          "end": 10.249
+        },
+        {
+          "text": "parole,",
+          "start": 10.469,
+          "end": 10.829
+        },
+        {
+          "text": "numeri,",
+          "start": 11.19,
+          "end": 11.49
+        },
+        {
+          "text": "punteggiatura,",
+          "start": 11.75,
+          "end": 12.41
+        },
+        {
+          "text": "spazi.",
+          "start": 12.67,
+          "end": 13.03
+        }
+      ]
+    },
+    {
+      "start": 13.79,
+      "end": 15.93,
+      "text": "Le parole si portano dietro lo spazio che le precede.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 13.79,
+          "end": 13.87
+        },
+        {
+          "text": "parole",
+          "start": 13.89,
+          "end": 14.15
+        },
+        {
+          "text": "si",
+          "start": 14.19,
+          "end": 14.25
+        },
+        {
+          "text": "portano",
+          "start": 14.29,
+          "end": 14.61
+        },
+        {
+          "text": "dietro",
+          "start": 14.65,
+          "end": 14.87
+        },
+        {
+          "text": "lo",
+          "start": 14.93,
+          "end": 14.99
+        },
+        {
+          "text": "spazio",
+          "start": 15.03,
+          "end": 15.33
+        },
+        {
+          "text": "che",
+          "start": 15.37,
+          "end": 15.45
+        },
+        {
+          "text": "le",
+          "start": 15.47,
+          "end": 15.51
+        },
+        {
+          "text": "precede.",
+          "start": 15.55,
+          "end": 15.93
+        }
+      ]
+    },
+    {
+      "start": 16.51,
+      "end": 19.231,
+      "text": "Le fusioni lavorano poi dentro quei pezzi, e mai oltre.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 16.51,
+          "end": 16.57
+        },
+        {
+          "text": "fusioni",
+          "start": 16.61,
+          "end": 16.931
+        },
+        {
+          "text": "lavorano",
+          "start": 16.971,
+          "end": 17.291
+        },
+        {
+          "text": "poi",
+          "start": 17.331,
+          "end": 17.471
+        },
+        {
+          "text": "dentro",
+          "start": 17.511,
+          "end": 17.771
+        },
+        {
+          "text": "quei",
+          "start": 17.811,
+          "end": 17.951
+        },
+        {
+          "text": "pezzi,",
+          "start": 17.971,
+          "end": 18.311
+        },
+        {
+          "text": "e",
+          "start": 18.511,
+          "end": 18.551
+        },
+        {
+          "text": "mai",
+          "start": 18.651,
+          "end": 18.831
+        },
+        {
+          "text": "oltre.",
+          "start": 18.931,
+          "end": 19.231
+        }
+      ]
+    },
+    {
+      "start": 20.051,
+      "end": 22.091,
+      "text": "Per contare le parole al volo basta una riga di comandi.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 20.051,
+          "end": 20.151
+        },
+        {
+          "text": "contare",
+          "start": 20.191,
+          "end": 20.451
+        },
+        {
+          "text": "le",
+          "start": 20.491,
+          "end": 20.551
+        },
+        {
+          "text": "parole",
+          "start": 20.591,
+          "end": 20.791
+        },
+        {
+          "text": "al",
+          "start": 20.811,
+          "end": 20.871
+        },
+        {
+          "text": "volo",
+          "start": 20.891,
+          "end": 21.051
+        },
+        {
+          "text": "basta",
+          "start": 21.091,
+          "end": 21.311
+        },
+        {
+          "text": "una",
+          "start": 21.351,
+          "end": 21.431
+        },
+        {
+          "text": "riga",
+          "start": 21.471,
+          "end": 21.631
+        },
+        {
+          "text": "di",
+          "start": 21.651,
+          "end": 21.691
+        },
+        {
+          "text": "comandi.",
+          "start": 21.731,
+          "end": 22.091
+        }
+      ]
+    },
+    {
+      "start": 22.652,
+      "end": 26.032,
+      "text": "Il primo t r trasforma tutto ciò che non è una lettera in un a",
+      "words": [
+        {
+          "text": "Il",
+          "start": 22.652,
+          "end": 22.732
+        },
+        {
+          "text": "primo",
+          "start": 22.772,
+          "end": 23.012
+        },
+        {
+          "text": "t",
+          "start": 23.192,
+          "end": 23.232
+        },
+        {
+          "text": "r",
+          "start": 23.592,
+          "end": 23.632
+        },
+        {
+          "text": "trasforma",
+          "start": 23.812,
+          "end": 24.212
+        },
+        {
+          "text": "tutto",
+          "start": 24.292,
+          "end": 24.512
+        },
+        {
+          "text": "ciò",
+          "start": 24.552,
+          "end": 24.652
+        },
+        {
+          "text": "che",
+          "start": 24.752,
+          "end": 24.832
+        },
+        {
+          "text": "non",
+          "start": 24.892,
+          "end": 25.012
+        },
+        {
+          "text": "è",
+          "start": 25.052,
+          "end": 25.092
+        },
+        {
+          "text": "una",
+          "start": 25.132,
+          "end": 25.252
+        },
+        {
+          "text": "lettera",
+          "start": 25.292,
+          "end": 25.632
+        },
+        {
+          "text": "in",
+          "start": 25.772,
+          "end": 25.852
+        },
+        {
+          "text": "un",
+          "start": 25.892,
+          "end": 25.972
+        },
+        {
+          "text": "a",
+          "start": 25.992,
+          "end": 26.032
+        }
+      ]
+    },
+    {
+      "start": 26.072,
+      "end": 30.393,
+      "text": "capo, il secondo abbassa le maiuscole, sort mette vicine le parole uguali,",
+      "words": [
+        {
+          "text": "capo,",
+          "start": 26.072,
+          "end": 26.332
+        },
+        {
+          "text": "il",
+          "start": 26.812,
+          "end": 26.892
+        },
+        {
+          "text": "secondo",
+          "start": 26.912,
+          "end": 27.252
+        },
+        {
+          "text": "abbassa",
+          "start": 27.272,
+          "end": 27.572
+        },
+        {
+          "text": "le",
+          "start": 27.612,
+          "end": 27.672
+        },
+        {
+          "text": "maiuscole,",
+          "start": 27.712,
+          "end": 28.212
+        },
+        {
+          "text": "sort",
+          "start": 28.593,
+          "end": 28.873
+        },
+        {
+          "text": "mette",
+          "start": 28.973,
+          "end": 29.173
+        },
+        {
+          "text": "vicine",
+          "start": 29.233,
+          "end": 29.573
+        },
+        {
+          "text": "le",
+          "start": 29.633,
+          "end": 29.693
+        },
+        {
+          "text": "parole",
+          "start": 29.713,
+          "end": 29.993
+        },
+        {
+          "text": "uguali,",
+          "start": 30.033,
+          "end": 30.393
+        }
+      ]
+    },
+    {
+      "start": 30.873,
+      "end": 33.193,
+      "text": "uniq le conta, e l'ultimo sort le ordina.",
+      "words": [
+        {
+          "text": "uniq",
+          "start": 30.873,
+          "end": 31.113
+        },
+        {
+          "text": "le",
+          "start": 31.193,
+          "end": 31.273
+        },
+        {
+          "text": "conta,",
+          "start": 31.333,
+          "end": 31.713
+        },
+        {
+          "text": "e",
+          "start": 32.053,
+          "end": 32.093
+        },
+        {
+          "text": "l'ultimo",
+          "start": 32.133,
+          "end": 32.433
+        },
+        {
+          "text": "sort",
+          "start": 32.493,
+          "end": 32.693
+        },
+        {
+          "text": "le",
+          "start": 32.773,
+          "end": 32.833
+        },
+        {
+          "text": "ordina.",
+          "start": 32.893,
+          "end": 33.193
+        }
+      ]
+    },
+    {
+      "start": 34.013,
+      "end": 36.374,
+      "text": "In Shakespeare vince the, seguito da and.",
+      "words": [
+        {
+          "text": "In",
+          "start": 34.013,
+          "end": 34.093
+        },
+        {
+          "text": "Shakespeare",
+          "start": 34.113,
+          "end": 34.514
+        },
+        {
+          "text": "vince",
+          "start": 34.534,
+          "end": 34.794
+        },
+        {
+          "text": "the,",
+          "start": 34.994,
+          "end": 35.074
+        },
+        {
+          "text": "seguito",
+          "start": 35.514,
+          "end": 35.794
+        },
+        {
+          "text": "da",
+          "start": 35.834,
+          "end": 35.914
+        },
+        {
+          "text": "and.",
+          "start": 36.194,
+          "end": 36.374
+        }
+      ]
+    },
+    {
+      "start": 37.614,
+      "end": 40.315,
+      "text": "A volte, però, servono parole vere, per esempio a un parser.",
+      "words": [
+        {
+          "text": "A",
+          "start": 37.614,
+          "end": 37.654
+        },
+        {
+          "text": "volte,",
+          "start": 37.674,
+          "end": 37.874
+        },
+        {
+          "text": "però,",
+          "start": 37.914,
+          "end": 38.054
+        },
+        {
+          "text": "servono",
+          "start": 38.114,
+          "end": 38.394
+        },
+        {
+          "text": "parole",
+          "start": 38.454,
+          "end": 38.714
+        },
+        {
+          "text": "vere,",
+          "start": 38.754,
+          "end": 39.014
+        },
+        {
+          "text": "per",
+          "start": 39.154,
+          "end": 39.234
+        },
+        {
+          "text": "esempio",
+          "start": 39.254,
+          "end": 39.554
+        },
+        {
+          "text": "a",
+          "start": 39.654,
+          "end": 39.694
+        },
+        {
+          "text": "un",
+          "start": 39.734,
+          "end": 39.794
+        },
+        {
+          "text": "parser.",
+          "start": 39.874,
+          "end": 40.315
+        }
+      ]
+    },
+    {
+      "start": 40.895,
+      "end": 43.255,
+      "text": "Allora si fissa uno standard e lo si implementa a regole.",
+      "words": [
+        {
+          "text": "Allora",
+          "start": 40.895,
+          "end": 41.115
+        },
+        {
+          "text": "si",
+          "start": 41.155,
+          "end": 41.235
+        },
+        {
+          "text": "fissa",
+          "start": 41.275,
+          "end": 41.495
+        },
+        {
+          "text": "uno",
+          "start": 41.535,
+          "end": 41.635
+        },
+        {
+          "text": "standard",
+          "start": 41.675,
+          "end": 42.115
+        },
+        {
+          "text": "e",
+          "start": 42.155,
+          "end": 42.195
+        },
+        {
+          "text": "lo",
+          "start": 42.235,
+          "end": 42.295
+        },
+        {
+          "text": "si",
+          "start": 42.335,
+          "end": 42.395
+        },
+        {
+          "text": "implementa",
+          "start": 42.415,
+          "end": 42.815
+        },
+        {
+          "text": "a",
+          "start": 42.835,
+          "end": 42.875
+        },
+        {
+          "text": "regole.",
+          "start": 42.935,
+          "end": 43.255
+        }
+      ]
+    },
+    {
+      "start": 43.995,
+      "end": 47.176,
+      "text": "Nel Penn Treebank doesn't diventa does più n't,",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 43.995,
+          "end": 44.115
+        },
+        {
+          "text": "Penn",
+          "start": 44.175,
+          "end": 44.335
+        },
+        {
+          "text": "Treebank",
+          "start": 44.355,
+          "end": 44.775
+        },
+        {
+          "text": "doesn't",
+          "start": 45.075,
+          "end": 45.495
+        },
+        {
+          "text": "diventa",
+          "start": 45.675,
+          "end": 46.056
+        },
+        {
+          "text": "does",
+          "start": 46.276,
+          "end": 46.536
+        },
+        {
+          "text": "più",
+          "start": 46.696,
+          "end": 46.836
+        },
+        {
+          "text": "n't,",
+          "start": 47.036,
+          "end": 47.176
+        }
+      ]
+    },
+    {
+      "start": 47.736,
+      "end": 49.496,
+      "text": "e il simbolo del dollaro si stacca dal numero.",
+      "words": [
+        {
+          "text": "e",
+          "start": 47.736,
+          "end": 47.776
+        },
+        {
+          "text": "il",
+          "start": 47.816,
+          "end": 47.876
+        },
+        {
+          "text": "simbolo",
+          "start": 47.936,
+          "end": 48.216
+        },
+        {
+          "text": "del",
+          "start": 48.236,
+          "end": 48.336
+        },
+        {
+          "text": "dollaro",
+          "start": 48.376,
+          "end": 48.676
+        },
+        {
+          "text": "si",
+          "start": 48.716,
+          "end": 48.776
+        },
+        {
+          "text": "stacca",
+          "start": 48.816,
+          "end": 49.056
+        },
+        {
+          "text": "dal",
+          "start": 49.096,
+          "end": 49.196
+        },
+        {
+          "text": "numero.",
+          "start": 49.236,
+          "end": 49.496
+        }
+      ]
+    },
+    {
+      "start": 50.416,
+      "end": 51.536,
+      "text": "La bestia nera è il punto.",
+      "words": [
+        {
+          "text": "La",
+          "start": 50.416,
+          "end": 50.476
+        },
+        {
+          "text": "bestia",
+          "start": 50.516,
+          "end": 50.756
+        },
+        {
+          "text": "nera",
+          "start": 50.776,
+          "end": 50.956
+        },
+        {
+          "text": "è",
+          "start": 50.956,
+          "end": 50.996
+        },
+        {
+          "text": "il",
+          "start": 51.016,
+          "end": 51.076
+        },
+        {
+          "text": "punto.",
+          "start": 51.156,
+          "end": 51.536
+        }
+      ]
+    },
+    {
+      "start": 52.057,
+      "end": 55.597,
+      "text": "Può chiudere un'abbreviazione, stare in un decimale, finire una frase,",
+      "words": [
+        {
+          "text": "Può",
+          "start": 52.057,
+          "end": 52.157
+        },
+        {
+          "text": "chiudere",
+          "start": 52.197,
+          "end": 52.477
+        },
+        {
+          "text": "un'abbreviazione,",
+          "start": 52.497,
+          "end": 53.237
+        },
+        {
+          "text": "stare",
+          "start": 53.497,
+          "end": 53.717
+        },
+        {
+          "text": "in",
+          "start": 53.757,
+          "end": 53.817
+        },
+        {
+          "text": "un",
+          "start": 53.837,
+          "end": 53.897
+        },
+        {
+          "text": "decimale,",
+          "start": 53.917,
+          "end": 54.417
+        },
+        {
+          "text": "finire",
+          "start": 54.777,
+          "end": 55.077
+        },
+        {
+          "text": "una",
+          "start": 55.097,
+          "end": 55.197
+        },
+        {
+          "text": "frase,",
+          "start": 55.237,
+          "end": 55.597
+        }
+      ]
+    },
+    {
+      "start": 55.997,
+      "end": 57.097,
+      "text": "oppure fare due cose insieme.",
+      "words": [
+        {
+          "text": "oppure",
+          "start": 55.997,
+          "end": 56.237
+        },
+        {
+          "text": "fare",
+          "start": 56.257,
+          "end": 56.417
+        },
+        {
+          "text": "due",
+          "start": 56.457,
+          "end": 56.537
+        },
+        {
+          "text": "cose",
+          "start": 56.577,
+          "end": 56.717
+        },
+        {
+          "text": "insieme.",
+          "start": 56.757,
+          "end": 57.097
+        }
+      ]
+    },
+    {
+      "start": 57.638,
+      "end": 59.858,
+      "text": "Per questo token e frasi si segmentano insieme.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 57.638,
+          "end": 57.738
+        },
+        {
+          "text": "questo",
+          "start": 57.758,
+          "end": 57.978
+        },
+        {
+          "text": "token",
+          "start": 58.058,
+          "end": 58.378
+        },
+        {
+          "text": "e",
+          "start": 58.398,
+          "end": 58.438
+        },
+        {
+          "text": "frasi",
+          "start": 58.478,
+          "end": 58.778
+        },
+        {
+          "text": "si",
+          "start": 58.838,
+          "end": 58.898
+        },
+        {
+          "text": "segmentano",
+          "start": 58.978,
+          "end": 59.458
+        },
+        {
+          "text": "insieme.",
+          "start": 59.478,
+          "end": 59.858
+        }
+      ]
+    }
+  ]
+}

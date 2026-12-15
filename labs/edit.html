@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Distanza di edit</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Distanza minima di edit</h1><p>Lezione 3 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Riempi la tabella</h2>
+<p class="lead">Clicca una cella per vedere i tre candidati. Le celle colorate sono un percorso minimo.</p>
+<div class="row"><div class="col"><label class="ctl"><span class="n">Da (righe)</span><input type="text" id="ea" value="intention" maxlength="12"></label>
+<label class="ctl"><span class="n">A (colonne)</span><input type="text" id="eb" value="execution" maxlength="12"></label></div>
+<div class="col"><label class="ctl"><span class="n">Costo sostituzione</span><input type="range" id="es" min="1" max="2" step="1" value="2"><output id="eso"></output></label>
+<div class="btns"><button id="eh">Nascondi i numeri</button></div></div></div>
+<div class="scroll" id="et"></div>
+<div class="calc" id="ec"></div>
+<div class="calc" id="eal" style="margin-top:10px"></div>
+</section>
+</main>
+<script>
+let hide = false, shown = new Set();
+const edit = () => {
+  const a = $("#ea").value.toLowerCase(), b = $("#eb").value.toLowerCase(), S = val("es"), n = a.length, m = b.length;
+  const D = Array.from({ length: n + 1 }, (_, i) => Array.from({ length: m + 1 }, (_, j) => (i ? (j ? 0 : i) : j)));
+  const sub = (i, j) => (a[i - 1] === b[j - 1] ? 0 : S);
+  for (let i = 1; i <= n; i++) for (let j = 1; j <= m; j++) D[i][j] = Math.min(D[i - 1][j] + 1, D[i][j - 1] + 1, D[i - 1][j - 1] + sub(i, j));
+  const path = new Set(["0,0"]), top = [], bot = [], ops = [];
+  for (let i = n, j = m; i || j;) {
+    path.add(`${i},${j}`);
+    if (i && j && D[i][j] === D[i - 1][j - 1] + sub(i, j)) { top.unshift(a[i - 1]); bot.unshift(b[j - 1]); ops.unshift(sub(i, j) ? "s" : " "); i--; j--; }
+    else if (i && D[i][j] === D[i - 1][j] + 1) { top.unshift(a[i - 1]); bot.unshift("*"); ops.unshift("d"); i--; }
+    else { top.unshift("*"); bot.unshift(b[j - 1]); ops.unshift("i"); j--; }
+  }
+  table($("#et"), ["", "#", ...b].map(esc), D.map((r, i) => [i ? esc(a[i - 1]) : "#", ...r.map((v, j) => `<span data-c="${i},${j}" style="cursor:pointer;display:block;min-width:22px">${hide && i && j && !shown.has(`${i},${j}`) ? "?" : v}</span>`)]));
+  $$("#et span").forEach((s) => {
+    if (path.has(s.dataset.c) && !hide) s.parentElement.className = "p";
+    s.onclick = () => {
+      const [i, j] = s.dataset.c.split(",").map(Number);
+      shown.add(s.dataset.c);
+      $("#ec").innerHTML = i && j ? `D[${i},${j}]  ${esc(a[i - 1])} contro ${esc(b[j - 1])}\nda sopra (cancella)     ${D[i - 1][j]} + 1 = ${D[i - 1][j] + 1}\nda sinistra (inserisci) ${D[i][j - 1]} + 1 = ${D[i][j - 1] + 1}\nin diagonale            ${D[i - 1][j - 1]} + ${sub(i, j)} = ${D[i - 1][j - 1] + sub(i, j)}${sub(i, j) ? "" : "   lettere uguali"}\nminimo = <b>${D[i][j]}</b>` : "Caso base: tante cancellazioni o inserimenti quante sono le lettere.";
+      if (hide) s.textContent = D[i][j];
+    };
+  });
+  $("#eal").innerHTML = hide ? "Riempi la tabella a mente, poi clicca per controllare." : `${esc(top.join(" "))}\n${esc(bot.join(" "))}\n${ops.join(" ")}\n<b>distanza ${D[n][m]}</b>  (d cancella, i inserisce, s sostituisce)`;
+};
+$("#eh").onclick = () => { hide = !hide; shown.clear(); $("#eh").textContent = hide ? "Mostra i numeri" : "Nascondi i numeri"; edit(); };
+$("#ec").textContent = "Clicca una cella.";
+on("ea eb es", edit);
+</script>
+</body></html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Classificazione</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Classificazione</h1><p>Lezioni 6 e 7 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Pesi, sigmoide, probabilità</h2>
+<p class="lead">La recensione delle slide: cambia le feature e guarda come si sposta z sulla curva.</p>
+<div class="row"><div class="col" id="lf"></div><div class="col"><canvas id="lc" width="460" height="250"></canvas><div class="calc" id="lo"></div></div></div>
+</section>
+<section class="card">
+<h2>2 · Discesa del gradiente</h2>
+<p class="lead">Due recensioni: A = [3, 2] positiva, B = [2, 5] negativa. I pesi partono da zero.</p>
+<label class="ctl"><span class="n">learning rate η</span><input type="range" id="ge" min="0.05" max="2" step="0.05" value="0.1"><output id="geo"></output></label>
+<div class="btns"><button id="ga">Passo su A</button><button id="gb">Passo su B</button><button id="gm">Mini-batch A + B</button><button id="g20">20 mini-batch</button><button id="g0">Da capo</button></div>
+<div class="row"><div class="col"><div class="calc" id="go"></div></div><div class="col"><canvas id="gc" width="460" height="230"></canvas><div class="legend"><span>loss media a ogni passo</span></div></div></div>
+</section>
+<section class="card">
+<h2>3 · Softmax</h2>
+<p class="lead">Sei punteggi, e una temperatura che li divide prima dell'esponenziale.</p>
+<div class="row"><div class="col" id="sf"></div><div class="col"><label class="ctl"><span class="n">temperatura</span><input type="range" id="sT" min="0.1" max="4" step="0.1" value="1"><output id="sTo"></output></label>
+<label class="ctl"><span class="n">somma a tutti</span><input type="range" id="sA" min="-10" max="10" step="1" value="0"><output id="sAo"></output></label><div id="sb"></div></div></div>
+</section>
+<section class="card">
+<h2>4 · Soglia e matrice di confusione</h2>
+<p class="lead">In blu i positivi veri, in rosso i negativi. Tutto ciò che sta a destra della soglia viene segnalato.</p>
+<canvas id="cm" width="760" height="190"></canvas>
+<label class="ctl"><span class="n">soglia</span><input type="range" id="ct" min="0" max="1" step="0.01" value="0.5"><output id="cto"></output></label>
+<label class="ctl"><span class="n">positivi su 1000</span><input type="range" id="cn" min="10" max="500" step="10" value="200"><output id="cno"></output></label>
+<div class="row"><div class="col scroll" id="cx"></div><div class="col" id="cb"></div></div>
+</section>
+<section class="card">
+<h2>5 · Bootstrap accoppiato</h2>
+<p class="lead">Test virtuali pescati con ripetizione. In arancione quelli che raggiungono 2δ: la loro frazione è il p-value.</p>
+<label class="ctl"><span class="n">documenti</span><input type="range" id="bn" min="10" max="400" step="10" value="10"><output id="bno"></output></label>
+<label class="ctl"><span class="n">vantaggio δ</span><input type="range" id="bd" min="0" max="0.4" step="0.05" value="0.2"><output id="bdo"></output></label>
+<canvas id="bc" width="760" height="230"></canvas><div class="calc" id="bo"></div>
+</section>
+</main>
+<script>
+const sg = (z) => 1 / (1 + Math.exp(-z));
+// 1
+const F = [["parole positive", 2.5, 3, 8], ["parole negative", -5, 2, 8], ["contiene «no»", -1.2, 1, 1], ["pronomi 1ª e 2ª", 0.5, 3, 10], ["contiene «!»", 2, 0, 1], ["parole totali", 0.7, 66, 300]];
+$("#lf").innerHTML = F.map((f, i) => `<label class="ctl"><span class="n">${f[0]} <small>(w ${f[1]})</small></span><input type="range" min="${i === 5 ? 5 : 0}" max="${f[3]}" value="${f[2]}"><output></output></label>`).join("");
+const logi = () => {
+  let z = 0.1; const p = [];
+  $$("#lf input").forEach((e, i) => { const v = i === 5 ? Math.log(e.value) : Number(e.value); e.nextElementSibling.value = e.value; z += v * F[i][1]; p.push(`${f2(F[i][1], 1)} × ${f2(v, i === 5 ? 2 : 0)}`); });
+  plot($("#lc"), [{ f: sg, color: "#2a6fdb" }], [-10, 10, 0, 1], { marks: [[Math.max(-10, Math.min(10, z)), sg(z), "#c24f1c"]], xl: "z" });
+  $("#lo").innerHTML = `${p.join(" + ")} + 0.1\n<b>z = ${f2(z)}   σ(z) = ${f2(sg(z), 3)}</b>   ${z > 0 ? "positiva" : "negativa"}`;
+};
+$$("#lf input").forEach((e) => e.addEventListener("input", logi)); logi();
+// 2
+const A = [[3, 2], 1], B = [[2, 5], 0]; let th, hist, log;
+const p1 = (x) => sg(th[0] * x[0] + th[1] * x[1] + th[2]), ls = ([x, y]) => -Math.log(Math.max(1e-12, y ? p1(x) : 1 - p1(x)));
+const gstep = (ex, name) => { const g = [0, 0, 0]; ex.forEach(([x, y]) => [...x, 1].forEach((v, j) => (g[j] += ((p1(x) - y) * v) / ex.length))); th = th.map((t, j) => t - val("ge") * g[j]); hist.push((ls(A) + ls(B)) / 2); log = `passo su ${name}: gradiente [${g.map((v) => f2(v)).join(", ")}]`; gdraw(); };
+const gdraw = () => { val("ge"); plot($("#gc"), [{ pts: hist.map((v, i) => [i, v]), color: "#c24f1c" }], [0, Math.max(10, hist.length - 1), 0, Math.max(1, ...hist)], { xl: "passi", yl: "loss" }); $("#go").innerHTML = `${log}\nw₁ = ${f2(th[0], 3)}   w₂ = ${f2(th[1], 3)}   b = ${f2(th[2], 3)}\n\nA (positiva)  P = ${f2(p1(A[0]), 3)}   loss ${f2(ls(A), 3)}\nB (negativa)  P = ${f2(p1(B[0]), 3)}   loss ${f2(ls(B), 3)}\n<b>loss media ${f2(hist.at(-1), 3)}</b>`; };
+const g0 = () => { th = [0, 0, 0]; hist = [Math.LN2]; log = "nessun passo"; gdraw(); };
+$("#ga").onclick = () => gstep([A], "A"); $("#gb").onclick = () => gstep([B], "B"); $("#gm").onclick = () => gstep([A, B], "A + B"); $("#g20").onclick = () => { for (let i = 0; i < 20; i++) gstep([A, B], "A + B"); }; $("#g0").onclick = g0; $("#ge").addEventListener("input", gdraw); g0();
+// 3
+$("#sf").innerHTML = [0.6, 1.1, -1.5, 1.2, 3.2, -1.1].map((v, i) => `<label class="ctl"><span class="n">z${i + 1}</span><input type="range" min="-5" max="5" step="0.1" value="${v}"><output></output></label>`).join("");
+const sm = () => { const a = val("sA"), z = $$("#sf input").map((e) => { e.nextElementSibling.value = e.value; return Number(e.value) + a; }); bars($("#sb"), softmax(z, val("sT")).map((p, i) => [`classe ${i + 1}`, p])); };
+$$("#sf input, #sT, #sA").forEach((e) => e.addEventListener("input", sm)); sm();
+// 4
+const gauss = (x, m, s) => Math.exp(-((x - m) ** 2) / 2 / s / s), tail = (t, m, s) => { let a = 0, b = 0; for (let i = 0; i <= 400; i++) { const g = gauss(i / 400, m, s); b += g; if (i / 400 >= t) a += g; } return a / b; };
+on("ct cn", () => {
+  const t = val("ct"), n = val("cn"), m = 1000 - n, tp = Math.round(n * tail(t, 0.66, 0.15)), fp = Math.round(m * tail(t, 0.36, 0.15)), fn = n - tp, tn = m - fp;
+  plot($("#cm"), [{ f: (x) => (n / 500) * gauss(x, 0.66, 0.15), color: "#2a6fdb" }, { f: (x) => (m / 500) * gauss(x, 0.36, 0.15), color: "#d23c3c" }, { pts: [[t, 0], [t, 2]], color: "#1f2328" }], [0, 1, 0, Math.max(m, n) / 480], { xl: "punteggio" });
+  table($("#cx"), ["", "oro: sì", "oro: no"], [["sistema: sì", `TP ${tp}`, `FP ${fp}`], ["sistema: no", `FN ${fn}`, `TN ${tn}`]]);
+  const P = tp / (tp + fp) || 0, R = tp / n;
+  bars($("#cb"), [["accuracy", (tp + tn) / 1000, "var(--mute)"], ["precision", P], ["recall", R, "var(--green)"], ["F1", (2 * P * R) / (P + R) || 0, "var(--acc)"]]);
+});
+// 5
+on("bn bd", () => {
+  const n = val("bn"), d = val("bd"), up = Math.round(n * (0.15 + d)), dn = Math.round(n * 0.15), D = (up - dn) / n, B = 5000, out = [];
+  for (let b = 0; b < B; b++) { let s = 0; for (let i = 0; i < n; i++) { const k = Math.random() * n; s += k < up ? 1 : k < up + dn ? -1 : 0; } out.push(s / n); }
+  const hit = out.filter((x) => x >= 2 * D - 1e-9).length, w = Math.max(1 / n, 0.02), H = new Map();
+  out.forEach((x) => { const k = Math.round(x / w); H.set(k, (H.get(k) || 0) + 1); });
+  const mx = Math.max(...H.values()), cv = $("#bc"), q = plot(cv, [], [-0.8, 1, 0, mx / B], { xl: "δ dei test virtuali" }), c = cv.getContext("2d");
+  H.forEach((v, k) => { const x = k * w; c.fillStyle = x >= 2 * D - 1e-9 ? "#c24f1c" : "#9db9ea"; c.fillRect(q.X(x - w * 0.45), q.Y(v / B), Math.max(1, q.X(w * 0.9) - q.X(0)), q.Y(0) - q.Y(v / B)); });
+  $("#bo").innerHTML = `A vince su ${up} documenti, B su ${dn}, pari sugli altri ${n - up - dn}. δ(x) = ${f2(D)}\n<b>p = ${hit}/${B} = ${f2(hit / B, 3)}</b>   ${hit / B < 0.05 ? "sotto 0.05: significativo" : "sopra 0.05: può essere fortuna"}`;
+});
+</script>
+</body></html>

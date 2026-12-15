@@ -1,0 +1,15 @@
+[
+ ["tokenizzazione", "Tokenizzazione", "UTF-8, BPE, espressioni regolari"],
+ ["edit", "Distanza di edit", "La tabella, cella per cella"],
+ ["ngram", "N-grammi", "Conteggi, perplexity, smoothing, entropia"],
+ ["classificazione", "Classificazione", "Sigmoide, gradiente, softmax, soglia, bootstrap"],
+ ["viterbi", "Viterbi", "Il cammino migliore in un HMM"],
+ ["vettori", "Vettori di parole", "Coseno, PPMI, tf-idf, skip-gram"],
+ ["rete", "Reti neurali", "XOR, approssimazione, backpropagation"],
+ ["attention", "Attention", "Query, chiave, valore, maschera, RoPE"],
+ ["sampling", "Generare e scalare", "Temperatura, top-k, top-p, memoria, Chinchilla"],
+ ["adattamento", "Adattare un modello", "LoRA, preferenze, policy e freno KL"],
+ ["retrieval", "Cercare e valutare", "BM25, AP e MAP, reranking"],
+ ["ricorrenti", "Reti ricorrenti", "Gradienti, cella LSTM, attention del decoder"],
+ ["ssm", "State space models", "ZOH, filtro, selezione, regola delta"]
+]

@@ -1,0 +1,792 @@
+{
+  "duration": 52.624,
+  "segments": [
+    {
+      "start": 0.499,
+      "end": 2.08,
+      "text": "Adesso i pezzi si incastrano.",
+      "words": [
+        {
+          "text": "Adesso",
+          "start": 0.499,
+          "end": 0.839
+        },
+        {
+          "text": "i",
+          "start": 0.879,
+          "end": 0.919
+        },
+        {
+          "text": "pezzi",
+          "start": 0.939,
+          "end": 1.259
+        },
+        {
+          "text": "si",
+          "start": 1.339,
+          "end": 1.399
+        },
+        {
+          "text": "incastrano.",
+          "start": 1.459,
+          "end": 2.08
+        }
+      ]
+    },
+    {
+      "start": 2.82,
+      "end": 5.72,
+      "text": "La perplexity è due elevato alla cross-entropy.",
+      "words": [
+        {
+          "text": "La",
+          "start": 2.82,
+          "end": 2.9
+        },
+        {
+          "text": "perplexity",
+          "start": 2.94,
+          "end": 3.66
+        },
+        {
+          "text": "è",
+          "start": 3.94,
+          "end": 3.98
+        },
+        {
+          "text": "due",
+          "start": 4.14,
+          "end": 4.38
+        },
+        {
+          "text": "elevato",
+          "start": 4.44,
+          "end": 4.82
+        },
+        {
+          "text": "alla",
+          "start": 4.84,
+          "end": 4.98
+        },
+        {
+          "text": "cross-entropy.",
+          "start": 5.04,
+          "end": 5.72
+        }
+      ]
+    },
+    {
+      "start": 6.4,
+      "end": 8.14,
+      "text": "Segui la formula da sinistra a destra:",
+      "words": [
+        {
+          "text": "Segui",
+          "start": 6.4,
+          "end": 6.6
+        },
+        {
+          "text": "la",
+          "start": 6.64,
+          "end": 6.7
+        },
+        {
+          "text": "formula",
+          "start": 6.74,
+          "end": 7.08
+        },
+        {
+          "text": "da",
+          "start": 7.14,
+          "end": 7.2
+        },
+        {
+          "text": "sinistra",
+          "start": 7.26,
+          "end": 7.66
+        },
+        {
+          "text": "a",
+          "start": 7.68,
+          "end": 7.72
+        },
+        {
+          "text": "destra:",
+          "start": 7.76,
+          "end": 8.14
+        }
+      ]
+    },
+    {
+      "start": 8.86,
+      "end": 11.22,
+      "text": "il due e il logaritmo in base due si annullano,",
+      "words": [
+        {
+          "text": "il",
+          "start": 8.86,
+          "end": 8.96
+        },
+        {
+          "text": "due",
+          "start": 9.04,
+          "end": 9.3
+        },
+        {
+          "text": "e",
+          "start": 9.46,
+          "end": 9.5
+        },
+        {
+          "text": "il",
+          "start": 9.52,
+          "end": 9.58
+        },
+        {
+          "text": "logaritmo",
+          "start": 9.6,
+          "end": 10.06
+        },
+        {
+          "text": "in",
+          "start": 10.08,
+          "end": 10.14
+        },
+        {
+          "text": "base",
+          "start": 10.16,
+          "end": 10.34
+        },
+        {
+          "text": "due",
+          "start": 10.38,
+          "end": 10.54
+        },
+        {
+          "text": "si",
+          "start": 10.6,
+          "end": 10.66
+        },
+        {
+          "text": "annullano,",
+          "start": 10.7,
+          "end": 11.22
+        }
+      ]
+    },
+    {
+      "start": 11.56,
+      "end": 13.841,
+      "text": "e resta la probabilità elevata a meno uno su N.",
+      "words": [
+        {
+          "text": "e",
+          "start": 11.56,
+          "end": 11.6
+        },
+        {
+          "text": "resta",
+          "start": 11.66,
+          "end": 11.84
+        },
+        {
+          "text": "la",
+          "start": 11.9,
+          "end": 11.94
+        },
+        {
+          "text": "probabilità",
+          "start": 11.96,
+          "end": 12.48
+        },
+        {
+          "text": "elevata",
+          "start": 12.66,
+          "end": 12.981
+        },
+        {
+          "text": "a",
+          "start": 13.021,
+          "end": 13.061
+        },
+        {
+          "text": "meno",
+          "start": 13.101,
+          "end": 13.281
+        },
+        {
+          "text": "uno",
+          "start": 13.341,
+          "end": 13.481
+        },
+        {
+          "text": "su",
+          "start": 13.541,
+          "end": 13.621
+        },
+        {
+          "text": "N.",
+          "start": 13.801,
+          "end": 13.841
+        }
+      ]
+    },
+    {
+      "start": 14.301,
+      "end": 16.541,
+      "text": "Esattamente la definizione del capitolo otto.",
+      "words": [
+        {
+          "text": "Esattamente",
+          "start": 14.301,
+          "end": 15.081
+        },
+        {
+          "text": "la",
+          "start": 15.121,
+          "end": 15.181
+        },
+        {
+          "text": "definizione",
+          "start": 15.221,
+          "end": 15.741
+        },
+        {
+          "text": "del",
+          "start": 15.781,
+          "end": 15.881
+        },
+        {
+          "text": "capitolo",
+          "start": 15.901,
+          "end": 16.261
+        },
+        {
+          "text": "otto.",
+          "start": 16.341,
+          "end": 16.541
+        }
+      ]
+    },
+    {
+      "start": 17.481,
+      "end": 21.041,
+      "text": "Non era una formula strana: era la teoria dell'informazione travestita.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 17.481,
+          "end": 17.641
+        },
+        {
+          "text": "era",
+          "start": 17.701,
+          "end": 17.801
+        },
+        {
+          "text": "una",
+          "start": 17.841,
+          "end": 17.941
+        },
+        {
+          "text": "formula",
+          "start": 17.981,
+          "end": 18.301
+        },
+        {
+          "text": "strana:",
+          "start": 18.361,
+          "end": 18.721
+        },
+        {
+          "text": "era",
+          "start": 19.121,
+          "end": 19.241
+        },
+        {
+          "text": "la",
+          "start": 19.301,
+          "end": 19.341
+        },
+        {
+          "text": "teoria",
+          "start": 19.401,
+          "end": 19.741
+        },
+        {
+          "text": "dell'informazione",
+          "start": 19.781,
+          "end": 20.481
+        },
+        {
+          "text": "travestita.",
+          "start": 20.521,
+          "end": 21.041
+        }
+      ]
+    },
+    {
+      "start": 22.301,
+      "end": 23.621,
+      "text": "Il modello uniforme sui colori:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 22.301,
+          "end": 22.381
+        },
+        {
+          "text": "modello",
+          "start": 22.421,
+          "end": 22.681
+        },
+        {
+          "text": "uniforme",
+          "start": 22.701,
+          "end": 23.081
+        },
+        {
+          "text": "sui",
+          "start": 23.141,
+          "end": 23.261
+        },
+        {
+          "text": "colori:",
+          "start": 23.301,
+          "end": 23.621
+        }
+      ]
+    },
+    {
+      "start": 24.202,
+      "end": 26.162,
+      "text": "uno e cinquantotto bit, perplexity tre.",
+      "words": [
+        {
+          "text": "uno",
+          "start": 24.202,
+          "end": 24.342
+        },
+        {
+          "text": "e",
+          "start": 24.362,
+          "end": 24.402
+        },
+        {
+          "text": "cinquantotto",
+          "start": 24.422,
+          "end": 24.942
+        },
+        {
+          "text": "bit,",
+          "start": 24.982,
+          "end": 25.182
+        },
+        {
+          "text": "perplexity",
+          "start": 25.442,
+          "end": 25.982
+        },
+        {
+          "text": "tre.",
+          "start": 26.042,
+          "end": 26.162
+        }
+      ]
+    },
+    {
+      "start": 26.702,
+      "end": 28.502,
+      "text": "Quello che ama il rosso: meno di un bit,",
+      "words": [
+        {
+          "text": "Quello",
+          "start": 26.702,
+          "end": 26.882
+        },
+        {
+          "text": "che",
+          "start": 26.922,
+          "end": 27.002
+        },
+        {
+          "text": "ama",
+          "start": 27.022,
+          "end": 27.122
+        },
+        {
+          "text": "il",
+          "start": 27.162,
+          "end": 27.242
+        },
+        {
+          "text": "rosso:",
+          "start": 27.282,
+          "end": 27.622
+        },
+        {
+          "text": "meno",
+          "start": 27.822,
+          "end": 28.002
+        },
+        {
+          "text": "di",
+          "start": 28.042,
+          "end": 28.102
+        },
+        {
+          "text": "un",
+          "start": 28.142,
+          "end": 28.222
+        },
+        {
+          "text": "bit,",
+          "start": 28.262,
+          "end": 28.502
+        }
+      ]
+    },
+    {
+      "start": 28.762,
+      "end": 30.482,
+      "text": "perplexity uno e ottantanove.",
+      "words": [
+        {
+          "text": "perplexity",
+          "start": 28.762,
+          "end": 29.382
+        },
+        {
+          "text": "uno",
+          "start": 29.602,
+          "end": 29.742
+        },
+        {
+          "text": "e",
+          "start": 29.782,
+          "end": 29.822
+        },
+        {
+          "text": "ottantanove.",
+          "start": 29.862,
+          "end": 30.482
+        }
+      ]
+    },
+    {
+      "start": 31.782,
+      "end": 35.242,
+      "text": "Sul Wall Street Journal, l'unigramma usa quasi dieci bit a parola,",
+      "words": [
+        {
+          "text": "Sul",
+          "start": 31.782,
+          "end": 31.922
+        },
+        {
+          "text": "Wall",
+          "start": 31.982,
+          "end": 32.102
+        },
+        {
+          "text": "Street",
+          "start": 32.162,
+          "end": 32.382
+        },
+        {
+          "text": "Journal,",
+          "start": 32.402,
+          "end": 32.842
+        },
+        {
+          "text": "l'unigramma",
+          "start": 33.182,
+          "end": 33.702
+        },
+        {
+          "text": "usa",
+          "start": 33.862,
+          "end": 34.002
+        },
+        {
+          "text": "quasi",
+          "start": 34.042,
+          "end": 34.242
+        },
+        {
+          "text": "dieci",
+          "start": 34.322,
+          "end": 34.602
+        },
+        {
+          "text": "bit",
+          "start": 34.642,
+          "end": 34.802
+        },
+        {
+          "text": "a",
+          "start": 34.842,
+          "end": 34.882
+        },
+        {
+          "text": "parola,",
+          "start": 34.922,
+          "end": 35.242
+        }
+      ]
+    },
+    {
+      "start": 35.663,
+      "end": 38.983,
+      "text": "il bigramma sette e quattro, il trigramma sei e otto.",
+      "words": [
+        {
+          "text": "il",
+          "start": 35.663,
+          "end": 35.743
+        },
+        {
+          "text": "bigramma",
+          "start": 35.783,
+          "end": 36.243
+        },
+        {
+          "text": "sette",
+          "start": 36.463,
+          "end": 36.723
+        },
+        {
+          "text": "e",
+          "start": 36.743,
+          "end": 36.783
+        },
+        {
+          "text": "quattro,",
+          "start": 36.863,
+          "end": 37.263
+        },
+        {
+          "text": "il",
+          "start": 37.643,
+          "end": 37.723
+        },
+        {
+          "text": "trigramma",
+          "start": 37.783,
+          "end": 38.263
+        },
+        {
+          "text": "sei",
+          "start": 38.463,
+          "end": 38.623
+        },
+        {
+          "text": "e",
+          "start": 38.683,
+          "end": 38.723
+        },
+        {
+          "text": "otto.",
+          "start": 38.783,
+          "end": 38.983
+        }
+      ]
+    },
+    {
+      "start": 39.863,
+      "end": 44.003,
+      "text": "Una regola comoda: ogni bit risparmiato per parola dimezza la perplexity.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 39.863,
+          "end": 39.983
+        },
+        {
+          "text": "regola",
+          "start": 40.023,
+          "end": 40.263
+        },
+        {
+          "text": "comoda:",
+          "start": 40.303,
+          "end": 40.623
+        },
+        {
+          "text": "ogni",
+          "start": 41.123,
+          "end": 41.263
+        },
+        {
+          "text": "bit",
+          "start": 41.303,
+          "end": 41.443
+        },
+        {
+          "text": "risparmiato",
+          "start": 41.523,
+          "end": 42.023
+        },
+        {
+          "text": "per",
+          "start": 42.103,
+          "end": 42.243
+        },
+        {
+          "text": "parola",
+          "start": 42.343,
+          "end": 42.703
+        },
+        {
+          "text": "dimezza",
+          "start": 42.923,
+          "end": 43.283
+        },
+        {
+          "text": "la",
+          "start": 43.323,
+          "end": 43.383
+        },
+        {
+          "text": "perplexity.",
+          "start": 43.403,
+          "end": 44.003
+        }
+      ]
+    },
+    {
+      "start": 44.643,
+      "end": 48.744,
+      "text": "Da cento a cinquanta costa un bit, e da cinquanta a venticinque un altro.",
+      "words": [
+        {
+          "text": "Da",
+          "start": 44.643,
+          "end": 44.703
+        },
+        {
+          "text": "cento",
+          "start": 44.763,
+          "end": 44.963
+        },
+        {
+          "text": "a",
+          "start": 44.963,
+          "end": 45.003
+        },
+        {
+          "text": "cinquanta",
+          "start": 45.023,
+          "end": 45.563
+        },
+        {
+          "text": "costa",
+          "start": 45.743,
+          "end": 46.003
+        },
+        {
+          "text": "un",
+          "start": 46.063,
+          "end": 46.123
+        },
+        {
+          "text": "bit,",
+          "start": 46.183,
+          "end": 46.423
+        },
+        {
+          "text": "e",
+          "start": 46.824,
+          "end": 46.864
+        },
+        {
+          "text": "da",
+          "start": 46.904,
+          "end": 46.964
+        },
+        {
+          "text": "cinquanta",
+          "start": 47.024,
+          "end": 47.484
+        },
+        {
+          "text": "a",
+          "start": 47.504,
+          "end": 47.544
+        },
+        {
+          "text": "venticinque",
+          "start": 47.544,
+          "end": 48.104
+        },
+        {
+          "text": "un",
+          "start": 48.264,
+          "end": 48.364
+        },
+        {
+          "text": "altro.",
+          "start": 48.444,
+          "end": 48.744
+        }
+      ]
+    },
+    {
+      "start": 49.444,
+      "end": 52.124,
+      "text": "Per questo i miglioramenti diventano sempre più duri da ottenere.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 49.444,
+          "end": 49.564
+        },
+        {
+          "text": "questo",
+          "start": 49.604,
+          "end": 49.864
+        },
+        {
+          "text": "i",
+          "start": 49.904,
+          "end": 49.944
+        },
+        {
+          "text": "miglioramenti",
+          "start": 49.944,
+          "end": 50.424
+        },
+        {
+          "text": "diventano",
+          "start": 50.464,
+          "end": 50.824
+        },
+        {
+          "text": "sempre",
+          "start": 50.904,
+          "end": 51.164
+        },
+        {
+          "text": "più",
+          "start": 51.204,
+          "end": 51.304
+        },
+        {
+          "text": "duri",
+          "start": 51.384,
+          "end": 51.584
+        },
+        {
+          "text": "da",
+          "start": 51.604,
+          "end": 51.664
+        },
+        {
+          "text": "ottenere.",
+          "start": 51.704,
+          "end": 52.124
+        }
+      ]
+    }
+  ]
+}

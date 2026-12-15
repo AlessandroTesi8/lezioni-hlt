@@ -1,0 +1,807 @@
+{
+  "duration": 57.39,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 2.62,
+      "text": "Un buon numero medio può nascondere un danno.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.06,
+          "end": 0.18
+        },
+        {
+          "text": "buon",
+          "start": 0.26,
+          "end": 0.46
+        },
+        {
+          "text": "numero",
+          "start": 0.54,
+          "end": 0.86
+        },
+        {
+          "text": "medio",
+          "start": 0.9,
+          "end": 1.24
+        },
+        {
+          "text": "può",
+          "start": 1.4,
+          "end": 1.5
+        },
+        {
+          "text": "nascondere",
+          "start": 1.6,
+          "end": 2.08
+        },
+        {
+          "text": "un",
+          "start": 2.14,
+          "end": 2.22
+        },
+        {
+          "text": "danno.",
+          "start": 2.26,
+          "end": 2.62
+        }
+      ]
+    },
+    {
+      "start": 3.261,
+      "end": 7.841,
+      "text": "Hanno preso duecento sistemi di analisi del sentimento, e gli hanno dato frasi identiche,",
+      "words": [
+        {
+          "text": "Hanno",
+          "start": 3.261,
+          "end": 3.441
+        },
+        {
+          "text": "preso",
+          "start": 3.481,
+          "end": 3.701
+        },
+        {
+          "text": "duecento",
+          "start": 3.801,
+          "end": 4.261
+        },
+        {
+          "text": "sistemi",
+          "start": 4.321,
+          "end": 4.681
+        },
+        {
+          "text": "di",
+          "start": 4.741,
+          "end": 4.781
+        },
+        {
+          "text": "analisi",
+          "start": 4.821,
+          "end": 5.181
+        },
+        {
+          "text": "del",
+          "start": 5.241,
+          "end": 5.361
+        },
+        {
+          "text": "sentimento,",
+          "start": 5.441,
+          "end": 6.041
+        },
+        {
+          "text": "e",
+          "start": 6.461,
+          "end": 6.501
+        },
+        {
+          "text": "gli",
+          "start": 6.521,
+          "end": 6.601
+        },
+        {
+          "text": "hanno",
+          "start": 6.601,
+          "end": 6.761
+        },
+        {
+          "text": "dato",
+          "start": 6.781,
+          "end": 6.961
+        },
+        {
+          "text": "frasi",
+          "start": 7.021,
+          "end": 7.281
+        },
+        {
+          "text": "identiche,",
+          "start": 7.341,
+          "end": 7.841
+        }
+      ]
+    },
+    {
+      "start": 7.941,
+      "end": 9.102,
+      "text": "cambiando solo il nome.",
+      "words": [
+        {
+          "text": "cambiando",
+          "start": 7.941,
+          "end": 8.362
+        },
+        {
+          "text": "solo",
+          "start": 8.462,
+          "end": 8.662
+        },
+        {
+          "text": "il",
+          "start": 8.702,
+          "end": 8.782
+        },
+        {
+          "text": "nome.",
+          "start": 8.842,
+          "end": 9.102
+        }
+      ]
+    },
+    {
+      "start": 9.762,
+      "end": 14.803,
+      "text": "Con nomi tipicamente afroamericani, la maggior parte leggeva più rabbia e più tristezza.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 9.762,
+          "end": 9.882
+        },
+        {
+          "text": "nomi",
+          "start": 9.922,
+          "end": 10.102
+        },
+        {
+          "text": "tipicamente",
+          "start": 10.202,
+          "end": 10.722
+        },
+        {
+          "text": "afroamericani,",
+          "start": 10.782,
+          "end": 11.542
+        },
+        {
+          "text": "la",
+          "start": 12.022,
+          "end": 12.082
+        },
+        {
+          "text": "maggior",
+          "start": 12.122,
+          "end": 12.342
+        },
+        {
+          "text": "parte",
+          "start": 12.382,
+          "end": 12.602
+        },
+        {
+          "text": "leggeva",
+          "start": 12.642,
+          "end": 12.982
+        },
+        {
+          "text": "più",
+          "start": 13.122,
+          "end": 13.242
+        },
+        {
+          "text": "rabbia",
+          "start": 13.402,
+          "end": 13.803
+        },
+        {
+          "text": "e",
+          "start": 13.963,
+          "end": 14.003
+        },
+        {
+          "text": "più",
+          "start": 14.083,
+          "end": 14.183
+        },
+        {
+          "text": "tristezza.",
+          "start": 14.243,
+          "end": 14.803
+        }
+      ]
+    },
+    {
+      "start": 15.263,
+      "end": 16.223,
+      "text": "La frase era la stessa.",
+      "words": [
+        {
+          "text": "La",
+          "start": 15.263,
+          "end": 15.323
+        },
+        {
+          "text": "frase",
+          "start": 15.343,
+          "end": 15.583
+        },
+        {
+          "text": "era",
+          "start": 15.643,
+          "end": 15.743
+        },
+        {
+          "text": "la",
+          "start": 15.823,
+          "end": 15.863
+        },
+        {
+          "text": "stessa.",
+          "start": 15.903,
+          "end": 16.223
+        }
+      ]
+    },
+    {
+      "start": 17.143,
+      "end": 21.344,
+      "text": "Altro caso: i filtri contro i contenuti tossici, nati per proteggere,",
+      "words": [
+        {
+          "text": "Altro",
+          "start": 17.143,
+          "end": 17.303
+        },
+        {
+          "text": "caso:",
+          "start": 17.343,
+          "end": 17.583
+        },
+        {
+          "text": "i",
+          "start": 18.083,
+          "end": 18.123
+        },
+        {
+          "text": "filtri",
+          "start": 18.203,
+          "end": 18.643
+        },
+        {
+          "text": "contro",
+          "start": 18.723,
+          "end": 18.983
+        },
+        {
+          "text": "i",
+          "start": 19.024,
+          "end": 19.064
+        },
+        {
+          "text": "contenuti",
+          "start": 19.084,
+          "end": 19.504
+        },
+        {
+          "text": "tossici,",
+          "start": 19.544,
+          "end": 20.044
+        },
+        {
+          "text": "nati",
+          "start": 20.464,
+          "end": 20.664
+        },
+        {
+          "text": "per",
+          "start": 20.704,
+          "end": 20.804
+        },
+        {
+          "text": "proteggere,",
+          "start": 20.844,
+          "end": 21.344
+        }
+      ]
+    },
+    {
+      "start": 21.924,
+      "end": 24.905,
+      "text": "segnalano frasi innocue solo perché nominano un'identità.",
+      "words": [
+        {
+          "text": "segnalano",
+          "start": 21.924,
+          "end": 22.364
+        },
+        {
+          "text": "frasi",
+          "start": 22.404,
+          "end": 22.644
+        },
+        {
+          "text": "innocue",
+          "start": 22.664,
+          "end": 23.164
+        },
+        {
+          "text": "solo",
+          "start": 23.364,
+          "end": 23.604
+        },
+        {
+          "text": "perché",
+          "start": 23.644,
+          "end": 23.864
+        },
+        {
+          "text": "nominano",
+          "start": 23.904,
+          "end": 24.304
+        },
+        {
+          "text": "un'identità.",
+          "start": 24.364,
+          "end": 24.905
+        }
+      ]
+    },
+    {
+      "start": 25.485,
+      "end": 29.405,
+      "text": "Sono falsi positivi, e zittiscono proprio le persone che volevano difendere.",
+      "words": [
+        {
+          "text": "Sono",
+          "start": 25.485,
+          "end": 25.665
+        },
+        {
+          "text": "falsi",
+          "start": 25.725,
+          "end": 26.045
+        },
+        {
+          "text": "positivi,",
+          "start": 26.105,
+          "end": 26.625
+        },
+        {
+          "text": "e",
+          "start": 26.945,
+          "end": 26.985
+        },
+        {
+          "text": "zittiscono",
+          "start": 27.065,
+          "end": 27.545
+        },
+        {
+          "text": "proprio",
+          "start": 27.645,
+          "end": 27.985
+        },
+        {
+          "text": "le",
+          "start": 28.025,
+          "end": 28.085
+        },
+        {
+          "text": "persone",
+          "start": 28.105,
+          "end": 28.465
+        },
+        {
+          "text": "che",
+          "start": 28.505,
+          "end": 28.585
+        },
+        {
+          "text": "volevano",
+          "start": 28.605,
+          "end": 28.925
+        },
+        {
+          "text": "difendere.",
+          "start": 28.965,
+          "end": 29.405
+        }
+      ]
+    },
+    {
+      "start": 30.286,
+      "end": 30.886,
+      "text": "Da dove viene?",
+      "words": [
+        {
+          "text": "Da",
+          "start": 30.286,
+          "end": 30.346
+        },
+        {
+          "text": "dove",
+          "start": 30.406,
+          "end": 30.566
+        },
+        {
+          "text": "viene?",
+          "start": 30.606,
+          "end": 30.886
+        }
+      ]
+    },
+    {
+      "start": 31.706,
+      "end": 36.547,
+      "text": "Dai dati, dalle etichette, dai lessici, perfino dall'obiettivo che ottimizzi.",
+      "words": [
+        {
+          "text": "Dai",
+          "start": 31.706,
+          "end": 31.866
+        },
+        {
+          "text": "dati,",
+          "start": 31.906,
+          "end": 32.306
+        },
+        {
+          "text": "dalle",
+          "start": 32.706,
+          "end": 32.886
+        },
+        {
+          "text": "etichette,",
+          "start": 32.926,
+          "end": 33.506
+        },
+        {
+          "text": "dai",
+          "start": 33.606,
+          "end": 33.746
+        },
+        {
+          "text": "lessici,",
+          "start": 33.806,
+          "end": 34.386
+        },
+        {
+          "text": "perfino",
+          "start": 34.746,
+          "end": 35.066
+        },
+        {
+          "text": "dall'obiettivo",
+          "start": 35.186,
+          "end": 35.867
+        },
+        {
+          "text": "che",
+          "start": 35.927,
+          "end": 36.007
+        },
+        {
+          "text": "ottimizzi.",
+          "start": 36.047,
+          "end": 36.547
+        }
+      ]
+    },
+    {
+      "start": 37.367,
+      "end": 42.648,
+      "text": "L'apprendimento automatico copia le regolarità, comprese quelle ingiuste, e a volte le amplifica.",
+      "words": [
+        {
+          "text": "L'apprendimento",
+          "start": 37.367,
+          "end": 37.887
+        },
+        {
+          "text": "automatico",
+          "start": 37.927,
+          "end": 38.547
+        },
+        {
+          "text": "copia",
+          "start": 38.787,
+          "end": 39.087
+        },
+        {
+          "text": "le",
+          "start": 39.127,
+          "end": 39.207
+        },
+        {
+          "text": "regolarità,",
+          "start": 39.307,
+          "end": 39.887
+        },
+        {
+          "text": "comprese",
+          "start": 40.247,
+          "end": 40.627
+        },
+        {
+          "text": "quelle",
+          "start": 40.667,
+          "end": 40.868
+        },
+        {
+          "text": "ingiuste,",
+          "start": 40.888,
+          "end": 41.328
+        },
+        {
+          "text": "e",
+          "start": 41.648,
+          "end": 41.688
+        },
+        {
+          "text": "a",
+          "start": 41.728,
+          "end": 41.768
+        },
+        {
+          "text": "volte",
+          "start": 41.808,
+          "end": 42.048
+        },
+        {
+          "text": "le",
+          "start": 42.088,
+          "end": 42.128
+        },
+        {
+          "text": "amplifica.",
+          "start": 42.168,
+          "end": 42.648
+        }
+      ]
+    },
+    {
+      "start": 43.388,
+      "end": 44.908,
+      "text": "Non c'è una cura generale.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 43.388,
+          "end": 43.528
+        },
+        {
+          "text": "c'è",
+          "start": 43.588,
+          "end": 43.708
+        },
+        {
+          "text": "una",
+          "start": 44.008,
+          "end": 44.128
+        },
+        {
+          "text": "cura",
+          "start": 44.188,
+          "end": 44.368
+        },
+        {
+          "text": "generale.",
+          "start": 44.448,
+          "end": 44.908
+        }
+      ]
+    },
+    {
+      "start": 45.528,
+      "end": 46.489,
+      "text": "Una buona abitudine sì:",
+      "words": [
+        {
+          "text": "Una",
+          "start": 45.528,
+          "end": 45.648
+        },
+        {
+          "text": "buona",
+          "start": 45.688,
+          "end": 45.848
+        },
+        {
+          "text": "abitudine",
+          "start": 45.888,
+          "end": 46.309
+        },
+        {
+          "text": "sì:",
+          "start": 46.389,
+          "end": 46.489
+        }
+      ]
+    },
+    {
+      "start": 47.189,
+      "end": 51.65,
+      "text": "la model card, una scheda che dichiara su quali dati è stato addestrato il modello,",
+      "words": [
+        {
+          "text": "la",
+          "start": 47.189,
+          "end": 47.269
+        },
+        {
+          "text": "model",
+          "start": 47.349,
+          "end": 47.669
+        },
+        {
+          "text": "card,",
+          "start": 47.769,
+          "end": 48.089
+        },
+        {
+          "text": "una",
+          "start": 48.709,
+          "end": 48.829
+        },
+        {
+          "text": "scheda",
+          "start": 48.869,
+          "end": 49.089
+        },
+        {
+          "text": "che",
+          "start": 49.109,
+          "end": 49.189
+        },
+        {
+          "text": "dichiara",
+          "start": 49.249,
+          "end": 49.569
+        },
+        {
+          "text": "su",
+          "start": 49.629,
+          "end": 49.709
+        },
+        {
+          "text": "quali",
+          "start": 49.829,
+          "end": 50.089
+        },
+        {
+          "text": "dati",
+          "start": 50.129,
+          "end": 50.329
+        },
+        {
+          "text": "è",
+          "start": 50.369,
+          "end": 50.409
+        },
+        {
+          "text": "stato",
+          "start": 50.429,
+          "end": 50.629
+        },
+        {
+          "text": "addestrato",
+          "start": 50.649,
+          "end": 51.089
+        },
+        {
+          "text": "il",
+          "start": 51.129,
+          "end": 51.189
+        },
+        {
+          "text": "modello,",
+          "start": 51.229,
+          "end": 51.65
+        }
+      ]
+    },
+    {
+      "start": 52.07,
+      "end": 55.65,
+      "text": "per chi è pensato, e come si comporta gruppo per gruppo,",
+      "words": [
+        {
+          "text": "per",
+          "start": 52.07,
+          "end": 52.23
+        },
+        {
+          "text": "chi",
+          "start": 52.31,
+          "end": 52.41
+        },
+        {
+          "text": "è",
+          "start": 52.49,
+          "end": 52.53
+        },
+        {
+          "text": "pensato,",
+          "start": 52.59,
+          "end": 53.19
+        },
+        {
+          "text": "e",
+          "start": 53.61,
+          "end": 53.65
+        },
+        {
+          "text": "come",
+          "start": 53.77,
+          "end": 53.95
+        },
+        {
+          "text": "si",
+          "start": 54.01,
+          "end": 54.09
+        },
+        {
+          "text": "comporta",
+          "start": 54.13,
+          "end": 54.59
+        },
+        {
+          "text": "gruppo",
+          "start": 54.71,
+          "end": 55.05
+        },
+        {
+          "text": "per",
+          "start": 55.11,
+          "end": 55.25
+        },
+        {
+          "text": "gruppo,",
+          "start": 55.31,
+          "end": 55.65
+        }
+      ]
+    },
+    {
+      "start": 55.99,
+      "end": 56.89,
+      "text": "non solo in media.",
+      "words": [
+        {
+          "text": "non",
+          "start": 55.99,
+          "end": 56.15
+        },
+        {
+          "text": "solo",
+          "start": 56.25,
+          "end": 56.47
+        },
+        {
+          "text": "in",
+          "start": 56.51,
+          "end": 56.55
+        },
+        {
+          "text": "media.",
+          "start": 56.59,
+          "end": 56.89
+        }
+      ]
+    }
+  ]
+}

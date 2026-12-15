@@ -1,0 +1,807 @@
+{
+  "duration": 56.15,
+  "segments": [
+    {
+      "start": 0.28,
+      "end": 2.361,
+      "text": "Ecco un corpus minuscolo, dieci lettere.",
+      "words": [
+        {
+          "text": "Ecco",
+          "start": 0.28,
+          "end": 0.44
+        },
+        {
+          "text": "un",
+          "start": 0.5,
+          "end": 0.56
+        },
+        {
+          "text": "corpus",
+          "start": 0.6,
+          "end": 0.92
+        },
+        {
+          "text": "minuscolo,",
+          "start": 1.0,
+          "end": 1.561
+        },
+        {
+          "text": "dieci",
+          "start": 1.721,
+          "end": 1.961
+        },
+        {
+          "text": "lettere.",
+          "start": 2.001,
+          "end": 2.361
+        }
+      ]
+    },
+    {
+      "start": 3.081,
+      "end": 5.401,
+      "text": "Il vocabolario iniziale è fatto dai cinque caratteri.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 3.081,
+          "end": 3.161
+        },
+        {
+          "text": "vocabolario",
+          "start": 3.181,
+          "end": 3.641
+        },
+        {
+          "text": "iniziale",
+          "start": 3.681,
+          "end": 4.061
+        },
+        {
+          "text": "è",
+          "start": 4.181,
+          "end": 4.221
+        },
+        {
+          "text": "fatto",
+          "start": 4.281,
+          "end": 4.501
+        },
+        {
+          "text": "dai",
+          "start": 4.541,
+          "end": 4.661
+        },
+        {
+          "text": "cinque",
+          "start": 4.681,
+          "end": 4.941
+        },
+        {
+          "text": "caratteri.",
+          "start": 4.981,
+          "end": 5.401
+        }
+      ]
+    },
+    {
+      "start": 6.281,
+      "end": 8.502,
+      "text": "Guarda le coppie vicine: qual è la più frequente?",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 6.281,
+          "end": 6.561
+        },
+        {
+          "text": "le",
+          "start": 6.601,
+          "end": 6.661
+        },
+        {
+          "text": "coppie",
+          "start": 6.681,
+          "end": 6.882
+        },
+        {
+          "text": "vicine:",
+          "start": 6.922,
+          "end": 7.222
+        },
+        {
+          "text": "qual",
+          "start": 7.622,
+          "end": 7.782
+        },
+        {
+          "text": "è",
+          "start": 7.822,
+          "end": 7.862
+        },
+        {
+          "text": "la",
+          "start": 7.882,
+          "end": 7.942
+        },
+        {
+          "text": "più",
+          "start": 7.962,
+          "end": 8.042
+        },
+        {
+          "text": "frequente?",
+          "start": 8.082,
+          "end": 8.502
+        }
+      ]
+    },
+    {
+      "start": 9.402,
+      "end": 10.622,
+      "text": "A B, tre volte.",
+      "words": [
+        {
+          "text": "A",
+          "start": 9.402,
+          "end": 9.442
+        },
+        {
+          "text": "B,",
+          "start": 9.582,
+          "end": 9.622
+        },
+        {
+          "text": "tre",
+          "start": 10.142,
+          "end": 10.262
+        },
+        {
+          "text": "volte.",
+          "start": 10.322,
+          "end": 10.622
+        }
+      ]
+    },
+    {
+      "start": 11.302,
+      "end": 14.543,
+      "text": "La incollo in un token nuovo, lo aggiungo al vocabolario,",
+      "words": [
+        {
+          "text": "La",
+          "start": 11.302,
+          "end": 11.362
+        },
+        {
+          "text": "incollo",
+          "start": 11.442,
+          "end": 12.022
+        },
+        {
+          "text": "in",
+          "start": 12.082,
+          "end": 12.142
+        },
+        {
+          "text": "un",
+          "start": 12.202,
+          "end": 12.262
+        },
+        {
+          "text": "token",
+          "start": 12.322,
+          "end": 12.603
+        },
+        {
+          "text": "nuovo,",
+          "start": 12.643,
+          "end": 12.943
+        },
+        {
+          "text": "lo",
+          "start": 13.423,
+          "end": 13.503
+        },
+        {
+          "text": "aggiungo",
+          "start": 13.543,
+          "end": 13.843
+        },
+        {
+          "text": "al",
+          "start": 13.843,
+          "end": 13.943
+        },
+        {
+          "text": "vocabolario,",
+          "start": 13.963,
+          "end": 14.543
+        }
+      ]
+    },
+    {
+      "start": 14.783,
+      "end": 15.883,
+      "text": "e lo sostituisco ovunque.",
+      "words": [
+        {
+          "text": "e",
+          "start": 14.783,
+          "end": 14.823
+        },
+        {
+          "text": "lo",
+          "start": 14.863,
+          "end": 14.923
+        },
+        {
+          "text": "sostituisco",
+          "start": 14.963,
+          "end": 15.503
+        },
+        {
+          "text": "ovunque.",
+          "start": 15.543,
+          "end": 15.883
+        }
+      ]
+    },
+    {
+      "start": 16.603,
+      "end": 18.724,
+      "text": "Il corpus passa da dieci a sette simboli.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 16.603,
+          "end": 16.683
+        },
+        {
+          "text": "corpus",
+          "start": 16.703,
+          "end": 17.003
+        },
+        {
+          "text": "passa",
+          "start": 17.063,
+          "end": 17.283
+        },
+        {
+          "text": "da",
+          "start": 17.383,
+          "end": 17.443
+        },
+        {
+          "text": "dieci",
+          "start": 17.523,
+          "end": 17.843
+        },
+        {
+          "text": "a",
+          "start": 17.983,
+          "end": 18.023
+        },
+        {
+          "text": "sette",
+          "start": 18.083,
+          "end": 18.303
+        },
+        {
+          "text": "simboli.",
+          "start": 18.364,
+          "end": 18.724
+        }
+      ]
+    },
+    {
+      "start": 19.304,
+      "end": 19.664,
+      "text": "Riconto.",
+      "words": [
+        {
+          "text": "Riconto.",
+          "start": 19.304,
+          "end": 19.664
+        }
+      ]
+    },
+    {
+      "start": 20.384,
+      "end": 23.224,
+      "text": "Adesso la coppia migliore è C seguita da A B,",
+      "words": [
+        {
+          "text": "Adesso",
+          "start": 20.384,
+          "end": 20.684
+        },
+        {
+          "text": "la",
+          "start": 20.724,
+          "end": 20.784
+        },
+        {
+          "text": "coppia",
+          "start": 20.824,
+          "end": 21.024
+        },
+        {
+          "text": "migliore",
+          "start": 21.044,
+          "end": 21.384
+        },
+        {
+          "text": "è",
+          "start": 21.504,
+          "end": 21.544
+        },
+        {
+          "text": "C",
+          "start": 21.744,
+          "end": 21.784
+        },
+        {
+          "text": "seguita",
+          "start": 22.144,
+          "end": 22.464
+        },
+        {
+          "text": "da",
+          "start": 22.524,
+          "end": 22.604
+        },
+        {
+          "text": "A",
+          "start": 22.864,
+          "end": 22.904
+        },
+        {
+          "text": "B,",
+          "start": 23.184,
+          "end": 23.224
+        }
+      ]
+    },
+    {
+      "start": 23.604,
+      "end": 25.405,
+      "text": "due volte: diventa C A B.",
+      "words": [
+        {
+          "text": "due",
+          "start": 23.604,
+          "end": 23.784
+        },
+        {
+          "text": "volte:",
+          "start": 23.824,
+          "end": 24.145
+        },
+        {
+          "text": "diventa",
+          "start": 24.545,
+          "end": 24.865
+        },
+        {
+          "text": "C",
+          "start": 25.085,
+          "end": 25.125
+        },
+        {
+          "text": "A",
+          "start": 25.265,
+          "end": 25.305
+        },
+        {
+          "text": "B.",
+          "start": 25.365,
+          "end": 25.405
+        }
+      ]
+    },
+    {
+      "start": 26.305,
+      "end": 26.905,
+      "text": "Cinque simboli.",
+      "words": [
+        {
+          "text": "Cinque",
+          "start": 26.305,
+          "end": 26.545
+        },
+        {
+          "text": "simboli.",
+          "start": 26.585,
+          "end": 26.905
+        }
+      ]
+    },
+    {
+      "start": 27.725,
+      "end": 28.345,
+      "text": "Tutto qui, davvero.",
+      "words": [
+        {
+          "text": "Tutto",
+          "start": 27.725,
+          "end": 27.925
+        },
+        {
+          "text": "qui,",
+          "start": 27.945,
+          "end": 28.025
+        },
+        {
+          "text": "davvero.",
+          "start": 28.065,
+          "end": 28.345
+        }
+      ]
+    },
+    {
+      "start": 29.565,
+      "end": 30.406,
+      "text": "Parti dai caratteri.",
+      "words": [
+        {
+          "text": "Parti",
+          "start": 29.565,
+          "end": 29.785
+        },
+        {
+          "text": "dai",
+          "start": 29.826,
+          "end": 29.946
+        },
+        {
+          "text": "caratteri.",
+          "start": 29.966,
+          "end": 30.406
+        }
+      ]
+    },
+    {
+      "start": 30.906,
+      "end": 32.626,
+      "text": "Trova la coppia adiacente più frequente.",
+      "words": [
+        {
+          "text": "Trova",
+          "start": 30.906,
+          "end": 31.106
+        },
+        {
+          "text": "la",
+          "start": 31.166,
+          "end": 31.226
+        },
+        {
+          "text": "coppia",
+          "start": 31.266,
+          "end": 31.566
+        },
+        {
+          "text": "adiacente",
+          "start": 31.586,
+          "end": 31.986
+        },
+        {
+          "text": "più",
+          "start": 32.026,
+          "end": 32.126
+        },
+        {
+          "text": "frequente.",
+          "start": 32.166,
+          "end": 32.626
+        }
+      ]
+    },
+    {
+      "start": 33.466,
+      "end": 34.486,
+      "text": "Fondila dappertutto.",
+      "words": [
+        {
+          "text": "Fondila",
+          "start": 33.466,
+          "end": 33.886
+        },
+        {
+          "text": "dappertutto.",
+          "start": 33.926,
+          "end": 34.486
+        }
+      ]
+    },
+    {
+      "start": 34.926,
+      "end": 35.847,
+      "text": "E ripeti k volte.",
+      "words": [
+        {
+          "text": "E",
+          "start": 34.926,
+          "end": 34.966
+        },
+        {
+          "text": "ripeti",
+          "start": 35.026,
+          "end": 35.306
+        },
+        {
+          "text": "k",
+          "start": 35.326,
+          "end": 35.366
+        },
+        {
+          "text": "volte.",
+          "start": 35.567,
+          "end": 35.847
+        }
+      ]
+    },
+    {
+      "start": 36.927,
+      "end": 40.247,
+      "text": "Il vocabolario finale ha i caratteri di partenza più k token nuovi.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 36.927,
+          "end": 36.987
+        },
+        {
+          "text": "vocabolario",
+          "start": 37.007,
+          "end": 37.527
+        },
+        {
+          "text": "finale",
+          "start": 37.567,
+          "end": 37.887
+        },
+        {
+          "text": "ha",
+          "start": 37.967,
+          "end": 38.007
+        },
+        {
+          "text": "i",
+          "start": 38.087,
+          "end": 38.127
+        },
+        {
+          "text": "caratteri",
+          "start": 38.147,
+          "end": 38.567
+        },
+        {
+          "text": "di",
+          "start": 38.607,
+          "end": 38.667
+        },
+        {
+          "text": "partenza",
+          "start": 38.687,
+          "end": 39.127
+        },
+        {
+          "text": "più",
+          "start": 39.167,
+          "end": 39.267
+        },
+        {
+          "text": "k",
+          "start": 39.367,
+          "end": 39.407
+        },
+        {
+          "text": "token",
+          "start": 39.707,
+          "end": 39.947
+        },
+        {
+          "text": "nuovi.",
+          "start": 39.967,
+          "end": 40.247
+        }
+      ]
+    },
+    {
+      "start": 40.867,
+      "end": 41.588,
+      "text": "K lo scegli tu,",
+      "words": [
+        {
+          "text": "K",
+          "start": 40.867,
+          "end": 40.907
+        },
+        {
+          "text": "lo",
+          "start": 41.087,
+          "end": 41.147
+        },
+        {
+          "text": "scegli",
+          "start": 41.167,
+          "end": 41.448
+        },
+        {
+          "text": "tu,",
+          "start": 41.488,
+          "end": 41.588
+        }
+      ]
+    },
+    {
+      "start": 42.148,
+      "end": 44.148,
+      "text": "e nei modelli reali sono decine di migliaia.",
+      "words": [
+        {
+          "text": "e",
+          "start": 42.148,
+          "end": 42.188
+        },
+        {
+          "text": "nei",
+          "start": 42.228,
+          "end": 42.328
+        },
+        {
+          "text": "modelli",
+          "start": 42.348,
+          "end": 42.588
+        },
+        {
+          "text": "reali",
+          "start": 42.648,
+          "end": 42.888
+        },
+        {
+          "text": "sono",
+          "start": 42.928,
+          "end": 43.108
+        },
+        {
+          "text": "decine",
+          "start": 43.188,
+          "end": 43.548
+        },
+        {
+          "text": "di",
+          "start": 43.588,
+          "end": 43.628
+        },
+        {
+          "text": "migliaia.",
+          "start": 43.668,
+          "end": 44.148
+        }
+      ]
+    },
+    {
+      "start": 45.668,
+      "end": 50.789,
+      "text": "Un'osservazione: a ogni fusione il testo si accorcia e il vocabolario cresce.",
+      "words": [
+        {
+          "text": "Un'osservazione:",
+          "start": 45.668,
+          "end": 46.328
+        },
+        {
+          "text": "a",
+          "start": 46.868,
+          "end": 46.908
+        },
+        {
+          "text": "ogni",
+          "start": 47.008,
+          "end": 47.209
+        },
+        {
+          "text": "fusione",
+          "start": 47.309,
+          "end": 47.889
+        },
+        {
+          "text": "il",
+          "start": 48.309,
+          "end": 48.409
+        },
+        {
+          "text": "testo",
+          "start": 48.469,
+          "end": 48.689
+        },
+        {
+          "text": "si",
+          "start": 48.729,
+          "end": 48.789
+        },
+        {
+          "text": "accorcia",
+          "start": 48.849,
+          "end": 49.349
+        },
+        {
+          "text": "e",
+          "start": 49.589,
+          "end": 49.629
+        },
+        {
+          "text": "il",
+          "start": 49.669,
+          "end": 49.729
+        },
+        {
+          "text": "vocabolario",
+          "start": 49.769,
+          "end": 50.309
+        },
+        {
+          "text": "cresce.",
+          "start": 50.369,
+          "end": 50.789
+        }
+      ]
+    },
+    {
+      "start": 51.529,
+      "end": 55.65,
+      "text": "Stai scambiando memoria del vocabolario con lunghezza delle sequenze.",
+      "words": [
+        {
+          "text": "Stai",
+          "start": 51.529,
+          "end": 51.689
+        },
+        {
+          "text": "scambiando",
+          "start": 51.709,
+          "end": 52.189
+        },
+        {
+          "text": "memoria",
+          "start": 52.329,
+          "end": 52.89
+        },
+        {
+          "text": "del",
+          "start": 53.09,
+          "end": 53.23
+        },
+        {
+          "text": "vocabolario",
+          "start": 53.25,
+          "end": 53.87
+        },
+        {
+          "text": "con",
+          "start": 53.97,
+          "end": 54.13
+        },
+        {
+          "text": "lunghezza",
+          "start": 54.25,
+          "end": 54.81
+        },
+        {
+          "text": "delle",
+          "start": 54.99,
+          "end": 55.17
+        },
+        {
+          "text": "sequenze.",
+          "start": 55.21,
+          "end": 55.65
+        }
+      ]
+    }
+  ]
+}

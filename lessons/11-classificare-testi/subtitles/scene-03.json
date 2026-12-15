@@ -1,0 +1,912 @@
+{
+  "duration": 66.367,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 2.34,
+      "text": "Facciamolo a mano: è un esercizio classico.",
+      "words": [
+        {
+          "text": "Facciamolo",
+          "start": 0.04,
+          "end": 0.48
+        },
+        {
+          "text": "a",
+          "start": 0.52,
+          "end": 0.56
+        },
+        {
+          "text": "mano:",
+          "start": 0.58,
+          "end": 0.8
+        },
+        {
+          "text": "è",
+          "start": 1.18,
+          "end": 1.22
+        },
+        {
+          "text": "un",
+          "start": 1.26,
+          "end": 1.34
+        },
+        {
+          "text": "esercizio",
+          "start": 1.36,
+          "end": 1.84
+        },
+        {
+          "text": "classico.",
+          "start": 1.86,
+          "end": 2.34
+        }
+      ]
+    },
+    {
+      "start": 3.081,
+      "end": 5.901,
+      "text": "Cinque recensioni: tre negative, due positive.",
+      "words": [
+        {
+          "text": "Cinque",
+          "start": 3.081,
+          "end": 3.361
+        },
+        {
+          "text": "recensioni:",
+          "start": 3.381,
+          "end": 3.941
+        },
+        {
+          "text": "tre",
+          "start": 4.341,
+          "end": 4.461
+        },
+        {
+          "text": "negative,",
+          "start": 4.521,
+          "end": 4.961
+        },
+        {
+          "text": "due",
+          "start": 5.321,
+          "end": 5.441
+        },
+        {
+          "text": "positive.",
+          "start": 5.481,
+          "end": 5.901
+        }
+      ]
+    },
+    {
+      "start": 6.741,
+      "end": 7.781,
+      "text": "Prima i conti preliminari.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 6.741,
+          "end": 6.941
+        },
+        {
+          "text": "i",
+          "start": 6.981,
+          "end": 7.021
+        },
+        {
+          "text": "conti",
+          "start": 7.041,
+          "end": 7.241
+        },
+        {
+          "text": "preliminari.",
+          "start": 7.261,
+          "end": 7.781
+        }
+      ]
+    },
+    {
+      "start": 8.521,
+      "end": 12.362,
+      "text": "Il vocabolario, contando entrambe le classi, ha venti parole diverse.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 8.521,
+          "end": 8.621
+        },
+        {
+          "text": "vocabolario,",
+          "start": 8.661,
+          "end": 9.302
+        },
+        {
+          "text": "contando",
+          "start": 9.522,
+          "end": 9.922
+        },
+        {
+          "text": "entrambe",
+          "start": 9.962,
+          "end": 10.302
+        },
+        {
+          "text": "le",
+          "start": 10.342,
+          "end": 10.382
+        },
+        {
+          "text": "classi,",
+          "start": 10.422,
+          "end": 10.842
+        },
+        {
+          "text": "ha",
+          "start": 10.982,
+          "end": 11.062
+        },
+        {
+          "text": "venti",
+          "start": 11.302,
+          "end": 11.582
+        },
+        {
+          "text": "parole",
+          "start": 11.622,
+          "end": 11.902
+        },
+        {
+          "text": "diverse.",
+          "start": 11.922,
+          "end": 12.362
+        }
+      ]
+    },
+    {
+      "start": 12.962,
+      "end": 16.103,
+      "text": "I negativi contengono quattordici parole, i positivi nove.",
+      "words": [
+        {
+          "text": "I",
+          "start": 12.962,
+          "end": 13.002
+        },
+        {
+          "text": "negativi",
+          "start": 13.042,
+          "end": 13.402
+        },
+        {
+          "text": "contengono",
+          "start": 13.462,
+          "end": 13.922
+        },
+        {
+          "text": "quattordici",
+          "start": 13.982,
+          "end": 14.542
+        },
+        {
+          "text": "parole,",
+          "start": 14.582,
+          "end": 14.883
+        },
+        {
+          "text": "i",
+          "start": 15.343,
+          "end": 15.383
+        },
+        {
+          "text": "positivi",
+          "start": 15.423,
+          "end": 15.823
+        },
+        {
+          "text": "nove.",
+          "start": 15.903,
+          "end": 16.103
+        }
+      ]
+    },
+    {
+      "start": 16.803,
+      "end": 19.823,
+      "text": "Con Laplace i denominatori diventano trentaquattro e ventinove.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 16.803,
+          "end": 16.943
+        },
+        {
+          "text": "Laplace",
+          "start": 16.983,
+          "end": 17.423
+        },
+        {
+          "text": "i",
+          "start": 17.523,
+          "end": 17.563
+        },
+        {
+          "text": "denominatori",
+          "start": 17.603,
+          "end": 18.123
+        },
+        {
+          "text": "diventano",
+          "start": 18.163,
+          "end": 18.543
+        },
+        {
+          "text": "trentaquattro",
+          "start": 18.663,
+          "end": 19.243
+        },
+        {
+          "text": "e",
+          "start": 19.283,
+          "end": 19.323
+        },
+        {
+          "text": "ventinove.",
+          "start": 19.363,
+          "end": 19.823
+        }
+      ]
+    },
+    {
+      "start": 20.824,
+      "end": 24.364,
+      "text": "Ora la frase da classificare: predictable with no fun.",
+      "words": [
+        {
+          "text": "Ora",
+          "start": 20.824,
+          "end": 20.964
+        },
+        {
+          "text": "la",
+          "start": 21.124,
+          "end": 21.184
+        },
+        {
+          "text": "frase",
+          "start": 21.224,
+          "end": 21.424
+        },
+        {
+          "text": "da",
+          "start": 21.464,
+          "end": 21.504
+        },
+        {
+          "text": "classificare:",
+          "start": 21.544,
+          "end": 22.144
+        },
+        {
+          "text": "predictable",
+          "start": 22.644,
+          "end": 23.284
+        },
+        {
+          "text": "with",
+          "start": 23.544,
+          "end": 23.784
+        },
+        {
+          "text": "no",
+          "start": 23.904,
+          "end": 23.984
+        },
+        {
+          "text": "fun.",
+          "start": 24.124,
+          "end": 24.364
+        }
+      ]
+    },
+    {
+      "start": 25.224,
+      "end": 27.225,
+      "text": "With non l'abbiamo mai vista, e la togliamo.",
+      "words": [
+        {
+          "text": "With",
+          "start": 25.224,
+          "end": 25.464
+        },
+        {
+          "text": "non",
+          "start": 25.624,
+          "end": 25.744
+        },
+        {
+          "text": "l'abbiamo",
+          "start": 25.764,
+          "end": 26.044
+        },
+        {
+          "text": "mai",
+          "start": 26.084,
+          "end": 26.184
+        },
+        {
+          "text": "vista,",
+          "start": 26.244,
+          "end": 26.524
+        },
+        {
+          "text": "e",
+          "start": 26.685,
+          "end": 26.725
+        },
+        {
+          "text": "la",
+          "start": 26.745,
+          "end": 26.805
+        },
+        {
+          "text": "togliamo.",
+          "start": 26.845,
+          "end": 27.225
+        }
+      ]
+    },
+    {
+      "start": 27.985,
+      "end": 28.965,
+      "text": "Per la classe negativa:",
+      "words": [
+        {
+          "text": "Per",
+          "start": 27.985,
+          "end": 28.105
+        },
+        {
+          "text": "la",
+          "start": 28.145,
+          "end": 28.205
+        },
+        {
+          "text": "classe",
+          "start": 28.225,
+          "end": 28.505
+        },
+        {
+          "text": "negativa:",
+          "start": 28.545,
+          "end": 28.965
+        }
+      ]
+    },
+    {
+      "start": 29.685,
+      "end": 34.606,
+      "text": "prior tre quinti, poi predictable, vista una volta, due su trentaquattro.",
+      "words": [
+        {
+          "text": "prior",
+          "start": 29.685,
+          "end": 30.065
+        },
+        {
+          "text": "tre",
+          "start": 30.205,
+          "end": 30.285
+        },
+        {
+          "text": "quinti,",
+          "start": 30.365,
+          "end": 30.705
+        },
+        {
+          "text": "poi",
+          "start": 31.385,
+          "end": 31.565
+        },
+        {
+          "text": "predictable,",
+          "start": 31.725,
+          "end": 32.365
+        },
+        {
+          "text": "vista",
+          "start": 32.666,
+          "end": 32.866
+        },
+        {
+          "text": "una",
+          "start": 32.926,
+          "end": 33.046
+        },
+        {
+          "text": "volta,",
+          "start": 33.086,
+          "end": 33.406
+        },
+        {
+          "text": "due",
+          "start": 33.706,
+          "end": 33.846
+        },
+        {
+          "text": "su",
+          "start": 33.906,
+          "end": 33.966
+        },
+        {
+          "text": "trentaquattro.",
+          "start": 34.006,
+          "end": 34.606
+        }
+      ]
+    },
+    {
+      "start": 35.546,
+      "end": 36.406,
+      "text": "No, uguale.",
+      "words": [
+        {
+          "text": "No,",
+          "start": 35.546,
+          "end": 35.646
+        },
+        {
+          "text": "uguale.",
+          "start": 35.986,
+          "end": 36.406
+        }
+      ]
+    },
+    {
+      "start": 37.126,
+      "end": 40.047,
+      "text": "Fun, mai vista fra i negativi, uno su trentaquattro.",
+      "words": [
+        {
+          "text": "Fun,",
+          "start": 37.126,
+          "end": 37.366
+        },
+        {
+          "text": "mai",
+          "start": 37.746,
+          "end": 37.886
+        },
+        {
+          "text": "vista",
+          "start": 37.926,
+          "end": 38.126
+        },
+        {
+          "text": "fra",
+          "start": 38.146,
+          "end": 38.246
+        },
+        {
+          "text": "i",
+          "start": 38.266,
+          "end": 38.306
+        },
+        {
+          "text": "negativi,",
+          "start": 38.326,
+          "end": 38.707
+        },
+        {
+          "text": "uno",
+          "start": 39.147,
+          "end": 39.287
+        },
+        {
+          "text": "su",
+          "start": 39.327,
+          "end": 39.387
+        },
+        {
+          "text": "trentaquattro.",
+          "start": 39.447,
+          "end": 40.047
+        }
+      ]
+    },
+    {
+      "start": 40.847,
+      "end": 42.007,
+      "text": "Sei per dieci alla meno cinque.",
+      "words": [
+        {
+          "text": "Sei",
+          "start": 40.847,
+          "end": 40.987
+        },
+        {
+          "text": "per",
+          "start": 41.047,
+          "end": 41.147
+        },
+        {
+          "text": "dieci",
+          "start": 41.187,
+          "end": 41.387
+        },
+        {
+          "text": "alla",
+          "start": 41.407,
+          "end": 41.507
+        },
+        {
+          "text": "meno",
+          "start": 41.547,
+          "end": 41.667
+        },
+        {
+          "text": "cinque.",
+          "start": 41.707,
+          "end": 42.007
+        }
+      ]
+    },
+    {
+      "start": 42.967,
+      "end": 47.268,
+      "text": "Per la positiva: prior due quinti, predictable e no mai viste,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 42.967,
+          "end": 43.087
+        },
+        {
+          "text": "la",
+          "start": 43.127,
+          "end": 43.187
+        },
+        {
+          "text": "positiva:",
+          "start": 43.227,
+          "end": 43.627
+        },
+        {
+          "text": "prior",
+          "start": 44.247,
+          "end": 44.628
+        },
+        {
+          "text": "due",
+          "start": 44.688,
+          "end": 44.808
+        },
+        {
+          "text": "quinti,",
+          "start": 44.848,
+          "end": 45.208
+        },
+        {
+          "text": "predictable",
+          "start": 45.668,
+          "end": 46.248
+        },
+        {
+          "text": "e",
+          "start": 46.348,
+          "end": 46.388
+        },
+        {
+          "text": "no",
+          "start": 46.448,
+          "end": 46.528
+        },
+        {
+          "text": "mai",
+          "start": 46.768,
+          "end": 46.908
+        },
+        {
+          "text": "viste,",
+          "start": 46.968,
+          "end": 47.268
+        }
+      ]
+    },
+    {
+      "start": 47.928,
+      "end": 48.948,
+      "text": "fun vista una volta.",
+      "words": [
+        {
+          "text": "fun",
+          "start": 47.928,
+          "end": 48.128
+        },
+        {
+          "text": "vista",
+          "start": 48.308,
+          "end": 48.528
+        },
+        {
+          "text": "una",
+          "start": 48.568,
+          "end": 48.668
+        },
+        {
+          "text": "volta.",
+          "start": 48.688,
+          "end": 48.948
+        }
+      ]
+    },
+    {
+      "start": 49.688,
+      "end": 51.449,
+      "text": "Tre virgola tre per dieci alla meno cinque.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 49.688,
+          "end": 49.788
+        },
+        {
+          "text": "virgola",
+          "start": 49.848,
+          "end": 50.108
+        },
+        {
+          "text": "tre",
+          "start": 50.168,
+          "end": 50.249
+        },
+        {
+          "text": "per",
+          "start": 50.469,
+          "end": 50.589
+        },
+        {
+          "text": "dieci",
+          "start": 50.629,
+          "end": 50.829
+        },
+        {
+          "text": "alla",
+          "start": 50.849,
+          "end": 50.969
+        },
+        {
+          "text": "meno",
+          "start": 50.989,
+          "end": 51.109
+        },
+        {
+          "text": "cinque.",
+          "start": 51.149,
+          "end": 51.449
+        }
+      ]
+    },
+    {
+      "start": 52.469,
+      "end": 54.569,
+      "text": "Vince il negativo, di quasi due a uno.",
+      "words": [
+        {
+          "text": "Vince",
+          "start": 52.469,
+          "end": 52.729
+        },
+        {
+          "text": "il",
+          "start": 52.789,
+          "end": 52.849
+        },
+        {
+          "text": "negativo,",
+          "start": 52.889,
+          "end": 53.309
+        },
+        {
+          "text": "di",
+          "start": 53.669,
+          "end": 53.729
+        },
+        {
+          "text": "quasi",
+          "start": 53.789,
+          "end": 54.049
+        },
+        {
+          "text": "due",
+          "start": 54.129,
+          "end": 54.269
+        },
+        {
+          "text": "a",
+          "start": 54.309,
+          "end": 54.349
+        },
+        {
+          "text": "uno.",
+          "start": 54.429,
+          "end": 54.569
+        }
+      ]
+    },
+    {
+      "start": 55.189,
+      "end": 57.33,
+      "text": "E se vuoi la probabilità vera, dividi per la somma:",
+      "words": [
+        {
+          "text": "E",
+          "start": 55.189,
+          "end": 55.229
+        },
+        {
+          "text": "se",
+          "start": 55.289,
+          "end": 55.369
+        },
+        {
+          "text": "vuoi",
+          "start": 55.409,
+          "end": 55.569
+        },
+        {
+          "text": "la",
+          "start": 55.609,
+          "end": 55.669
+        },
+        {
+          "text": "probabilità",
+          "start": 55.709,
+          "end": 56.15
+        },
+        {
+          "text": "vera,",
+          "start": 56.21,
+          "end": 56.39
+        },
+        {
+          "text": "dividi",
+          "start": 56.49,
+          "end": 56.75
+        },
+        {
+          "text": "per",
+          "start": 56.79,
+          "end": 56.91
+        },
+        {
+          "text": "la",
+          "start": 56.97,
+          "end": 57.01
+        },
+        {
+          "text": "somma:",
+          "start": 57.07,
+          "end": 57.33
+        }
+      ]
+    },
+    {
+      "start": 58.07,
+      "end": 59.29,
+      "text": "sessantacinque per cento.",
+      "words": [
+        {
+          "text": "sessantacinque",
+          "start": 58.07,
+          "end": 58.79
+        },
+        {
+          "text": "per",
+          "start": 58.83,
+          "end": 58.93
+        },
+        {
+          "text": "cento.",
+          "start": 58.99,
+          "end": 59.29
+        }
+      ]
+    },
+    {
+      "start": 60.11,
+      "end": 65.171,
+      "text": "Due sbagli tipici: dimenticare il prior, e sommare V contando solo le parole di una",
+      "words": [
+        {
+          "text": "Due",
+          "start": 60.11,
+          "end": 60.25
+        },
+        {
+          "text": "sbagli",
+          "start": 60.29,
+          "end": 60.57
+        },
+        {
+          "text": "tipici:",
+          "start": 60.61,
+          "end": 60.93
+        },
+        {
+          "text": "dimenticare",
+          "start": 61.39,
+          "end": 61.99
+        },
+        {
+          "text": "il",
+          "start": 62.03,
+          "end": 62.091
+        },
+        {
+          "text": "prior,",
+          "start": 62.131,
+          "end": 62.511
+        },
+        {
+          "text": "e",
+          "start": 62.811,
+          "end": 62.851
+        },
+        {
+          "text": "sommare",
+          "start": 62.971,
+          "end": 63.371
+        },
+        {
+          "text": "V",
+          "start": 63.491,
+          "end": 63.531
+        },
+        {
+          "text": "contando",
+          "start": 63.891,
+          "end": 64.291
+        },
+        {
+          "text": "solo",
+          "start": 64.371,
+          "end": 64.551
+        },
+        {
+          "text": "le",
+          "start": 64.611,
+          "end": 64.671
+        },
+        {
+          "text": "parole",
+          "start": 64.691,
+          "end": 64.951
+        },
+        {
+          "text": "di",
+          "start": 64.991,
+          "end": 65.031
+        },
+        {
+          "text": "una",
+          "start": 65.071,
+          "end": 65.171
+        }
+      ]
+    },
+    {
+      "start": 65.211,
+      "end": 65.531,
+      "text": "classe.",
+      "words": [
+        {
+          "text": "classe.",
+          "start": 65.211,
+          "end": 65.531
+        }
+      ]
+    }
+  ]
+}

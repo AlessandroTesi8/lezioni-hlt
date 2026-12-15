@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Attention</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Attention</h1><p>Lezioni 14 e 15 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Una testa di attention</h2>
+<p class="lead">Gli stessi numeri delle slide: chicken, road, it. Cambia le matrici e guarda chi viene ascoltato.</p>
+<div class="row"><div class="col"><b>X</b><div id="mX"></div></div><div class="col"><b>W^Q</b><div id="mQ"></div></div><div class="col"><b>W^K</b><div id="mK"></div></div><div class="col"><b>W^V</b><div id="mV"></div></div></div>
+<label class="ctl"><span class="n">token che guarda</span><select id="ai"><option value="0">chicken</option><option value="1">road</option><option value="2" selected>it</option></select></label>
+<label><input type="checkbox" id="as" checked> dividi per √d_k</label>
+<label class="ctl"><span class="n">moltiplica W^Q per</span><input type="range" id="am" min="0.5" max="10" step="0.5" value="1"><output id="amo"></output></label>
+<div class="scroll" id="at"></div><div id="ab"></div><div class="calc" id="ao"></div>
+</section>
+<section class="card">
+<h2>2 · La maschera causale</h2>
+<p class="lead">Ogni riga è un token che guarda, ogni colonna un token guardato. I vettori qui sono casuali ma fissi per parola: conta la forma, non il senso.</p>
+<input type="text" id="cs" value="the chicken did not cross the road" aria-label="Frase">
+<p><label><input type="checkbox" id="cm" checked> maschera sul futuro</label></p>
+<label class="ctl"><span class="n">temperatura dei punteggi</span><input type="range" id="ct" min="0.2" max="3" step="0.1" value="1"><output id="cto"></output></label>
+<div class="scroll"><canvas id="cc" width="620" height="460"></canvas></div><div class="calc" id="co"></div>
+</section>
+<section class="card">
+<h2>3 · Rotazioni di RoPE</h2>
+<p class="lead">Query e key ruotano di un angolo proporzionale alla posizione. Sposta entrambe della stessa quantità: il prodotto non cambia.</p>
+<label class="ctl"><span class="n">posizione della query</span><input type="range" id="rp" min="0" max="20" step="1" value="6"><output id="rpo"></output></label>
+<label class="ctl"><span class="n">posizione della key</span><input type="range" id="rk" min="0" max="20" step="1" value="3"><output id="rko"></output></label>
+<label class="ctl"><span class="n">angolo θ per posizione</span><input type="range" id="rt" min="5" max="90" step="5" value="20"><output id="rto"></output></label>
+<label class="ctl"><span class="n">sposta tutta la frase di</span><input type="range" id="rs" min="0" max="20" step="1" value="0"><output id="rso"></output></label>
+<div class="row"><div class="col"><canvas id="rc" width="380" height="380"></canvas></div><div class="col"><div class="calc" id="ro"></div></div></div>
+</section>
+</main>
+<script>
+const N = ["chicken", "road", "it"], dot = (a, b) => a.reduce((s, x, i) => s + x * b[i], 0), mul = (v, M) => M[0].map((_, j) => v.reduce((s, x, i) => s + x * M[i][j], 0));
+const mk = (id, M, rows) => table($("#m" + id), ["", ...M[0].map((_, j) => j + 1)], M.map((r, i) => [rows ? rows[i] : i + 1, ...r.map((v, j) => `<input type="number" step="0.5" value="${v}" data-k="${id}${i}${j}" style="width:56px">`)]));
+mk("X", [[1, 0, 1], [0, 1, 0], [1, 1, 1]], N); mk("Q", [[1, 0], [0, -1], [1, 0]]); mk("K", [[1, 0], [0, 1], [0, 0]]); mk("V", [[0, 1], [0, 1], [1, 0]]);
+const rd = (id, r, c) => Array.from({ length: r }, (_, i) => Array.from({ length: c }, (_, j) => Number($(`[data-k=${id}${i}${j}]`).value) || 0)), vs = (v, d = 2) => `[${v.map((x) => +x.toFixed(d)).join(", ")}]`;
+const ad = () => {
+  const X = rd("X", 3, 3), k = val("am"), Q = rd("Q", 3, 2).map((r) => r.map((v) => v * k)), i = +$("#ai").value, s = $("#as").checked ? Math.SQRT2 : 1;
+  const q = mul(X[i], Q), K = X.map((x) => mul(x, rd("K", 3, 2))), V = X.map((x) => mul(x, rd("V", 3, 2))), sc = K.slice(0, i + 1).map((y) => dot(q, y)), a = softmax(sc.map((x) => x / s)), h = [0, 1].map((j) => a.reduce((t, w, m) => t + w * V[m][j], 0));
+  table($("#at"), ["", "key", "value", "q · k", s > 1 ? "÷ √2" : "÷ 1", "α"], sc.map((x, m) => [N[m], vs(K[m]), vs(V[m]), f2(x), f2(x / s), `<b>${f2(a[m], 3)}</b>`]));
+  bars($("#ab"), a.map((w, m) => [N[m], w, "var(--acc)"])); $("#ao").innerHTML = `query di ${N[i]} = ${vs(q)}\n<b>head = ${a.map((w, m) => `${f2(w)}·${vs(V[m])}`).join(" + ")} = ${vs(h)}</b>`;
+};
+$$("section:first-child input, #ai").forEach((e) => e.addEventListener("input", ad)); ad();
+// 2
+const vec = (w, s) => { let h = 2166136261 ^ s; const o = []; for (const c of w) h = Math.imul(h ^ c.charCodeAt(0), 16777619); for (let i = 0; i < 4; i++) { h = Math.imul(h ^ (h >>> 13), 1540483477); o.push(((h >>> 0) / 4294967296 - 0.5) * 3); } return o; };
+on("cs cm ct", () => {
+  const w = $("#cs").value.trim().split(/\s+/).slice(0, 10), n = w.length, T = val("ct"), m = $("#cm").checked, c = $("#cc").getContext("2d"), S = Math.min(52, 400 / n);
+  const A = w.map((x, i) => { const q = vec(x, 1), z = w.map((y, j) => (m && j > i ? -Infinity : dot(q, vec(y, 7)) / 2)); const f = softmax(z, T); return f; });
+  c.fillStyle = "#fff"; c.fillRect(0, 0, 620, 460); c.font = "13px sans-serif";
+  A.forEach((r, i) => { c.fillStyle = "#1f2328"; c.textAlign = "right"; c.fillText(w[i], 112, 60 + i * S + S / 2 + 4); r.forEach((p, j) => { c.fillStyle = m && j > i ? "#eceef0" : `rgba(42,111,219,${0.06 + 0.94 * p})`; c.fillRect(120 + j * S, 60 + i * S, S - 2, S - 2); c.fillStyle = p > 0.5 ? "#fff" : "#1f2328"; c.textAlign = "center"; if (S > 34) c.fillText(m && j > i ? "−∞" : f2(p), 120 + j * S + S / 2, 60 + i * S + S / 2 + 4); }); });
+  w.forEach((x, j) => { c.save(); c.translate(124 + j * S + S / 2, 52); c.rotate(-0.6); c.textAlign = "left"; c.fillStyle = "#1f2328"; c.fillText(x, 0, 0); c.restore(); });
+  $("#co").innerHTML = `${n} token → ${n * n} punteggi, ${m ? (n * (n + 1)) / 2 : n * n} usati. Ogni riga somma a 1.\nCon 100 000 token: 10 000 000 000 punteggi per testa e per strato.`;
+});
+// 3
+on("rp rk rt rs", () => {
+  const s = val("rs"), p = val("rp") + s, k = val("rk") + s, t = (val("rt") * Math.PI) / 180, R = ([x, y], a) => [x * Math.cos(a) - y * Math.sin(a), x * Math.sin(a) + y * Math.cos(a)];
+  const q0 = [1.6, 0.3], k0 = [1.2, 0.8], q = R(q0, p * t), y = R(k0, k * t);
+  plot($("#rc"), [{ pts: [[0, 0], q0], color: "#c9d8f3" }, { pts: [[0, 0], k0], color: "#f0cfc2" }, { pts: [[0, 0], q], color: "#2a6fdb", w: 3 }, { pts: [[0, 0], y], color: "#c24f1c", w: 3 }], [-2, 2, -2, 2], { marks: [[...q, "#2a6fdb", "query"], [...y, "#c24f1c", "key"]] });
+  $("#ro").innerHTML = `query in posizione ${p}: ruotata di ${Math.round((p * t * 180) / Math.PI)}°\nkey in posizione ${k}: ruotata di ${Math.round((k * t * 180) / Math.PI)}°\n\nprodotto senza posizioni: ${f2(dot(q0, k0), 3)}\n<b>prodotto ruotato:         ${f2(dot(q, y), 3)}</b>\n\ndistanza ${p - k}: conta solo questa`;
+});
+</script>
+</body></html>

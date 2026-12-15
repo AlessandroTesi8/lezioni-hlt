@@ -1,0 +1,759 @@
+{
+  "duration": 54.553,
+  "segments": [
+    {
+      "start": 0.728,
+      "end": 1.448,
+      "text": "Leggi questa frase.",
+      "words": [
+        {
+          "text": "Leggi",
+          "start": 0.728,
+          "end": 0.928
+        },
+        {
+          "text": "questa",
+          "start": 0.968,
+          "end": 1.168
+        },
+        {
+          "text": "frase.",
+          "start": 1.208,
+          "end": 1.448
+        }
+      ]
+    },
+    {
+      "start": 2.588,
+      "end": 7.789,
+      "text": "Lei prese il violino e, dopo aver ascoltato con pazienza mentre tutti discutevano,",
+      "words": [
+        {
+          "text": "Lei",
+          "start": 2.588,
+          "end": 2.768
+        },
+        {
+          "text": "prese",
+          "start": 2.848,
+          "end": 3.108
+        },
+        {
+          "text": "il",
+          "start": 3.148,
+          "end": 3.208
+        },
+        {
+          "text": "violino",
+          "start": 3.248,
+          "end": 3.708
+        },
+        {
+          "text": "e,",
+          "start": 4.148,
+          "end": 4.188
+        },
+        {
+          "text": "dopo",
+          "start": 4.608,
+          "end": 4.788
+        },
+        {
+          "text": "aver",
+          "start": 4.828,
+          "end": 4.968
+        },
+        {
+          "text": "ascoltato",
+          "start": 5.008,
+          "end": 5.568
+        },
+        {
+          "text": "con",
+          "start": 5.608,
+          "end": 5.749
+        },
+        {
+          "text": "pazienza",
+          "start": 5.809,
+          "end": 6.409
+        },
+        {
+          "text": "mentre",
+          "start": 6.509,
+          "end": 6.809
+        },
+        {
+          "text": "tutti",
+          "start": 6.869,
+          "end": 7.109
+        },
+        {
+          "text": "discutevano,",
+          "start": 7.149,
+          "end": 7.789
+        }
+      ]
+    },
+    {
+      "start": 8.049,
+      "end": 8.649,
+      "text": "cominciò a...",
+      "words": [
+        {
+          "text": "cominciò",
+          "start": 8.049,
+          "end": 8.469
+        },
+        {
+          "text": "a...",
+          "start": 8.609,
+          "end": 8.649
+        }
+      ]
+    },
+    {
+      "start": 9.509,
+      "end": 9.909,
+      "text": "suonare.",
+      "words": [
+        {
+          "text": "suonare.",
+          "start": 9.509,
+          "end": 9.909
+        }
+      ]
+    },
+    {
+      "start": 10.969,
+      "end": 12.389,
+      "text": "Lo sai perché ricordi il violino.",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 10.969,
+          "end": 11.049
+        },
+        {
+          "text": "sai",
+          "start": 11.089,
+          "end": 11.249
+        },
+        {
+          "text": "perché",
+          "start": 11.289,
+          "end": 11.509
+        },
+        {
+          "text": "ricordi",
+          "start": 11.549,
+          "end": 11.849
+        },
+        {
+          "text": "il",
+          "start": 11.889,
+          "end": 11.929
+        },
+        {
+          "text": "violino.",
+          "start": 11.969,
+          "end": 12.389
+        }
+      ]
+    },
+    {
+      "start": 13.129,
+      "end": 15.989,
+      "text": "Ma una finestra di tre parole vede solo began to.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 13.129,
+          "end": 13.189
+        },
+        {
+          "text": "una",
+          "start": 13.249,
+          "end": 13.349
+        },
+        {
+          "text": "finestra",
+          "start": 13.389,
+          "end": 13.749
+        },
+        {
+          "text": "di",
+          "start": 13.809,
+          "end": 13.869
+        },
+        {
+          "text": "tre",
+          "start": 13.929,
+          "end": 14.029
+        },
+        {
+          "text": "parole",
+          "start": 14.109,
+          "end": 14.489
+        },
+        {
+          "text": "vede",
+          "start": 14.849,
+          "end": 15.009
+        },
+        {
+          "text": "solo",
+          "start": 15.069,
+          "end": 15.249
+        },
+        {
+          "text": "began",
+          "start": 15.429,
+          "end": 15.789
+        },
+        {
+          "text": "to.",
+          "start": 15.889,
+          "end": 15.989
+        }
+      ]
+    },
+    {
+      "start": 16.95,
+      "end": 19.57,
+      "text": "La parola decisiva è venti posizioni più indietro.",
+      "words": [
+        {
+          "text": "La",
+          "start": 16.95,
+          "end": 17.01
+        },
+        {
+          "text": "parola",
+          "start": 17.07,
+          "end": 17.33
+        },
+        {
+          "text": "decisiva",
+          "start": 17.37,
+          "end": 17.87
+        },
+        {
+          "text": "è",
+          "start": 18.11,
+          "end": 18.15
+        },
+        {
+          "text": "venti",
+          "start": 18.27,
+          "end": 18.59
+        },
+        {
+          "text": "posizioni",
+          "start": 18.63,
+          "end": 19.01
+        },
+        {
+          "text": "più",
+          "start": 19.05,
+          "end": 19.13
+        },
+        {
+          "text": "indietro.",
+          "start": 19.15,
+          "end": 19.57
+        }
+      ]
+    },
+    {
+      "start": 20.45,
+      "end": 24.85,
+      "text": "Allargare la finestra gonfia i parametri, e il modello non sa comunque dire quale parola",
+      "words": [
+        {
+          "text": "Allargare",
+          "start": 20.45,
+          "end": 20.91
+        },
+        {
+          "text": "la",
+          "start": 20.95,
+          "end": 21.01
+        },
+        {
+          "text": "finestra",
+          "start": 21.05,
+          "end": 21.43
+        },
+        {
+          "text": "gonfia",
+          "start": 21.49,
+          "end": 21.79
+        },
+        {
+          "text": "i",
+          "start": 21.79,
+          "end": 21.83
+        },
+        {
+          "text": "parametri,",
+          "start": 21.85,
+          "end": 22.33
+        },
+        {
+          "text": "e",
+          "start": 22.77,
+          "end": 22.81
+        },
+        {
+          "text": "il",
+          "start": 22.83,
+          "end": 22.89
+        },
+        {
+          "text": "modello",
+          "start": 22.93,
+          "end": 23.25
+        },
+        {
+          "text": "non",
+          "start": 23.37,
+          "end": 23.51
+        },
+        {
+          "text": "sa",
+          "start": 23.57,
+          "end": 23.65
+        },
+        {
+          "text": "comunque",
+          "start": 23.73,
+          "end": 24.15
+        },
+        {
+          "text": "dire",
+          "start": 24.19,
+          "end": 24.37
+        },
+        {
+          "text": "quale",
+          "start": 24.39,
+          "end": 24.57
+        },
+        {
+          "text": "parola",
+          "start": 24.59,
+          "end": 24.85
+        }
+      ]
+    },
+    {
+      "start": 24.89,
+      "end": 25.21,
+      "text": "conta.",
+      "words": [
+        {
+          "text": "conta.",
+          "start": 24.89,
+          "end": 25.21
+        }
+      ]
+    },
+    {
+      "start": 26.27,
+      "end": 27.15,
+      "text": "Portati via questo.",
+      "words": [
+        {
+          "text": "Portati",
+          "start": 26.27,
+          "end": 26.63
+        },
+        {
+          "text": "via",
+          "start": 26.67,
+          "end": 26.79
+        },
+        {
+          "text": "questo.",
+          "start": 26.83,
+          "end": 27.15
+        }
+      ]
+    },
+    {
+      "start": 27.891,
+      "end": 31.731,
+      "text": "Gli embedding trasferiscono quello che impari su una parola alle sue vicine.",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 27.891,
+          "end": 27.991
+        },
+        {
+          "text": "embedding",
+          "start": 28.051,
+          "end": 28.591
+        },
+        {
+          "text": "trasferiscono",
+          "start": 28.771,
+          "end": 29.371
+        },
+        {
+          "text": "quello",
+          "start": 29.471,
+          "end": 29.731
+        },
+        {
+          "text": "che",
+          "start": 29.771,
+          "end": 29.851
+        },
+        {
+          "text": "impari",
+          "start": 29.891,
+          "end": 30.171
+        },
+        {
+          "text": "su",
+          "start": 30.251,
+          "end": 30.331
+        },
+        {
+          "text": "una",
+          "start": 30.391,
+          "end": 30.491
+        },
+        {
+          "text": "parola",
+          "start": 30.531,
+          "end": 30.891
+        },
+        {
+          "text": "alle",
+          "start": 30.991,
+          "end": 31.151
+        },
+        {
+          "text": "sue",
+          "start": 31.191,
+          "end": 31.331
+        },
+        {
+          "text": "vicine.",
+          "start": 31.351,
+          "end": 31.731
+        }
+      ]
+    },
+    {
+      "start": 32.531,
+      "end": 36.011,
+      "text": "La backpropagation è gradiente da destra per derivata locale.",
+      "words": [
+        {
+          "text": "La",
+          "start": 32.531,
+          "end": 32.591
+        },
+        {
+          "text": "backpropagation",
+          "start": 32.651,
+          "end": 33.451
+        },
+        {
+          "text": "è",
+          "start": 33.631,
+          "end": 33.671
+        },
+        {
+          "text": "gradiente",
+          "start": 33.751,
+          "end": 34.251
+        },
+        {
+          "text": "da",
+          "start": 34.291,
+          "end": 34.351
+        },
+        {
+          "text": "destra",
+          "start": 34.411,
+          "end": 34.811
+        },
+        {
+          "text": "per",
+          "start": 35.031,
+          "end": 35.171
+        },
+        {
+          "text": "derivata",
+          "start": 35.231,
+          "end": 35.611
+        },
+        {
+          "text": "locale.",
+          "start": 35.651,
+          "end": 36.011
+        }
+      ]
+    },
+    {
+      "start": 36.871,
+      "end": 39.872,
+      "text": "Softmax e cross-entropy danno p meno y.",
+      "words": [
+        {
+          "text": "Softmax",
+          "start": 36.871,
+          "end": 37.291
+        },
+        {
+          "text": "e",
+          "start": 37.511,
+          "end": 37.551
+        },
+        {
+          "text": "cross-entropy",
+          "start": 37.591,
+          "end": 38.232
+        },
+        {
+          "text": "danno",
+          "start": 38.632,
+          "end": 38.872
+        },
+        {
+          "text": "p",
+          "start": 39.012,
+          "end": 39.052
+        },
+        {
+          "text": "meno",
+          "start": 39.372,
+          "end": 39.552
+        },
+        {
+          "text": "y.",
+          "start": 39.832,
+          "end": 39.872
+        }
+      ]
+    },
+    {
+      "start": 40.892,
+      "end": 44.652,
+      "text": "E gli attrezzi del mestiere, che ritrovi tutti in ogni blocco di un transformer.",
+      "words": [
+        {
+          "text": "E",
+          "start": 40.892,
+          "end": 40.932
+        },
+        {
+          "text": "gli",
+          "start": 40.932,
+          "end": 41.032
+        },
+        {
+          "text": "attrezzi",
+          "start": 41.072,
+          "end": 41.412
+        },
+        {
+          "text": "del",
+          "start": 41.452,
+          "end": 41.552
+        },
+        {
+          "text": "mestiere,",
+          "start": 41.592,
+          "end": 42.012
+        },
+        {
+          "text": "che",
+          "start": 42.292,
+          "end": 42.352
+        },
+        {
+          "text": "ritrovi",
+          "start": 42.412,
+          "end": 42.712
+        },
+        {
+          "text": "tutti",
+          "start": 42.852,
+          "end": 43.212
+        },
+        {
+          "text": "in",
+          "start": 43.252,
+          "end": 43.312
+        },
+        {
+          "text": "ogni",
+          "start": 43.372,
+          "end": 43.532
+        },
+        {
+          "text": "blocco",
+          "start": 43.592,
+          "end": 43.892
+        },
+        {
+          "text": "di",
+          "start": 43.932,
+          "end": 43.992
+        },
+        {
+          "text": "un",
+          "start": 44.012,
+          "end": 44.072
+        },
+        {
+          "text": "transformer.",
+          "start": 44.092,
+          "end": 44.652
+        }
+      ]
+    },
+    {
+      "start": 45.512,
+      "end": 47.472,
+      "text": "Nella prossima parte togliamo la finestra.",
+      "words": [
+        {
+          "text": "Nella",
+          "start": 45.512,
+          "end": 45.672
+        },
+        {
+          "text": "prossima",
+          "start": 45.692,
+          "end": 45.992
+        },
+        {
+          "text": "parte",
+          "start": 46.052,
+          "end": 46.372
+        },
+        {
+          "text": "togliamo",
+          "start": 46.572,
+          "end": 46.892
+        },
+        {
+          "text": "la",
+          "start": 46.932,
+          "end": 46.992
+        },
+        {
+          "text": "finestra.",
+          "start": 47.012,
+          "end": 47.472
+        }
+      ]
+    },
+    {
+      "start": 48.132,
+      "end": 52.433,
+      "text": "Ogni parola guarderà tutte quelle prima, e deciderà da sola a quali dare retta.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 48.132,
+          "end": 48.292
+        },
+        {
+          "text": "parola",
+          "start": 48.372,
+          "end": 48.672
+        },
+        {
+          "text": "guarderà",
+          "start": 48.732,
+          "end": 49.053
+        },
+        {
+          "text": "tutte",
+          "start": 49.233,
+          "end": 49.573
+        },
+        {
+          "text": "quelle",
+          "start": 49.633,
+          "end": 49.873
+        },
+        {
+          "text": "prima,",
+          "start": 49.893,
+          "end": 50.193
+        },
+        {
+          "text": "e",
+          "start": 50.533,
+          "end": 50.573
+        },
+        {
+          "text": "deciderà",
+          "start": 50.613,
+          "end": 50.973
+        },
+        {
+          "text": "da",
+          "start": 51.013,
+          "end": 51.073
+        },
+        {
+          "text": "sola",
+          "start": 51.153,
+          "end": 51.393
+        },
+        {
+          "text": "a",
+          "start": 51.553,
+          "end": 51.593
+        },
+        {
+          "text": "quali",
+          "start": 51.693,
+          "end": 51.913
+        },
+        {
+          "text": "dare",
+          "start": 51.953,
+          "end": 52.113
+        },
+        {
+          "text": "retta.",
+          "start": 52.153,
+          "end": 52.433
+        }
+      ]
+    },
+    {
+      "start": 53.073,
+      "end": 54.053,
+      "text": "Si chiama attention.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 53.073,
+          "end": 53.153
+        },
+        {
+          "text": "chiama",
+          "start": 53.193,
+          "end": 53.373
+        },
+        {
+          "text": "attention.",
+          "start": 53.553,
+          "end": 54.053
+        }
+      ]
+    }
+  ]
+}

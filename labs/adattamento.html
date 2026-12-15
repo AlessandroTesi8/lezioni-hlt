@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Adattare un modello</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Adattare un modello</h1><p>Lezioni 18 e 19 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · LoRA: rango, parametri, memoria</h2>
+<p class="lead">A sinistra la modifica vera ΔW (8 × 8). A destra la sua migliore copia di rango r.</p>
+<div class="row"><div class="col"><canvas id="l1" width="230" height="230"></canvas></div><div class="col"><canvas id="l2" width="230" height="230"></canvas></div></div>
+<label class="ctl"><span class="n">rango r della copia</span><input type="range" id="lr" min="0" max="8" step="1" value="1"><output id="lro"></output></label>
+<label class="ctl"><span class="n">rumore oltre le 2 direzioni vere</span><input type="range" id="ln" min="0" max="1" step="0.05" value="0.15"><output id="lno"></output></label>
+<div class="calc" id="lo"></div>
+<label class="ctl"><span class="n">lato d di una matrice vera</span><input type="range" id="ld" min="512" max="8192" step="512" value="4096"><output id="ldo"></output></label>
+<label class="ctl"><span class="n">rango LoRA</span><input type="range" id="lq" min="1" max="128" step="1" value="8"><output id="lqo"></output></label>
+<label class="ctl"><span class="n">parametri del modello (miliardi)</span><input type="range" id="lb" min="1" max="70" step="1" value="7"><output id="lbo"></output></label>
+<div class="calc" id="lm"></div>
+</section>
+<section class="card">
+<h2>2 · Impara i punteggi dalle preferenze</h2>
+<p class="lead">Scegli chi vince in ogni confronto. Il reward model cerca i punteggi che spiegano meglio le tue scelte.</p>
+<div class="btns" id="bb"></div>
+<div class="btns"><button id="bs">10 passi</button><button id="bc">Esempio: un ciclo</button><button id="b0">Cancella tutto</button></div>
+<div class="row"><div class="col" id="br"></div><div class="col"><div class="calc" id="bo"></div></div></div>
+</section>
+<section class="card">
+<h2>3 · Policy, vantaggio e freno KL</h2>
+<p class="lead">Le quattro risposte dell'uovo sodo. Il gradiente è esatto, senza campionare.</p>
+<label class="ctl"><span class="n">freno β</span><input type="range" id="pb" min="0" max="3" step="0.1" value="0.5"><output id="pbo"></output></label>
+<label class="ctl"><span class="n">voto di «non so»</span><input type="range" id="pn" min="0" max="5" step="0.5" value="1"><output id="pno"></output></label>
+<div class="btns"><button id="p1">1 passo</button><button id="p50">50 passi</button><button id="p0">Da capo</button></div>
+<div class="row"><div class="col" id="pr"></div><div class="col"><div class="calc" id="po"></div></div></div>
+</section>
+</main>
+<script>
+// 1
+let sd = 7; const rn = () => { sd = (sd * 16807) % 2147483647; return sd / 2147483647 - 0.5; }, n8 = [...Array(8).keys()];
+const U = [0, 1].map(() => n8.map(rn)), V = [0, 1].map(() => n8.map(rn)), Z = n8.map(() => n8.map(rn));
+const low = (M, r) => { let R = M.map((x) => [...x]); const O = M.map((x) => x.map(() => 0)); for (let k = 0; k < r; k++) { let v = n8.map((i) => 1 + i / 7), u, s = 0; for (let t = 0; t < 200; t++) { u = R.map((x) => x.reduce((a, b, j) => a + b * v[j], 0)); const nu = Math.hypot(...u) || 1; u = u.map((x) => x / nu); v = n8.map((j) => R.reduce((a, x, i) => a + x[j] * u[i], 0)); s = Math.hypot(...v); v = v.map((x) => x / (s || 1)); } n8.forEach((i) => n8.forEach((j) => { O[i][j] += s * u[i] * v[j]; R[i][j] -= s * u[i] * v[j]; })); } return O; };
+const heat = (cv, M, m) => { const c = cv.getContext("2d"); M.forEach((r, i) => r.forEach((v, j) => { const t = Math.max(-1, Math.min(1, v / m)); c.fillStyle = "#fff"; c.fillRect(j * 28 + 3, i * 28 + 3, 27, 27); c.fillStyle = t > 0 ? `rgba(194,79,28,${t})` : `rgba(42,111,219,${-t})`; c.fillRect(j * 28 + 3, i * 28 + 3, 27, 27); })); };
+on("lr ln ld lq lb", () => {
+  const r = val("lr"), ns = val("ln"), M = n8.map((i) => n8.map((j) => 3 * U[0][i] * V[0][j] + 2 * U[1][i] * V[1][j] + ns * Z[i][j])), L = low(M, r), m = Math.max(...M.flat().map(Math.abs)), F = (A) => Math.hypot(...A.flat()), e = F(M.map((x, i) => x.map((v, j) => v - L[i][j]))) / F(M);
+  heat($("#l1"), M, m); heat($("#l2"), L, m); $("#lo").innerHTML = `numeri allenati: r·(8 + 8) = ${16 * r} contro 64\n<b>errore relativo ${f2(100 * e, 1)}%</b>`;
+  const d = val("ld"), q = val("lq"), b = val("lb"); $("#lm").innerHTML = `completo ${(d * d).toLocaleString("it")}   LoRA ${(2 * d * q).toLocaleString("it")}   <b>${f2((200 * q) / d, 2)}%</b>\nmemoria, senza attivazioni: completo ${b * 16} GB · LoRA ${b * 2} GB · QLoRA ${b / 2} GB`;
+});
+// 2
+const RN = ["chiara", "lunga", "adulatrice", "sbagliata"], PR = []; RN.forEach((_, i) => RN.forEach((_, j) => i < j && PR.push([i, j]))); let w, R4, st; const sg = (z) => 1 / (1 + Math.exp(-z));
+$("#bb").innerHTML = PR.map(() => "<button></button>").join("");
+const bd = () => { $$("#bb button").forEach((b, k) => { const [i, j] = PR[k]; b.textContent = w[k] === null ? `${RN[i]} ? ${RN[j]}` : w[k] ? `${RN[i]} ≻ ${RN[j]}` : `${RN[j]} ≻ ${RN[i]}`; b.classList.toggle("on", w[k] !== null); }); const mn = Math.min(...R4), mx = Math.max(...R4, mn + 1); bars($("#br"), RN.map((n, i) => [n, (R4[i] - mn) / (mx - mn) || 0.005, "var(--acc)", f2(R4[i])])); const ps = PR.map((p, k) => (w[k] === null ? null : w[k] ? p : [p[1], p[0]])).filter(Boolean); let L = 0; const t = ps.map(([a, b]) => { const s = sg(R4[a] - R4[b]); L -= Math.log(s); return `${RN[a]} ≻ ${RN[b]}: P = ${f2(s)}  spinta ${f2(1 - s)}`; }); $("#bo").innerHTML = `passi ${st}\n${t.join("\n") || "nessuna preferenza"}\n<b>loss media ${ps.length ? f2(L / ps.length, 3) : "—"}</b>`; };
+$$("#bb button").forEach((b, k) => (b.onclick = () => { w[k] = w[k] === null ? true : w[k] ? false : null; bd(); }));
+$("#bs").onclick = () => { for (let t = 0; t < 10; t++) { const g = [0, 0, 0, 0]; PR.forEach((p, k) => { if (w[k] === null) return; const [a, b] = w[k] ? p : [p[1], p[0]], d = 1 - sg(R4[a] - R4[b]); g[a] += d; g[b] -= d; }); R4 = R4.map((r, i) => r + 0.1 * g[i]); st++; } bd(); };
+const b0 = () => { w = PR.map(() => null); R4 = [0, 0, 0, 0]; st = 0; bd(); }; $("#b0").onclick = b0; $("#bc").onclick = () => { b0(); w[0] = true; w[3] = true; w[1] = false; R4 = [1, 0, -1, 0]; bd(); }; b0();
+// 3
+const ON = ["passi chiari", "lunghissima", "non so", "tempo sbagliato"], P0 = [0.2, 0.3, 0.3, 0.2]; let th, ps_;
+const rw = () => [3, 2, val("pn"), 0];
+const pd = () => { const p = softmax(th), r = rw(), b = val("pb"), E = p.reduce((a, x, i) => a + x * r[i], 0), K = p.reduce((a, x, i) => a + x * Math.log(x / P0[i]), 0); bars($("#pr"), ON.map((n, i) => [n, p[i], "var(--acc)"])); const op = P0.map((q, i) => q * Math.exp((r[i] - Math.max(...r)) / Math.max(b, 1e-3))), s = op.reduce((a, x) => a + x, 0); $("#po").innerHTML = `passi ${ps_}\nreward atteso ${f2(E)} (all'inizio ${f2(P0.reduce((a, x, i) => a + x * r[i], 0))})\nKL da π_ref ${f2(K, 3)}\n<b>obiettivo E[r] − β·KL = ${f2(E - b * K, 3)}</b>\n\nvantaggi r − b: ${r.map((x) => f2(x - E)).join(", ")}\n\nottimo teorico, π_ref·exp(r/β):\n${op.map((x) => f2(x / s)).join(", ")}`; };
+const pst = () => { const p = softmax(th), r = rw(), b = val("pb"), q = p.map((x, i) => r[i] - b * Math.log(x / P0[i])), m = p.reduce((a, x, i) => a + x * q[i], 0); th = th.map((t, i) => t + 0.5 * p[i] * (q[i] - m)); ps_++; };
+$("#p1").onclick = () => { pst(); pd(); }; $("#p50").onclick = () => { for (let i = 0; i < 50; i++) pst(); pd(); }; const p0 = () => { th = P0.map(Math.log); ps_ = 0; pd(); }; $("#p0").onclick = p0; p0(); $$("#pb, #pn").forEach((e) => e.addEventListener("input", pd));
+</script>
+</body></html>

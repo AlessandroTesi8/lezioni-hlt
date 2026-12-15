@@ -1,0 +1,771 @@
+{
+  "duration": 52.635,
+  "segments": [
+    {
+      "start": 1.396,
+      "end": 2.937,
+      "text": "L'idea è moltiplicare due cose.",
+      "words": [
+        {
+          "text": "L'idea",
+          "start": 1.396,
+          "end": 1.716
+        },
+        {
+          "text": "è",
+          "start": 1.836,
+          "end": 1.8760000000000001
+        },
+        {
+          "text": "moltiplicare",
+          "start": 1.936,
+          "end": 2.476
+        },
+        {
+          "text": "due",
+          "start": 2.516,
+          "end": 2.636
+        },
+        {
+          "text": "cose.",
+          "start": 2.676,
+          "end": 2.937
+        }
+      ]
+    },
+    {
+      "start": 3.737,
+      "end": 6.757,
+      "text": "La prima: quanto è frequente la parola in questo documento.",
+      "words": [
+        {
+          "text": "La",
+          "start": 3.737,
+          "end": 3.797
+        },
+        {
+          "text": "prima:",
+          "start": 3.837,
+          "end": 4.097
+        },
+        {
+          "text": "quanto",
+          "start": 4.717,
+          "end": 5.017
+        },
+        {
+          "text": "è",
+          "start": 5.057,
+          "end": 5.097
+        },
+        {
+          "text": "frequente",
+          "start": 5.117,
+          "end": 5.517
+        },
+        {
+          "text": "la",
+          "start": 5.557,
+          "end": 5.617
+        },
+        {
+          "text": "parola",
+          "start": 5.657,
+          "end": 5.937
+        },
+        {
+          "text": "in",
+          "start": 5.977,
+          "end": 6.037
+        },
+        {
+          "text": "questo",
+          "start": 6.057,
+          "end": 6.297
+        },
+        {
+          "text": "documento.",
+          "start": 6.317,
+          "end": 6.757
+        }
+      ]
+    },
+    {
+      "start": 7.357,
+      "end": 8.337,
+      "text": "Ma non in modo lineare.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 7.357,
+          "end": 7.417
+        },
+        {
+          "text": "non",
+          "start": 7.537,
+          "end": 7.657
+        },
+        {
+          "text": "in",
+          "start": 7.677,
+          "end": 7.737
+        },
+        {
+          "text": "modo",
+          "start": 7.777,
+          "end": 7.917
+        },
+        {
+          "text": "lineare.",
+          "start": 7.957,
+          "end": 8.337
+        }
+      ]
+    },
+    {
+      "start": 9.117,
+      "end": 13.037,
+      "text": "Una parola che compare cento volte non rende il testo cento volte più pertinente.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 9.117,
+          "end": 9.217
+        },
+        {
+          "text": "parola",
+          "start": 9.257,
+          "end": 9.477
+        },
+        {
+          "text": "che",
+          "start": 9.517,
+          "end": 9.577
+        },
+        {
+          "text": "compare",
+          "start": 9.617,
+          "end": 9.877
+        },
+        {
+          "text": "cento",
+          "start": 9.917,
+          "end": 10.137
+        },
+        {
+          "text": "volte",
+          "start": 10.177,
+          "end": 10.417
+        },
+        {
+          "text": "non",
+          "start": 10.557,
+          "end": 10.697
+        },
+        {
+          "text": "rende",
+          "start": 10.757,
+          "end": 10.997
+        },
+        {
+          "text": "il",
+          "start": 11.037,
+          "end": 11.097
+        },
+        {
+          "text": "testo",
+          "start": 11.157,
+          "end": 11.457
+        },
+        {
+          "text": "cento",
+          "start": 11.597,
+          "end": 11.937
+        },
+        {
+          "text": "volte",
+          "start": 11.977,
+          "end": 12.257
+        },
+        {
+          "text": "più",
+          "start": 12.297,
+          "end": 12.397
+        },
+        {
+          "text": "pertinente.",
+          "start": 12.457,
+          "end": 13.037
+        }
+      ]
+    },
+    {
+      "start": 13.677,
+      "end": 16.257,
+      "text": "Quindi si usa il logaritmo: una volta fa uno,",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 13.677,
+          "end": 13.977
+        },
+        {
+          "text": "si",
+          "start": 14.177,
+          "end": 14.237
+        },
+        {
+          "text": "usa",
+          "start": 14.297,
+          "end": 14.397
+        },
+        {
+          "text": "il",
+          "start": 14.437,
+          "end": 14.477
+        },
+        {
+          "text": "logaritmo:",
+          "start": 14.497,
+          "end": 14.957
+        },
+        {
+          "text": "una",
+          "start": 15.497,
+          "end": 15.617
+        },
+        {
+          "text": "volta",
+          "start": 15.637,
+          "end": 15.877
+        },
+        {
+          "text": "fa",
+          "start": 15.917,
+          "end": 15.997
+        },
+        {
+          "text": "uno,",
+          "start": 16.097,
+          "end": 16.257
+        }
+      ]
+    },
+    {
+      "start": 16.537,
+      "end": 17.817,
+      "text": "dieci fa due, cento fa tre.",
+      "words": [
+        {
+          "text": "dieci",
+          "start": 16.537,
+          "end": 16.757
+        },
+        {
+          "text": "fa",
+          "start": 16.797,
+          "end": 16.857
+        },
+        {
+          "text": "due,",
+          "start": 16.937,
+          "end": 17.097
+        },
+        {
+          "text": "cento",
+          "start": 17.337,
+          "end": 17.557
+        },
+        {
+          "text": "fa",
+          "start": 17.577,
+          "end": 17.637
+        },
+        {
+          "text": "tre.",
+          "start": 17.717,
+          "end": 17.817
+        }
+      ]
+    },
+    {
+      "start": 19.438,
+      "end": 21.838,
+      "text": "La seconda: quanto è rara fra i documenti.",
+      "words": [
+        {
+          "text": "La",
+          "start": 19.438,
+          "end": 19.498
+        },
+        {
+          "text": "seconda:",
+          "start": 19.538,
+          "end": 19.918
+        },
+        {
+          "text": "quanto",
+          "start": 20.478,
+          "end": 20.798
+        },
+        {
+          "text": "è",
+          "start": 20.838,
+          "end": 20.878
+        },
+        {
+          "text": "rara",
+          "start": 20.938,
+          "end": 21.098
+        },
+        {
+          "text": "fra",
+          "start": 21.158,
+          "end": 21.258
+        },
+        {
+          "text": "i",
+          "start": 21.318,
+          "end": 21.358
+        },
+        {
+          "text": "documenti.",
+          "start": 21.378,
+          "end": 21.838
+        }
+      ]
+    },
+    {
+      "start": 22.938,
+      "end": 25.138,
+      "text": "N diviso il numero di documenti che la contengono,",
+      "words": [
+        {
+          "text": "N",
+          "start": 22.938,
+          "end": 22.978
+        },
+        {
+          "text": "diviso",
+          "start": 23.178,
+          "end": 23.478
+        },
+        {
+          "text": "il",
+          "start": 23.538,
+          "end": 23.598
+        },
+        {
+          "text": "numero",
+          "start": 23.658,
+          "end": 23.898
+        },
+        {
+          "text": "di",
+          "start": 23.918,
+          "end": 23.978
+        },
+        {
+          "text": "documenti",
+          "start": 24.038,
+          "end": 24.438
+        },
+        {
+          "text": "che",
+          "start": 24.478,
+          "end": 24.558
+        },
+        {
+          "text": "la",
+          "start": 24.578,
+          "end": 24.638
+        },
+        {
+          "text": "contengono,",
+          "start": 24.658,
+          "end": 25.138
+        }
+      ]
+    },
+    {
+      "start": 25.798,
+      "end": 26.758,
+      "text": "e ancora un logaritmo.",
+      "words": [
+        {
+          "text": "e",
+          "start": 25.798,
+          "end": 25.838
+        },
+        {
+          "text": "ancora",
+          "start": 25.898,
+          "end": 26.178
+        },
+        {
+          "text": "un",
+          "start": 26.218,
+          "end": 26.278
+        },
+        {
+          "text": "logaritmo.",
+          "start": 26.298,
+          "end": 26.758
+        }
+      ]
+    },
+    {
+      "start": 27.498,
+      "end": 30.998,
+      "text": "Attento: conta i documenti, non le occorrenze.",
+      "words": [
+        {
+          "text": "Attento:",
+          "start": 27.498,
+          "end": 27.878
+        },
+        {
+          "text": "conta",
+          "start": 28.498,
+          "end": 28.818
+        },
+        {
+          "text": "i",
+          "start": 28.878,
+          "end": 28.918
+        },
+        {
+          "text": "documenti,",
+          "start": 28.998,
+          "end": 29.638
+        },
+        {
+          "text": "non",
+          "start": 30.118,
+          "end": 30.258
+        },
+        {
+          "text": "le",
+          "start": 30.298,
+          "end": 30.378
+        },
+        {
+          "text": "occorrenze.",
+          "start": 30.418,
+          "end": 30.998
+        }
+      ]
+    },
+    {
+      "start": 32.038,
+      "end": 35.939,
+      "text": "Romeo sta in una sola opera: peso altissimo, se lo vedi sai già dove sei.",
+      "words": [
+        {
+          "text": "Romeo",
+          "start": 32.038,
+          "end": 32.338
+        },
+        {
+          "text": "sta",
+          "start": 32.518,
+          "end": 32.638
+        },
+        {
+          "text": "in",
+          "start": 32.678,
+          "end": 32.758
+        },
+        {
+          "text": "una",
+          "start": 32.798,
+          "end": 32.898
+        },
+        {
+          "text": "sola",
+          "start": 32.938,
+          "end": 33.098
+        },
+        {
+          "text": "opera:",
+          "start": 33.158,
+          "end": 33.358
+        },
+        {
+          "text": "peso",
+          "start": 33.678,
+          "end": 33.838
+        },
+        {
+          "text": "altissimo,",
+          "start": 33.898,
+          "end": 34.458
+        },
+        {
+          "text": "se",
+          "start": 34.958,
+          "end": 35.018
+        },
+        {
+          "text": "lo",
+          "start": 35.058,
+          "end": 35.098
+        },
+        {
+          "text": "vedi",
+          "start": 35.118,
+          "end": 35.278
+        },
+        {
+          "text": "sai",
+          "start": 35.319,
+          "end": 35.439
+        },
+        {
+          "text": "già",
+          "start": 35.459,
+          "end": 35.539
+        },
+        {
+          "text": "dove",
+          "start": 35.579,
+          "end": 35.699
+        },
+        {
+          "text": "sei.",
+          "start": 35.759,
+          "end": 35.939
+        }
+      ]
+    },
+    {
+      "start": 36.959,
+      "end": 38.539,
+      "text": "Battle in ventuno su trentasette.",
+      "words": [
+        {
+          "text": "Battle",
+          "start": 36.959,
+          "end": 37.319
+        },
+        {
+          "text": "in",
+          "start": 37.359,
+          "end": 37.399
+        },
+        {
+          "text": "ventuno",
+          "start": 37.439,
+          "end": 37.799
+        },
+        {
+          "text": "su",
+          "start": 37.859,
+          "end": 37.899
+        },
+        {
+          "text": "trentasette.",
+          "start": 37.979,
+          "end": 38.539
+        }
+      ]
+    },
+    {
+      "start": 39.239,
+      "end": 40.379,
+      "text": "Fool quasi ovunque.",
+      "words": [
+        {
+          "text": "Fool",
+          "start": 39.239,
+          "end": 39.439
+        },
+        {
+          "text": "quasi",
+          "start": 39.639,
+          "end": 39.939
+        },
+        {
+          "text": "ovunque.",
+          "start": 39.979,
+          "end": 40.379
+        }
+      ]
+    },
+    {
+      "start": 41.219,
+      "end": 42.119,
+      "text": "Good sta in tutte:",
+      "words": [
+        {
+          "text": "Good",
+          "start": 41.219,
+          "end": 41.419
+        },
+        {
+          "text": "sta",
+          "start": 41.559,
+          "end": 41.659
+        },
+        {
+          "text": "in",
+          "start": 41.719,
+          "end": 41.779
+        },
+        {
+          "text": "tutte:",
+          "start": 41.819,
+          "end": 42.119
+        }
+      ]
+    },
+    {
+      "start": 42.939,
+      "end": 44.239,
+      "text": "il logaritmo di uno fa zero.",
+      "words": [
+        {
+          "text": "il",
+          "start": 42.939,
+          "end": 43.019
+        },
+        {
+          "text": "logaritmo",
+          "start": 43.059,
+          "end": 43.499
+        },
+        {
+          "text": "di",
+          "start": 43.559,
+          "end": 43.619
+        },
+        {
+          "text": "uno",
+          "start": 43.699,
+          "end": 43.819
+        },
+        {
+          "text": "fa",
+          "start": 43.859,
+          "end": 43.919
+        },
+        {
+          "text": "zero.",
+          "start": 44.019,
+          "end": 44.239
+        }
+      ]
+    },
+    {
+      "start": 44.899,
+      "end": 45.219,
+      "text": "Sparita.",
+      "words": [
+        {
+          "text": "Sparita.",
+          "start": 44.899,
+          "end": 45.219
+        }
+      ]
+    },
+    {
+      "start": 46.579,
+      "end": 49.099,
+      "text": "Il prodotto premia chi è frequente qui e raro altrove,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 46.579,
+          "end": 46.659
+        },
+        {
+          "text": "prodotto",
+          "start": 46.699,
+          "end": 47.059
+        },
+        {
+          "text": "premia",
+          "start": 47.099,
+          "end": 47.359
+        },
+        {
+          "text": "chi",
+          "start": 47.419,
+          "end": 47.479
+        },
+        {
+          "text": "è",
+          "start": 47.519,
+          "end": 47.559
+        },
+        {
+          "text": "frequente",
+          "start": 47.599,
+          "end": 48.019
+        },
+        {
+          "text": "qui",
+          "start": 48.079,
+          "end": 48.219
+        },
+        {
+          "text": "e",
+          "start": 48.439,
+          "end": 48.479
+        },
+        {
+          "text": "raro",
+          "start": 48.559,
+          "end": 48.699
+        },
+        {
+          "text": "altrove,",
+          "start": 48.759,
+          "end": 49.099
+        }
+      ]
+    },
+    {
+      "start": 49.679,
+      "end": 51.82,
+      "text": "cioè le parole che caratterizzano il documento.",
+      "words": [
+        {
+          "text": "cioè",
+          "start": 49.679,
+          "end": 49.819
+        },
+        {
+          "text": "le",
+          "start": 49.919,
+          "end": 49.999
+        },
+        {
+          "text": "parole",
+          "start": 50.039,
+          "end": 50.319
+        },
+        {
+          "text": "che",
+          "start": 50.359,
+          "end": 50.439
+        },
+        {
+          "text": "caratterizzano",
+          "start": 50.499,
+          "end": 51.219
+        },
+        {
+          "text": "il",
+          "start": 51.259,
+          "end": 51.319
+        },
+        {
+          "text": "documento.",
+          "start": 51.339,
+          "end": 51.82
+        }
+      ]
+    }
+  ]
+}

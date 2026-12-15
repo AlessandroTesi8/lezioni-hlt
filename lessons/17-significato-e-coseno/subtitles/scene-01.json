@@ -1,0 +1,817 @@
+{
+  "duration": 57.885,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 3.9,
+      "text": "Finora gatto e cane erano due simboli diversi, e basta.",
+      "words": [
+        {
+          "text": "Finora",
+          "start": 0.04,
+          "end": 0.46
+        },
+        {
+          "text": "gatto",
+          "start": 0.7,
+          "end": 0.98
+        },
+        {
+          "text": "e",
+          "start": 1.02,
+          "end": 1.06
+        },
+        {
+          "text": "cane",
+          "start": 1.1,
+          "end": 1.4
+        },
+        {
+          "text": "erano",
+          "start": 1.64,
+          "end": 1.92
+        },
+        {
+          "text": "due",
+          "start": 2.04,
+          "end": 2.22
+        },
+        {
+          "text": "simboli",
+          "start": 2.3,
+          "end": 2.7
+        },
+        {
+          "text": "diversi,",
+          "start": 2.76,
+          "end": 3.22
+        },
+        {
+          "text": "e",
+          "start": 3.44,
+          "end": 3.48
+        },
+        {
+          "text": "basta.",
+          "start": 3.54,
+          "end": 3.9
+        }
+      ]
+    },
+    {
+      "start": 4.68,
+      "end": 6.861,
+      "text": "Che cosa vorremmo che un modello sapesse?",
+      "words": [
+        {
+          "text": "Che",
+          "start": 4.68,
+          "end": 4.78
+        },
+        {
+          "text": "cosa",
+          "start": 4.84,
+          "end": 5.06
+        },
+        {
+          "text": "vorremmo",
+          "start": 5.1,
+          "end": 5.541
+        },
+        {
+          "text": "che",
+          "start": 5.641,
+          "end": 5.721
+        },
+        {
+          "text": "un",
+          "start": 5.801,
+          "end": 5.881
+        },
+        {
+          "text": "modello",
+          "start": 5.921,
+          "end": 6.301
+        },
+        {
+          "text": "sapesse?",
+          "start": 6.381,
+          "end": 6.861
+        }
+      ]
+    },
+    {
+      "start": 7.681,
+      "end": 9.241,
+      "text": "Che una parola può avere più sensi:",
+      "words": [
+        {
+          "text": "Che",
+          "start": 7.681,
+          "end": 7.761
+        },
+        {
+          "text": "una",
+          "start": 7.821,
+          "end": 7.921
+        },
+        {
+          "text": "parola",
+          "start": 7.961,
+          "end": 8.261
+        },
+        {
+          "text": "può",
+          "start": 8.321,
+          "end": 8.421
+        },
+        {
+          "text": "avere",
+          "start": 8.461,
+          "end": 8.661
+        },
+        {
+          "text": "più",
+          "start": 8.721,
+          "end": 8.801
+        },
+        {
+          "text": "sensi:",
+          "start": 8.861,
+          "end": 9.241
+        }
+      ]
+    },
+    {
+      "start": 9.841,
+      "end": 12.741,
+      "text": "mouse è un animale, o quello che muove il cursore.",
+      "words": [
+        {
+          "text": "mouse",
+          "start": 9.841,
+          "end": 10.241
+        },
+        {
+          "text": "è",
+          "start": 10.381,
+          "end": 10.421
+        },
+        {
+          "text": "un",
+          "start": 10.461,
+          "end": 10.521
+        },
+        {
+          "text": "animale,",
+          "start": 10.561,
+          "end": 10.961
+        },
+        {
+          "text": "o",
+          "start": 11.221,
+          "end": 11.261
+        },
+        {
+          "text": "quello",
+          "start": 11.341,
+          "end": 11.581
+        },
+        {
+          "text": "che",
+          "start": 11.641,
+          "end": 11.741
+        },
+        {
+          "text": "muove",
+          "start": 11.841,
+          "end": 12.161
+        },
+        {
+          "text": "il",
+          "start": 12.221,
+          "end": 12.261
+        },
+        {
+          "text": "cursore.",
+          "start": 12.301,
+          "end": 12.741
+        }
+      ]
+    },
+    {
+      "start": 13.521,
+      "end": 19.102,
+      "text": "Che ci sono sinonimi, ma mai perfetti: nessuno al ristorante ordina una bottiglia di acca",
+      "words": [
+        {
+          "text": "Che",
+          "start": 13.521,
+          "end": 13.601
+        },
+        {
+          "text": "ci",
+          "start": 13.641,
+          "end": 13.721
+        },
+        {
+          "text": "sono",
+          "start": 13.761,
+          "end": 13.941
+        },
+        {
+          "text": "sinonimi,",
+          "start": 14.021,
+          "end": 14.601
+        },
+        {
+          "text": "ma",
+          "start": 14.901,
+          "end": 14.981
+        },
+        {
+          "text": "mai",
+          "start": 15.221,
+          "end": 15.401
+        },
+        {
+          "text": "perfetti:",
+          "start": 15.441,
+          "end": 16.001
+        },
+        {
+          "text": "nessuno",
+          "start": 16.541,
+          "end": 16.922
+        },
+        {
+          "text": "al",
+          "start": 16.982,
+          "end": 17.022
+        },
+        {
+          "text": "ristorante",
+          "start": 17.062,
+          "end": 17.522
+        },
+        {
+          "text": "ordina",
+          "start": 17.562,
+          "end": 17.882
+        },
+        {
+          "text": "una",
+          "start": 18.022,
+          "end": 18.142
+        },
+        {
+          "text": "bottiglia",
+          "start": 18.202,
+          "end": 18.662
+        },
+        {
+          "text": "di",
+          "start": 18.742,
+          "end": 18.802
+        },
+        {
+          "text": "acca",
+          "start": 18.882,
+          "end": 19.102
+        }
+      ]
+    },
+    {
+      "start": 19.162,
+      "end": 19.502,
+      "text": "due o.",
+      "words": [
+        {
+          "text": "due",
+          "start": 19.162,
+          "end": 19.362
+        },
+        {
+          "text": "o.",
+          "start": 19.462,
+          "end": 19.502
+        }
+      ]
+    },
+    {
+      "start": 20.362,
+      "end": 23.102,
+      "text": "Che gatto e cane si somigliano, pur non essendo sinonimi.",
+      "words": [
+        {
+          "text": "Che",
+          "start": 20.362,
+          "end": 20.442
+        },
+        {
+          "text": "gatto",
+          "start": 20.502,
+          "end": 20.702
+        },
+        {
+          "text": "e",
+          "start": 20.742,
+          "end": 20.782
+        },
+        {
+          "text": "cane",
+          "start": 20.802,
+          "end": 21.002
+        },
+        {
+          "text": "si",
+          "start": 21.062,
+          "end": 21.142
+        },
+        {
+          "text": "somigliano,",
+          "start": 21.222,
+          "end": 21.742
+        },
+        {
+          "text": "pur",
+          "start": 22.002,
+          "end": 22.162
+        },
+        {
+          "text": "non",
+          "start": 22.202,
+          "end": 22.302
+        },
+        {
+          "text": "essendo",
+          "start": 22.342,
+          "end": 22.622
+        },
+        {
+          "text": "sinonimi.",
+          "start": 22.682,
+          "end": 23.102
+        }
+      ]
+    },
+    {
+      "start": 23.902,
+      "end": 27.923,
+      "text": "Che caffè e tazza non si somigliano affatto, ma sono legati.",
+      "words": [
+        {
+          "text": "Che",
+          "start": 23.902,
+          "end": 23.982
+        },
+        {
+          "text": "caffè",
+          "start": 24.142,
+          "end": 24.482
+        },
+        {
+          "text": "e",
+          "start": 24.582,
+          "end": 24.622
+        },
+        {
+          "text": "tazza",
+          "start": 24.742,
+          "end": 25.202
+        },
+        {
+          "text": "non",
+          "start": 25.522,
+          "end": 25.702
+        },
+        {
+          "text": "si",
+          "start": 25.782,
+          "end": 25.882
+        },
+        {
+          "text": "somigliano",
+          "start": 25.942,
+          "end": 26.322
+        },
+        {
+          "text": "affatto,",
+          "start": 26.362,
+          "end": 26.862
+        },
+        {
+          "text": "ma",
+          "start": 27.222,
+          "end": 27.282
+        },
+        {
+          "text": "sono",
+          "start": 27.342,
+          "end": 27.502
+        },
+        {
+          "text": "legati.",
+          "start": 27.562,
+          "end": 27.923
+        }
+      ]
+    },
+    {
+      "start": 28.643,
+      "end": 32.903,
+      "text": "Tieni separate queste due, somiglianza e correlazione: all'esame le chiedono.",
+      "words": [
+        {
+          "text": "Tieni",
+          "start": 28.643,
+          "end": 28.863
+        },
+        {
+          "text": "separate",
+          "start": 28.943,
+          "end": 29.403
+        },
+        {
+          "text": "queste",
+          "start": 29.443,
+          "end": 29.683
+        },
+        {
+          "text": "due,",
+          "start": 29.703,
+          "end": 29.883
+        },
+        {
+          "text": "somiglianza",
+          "start": 30.143,
+          "end": 30.723
+        },
+        {
+          "text": "e",
+          "start": 30.883,
+          "end": 30.923
+        },
+        {
+          "text": "correlazione:",
+          "start": 30.983,
+          "end": 31.643
+        },
+        {
+          "text": "all'esame",
+          "start": 31.943,
+          "end": 32.323
+        },
+        {
+          "text": "le",
+          "start": 32.463,
+          "end": 32.523
+        },
+        {
+          "text": "chiedono.",
+          "start": 32.563,
+          "end": 32.903
+        }
+      ]
+    },
+    {
+      "start": 33.803,
+      "end": 36.023,
+      "text": "E che le parole hanno un tono.",
+      "words": [
+        {
+          "text": "E",
+          "start": 33.803,
+          "end": 33.843
+        },
+        {
+          "text": "che",
+          "start": 34.043,
+          "end": 34.143
+        },
+        {
+          "text": "le",
+          "start": 34.223,
+          "end": 34.303
+        },
+        {
+          "text": "parole",
+          "start": 34.363,
+          "end": 34.803
+        },
+        {
+          "text": "hanno",
+          "start": 34.983,
+          "end": 35.303
+        },
+        {
+          "text": "un",
+          "start": 35.483,
+          "end": 35.603
+        },
+        {
+          "text": "tono.",
+          "start": 35.703,
+          "end": 36.023
+        }
+      ]
+    },
+    {
+      "start": 36.803,
+      "end": 39.644,
+      "text": "Negli anni cinquanta lo psicologo Osgood ebbe un'idea:",
+      "words": [
+        {
+          "text": "Negli",
+          "start": 36.803,
+          "end": 36.943
+        },
+        {
+          "text": "anni",
+          "start": 36.983,
+          "end": 37.103
+        },
+        {
+          "text": "cinquanta",
+          "start": 37.143,
+          "end": 37.823
+        },
+        {
+          "text": "lo",
+          "start": 38.083,
+          "end": 38.163
+        },
+        {
+          "text": "psicologo",
+          "start": 38.203,
+          "end": 38.664
+        },
+        {
+          "text": "Osgood",
+          "start": 38.764,
+          "end": 39.044
+        },
+        {
+          "text": "ebbe",
+          "start": 39.084,
+          "end": 39.224
+        },
+        {
+          "text": "un'idea:",
+          "start": 39.264,
+          "end": 39.644
+        }
+      ]
+    },
+    {
+      "start": 40.204,
+      "end": 42.604,
+      "text": "descrivere il tono di una parola con tre numeri.",
+      "words": [
+        {
+          "text": "descrivere",
+          "start": 40.204,
+          "end": 40.684
+        },
+        {
+          "text": "il",
+          "start": 40.704,
+          "end": 40.764
+        },
+        {
+          "text": "tono",
+          "start": 40.804,
+          "end": 41.024
+        },
+        {
+          "text": "di",
+          "start": 41.084,
+          "end": 41.124
+        },
+        {
+          "text": "una",
+          "start": 41.164,
+          "end": 41.284
+        },
+        {
+          "text": "parola",
+          "start": 41.324,
+          "end": 41.604
+        },
+        {
+          "text": "con",
+          "start": 41.664,
+          "end": 41.804
+        },
+        {
+          "text": "tre",
+          "start": 41.944,
+          "end": 42.104
+        },
+        {
+          "text": "numeri.",
+          "start": 42.224,
+          "end": 42.604
+        }
+      ]
+    },
+    {
+      "start": 43.384,
+      "end": 47.504,
+      "text": "Quanto è piacevole, quanto è intensa, quanto dà controllo.",
+      "words": [
+        {
+          "text": "Quanto",
+          "start": 43.384,
+          "end": 43.604
+        },
+        {
+          "text": "è",
+          "start": 43.644,
+          "end": 43.684
+        },
+        {
+          "text": "piacevole,",
+          "start": 43.744,
+          "end": 44.324
+        },
+        {
+          "text": "quanto",
+          "start": 44.784,
+          "end": 45.084
+        },
+        {
+          "text": "è",
+          "start": 45.164,
+          "end": 45.204
+        },
+        {
+          "text": "intensa,",
+          "start": 45.284,
+          "end": 45.944
+        },
+        {
+          "text": "quanto",
+          "start": 46.364,
+          "end": 46.664
+        },
+        {
+          "text": "dà",
+          "start": 46.704,
+          "end": 46.784
+        },
+        {
+          "text": "controllo.",
+          "start": 46.884,
+          "end": 47.504
+        }
+      ]
+    },
+    {
+      "start": 48.444,
+      "end": 50.885,
+      "text": "Tre numeri sono le coordinate di un punto.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 48.444,
+          "end": 48.624
+        },
+        {
+          "text": "numeri",
+          "start": 48.744,
+          "end": 49.104
+        },
+        {
+          "text": "sono",
+          "start": 49.324,
+          "end": 49.504
+        },
+        {
+          "text": "le",
+          "start": 49.544,
+          "end": 49.624
+        },
+        {
+          "text": "coordinate",
+          "start": 49.665,
+          "end": 50.185
+        },
+        {
+          "text": "di",
+          "start": 50.225,
+          "end": 50.285
+        },
+        {
+          "text": "un",
+          "start": 50.325,
+          "end": 50.405
+        },
+        {
+          "text": "punto.",
+          "start": 50.505,
+          "end": 50.885
+        }
+      ]
+    },
+    {
+      "start": 51.525,
+      "end": 54.885,
+      "text": "Per la prima volta, il significato era un posto nello spazio,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 51.525,
+          "end": 51.645
+        },
+        {
+          "text": "la",
+          "start": 51.685,
+          "end": 51.745
+        },
+        {
+          "text": "prima",
+          "start": 51.785,
+          "end": 51.965
+        },
+        {
+          "text": "volta,",
+          "start": 52.005,
+          "end": 52.285
+        },
+        {
+          "text": "il",
+          "start": 52.505,
+          "end": 52.585
+        },
+        {
+          "text": "significato",
+          "start": 52.665,
+          "end": 53.245
+        },
+        {
+          "text": "era",
+          "start": 53.305,
+          "end": 53.405
+        },
+        {
+          "text": "un",
+          "start": 53.465,
+          "end": 53.525
+        },
+        {
+          "text": "posto",
+          "start": 53.685,
+          "end": 54.025
+        },
+        {
+          "text": "nello",
+          "start": 54.085,
+          "end": 54.305
+        },
+        {
+          "text": "spazio,",
+          "start": 54.385,
+          "end": 54.885
+        }
+      ]
+    },
+    {
+      "start": 55.225,
+      "end": 57.385,
+      "text": "e parole vicine avevano toni vicini.",
+      "words": [
+        {
+          "text": "e",
+          "start": 55.225,
+          "end": 55.265
+        },
+        {
+          "text": "parole",
+          "start": 55.405,
+          "end": 55.725
+        },
+        {
+          "text": "vicine",
+          "start": 55.805,
+          "end": 56.285
+        },
+        {
+          "text": "avevano",
+          "start": 56.345,
+          "end": 56.685
+        },
+        {
+          "text": "toni",
+          "start": 56.765,
+          "end": 56.985
+        },
+        {
+          "text": "vicini.",
+          "start": 57.025,
+          "end": 57.385
+        }
+      ]
+    }
+  ]
+}

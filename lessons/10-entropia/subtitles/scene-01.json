@@ -1,0 +1,860 @@
+{
+  "duration": 55.593,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 3.561,
+      "text": "Devi comunicare a distanza quale di otto cavalli ha vinto,",
+      "words": [
+        {
+          "text": "Devi",
+          "start": 0.08,
+          "end": 0.3
+        },
+        {
+          "text": "comunicare",
+          "start": 0.4,
+          "end": 0.98
+        },
+        {
+          "text": "a",
+          "start": 1.04,
+          "end": 1.08
+        },
+        {
+          "text": "distanza",
+          "start": 1.12,
+          "end": 1.64
+        },
+        {
+          "text": "quale",
+          "start": 2.04,
+          "end": 2.3
+        },
+        {
+          "text": "di",
+          "start": 2.4,
+          "end": 2.46
+        },
+        {
+          "text": "otto",
+          "start": 2.54,
+          "end": 2.74
+        },
+        {
+          "text": "cavalli",
+          "start": 2.781,
+          "end": 3.141
+        },
+        {
+          "text": "ha",
+          "start": 3.161,
+          "end": 3.201
+        },
+        {
+          "text": "vinto,",
+          "start": 3.281,
+          "end": 3.561
+        }
+      ]
+    },
+    {
+      "start": 4.401,
+      "end": 6.761,
+      "text": "a ogni corsa, usando meno bit possibile.",
+      "words": [
+        {
+          "text": "a",
+          "start": 4.401,
+          "end": 4.441
+        },
+        {
+          "text": "ogni",
+          "start": 4.521,
+          "end": 4.661
+        },
+        {
+          "text": "corsa,",
+          "start": 4.721,
+          "end": 5.081
+        },
+        {
+          "text": "usando",
+          "start": 5.341,
+          "end": 5.641
+        },
+        {
+          "text": "meno",
+          "start": 5.821,
+          "end": 6.021
+        },
+        {
+          "text": "bit",
+          "start": 6.061,
+          "end": 6.221
+        },
+        {
+          "text": "possibile.",
+          "start": 6.301,
+          "end": 6.761
+        }
+      ]
+    },
+    {
+      "start": 7.701,
+      "end": 9.262,
+      "text": "Con un codice fisso ne servono tre.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 7.701,
+          "end": 7.821
+        },
+        {
+          "text": "un",
+          "start": 7.841,
+          "end": 7.901
+        },
+        {
+          "text": "codice",
+          "start": 7.941,
+          "end": 8.241
+        },
+        {
+          "text": "fisso",
+          "start": 8.301,
+          "end": 8.582
+        },
+        {
+          "text": "ne",
+          "start": 8.662,
+          "end": 8.722
+        },
+        {
+          "text": "servono",
+          "start": 8.782,
+          "end": 9.082
+        },
+        {
+          "text": "tre.",
+          "start": 9.122,
+          "end": 9.262
+        }
+      ]
+    },
+    {
+      "start": 10.022,
+      "end": 10.702,
+      "text": "Si può fare meglio?",
+      "words": [
+        {
+          "text": "Si",
+          "start": 10.022,
+          "end": 10.082
+        },
+        {
+          "text": "può",
+          "start": 10.122,
+          "end": 10.202
+        },
+        {
+          "text": "fare",
+          "start": 10.262,
+          "end": 10.402
+        },
+        {
+          "text": "meglio?",
+          "start": 10.442,
+          "end": 10.702
+        }
+      ]
+    },
+    {
+      "start": 11.782,
+      "end": 12.642,
+      "text": "Dipende da chi vince.",
+      "words": [
+        {
+          "text": "Dipende",
+          "start": 11.782,
+          "end": 12.102
+        },
+        {
+          "text": "da",
+          "start": 12.122,
+          "end": 12.182
+        },
+        {
+          "text": "chi",
+          "start": 12.222,
+          "end": 12.302
+        },
+        {
+          "text": "vince.",
+          "start": 12.362,
+          "end": 12.642
+        }
+      ]
+    },
+    {
+      "start": 13.642,
+      "end": 15.983,
+      "text": "Se il primo cavallo vince la metà delle volte,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 13.642,
+          "end": 13.702
+        },
+        {
+          "text": "il",
+          "start": 13.762,
+          "end": 13.842
+        },
+        {
+          "text": "primo",
+          "start": 13.903,
+          "end": 14.123
+        },
+        {
+          "text": "cavallo",
+          "start": 14.183,
+          "end": 14.563
+        },
+        {
+          "text": "vince",
+          "start": 14.663,
+          "end": 14.923
+        },
+        {
+          "text": "la",
+          "start": 15.043,
+          "end": 15.103
+        },
+        {
+          "text": "metà",
+          "start": 15.143,
+          "end": 15.323
+        },
+        {
+          "text": "delle",
+          "start": 15.383,
+          "end": 15.583
+        },
+        {
+          "text": "volte,",
+          "start": 15.623,
+          "end": 15.983
+        }
+      ]
+    },
+    {
+      "start": 16.483,
+      "end": 18.743,
+      "text": "gli conviene un codice cortissimo: un bit solo.",
+      "words": [
+        {
+          "text": "gli",
+          "start": 16.483,
+          "end": 16.603
+        },
+        {
+          "text": "conviene",
+          "start": 16.643,
+          "end": 16.943
+        },
+        {
+          "text": "un",
+          "start": 16.983,
+          "end": 17.043
+        },
+        {
+          "text": "codice",
+          "start": 17.063,
+          "end": 17.343
+        },
+        {
+          "text": "cortissimo:",
+          "start": 17.383,
+          "end": 17.923
+        },
+        {
+          "text": "un",
+          "start": 18.223,
+          "end": 18.303
+        },
+        {
+          "text": "bit",
+          "start": 18.323,
+          "end": 18.463
+        },
+        {
+          "text": "solo.",
+          "start": 18.523,
+          "end": 18.743
+        }
+      ]
+    },
+    {
+      "start": 19.644,
+      "end": 22.304,
+      "text": "Il secondo, che vince un quarto delle volte, due bit.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 19.644,
+          "end": 19.724
+        },
+        {
+          "text": "secondo,",
+          "start": 19.784,
+          "end": 20.204
+        },
+        {
+          "text": "che",
+          "start": 20.244,
+          "end": 20.324
+        },
+        {
+          "text": "vince",
+          "start": 20.364,
+          "end": 20.584
+        },
+        {
+          "text": "un",
+          "start": 20.644,
+          "end": 20.704
+        },
+        {
+          "text": "quarto",
+          "start": 20.744,
+          "end": 21.064
+        },
+        {
+          "text": "delle",
+          "start": 21.104,
+          "end": 21.284
+        },
+        {
+          "text": "volte,",
+          "start": 21.304,
+          "end": 21.644
+        },
+        {
+          "text": "due",
+          "start": 21.964,
+          "end": 22.084
+        },
+        {
+          "text": "bit.",
+          "start": 22.104,
+          "end": 22.304
+        }
+      ]
+    },
+    {
+      "start": 23.104,
+      "end": 26.585,
+      "text": "Il terzo tre, il quarto quattro, e gli ultimi quattro,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 23.104,
+          "end": 23.184
+        },
+        {
+          "text": "terzo",
+          "start": 23.244,
+          "end": 23.524
+        },
+        {
+          "text": "tre,",
+          "start": 23.564,
+          "end": 23.724
+        },
+        {
+          "text": "il",
+          "start": 24.344,
+          "end": 24.424
+        },
+        {
+          "text": "quarto",
+          "start": 24.464,
+          "end": 24.724
+        },
+        {
+          "text": "quattro,",
+          "start": 24.784,
+          "end": 25.205
+        },
+        {
+          "text": "e",
+          "start": 25.745,
+          "end": 25.785
+        },
+        {
+          "text": "gli",
+          "start": 25.785,
+          "end": 25.885
+        },
+        {
+          "text": "ultimi",
+          "start": 25.885,
+          "end": 26.145
+        },
+        {
+          "text": "quattro,",
+          "start": 26.185,
+          "end": 26.585
+        }
+      ]
+    },
+    {
+      "start": 26.805,
+      "end": 28.505,
+      "text": "che non vincono quasi mai, sei.",
+      "words": [
+        {
+          "text": "che",
+          "start": 26.805,
+          "end": 26.885
+        },
+        {
+          "text": "non",
+          "start": 26.965,
+          "end": 27.065
+        },
+        {
+          "text": "vincono",
+          "start": 27.105,
+          "end": 27.445
+        },
+        {
+          "text": "quasi",
+          "start": 27.505,
+          "end": 27.745
+        },
+        {
+          "text": "mai,",
+          "start": 27.805,
+          "end": 28.045
+        },
+        {
+          "text": "sei.",
+          "start": 28.285,
+          "end": 28.505
+        }
+      ]
+    },
+    {
+      "start": 29.625,
+      "end": 31.766,
+      "text": "Il codice fisso usa tre bit, sempre.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 29.625,
+          "end": 29.705
+        },
+        {
+          "text": "codice",
+          "start": 29.765,
+          "end": 30.085
+        },
+        {
+          "text": "fisso",
+          "start": 30.125,
+          "end": 30.405
+        },
+        {
+          "text": "usa",
+          "start": 30.526,
+          "end": 30.666
+        },
+        {
+          "text": "tre",
+          "start": 30.726,
+          "end": 30.846
+        },
+        {
+          "text": "bit,",
+          "start": 30.906,
+          "end": 31.106
+        },
+        {
+          "text": "sempre.",
+          "start": 31.386,
+          "end": 31.766
+        }
+      ]
+    },
+    {
+      "start": 32.366,
+      "end": 34.046,
+      "text": "Quello furbo, in media, due.",
+      "words": [
+        {
+          "text": "Quello",
+          "start": 32.366,
+          "end": 32.586
+        },
+        {
+          "text": "furbo,",
+          "start": 32.606,
+          "end": 32.946
+        },
+        {
+          "text": "in",
+          "start": 33.226,
+          "end": 33.286
+        },
+        {
+          "text": "media,",
+          "start": 33.326,
+          "end": 33.586
+        },
+        {
+          "text": "due.",
+          "start": 33.826,
+          "end": 34.046
+        }
+      ]
+    },
+    {
+      "start": 34.946,
+      "end": 36.067,
+      "text": "E meno di due non si può.",
+      "words": [
+        {
+          "text": "E",
+          "start": 34.946,
+          "end": 34.986
+        },
+        {
+          "text": "meno",
+          "start": 35.206,
+          "end": 35.366
+        },
+        {
+          "text": "di",
+          "start": 35.406,
+          "end": 35.466
+        },
+        {
+          "text": "due",
+          "start": 35.506,
+          "end": 35.646
+        },
+        {
+          "text": "non",
+          "start": 35.686,
+          "end": 35.806
+        },
+        {
+          "text": "si",
+          "start": 35.846,
+          "end": 35.926
+        },
+        {
+          "text": "può.",
+          "start": 35.966,
+          "end": 36.067
+        }
+      ]
+    },
+    {
+      "start": 36.847,
+      "end": 38.027,
+      "text": "Quel due è l'entropia:",
+      "words": [
+        {
+          "text": "Quel",
+          "start": 36.847,
+          "end": 37.027
+        },
+        {
+          "text": "due",
+          "start": 37.107,
+          "end": 37.287
+        },
+        {
+          "text": "è",
+          "start": 37.447,
+          "end": 37.487
+        },
+        {
+          "text": "l'entropia:",
+          "start": 37.547,
+          "end": 38.027
+        }
+      ]
+    },
+    {
+      "start": 38.687,
+      "end": 42.028,
+      "text": "somma, su tutti i casi, della probabilità per il suo logaritmo,",
+      "words": [
+        {
+          "text": "somma,",
+          "start": 38.687,
+          "end": 38.967
+        },
+        {
+          "text": "su",
+          "start": 39.107,
+          "end": 39.187
+        },
+        {
+          "text": "tutti",
+          "start": 39.307,
+          "end": 39.547
+        },
+        {
+          "text": "i",
+          "start": 39.627,
+          "end": 39.667
+        },
+        {
+          "text": "casi,",
+          "start": 39.707,
+          "end": 40.047
+        },
+        {
+          "text": "della",
+          "start": 40.267,
+          "end": 40.487
+        },
+        {
+          "text": "probabilità",
+          "start": 40.587,
+          "end": 41.127
+        },
+        {
+          "text": "per",
+          "start": 41.207,
+          "end": 41.327
+        },
+        {
+          "text": "il",
+          "start": 41.367,
+          "end": 41.427
+        },
+        {
+          "text": "suo",
+          "start": 41.467,
+          "end": 41.588
+        },
+        {
+          "text": "logaritmo,",
+          "start": 41.608,
+          "end": 42.028
+        }
+      ]
+    },
+    {
+      "start": 42.228,
+      "end": 42.928,
+      "text": "cambiata di segno.",
+      "words": [
+        {
+          "text": "cambiata",
+          "start": 42.228,
+          "end": 42.548
+        },
+        {
+          "text": "di",
+          "start": 42.588,
+          "end": 42.628
+        },
+        {
+          "text": "segno.",
+          "start": 42.688,
+          "end": 42.928
+        }
+      ]
+    },
+    {
+      "start": 43.868,
+      "end": 45.488,
+      "text": "Misura l'incertezza, in bit.",
+      "words": [
+        {
+          "text": "Misura",
+          "start": 43.868,
+          "end": 44.168
+        },
+        {
+          "text": "l'incertezza,",
+          "start": 44.228,
+          "end": 44.948
+        },
+        {
+          "text": "in",
+          "start": 45.128,
+          "end": 45.208
+        },
+        {
+          "text": "bit.",
+          "start": 45.268,
+          "end": 45.488
+        }
+      ]
+    },
+    {
+      "start": 46.548,
+      "end": 48.949,
+      "text": "Se gli otto cavalli fossero alla pari, l'entropia sarebbe tre,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 46.548,
+          "end": 46.608
+        },
+        {
+          "text": "gli",
+          "start": 46.628,
+          "end": 46.728
+        },
+        {
+          "text": "otto",
+          "start": 46.748,
+          "end": 46.888
+        },
+        {
+          "text": "cavalli",
+          "start": 46.908,
+          "end": 47.209
+        },
+        {
+          "text": "fossero",
+          "start": 47.249,
+          "end": 47.509
+        },
+        {
+          "text": "alla",
+          "start": 47.549,
+          "end": 47.669
+        },
+        {
+          "text": "pari,",
+          "start": 47.709,
+          "end": 47.929
+        },
+        {
+          "text": "l'entropia",
+          "start": 48.069,
+          "end": 48.489
+        },
+        {
+          "text": "sarebbe",
+          "start": 48.529,
+          "end": 48.789
+        },
+        {
+          "text": "tre,",
+          "start": 48.829,
+          "end": 48.949
+        }
+      ]
+    },
+    {
+      "start": 49.309,
+      "end": 50.969,
+      "text": "e il codice fisso sarebbe già perfetto.",
+      "words": [
+        {
+          "text": "e",
+          "start": 49.309,
+          "end": 49.349
+        },
+        {
+          "text": "il",
+          "start": 49.389,
+          "end": 49.449
+        },
+        {
+          "text": "codice",
+          "start": 49.489,
+          "end": 49.789
+        },
+        {
+          "text": "fisso",
+          "start": 49.829,
+          "end": 50.069
+        },
+        {
+          "text": "sarebbe",
+          "start": 50.109,
+          "end": 50.389
+        },
+        {
+          "text": "già",
+          "start": 50.409,
+          "end": 50.489
+        },
+        {
+          "text": "perfetto.",
+          "start": 50.549,
+          "end": 50.969
+        }
+      ]
+    },
+    {
+      "start": 51.809,
+      "end": 54.89,
+      "text": "Se uno vincesse sempre, zero: non c'è niente da comunicare.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 51.809,
+          "end": 51.889
+        },
+        {
+          "text": "uno",
+          "start": 51.949,
+          "end": 52.049
+        },
+        {
+          "text": "vincesse",
+          "start": 52.089,
+          "end": 52.449
+        },
+        {
+          "text": "sempre,",
+          "start": 52.489,
+          "end": 52.81
+        },
+        {
+          "text": "zero:",
+          "start": 53.07,
+          "end": 53.29
+        },
+        {
+          "text": "non",
+          "start": 53.77,
+          "end": 53.87
+        },
+        {
+          "text": "c'è",
+          "start": 53.91,
+          "end": 54.01
+        },
+        {
+          "text": "niente",
+          "start": 54.05,
+          "end": 54.27
+        },
+        {
+          "text": "da",
+          "start": 54.29,
+          "end": 54.33
+        },
+        {
+          "text": "comunicare.",
+          "start": 54.37,
+          "end": 54.89
+        }
+      ]
+    }
+  ]
+}

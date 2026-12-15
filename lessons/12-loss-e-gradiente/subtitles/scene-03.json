@@ -1,0 +1,808 @@
+{
+  "duration": 55.805,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 1.68,
+      "text": "Un passo completo, a mano.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.04,
+          "end": 0.14
+        },
+        {
+          "text": "passo",
+          "start": 0.22,
+          "end": 0.5
+        },
+        {
+          "text": "completo,",
+          "start": 0.56,
+          "end": 1.02
+        },
+        {
+          "text": "a",
+          "start": 1.3,
+          "end": 1.34
+        },
+        {
+          "text": "mano.",
+          "start": 1.44,
+          "end": 1.68
+        }
+      ]
+    },
+    {
+      "start": 2.52,
+      "end": 6.301,
+      "text": "Una recensione positiva, con tre parole positive e due negative.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 2.52,
+          "end": 2.64
+        },
+        {
+          "text": "recensione",
+          "start": 2.7,
+          "end": 3.16
+        },
+        {
+          "text": "positiva,",
+          "start": 3.2,
+          "end": 3.66
+        },
+        {
+          "text": "con",
+          "start": 4.04,
+          "end": 4.22
+        },
+        {
+          "text": "tre",
+          "start": 4.32,
+          "end": 4.44
+        },
+        {
+          "text": "parole",
+          "start": 4.52,
+          "end": 4.78
+        },
+        {
+          "text": "positive",
+          "start": 4.82,
+          "end": 5.26
+        },
+        {
+          "text": "e",
+          "start": 5.581,
+          "end": 5.621
+        },
+        {
+          "text": "due",
+          "start": 5.701,
+          "end": 5.841
+        },
+        {
+          "text": "negative.",
+          "start": 5.881,
+          "end": 6.301
+        }
+      ]
+    },
+    {
+      "start": 7.241,
+      "end": 9.961,
+      "text": "I pesi sono tutti a zero: il modello non sa niente.",
+      "words": [
+        {
+          "text": "I",
+          "start": 7.241,
+          "end": 7.281
+        },
+        {
+          "text": "pesi",
+          "start": 7.321,
+          "end": 7.541
+        },
+        {
+          "text": "sono",
+          "start": 7.661,
+          "end": 7.821
+        },
+        {
+          "text": "tutti",
+          "start": 7.901,
+          "end": 8.141
+        },
+        {
+          "text": "a",
+          "start": 8.181,
+          "end": 8.221
+        },
+        {
+          "text": "zero:",
+          "start": 8.281,
+          "end": 8.521
+        },
+        {
+          "text": "il",
+          "start": 9.001,
+          "end": 9.081
+        },
+        {
+          "text": "modello",
+          "start": 9.101,
+          "end": 9.361
+        },
+        {
+          "text": "non",
+          "start": 9.401,
+          "end": 9.501
+        },
+        {
+          "text": "sa",
+          "start": 9.541,
+          "end": 9.601
+        },
+        {
+          "text": "niente.",
+          "start": 9.661,
+          "end": 9.961
+        }
+      ]
+    },
+    {
+      "start": 10.881,
+      "end": 11.781,
+      "text": "Primo, predici.",
+      "words": [
+        {
+          "text": "Primo,",
+          "start": 10.881,
+          "end": 11.121
+        },
+        {
+          "text": "predici.",
+          "start": 11.301,
+          "end": 11.781
+        }
+      ]
+    },
+    {
+      "start": 12.441,
+      "end": 15.041,
+      "text": "Z vale zero, la probabilità un mezzo.",
+      "words": [
+        {
+          "text": "Z",
+          "start": 12.441,
+          "end": 12.481
+        },
+        {
+          "text": "vale",
+          "start": 12.841,
+          "end": 13.001
+        },
+        {
+          "text": "zero,",
+          "start": 13.081,
+          "end": 13.341
+        },
+        {
+          "text": "la",
+          "start": 13.741,
+          "end": 13.801
+        },
+        {
+          "text": "probabilità",
+          "start": 13.861,
+          "end": 14.361
+        },
+        {
+          "text": "un",
+          "start": 14.661,
+          "end": 14.721
+        },
+        {
+          "text": "mezzo.",
+          "start": 14.761,
+          "end": 15.041
+        }
+      ]
+    },
+    {
+      "start": 15.481,
+      "end": 15.901,
+      "text": "Una moneta.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 15.481,
+          "end": 15.601
+        },
+        {
+          "text": "moneta.",
+          "start": 15.641,
+          "end": 15.901
+        }
+      ]
+    },
+    {
+      "start": 16.902,
+      "end": 18.202,
+      "text": "Secondo, il gradiente.",
+      "words": [
+        {
+          "text": "Secondo,",
+          "start": 16.902,
+          "end": 17.282
+        },
+        {
+          "text": "il",
+          "start": 17.582,
+          "end": 17.642
+        },
+        {
+          "text": "gradiente.",
+          "start": 17.682,
+          "end": 18.202
+        }
+      ]
+    },
+    {
+      "start": 18.802,
+      "end": 21.962,
+      "text": "L'errore è meno un mezzo, e lo moltiplichi per ogni ingresso.",
+      "words": [
+        {
+          "text": "L'errore",
+          "start": 18.802,
+          "end": 19.162
+        },
+        {
+          "text": "è",
+          "start": 19.342,
+          "end": 19.382
+        },
+        {
+          "text": "meno",
+          "start": 19.482,
+          "end": 19.662
+        },
+        {
+          "text": "un",
+          "start": 19.722,
+          "end": 19.782
+        },
+        {
+          "text": "mezzo,",
+          "start": 19.842,
+          "end": 20.142
+        },
+        {
+          "text": "e",
+          "start": 20.482,
+          "end": 20.522
+        },
+        {
+          "text": "lo",
+          "start": 20.562,
+          "end": 20.602
+        },
+        {
+          "text": "moltiplichi",
+          "start": 20.642,
+          "end": 21.122
+        },
+        {
+          "text": "per",
+          "start": 21.182,
+          "end": 21.302
+        },
+        {
+          "text": "ogni",
+          "start": 21.362,
+          "end": 21.502
+        },
+        {
+          "text": "ingresso.",
+          "start": 21.542,
+          "end": 21.962
+        }
+      ]
+    },
+    {
+      "start": 22.502,
+      "end": 23.982,
+      "text": "Per il bias l'ingresso è uno.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 22.502,
+          "end": 22.622
+        },
+        {
+          "text": "il",
+          "start": 22.642,
+          "end": 22.722
+        },
+        {
+          "text": "bias",
+          "start": 22.762,
+          "end": 23.062
+        },
+        {
+          "text": "l'ingresso",
+          "start": 23.162,
+          "end": 23.562
+        },
+        {
+          "text": "è",
+          "start": 23.682,
+          "end": 23.722
+        },
+        {
+          "text": "uno.",
+          "start": 23.822,
+          "end": 23.982
+        }
+      ]
+    },
+    {
+      "start": 25.022,
+      "end": 27.302,
+      "text": "Terzo, aggiorna, con il segno meno.",
+      "words": [
+        {
+          "text": "Terzo,",
+          "start": 25.022,
+          "end": 25.282
+        },
+        {
+          "text": "aggiorna,",
+          "start": 25.562,
+          "end": 25.962
+        },
+        {
+          "text": "con",
+          "start": 26.482,
+          "end": 26.602
+        },
+        {
+          "text": "il",
+          "start": 26.642,
+          "end": 26.722
+        },
+        {
+          "text": "segno",
+          "start": 26.782,
+          "end": 27.042
+        },
+        {
+          "text": "meno.",
+          "start": 27.082,
+          "end": 27.302
+        }
+      ]
+    },
+    {
+      "start": 27.823,
+      "end": 28.943,
+      "text": "Tutti i pesi salgono.",
+      "words": [
+        {
+          "text": "Tutti",
+          "start": 27.823,
+          "end": 28.143
+        },
+        {
+          "text": "i",
+          "start": 28.203,
+          "end": 28.243
+        },
+        {
+          "text": "pesi",
+          "start": 28.243,
+          "end": 28.523
+        },
+        {
+          "text": "salgono.",
+          "start": 28.583,
+          "end": 28.943
+        }
+      ]
+    },
+    {
+      "start": 30.023,
+      "end": 34.203,
+      "text": "Quarto, ricontrolla: adesso la probabilità è sessantasette per cento,",
+      "words": [
+        {
+          "text": "Quarto,",
+          "start": 30.023,
+          "end": 30.323
+        },
+        {
+          "text": "ricontrolla:",
+          "start": 30.523,
+          "end": 31.143
+        },
+        {
+          "text": "adesso",
+          "start": 31.743,
+          "end": 32.083
+        },
+        {
+          "text": "la",
+          "start": 32.123,
+          "end": 32.203
+        },
+        {
+          "text": "probabilità",
+          "start": 32.223,
+          "end": 32.703
+        },
+        {
+          "text": "è",
+          "start": 32.883,
+          "end": 32.923
+        },
+        {
+          "text": "sessantasette",
+          "start": 33.023,
+          "end": 33.683
+        },
+        {
+          "text": "per",
+          "start": 33.723,
+          "end": 33.843
+        },
+        {
+          "text": "cento,",
+          "start": 33.883,
+          "end": 34.203
+        }
+      ]
+    },
+    {
+      "start": 34.583,
+      "end": 35.523,
+      "text": "e la loss è scesa.",
+      "words": [
+        {
+          "text": "e",
+          "start": 34.583,
+          "end": 34.623
+        },
+        {
+          "text": "la",
+          "start": 34.683,
+          "end": 34.743
+        },
+        {
+          "text": "loss",
+          "start": 34.783,
+          "end": 34.943
+        },
+        {
+          "text": "è",
+          "start": 35.083,
+          "end": 35.123
+        },
+        {
+          "text": "scesa.",
+          "start": 35.183,
+          "end": 35.523
+        }
+      ]
+    },
+    {
+      "start": 36.303,
+      "end": 39.364,
+      "text": "Ma aspetta: anche il peso delle parole negative è salito.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 36.303,
+          "end": 36.363
+        },
+        {
+          "text": "aspetta:",
+          "start": 36.403,
+          "end": 36.723
+        },
+        {
+          "text": "anche",
+          "start": 37.243,
+          "end": 37.443
+        },
+        {
+          "text": "il",
+          "start": 37.503,
+          "end": 37.563
+        },
+        {
+          "text": "peso",
+          "start": 37.603,
+          "end": 37.823
+        },
+        {
+          "text": "delle",
+          "start": 37.863,
+          "end": 38.043
+        },
+        {
+          "text": "parole",
+          "start": 38.063,
+          "end": 38.323
+        },
+        {
+          "text": "negative",
+          "start": 38.384,
+          "end": 38.824
+        },
+        {
+          "text": "è",
+          "start": 38.904,
+          "end": 38.944
+        },
+        {
+          "text": "salito.",
+          "start": 39.024,
+          "end": 39.364
+        }
+      ]
+    },
+    {
+      "start": 39.864,
+      "end": 40.684,
+      "text": "Non dovrebbe scendere?",
+      "words": [
+        {
+          "text": "Non",
+          "start": 39.864,
+          "end": 39.964
+        },
+        {
+          "text": "dovrebbe",
+          "start": 39.984,
+          "end": 40.264
+        },
+        {
+          "text": "scendere?",
+          "start": 40.304,
+          "end": 40.684
+        }
+      ]
+    },
+    {
+      "start": 41.764,
+      "end": 44.264,
+      "text": "Sì, ma con un solo esempio il modello non può saperlo:",
+      "words": [
+        {
+          "text": "Sì,",
+          "start": 41.764,
+          "end": 41.864
+        },
+        {
+          "text": "ma",
+          "start": 42.164,
+          "end": 42.224
+        },
+        {
+          "text": "con",
+          "start": 42.304,
+          "end": 42.424
+        },
+        {
+          "text": "un",
+          "start": 42.444,
+          "end": 42.524
+        },
+        {
+          "text": "solo",
+          "start": 42.544,
+          "end": 42.704
+        },
+        {
+          "text": "esempio",
+          "start": 42.724,
+          "end": 43.024
+        },
+        {
+          "text": "il",
+          "start": 43.064,
+          "end": 43.124
+        },
+        {
+          "text": "modello",
+          "start": 43.164,
+          "end": 43.464
+        },
+        {
+          "text": "non",
+          "start": 43.544,
+          "end": 43.664
+        },
+        {
+          "text": "può",
+          "start": 43.684,
+          "end": 43.784
+        },
+        {
+          "text": "saperlo:",
+          "start": 43.864,
+          "end": 44.264
+        }
+      ]
+    },
+    {
+      "start": 44.784,
+      "end": 48.384,
+      "text": "ha visto parole negative dentro una recensione positiva, e ci ha creduto.",
+      "words": [
+        {
+          "text": "ha",
+          "start": 44.784,
+          "end": 44.844
+        },
+        {
+          "text": "visto",
+          "start": 44.884,
+          "end": 45.104
+        },
+        {
+          "text": "parole",
+          "start": 45.144,
+          "end": 45.424
+        },
+        {
+          "text": "negative",
+          "start": 45.484,
+          "end": 45.964
+        },
+        {
+          "text": "dentro",
+          "start": 46.024,
+          "end": 46.284
+        },
+        {
+          "text": "una",
+          "start": 46.344,
+          "end": 46.444
+        },
+        {
+          "text": "recensione",
+          "start": 46.484,
+          "end": 46.924
+        },
+        {
+          "text": "positiva,",
+          "start": 46.984,
+          "end": 47.404
+        },
+        {
+          "text": "e",
+          "start": 47.764,
+          "end": 47.804
+        },
+        {
+          "text": "ci",
+          "start": 47.884,
+          "end": 47.944
+        },
+        {
+          "text": "ha",
+          "start": 47.944,
+          "end": 47.984
+        },
+        {
+          "text": "creduto.",
+          "start": 48.024,
+          "end": 48.384
+        }
+      ]
+    },
+    {
+      "start": 49.164,
+      "end": 52.765,
+      "text": "Saranno le recensioni negative, più avanti, a riportarlo sotto zero.",
+      "words": [
+        {
+          "text": "Saranno",
+          "start": 49.164,
+          "end": 49.445
+        },
+        {
+          "text": "le",
+          "start": 49.505,
+          "end": 49.565
+        },
+        {
+          "text": "recensioni",
+          "start": 49.605,
+          "end": 50.025
+        },
+        {
+          "text": "negative,",
+          "start": 50.085,
+          "end": 50.605
+        },
+        {
+          "text": "più",
+          "start": 50.765,
+          "end": 50.865
+        },
+        {
+          "text": "avanti,",
+          "start": 50.905,
+          "end": 51.285
+        },
+        {
+          "text": "a",
+          "start": 51.445,
+          "end": 51.485
+        },
+        {
+          "text": "riportarlo",
+          "start": 51.525,
+          "end": 52.045
+        },
+        {
+          "text": "sotto",
+          "start": 52.145,
+          "end": 52.405
+        },
+        {
+          "text": "zero.",
+          "start": 52.525,
+          "end": 52.765
+        }
+      ]
+    },
+    {
+      "start": 53.385,
+      "end": 55.305,
+      "text": "Un esempio solo non insegna una regola.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 53.385,
+          "end": 53.465
+        },
+        {
+          "text": "esempio",
+          "start": 53.485,
+          "end": 53.785
+        },
+        {
+          "text": "solo",
+          "start": 53.825,
+          "end": 54.025
+        },
+        {
+          "text": "non",
+          "start": 54.225,
+          "end": 54.365
+        },
+        {
+          "text": "insegna",
+          "start": 54.405,
+          "end": 54.825
+        },
+        {
+          "text": "una",
+          "start": 54.885,
+          "end": 54.965
+        },
+        {
+          "text": "regola.",
+          "start": 55.005,
+          "end": 55.305
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,734 @@
+{
+  "duration": 54.343,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 0.84,
+      "text": "Cambiamo tabella.",
+      "words": [
+        {
+          "text": "Cambiamo",
+          "start": 0.08,
+          "end": 0.44
+        },
+        {
+          "text": "tabella.",
+          "start": 0.48,
+          "end": 0.84
+        }
+      ]
+    },
+    {
+      "start": 1.8,
+      "end": 5.44,
+      "text": "Le righe restano parole, ma le colonne ora sono documenti interi.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 1.8,
+          "end": 1.88
+        },
+        {
+          "text": "righe",
+          "start": 1.94,
+          "end": 2.14
+        },
+        {
+          "text": "restano",
+          "start": 2.3,
+          "end": 2.6
+        },
+        {
+          "text": "parole,",
+          "start": 2.64,
+          "end": 2.96
+        },
+        {
+          "text": "ma",
+          "start": 3.4,
+          "end": 3.46
+        },
+        {
+          "text": "le",
+          "start": 3.6,
+          "end": 3.68
+        },
+        {
+          "text": "colonne",
+          "start": 3.72,
+          "end": 4.12
+        },
+        {
+          "text": "ora",
+          "start": 4.18,
+          "end": 4.32
+        },
+        {
+          "text": "sono",
+          "start": 4.48,
+          "end": 4.66
+        },
+        {
+          "text": "documenti",
+          "start": 4.7,
+          "end": 5.08
+        },
+        {
+          "text": "interi.",
+          "start": 5.12,
+          "end": 5.44
+        }
+      ]
+    },
+    {
+      "start": 6.18,
+      "end": 8.481,
+      "text": "Quattro opere di Shakespeare, quattro parole.",
+      "words": [
+        {
+          "text": "Quattro",
+          "start": 6.18,
+          "end": 6.6
+        },
+        {
+          "text": "opere",
+          "start": 6.72,
+          "end": 6.92
+        },
+        {
+          "text": "di",
+          "start": 6.96,
+          "end": 7.02
+        },
+        {
+          "text": "Shakespeare,",
+          "start": 7.06,
+          "end": 7.54
+        },
+        {
+          "text": "quattro",
+          "start": 7.72,
+          "end": 8.12
+        },
+        {
+          "text": "parole.",
+          "start": 8.161,
+          "end": 8.481
+        }
+      ]
+    },
+    {
+      "start": 9.501,
+      "end": 12.461,
+      "text": "Battle nelle commedie quasi non c'è, nei drammi storici sì.",
+      "words": [
+        {
+          "text": "Battle",
+          "start": 9.501,
+          "end": 9.881
+        },
+        {
+          "text": "nelle",
+          "start": 10.001,
+          "end": 10.161
+        },
+        {
+          "text": "commedie",
+          "start": 10.181,
+          "end": 10.561
+        },
+        {
+          "text": "quasi",
+          "start": 10.641,
+          "end": 10.921
+        },
+        {
+          "text": "non",
+          "start": 10.961,
+          "end": 11.081
+        },
+        {
+          "text": "c'è,",
+          "start": 11.121,
+          "end": 11.241
+        },
+        {
+          "text": "nei",
+          "start": 11.501,
+          "end": 11.601
+        },
+        {
+          "text": "drammi",
+          "start": 11.621,
+          "end": 11.841
+        },
+        {
+          "text": "storici",
+          "start": 11.901,
+          "end": 12.281
+        },
+        {
+          "text": "sì.",
+          "start": 12.361,
+          "end": 12.461
+        }
+      ]
+    },
+    {
+      "start": 13.341,
+      "end": 15.121,
+      "text": "Fool fa il contrario: è il buffone.",
+      "words": [
+        {
+          "text": "Fool",
+          "start": 13.341,
+          "end": 13.541
+        },
+        {
+          "text": "fa",
+          "start": 13.641,
+          "end": 13.701
+        },
+        {
+          "text": "il",
+          "start": 13.741,
+          "end": 13.801
+        },
+        {
+          "text": "contrario:",
+          "start": 13.821,
+          "end": 14.281
+        },
+        {
+          "text": "è",
+          "start": 14.641,
+          "end": 14.681
+        },
+        {
+          "text": "il",
+          "start": 14.701,
+          "end": 14.761
+        },
+        {
+          "text": "buffone.",
+          "start": 14.781,
+          "end": 15.121
+        }
+      ]
+    },
+    {
+      "start": 16.041,
+      "end": 17.901,
+      "text": "Ogni colonna è il vettore di un'opera.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 16.041,
+          "end": 16.241
+        },
+        {
+          "text": "colonna",
+          "start": 16.321,
+          "end": 16.721
+        },
+        {
+          "text": "è",
+          "start": 16.941,
+          "end": 16.981
+        },
+        {
+          "text": "il",
+          "start": 17.041,
+          "end": 17.101
+        },
+        {
+          "text": "vettore",
+          "start": 17.141,
+          "end": 17.481
+        },
+        {
+          "text": "di",
+          "start": 17.501,
+          "end": 17.561
+        },
+        {
+          "text": "un'opera.",
+          "start": 17.581,
+          "end": 17.901
+        }
+      ]
+    },
+    {
+      "start": 19.141,
+      "end": 22.721,
+      "text": "Due commedie dovrebbero somigliarsi fra loro, e poco al Giulio Cesare.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 19.141,
+          "end": 19.261
+        },
+        {
+          "text": "commedie",
+          "start": 19.301,
+          "end": 19.721
+        },
+        {
+          "text": "dovrebbero",
+          "start": 19.821,
+          "end": 20.181
+        },
+        {
+          "text": "somigliarsi",
+          "start": 20.241,
+          "end": 20.661
+        },
+        {
+          "text": "fra",
+          "start": 20.681,
+          "end": 20.781
+        },
+        {
+          "text": "loro,",
+          "start": 20.841,
+          "end": 21.021
+        },
+        {
+          "text": "e",
+          "start": 21.541,
+          "end": 21.581
+        },
+        {
+          "text": "poco",
+          "start": 21.701,
+          "end": 21.981
+        },
+        {
+          "text": "al",
+          "start": 22.081,
+          "end": 22.161
+        },
+        {
+          "text": "Giulio",
+          "start": 22.181,
+          "end": 22.381
+        },
+        {
+          "text": "Cesare.",
+          "start": 22.401,
+          "end": 22.721
+        }
+      ]
+    },
+    {
+      "start": 23.481,
+      "end": 24.422,
+      "text": "Proviamo con il coseno.",
+      "words": [
+        {
+          "text": "Proviamo",
+          "start": 23.481,
+          "end": 23.801
+        },
+        {
+          "text": "con",
+          "start": 23.841,
+          "end": 23.961
+        },
+        {
+          "text": "il",
+          "start": 23.981,
+          "end": 24.061
+        },
+        {
+          "text": "coseno.",
+          "start": 24.081,
+          "end": 24.422
+        }
+      ]
+    },
+    {
+      "start": 25.502,
+      "end": 28.022,
+      "text": "Fra le due commedie zero virgola novantacinque: bene.",
+      "words": [
+        {
+          "text": "Fra",
+          "start": 25.502,
+          "end": 25.602
+        },
+        {
+          "text": "le",
+          "start": 25.662,
+          "end": 25.742
+        },
+        {
+          "text": "due",
+          "start": 25.782,
+          "end": 25.862
+        },
+        {
+          "text": "commedie",
+          "start": 25.882,
+          "end": 26.302
+        },
+        {
+          "text": "zero",
+          "start": 26.482,
+          "end": 26.622
+        },
+        {
+          "text": "virgola",
+          "start": 26.662,
+          "end": 26.922
+        },
+        {
+          "text": "novantacinque:",
+          "start": 26.942,
+          "end": 27.542
+        },
+        {
+          "text": "bene.",
+          "start": 27.822,
+          "end": 28.022
+        }
+      ]
+    },
+    {
+      "start": 28.802,
+      "end": 32.242,
+      "text": "Fra una commedia e il Giulio Cesare zero virgola novantaquattro:",
+      "words": [
+        {
+          "text": "Fra",
+          "start": 28.802,
+          "end": 28.922
+        },
+        {
+          "text": "una",
+          "start": 28.982,
+          "end": 29.102
+        },
+        {
+          "text": "commedia",
+          "start": 29.142,
+          "end": 29.642
+        },
+        {
+          "text": "e",
+          "start": 29.742,
+          "end": 29.782
+        },
+        {
+          "text": "il",
+          "start": 29.822,
+          "end": 29.862
+        },
+        {
+          "text": "Giulio",
+          "start": 29.902,
+          "end": 30.082
+        },
+        {
+          "text": "Cesare",
+          "start": 30.122,
+          "end": 30.462
+        },
+        {
+          "text": "zero",
+          "start": 30.702,
+          "end": 30.902
+        },
+        {
+          "text": "virgola",
+          "start": 30.942,
+          "end": 31.242
+        },
+        {
+          "text": "novantaquattro:",
+          "start": 31.302,
+          "end": 32.242
+        }
+      ]
+    },
+    {
+      "start": 32.882,
+      "end": 33.362,
+      "text": "malissimo.",
+      "words": [
+        {
+          "text": "malissimo.",
+          "start": 32.882,
+          "end": 33.362
+        }
+      ]
+    },
+    {
+      "start": 34.102,
+      "end": 35.682,
+      "text": "Per il coseno sono praticamente uguali.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 34.102,
+          "end": 34.202
+        },
+        {
+          "text": "il",
+          "start": 34.242,
+          "end": 34.302
+        },
+        {
+          "text": "coseno",
+          "start": 34.342,
+          "end": 34.662
+        },
+        {
+          "text": "sono",
+          "start": 34.722,
+          "end": 34.862
+        },
+        {
+          "text": "praticamente",
+          "start": 34.902,
+          "end": 35.362
+        },
+        {
+          "text": "uguali.",
+          "start": 35.402,
+          "end": 35.682
+        }
+      ]
+    },
+    {
+      "start": 36.642,
+      "end": 37.762,
+      "text": "Il colpevole è good.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 36.642,
+          "end": 36.722
+        },
+        {
+          "text": "colpevole",
+          "start": 36.762,
+          "end": 37.242
+        },
+        {
+          "text": "è",
+          "start": 37.342,
+          "end": 37.382
+        },
+        {
+          "text": "good.",
+          "start": 37.542,
+          "end": 37.762
+        }
+      ]
+    },
+    {
+      "start": 38.542,
+      "end": 41.723,
+      "text": "Centoquattordici, ottanta, sessantadue, ottantanove:",
+      "words": [
+        {
+          "text": "Centoquattordici,",
+          "start": 38.542,
+          "end": 39.402
+        },
+        {
+          "text": "ottanta,",
+          "start": 39.522,
+          "end": 40.082
+        },
+        {
+          "text": "sessantadue,",
+          "start": 40.182,
+          "end": 40.883
+        },
+        {
+          "text": "ottantanove:",
+          "start": 41.083,
+          "end": 41.723
+        }
+      ]
+    },
+    {
+      "start": 42.383,
+      "end": 44.683,
+      "text": "sta dappertutto, e con numeri enormi.",
+      "words": [
+        {
+          "text": "sta",
+          "start": 42.383,
+          "end": 42.523
+        },
+        {
+          "text": "dappertutto,",
+          "start": 42.603,
+          "end": 43.343
+        },
+        {
+          "text": "e",
+          "start": 43.843,
+          "end": 43.883
+        },
+        {
+          "text": "con",
+          "start": 43.923,
+          "end": 44.043
+        },
+        {
+          "text": "numeri",
+          "start": 44.063,
+          "end": 44.283
+        },
+        {
+          "text": "enormi.",
+          "start": 44.343,
+          "end": 44.683
+        }
+      ]
+    },
+    {
+      "start": 45.343,
+      "end": 49.463,
+      "text": "Trascina tutti i vettori nella stessa direzione, e copre le parole che contano davvero.",
+      "words": [
+        {
+          "text": "Trascina",
+          "start": 45.343,
+          "end": 45.763
+        },
+        {
+          "text": "tutti",
+          "start": 45.843,
+          "end": 46.063
+        },
+        {
+          "text": "i",
+          "start": 46.103,
+          "end": 46.143
+        },
+        {
+          "text": "vettori",
+          "start": 46.143,
+          "end": 46.463
+        },
+        {
+          "text": "nella",
+          "start": 46.503,
+          "end": 46.663
+        },
+        {
+          "text": "stessa",
+          "start": 46.683,
+          "end": 46.923
+        },
+        {
+          "text": "direzione,",
+          "start": 46.963,
+          "end": 47.443
+        },
+        {
+          "text": "e",
+          "start": 47.903,
+          "end": 47.943
+        },
+        {
+          "text": "copre",
+          "start": 48.023,
+          "end": 48.263
+        },
+        {
+          "text": "le",
+          "start": 48.323,
+          "end": 48.383
+        },
+        {
+          "text": "parole",
+          "start": 48.403,
+          "end": 48.663
+        },
+        {
+          "text": "che",
+          "start": 48.683,
+          "end": 48.763
+        },
+        {
+          "text": "contano",
+          "start": 48.823,
+          "end": 49.103
+        },
+        {
+          "text": "davvero.",
+          "start": 49.123,
+          "end": 49.463
+        }
+      ]
+    },
+    {
+      "start": 50.303,
+      "end": 53.843,
+      "text": "Ci serve un modo per dire: questa parola non mi interessa.",
+      "words": [
+        {
+          "text": "Ci",
+          "start": 50.303,
+          "end": 50.383
+        },
+        {
+          "text": "serve",
+          "start": 50.423,
+          "end": 50.623
+        },
+        {
+          "text": "un",
+          "start": 50.643,
+          "end": 50.703
+        },
+        {
+          "text": "modo",
+          "start": 50.723,
+          "end": 50.863
+        },
+        {
+          "text": "per",
+          "start": 50.903,
+          "end": 51.003
+        },
+        {
+          "text": "dire:",
+          "start": 51.043,
+          "end": 51.243
+        },
+        {
+          "text": "questa",
+          "start": 51.683,
+          "end": 52.023
+        },
+        {
+          "text": "parola",
+          "start": 52.063,
+          "end": 52.363
+        },
+        {
+          "text": "non",
+          "start": 52.763,
+          "end": 52.943
+        },
+        {
+          "text": "mi",
+          "start": 53.123,
+          "end": 53.223
+        },
+        {
+          "text": "interessa.",
+          "start": 53.303,
+          "end": 53.843
+        }
+      ]
+    }
+  ]
+}

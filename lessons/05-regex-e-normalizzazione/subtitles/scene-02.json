@@ -1,0 +1,903 @@
+{
+  "duration": 63.505,
+  "segments": [
+    {
+      "start": 0.62,
+      "end": 3.74,
+      "text": "Quando i simboli si combinano, conta chi lega più forte.",
+      "words": [
+        {
+          "text": "Quando",
+          "start": 0.62,
+          "end": 0.8
+        },
+        {
+          "text": "i",
+          "start": 0.84,
+          "end": 0.88
+        },
+        {
+          "text": "simboli",
+          "start": 0.9,
+          "end": 1.22
+        },
+        {
+          "text": "si",
+          "start": 1.28,
+          "end": 1.36
+        },
+        {
+          "text": "combinano,",
+          "start": 1.4,
+          "end": 2.04
+        },
+        {
+          "text": "conta",
+          "start": 2.5,
+          "end": 2.8
+        },
+        {
+          "text": "chi",
+          "start": 2.86,
+          "end": 2.94
+        },
+        {
+          "text": "lega",
+          "start": 3.0,
+          "end": 3.16
+        },
+        {
+          "text": "più",
+          "start": 3.2,
+          "end": 3.3
+        },
+        {
+          "text": "forte.",
+          "start": 3.38,
+          "end": 3.74
+        }
+      ]
+    },
+    {
+      "start": 4.42,
+      "end": 5.18,
+      "text": "Prima le parentesi.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 4.42,
+          "end": 4.62
+        },
+        {
+          "text": "le",
+          "start": 4.66,
+          "end": 4.72
+        },
+        {
+          "text": "parentesi.",
+          "start": 4.74,
+          "end": 5.18
+        }
+      ]
+    },
+    {
+      "start": 6.081,
+      "end": 10.401,
+      "text": "Poi i contatori: in the stella, la stella vale solo per la e,",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 6.081,
+          "end": 6.201
+        },
+        {
+          "text": "i",
+          "start": 6.241,
+          "end": 6.281
+        },
+        {
+          "text": "contatori:",
+          "start": 6.301,
+          "end": 6.781
+        },
+        {
+          "text": "in",
+          "start": 7.361,
+          "end": 7.461
+        },
+        {
+          "text": "the",
+          "start": 7.821,
+          "end": 7.901
+        },
+        {
+          "text": "stella,",
+          "start": 8.141,
+          "end": 8.601
+        },
+        {
+          "text": "la",
+          "start": 9.061,
+          "end": 9.121
+        },
+        {
+          "text": "stella",
+          "start": 9.161,
+          "end": 9.401
+        },
+        {
+          "text": "vale",
+          "start": 9.441,
+          "end": 9.621
+        },
+        {
+          "text": "solo",
+          "start": 9.741,
+          "end": 10.001
+        },
+        {
+          "text": "per",
+          "start": 10.041,
+          "end": 10.181
+        },
+        {
+          "text": "la",
+          "start": 10.221,
+          "end": 10.281
+        },
+        {
+          "text": "e,",
+          "start": 10.361,
+          "end": 10.401
+        }
+      ]
+    },
+    {
+      "start": 10.701,
+      "end": 12.881,
+      "text": "quindi trovi theeee, non the the.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 10.701,
+          "end": 10.901
+        },
+        {
+          "text": "trovi",
+          "start": 10.941,
+          "end": 11.181
+        },
+        {
+          "text": "theeee,",
+          "start": 11.421,
+          "end": 11.921
+        },
+        {
+          "text": "non",
+          "start": 12.321,
+          "end": 12.481
+        },
+        {
+          "text": "the",
+          "start": 12.661,
+          "end": 12.741
+        },
+        {
+          "text": "the.",
+          "start": 12.801,
+          "end": 12.881
+        }
+      ]
+    },
+    {
+      "start": 13.981,
+      "end": 14.721,
+      "text": "Poi le sequenze.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 13.981,
+          "end": 14.121
+        },
+        {
+          "text": "le",
+          "start": 14.161,
+          "end": 14.221
+        },
+        {
+          "text": "sequenze.",
+          "start": 14.261,
+          "end": 14.721
+        }
+      ]
+    },
+    {
+      "start": 15.341,
+      "end": 17.841,
+      "text": "E per ultima la barra verticale, l'oppure.",
+      "words": [
+        {
+          "text": "E",
+          "start": 15.341,
+          "end": 15.381
+        },
+        {
+          "text": "per",
+          "start": 15.461,
+          "end": 15.561
+        },
+        {
+          "text": "ultima",
+          "start": 15.601,
+          "end": 15.861
+        },
+        {
+          "text": "la",
+          "start": 16.061,
+          "end": 16.141
+        },
+        {
+          "text": "barra",
+          "start": 16.201,
+          "end": 16.401
+        },
+        {
+          "text": "verticale,",
+          "start": 16.441,
+          "end": 17.001
+        },
+        {
+          "text": "l'oppure.",
+          "start": 17.341,
+          "end": 17.841
+        }
+      ]
+    },
+    {
+      "start": 18.661,
+      "end": 22.942,
+      "text": "Ecco perché guppy barra ies trova guppy oppure ies:",
+      "words": [
+        {
+          "text": "Ecco",
+          "start": 18.661,
+          "end": 18.802
+        },
+        {
+          "text": "perché",
+          "start": 18.842,
+          "end": 19.062
+        },
+        {
+          "text": "guppy",
+          "start": 19.322,
+          "end": 19.702
+        },
+        {
+          "text": "barra",
+          "start": 19.962,
+          "end": 20.322
+        },
+        {
+          "text": "ies",
+          "start": 20.602,
+          "end": 20.942
+        },
+        {
+          "text": "trova",
+          "start": 21.182,
+          "end": 21.422
+        },
+        {
+          "text": "guppy",
+          "start": 21.502,
+          "end": 21.862
+        },
+        {
+          "text": "oppure",
+          "start": 22.062,
+          "end": 22.542
+        },
+        {
+          "text": "ies:",
+          "start": 22.662,
+          "end": 22.942
+        }
+      ]
+    },
+    {
+      "start": 23.362,
+      "end": 25.202,
+      "text": "se vuoi guppies ti servono le parentesi.",
+      "words": [
+        {
+          "text": "se",
+          "start": 23.362,
+          "end": 23.422
+        },
+        {
+          "text": "vuoi",
+          "start": 23.482,
+          "end": 23.622
+        },
+        {
+          "text": "guppies",
+          "start": 23.662,
+          "end": 24.082
+        },
+        {
+          "text": "ti",
+          "start": 24.242,
+          "end": 24.302
+        },
+        {
+          "text": "servono",
+          "start": 24.342,
+          "end": 24.622
+        },
+        {
+          "text": "le",
+          "start": 24.662,
+          "end": 24.722
+        },
+        {
+          "text": "parentesi.",
+          "start": 24.742,
+          "end": 25.202
+        }
+      ]
+    },
+    {
+      "start": 26.302,
+      "end": 28.602,
+      "text": "Seconda cosa: i contatori sono golosi.",
+      "words": [
+        {
+          "text": "Seconda",
+          "start": 26.302,
+          "end": 26.582
+        },
+        {
+          "text": "cosa:",
+          "start": 26.622,
+          "end": 26.842
+        },
+        {
+          "text": "i",
+          "start": 27.182,
+          "end": 27.222
+        },
+        {
+          "text": "contatori",
+          "start": 27.242,
+          "end": 27.682
+        },
+        {
+          "text": "sono",
+          "start": 27.742,
+          "end": 27.942
+        },
+        {
+          "text": "golosi.",
+          "start": 28.062,
+          "end": 28.602
+        }
+      ]
+    },
+    {
+      "start": 29.082,
+      "end": 31.042,
+      "text": "Prendono la stringa più lunga possibile.",
+      "words": [
+        {
+          "text": "Prendono",
+          "start": 29.082,
+          "end": 29.442
+        },
+        {
+          "text": "la",
+          "start": 29.482,
+          "end": 29.562
+        },
+        {
+          "text": "stringa",
+          "start": 29.602,
+          "end": 29.922
+        },
+        {
+          "text": "più",
+          "start": 30.042,
+          "end": 30.142
+        },
+        {
+          "text": "lunga",
+          "start": 30.282,
+          "end": 30.522
+        },
+        {
+          "text": "possibile.",
+          "start": 30.562,
+          "end": 31.042
+        }
+      ]
+    },
+    {
+      "start": 31.803,
+      "end": 35.823,
+      "text": "Fra due parentesi angolari, punto stella si mangia tutto fino all'ultima.",
+      "words": [
+        {
+          "text": "Fra",
+          "start": 31.803,
+          "end": 31.903
+        },
+        {
+          "text": "due",
+          "start": 31.943,
+          "end": 32.083
+        },
+        {
+          "text": "parentesi",
+          "start": 32.103,
+          "end": 32.483
+        },
+        {
+          "text": "angolari,",
+          "start": 32.503,
+          "end": 32.923
+        },
+        {
+          "text": "punto",
+          "start": 33.203,
+          "end": 33.483
+        },
+        {
+          "text": "stella",
+          "start": 33.543,
+          "end": 33.903
+        },
+        {
+          "text": "si",
+          "start": 34.123,
+          "end": 34.183
+        },
+        {
+          "text": "mangia",
+          "start": 34.223,
+          "end": 34.483
+        },
+        {
+          "text": "tutto",
+          "start": 34.603,
+          "end": 34.983
+        },
+        {
+          "text": "fino",
+          "start": 35.143,
+          "end": 35.303
+        },
+        {
+          "text": "all'ultima.",
+          "start": 35.343,
+          "end": 35.823
+        }
+      ]
+    },
+    {
+      "start": 36.763,
+      "end": 39.243,
+      "text": "Un punto interrogativo dopo il contatore lo mette a dieta,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 36.763,
+          "end": 36.823
+        },
+        {
+          "text": "punto",
+          "start": 36.843,
+          "end": 37.043
+        },
+        {
+          "text": "interrogativo",
+          "start": 37.083,
+          "end": 37.623
+        },
+        {
+          "text": "dopo",
+          "start": 37.683,
+          "end": 37.823
+        },
+        {
+          "text": "il",
+          "start": 37.863,
+          "end": 37.923
+        },
+        {
+          "text": "contatore",
+          "start": 37.943,
+          "end": 38.403
+        },
+        {
+          "text": "lo",
+          "start": 38.543,
+          "end": 38.603
+        },
+        {
+          "text": "mette",
+          "start": 38.643,
+          "end": 38.823
+        },
+        {
+          "text": "a",
+          "start": 38.863,
+          "end": 38.903
+        },
+        {
+          "text": "dieta,",
+          "start": 38.943,
+          "end": 39.243
+        }
+      ]
+    },
+    {
+      "start": 39.543,
+      "end": 40.323,
+      "text": "e si ferma appena può.",
+      "words": [
+        {
+          "text": "e",
+          "start": 39.543,
+          "end": 39.583
+        },
+        {
+          "text": "si",
+          "start": 39.623,
+          "end": 39.703
+        },
+        {
+          "text": "ferma",
+          "start": 39.743,
+          "end": 39.943
+        },
+        {
+          "text": "appena",
+          "start": 39.983,
+          "end": 40.183
+        },
+        {
+          "text": "può.",
+          "start": 40.223,
+          "end": 40.323
+        }
+      ]
+    },
+    {
+      "start": 41.963,
+      "end": 43.903,
+      "text": "Scrivere una regex è un tiro alla fune.",
+      "words": [
+        {
+          "text": "Scrivere",
+          "start": 41.963,
+          "end": 42.303
+        },
+        {
+          "text": "una",
+          "start": 42.343,
+          "end": 42.443
+        },
+        {
+          "text": "regex",
+          "start": 42.503,
+          "end": 42.783
+        },
+        {
+          "text": "è",
+          "start": 43.063,
+          "end": 43.103
+        },
+        {
+          "text": "un",
+          "start": 43.163,
+          "end": 43.243
+        },
+        {
+          "text": "tiro",
+          "start": 43.283,
+          "end": 43.463
+        },
+        {
+          "text": "alla",
+          "start": 43.503,
+          "end": 43.643
+        },
+        {
+          "text": "fune.",
+          "start": 43.683,
+          "end": 43.903
+        }
+      ]
+    },
+    {
+      "start": 44.504,
+      "end": 47.564,
+      "text": "Se è troppo larga, prende cose sbagliate: falsi positivi.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 44.504,
+          "end": 44.604
+        },
+        {
+          "text": "è",
+          "start": 44.624,
+          "end": 44.664
+        },
+        {
+          "text": "troppo",
+          "start": 44.704,
+          "end": 44.944
+        },
+        {
+          "text": "larga,",
+          "start": 44.984,
+          "end": 45.284
+        },
+        {
+          "text": "prende",
+          "start": 45.444,
+          "end": 45.704
+        },
+        {
+          "text": "cose",
+          "start": 45.744,
+          "end": 45.924
+        },
+        {
+          "text": "sbagliate:",
+          "start": 45.964,
+          "end": 46.404
+        },
+        {
+          "text": "falsi",
+          "start": 46.764,
+          "end": 47.084
+        },
+        {
+          "text": "positivi.",
+          "start": 47.124,
+          "end": 47.564
+        }
+      ]
+    },
+    {
+      "start": 48.284,
+      "end": 51.164,
+      "text": "Se è troppo stretta ne perde di giuste: falsi negativi.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 48.284,
+          "end": 48.324
+        },
+        {
+          "text": "è",
+          "start": 48.344,
+          "end": 48.384
+        },
+        {
+          "text": "troppo",
+          "start": 48.424,
+          "end": 48.644
+        },
+        {
+          "text": "stretta",
+          "start": 48.684,
+          "end": 49.064
+        },
+        {
+          "text": "ne",
+          "start": 49.264,
+          "end": 49.324
+        },
+        {
+          "text": "perde",
+          "start": 49.364,
+          "end": 49.584
+        },
+        {
+          "text": "di",
+          "start": 49.624,
+          "end": 49.684
+        },
+        {
+          "text": "giuste:",
+          "start": 49.744,
+          "end": 50.024
+        },
+        {
+          "text": "falsi",
+          "start": 50.304,
+          "end": 50.664
+        },
+        {
+          "text": "negativi.",
+          "start": 50.724,
+          "end": 51.164
+        }
+      ]
+    },
+    {
+      "start": 51.924,
+      "end": 54.804,
+      "text": "Cerca the in minuscolo e perdi quelli a inizio frase;",
+      "words": [
+        {
+          "text": "Cerca",
+          "start": 51.924,
+          "end": 52.184
+        },
+        {
+          "text": "the",
+          "start": 52.424,
+          "end": 52.524
+        },
+        {
+          "text": "in",
+          "start": 52.744,
+          "end": 52.824
+        },
+        {
+          "text": "minuscolo",
+          "start": 52.844,
+          "end": 53.324
+        },
+        {
+          "text": "e",
+          "start": 53.484,
+          "end": 53.524
+        },
+        {
+          "text": "perdi",
+          "start": 53.564,
+          "end": 53.804
+        },
+        {
+          "text": "quelli",
+          "start": 53.844,
+          "end": 54.084
+        },
+        {
+          "text": "a",
+          "start": 54.144,
+          "end": 54.184
+        },
+        {
+          "text": "inizio",
+          "start": 54.204,
+          "end": 54.464
+        },
+        {
+          "text": "frase;",
+          "start": 54.504,
+          "end": 54.804
+        }
+      ]
+    },
+    {
+      "start": 55.404,
+      "end": 58.325,
+      "text": "allarga senza confini di parola e prendi anche other.",
+      "words": [
+        {
+          "text": "allarga",
+          "start": 55.404,
+          "end": 55.884
+        },
+        {
+          "text": "senza",
+          "start": 55.924,
+          "end": 56.164
+        },
+        {
+          "text": "confini",
+          "start": 56.224,
+          "end": 56.524
+        },
+        {
+          "text": "di",
+          "start": 56.564,
+          "end": 56.624
+        },
+        {
+          "text": "parola",
+          "start": 56.664,
+          "end": 56.985
+        },
+        {
+          "text": "e",
+          "start": 57.225,
+          "end": 57.265
+        },
+        {
+          "text": "prendi",
+          "start": 57.305,
+          "end": 57.545
+        },
+        {
+          "text": "anche",
+          "start": 57.605,
+          "end": 57.805
+        },
+        {
+          "text": "other.",
+          "start": 58.025,
+          "end": 58.325
+        }
+      ]
+    },
+    {
+      "start": 59.325,
+      "end": 63.005,
+      "text": "Precision e recall torneranno in ogni lezione, e nascono già qui.",
+      "words": [
+        {
+          "text": "Precision",
+          "start": 59.325,
+          "end": 59.765
+        },
+        {
+          "text": "e",
+          "start": 59.925,
+          "end": 59.965
+        },
+        {
+          "text": "recall",
+          "start": 60.025,
+          "end": 60.345
+        },
+        {
+          "text": "torneranno",
+          "start": 60.505,
+          "end": 61.005
+        },
+        {
+          "text": "in",
+          "start": 61.165,
+          "end": 61.245
+        },
+        {
+          "text": "ogni",
+          "start": 61.325,
+          "end": 61.525
+        },
+        {
+          "text": "lezione,",
+          "start": 61.565,
+          "end": 62.025
+        },
+        {
+          "text": "e",
+          "start": 62.345,
+          "end": 62.385
+        },
+        {
+          "text": "nascono",
+          "start": 62.445,
+          "end": 62.745
+        },
+        {
+          "text": "già",
+          "start": 62.785,
+          "end": 62.865
+        },
+        {
+          "text": "qui.",
+          "start": 62.925,
+          "end": 63.005
+        }
+      ]
+    }
+  ]
+}

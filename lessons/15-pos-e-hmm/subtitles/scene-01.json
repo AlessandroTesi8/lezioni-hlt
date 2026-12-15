@@ -1,0 +1,863 @@
+{
+  "duration": 56.45,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 2.56,
+      "text": "A scuola ti hanno detto che il nome indica una cosa.",
+      "words": [
+        {
+          "text": "A",
+          "start": 0.08,
+          "end": 0.12
+        },
+        {
+          "text": "scuola",
+          "start": 0.16,
+          "end": 0.52
+        },
+        {
+          "text": "ti",
+          "start": 0.6,
+          "end": 0.66
+        },
+        {
+          "text": "hanno",
+          "start": 0.66,
+          "end": 0.8
+        },
+        {
+          "text": "detto",
+          "start": 0.82,
+          "end": 1.02
+        },
+        {
+          "text": "che",
+          "start": 1.06,
+          "end": 1.14
+        },
+        {
+          "text": "il",
+          "start": 1.18,
+          "end": 1.26
+        },
+        {
+          "text": "nome",
+          "start": 1.3,
+          "end": 1.56
+        },
+        {
+          "text": "indica",
+          "start": 1.7,
+          "end": 2.0
+        },
+        {
+          "text": "una",
+          "start": 2.06,
+          "end": 2.18
+        },
+        {
+          "text": "cosa.",
+          "start": 2.24,
+          "end": 2.56
+        }
+      ]
+    },
+    {
+      "start": 3.381,
+      "end": 4.601,
+      "text": "Beauty, allora, che cosa è?",
+      "words": [
+        {
+          "text": "Beauty,",
+          "start": 3.381,
+          "end": 3.661
+        },
+        {
+          "text": "allora,",
+          "start": 3.881,
+          "end": 4.141
+        },
+        {
+          "text": "che",
+          "start": 4.301,
+          "end": 4.381
+        },
+        {
+          "text": "cosa",
+          "start": 4.401,
+          "end": 4.561
+        },
+        {
+          "text": "è?",
+          "start": 4.561,
+          "end": 4.601
+        }
+      ]
+    },
+    {
+      "start": 5.581,
+      "end": 8.682,
+      "text": "In linguistica si fa un test diverso: con che cosa si combina?",
+      "words": [
+        {
+          "text": "In",
+          "start": 5.581,
+          "end": 5.661
+        },
+        {
+          "text": "linguistica",
+          "start": 5.701,
+          "end": 6.161
+        },
+        {
+          "text": "si",
+          "start": 6.221,
+          "end": 6.281
+        },
+        {
+          "text": "fa",
+          "start": 6.321,
+          "end": 6.381
+        },
+        {
+          "text": "un",
+          "start": 6.421,
+          "end": 6.481
+        },
+        {
+          "text": "test",
+          "start": 6.541,
+          "end": 6.701
+        },
+        {
+          "text": "diverso:",
+          "start": 6.741,
+          "end": 7.201
+        },
+        {
+          "text": "con",
+          "start": 7.541,
+          "end": 7.681
+        },
+        {
+          "text": "che",
+          "start": 7.721,
+          "end": 7.801
+        },
+        {
+          "text": "cosa",
+          "start": 7.881,
+          "end": 8.081
+        },
+        {
+          "text": "si",
+          "start": 8.141,
+          "end": 8.201
+        },
+        {
+          "text": "combina?",
+          "start": 8.241,
+          "end": 8.682
+        }
+      ]
+    },
+    {
+      "start": 9.322,
+      "end": 12.622,
+      "text": "Dopo very può stare young, non può stare cat.",
+      "words": [
+        {
+          "text": "Dopo",
+          "start": 9.322,
+          "end": 9.542
+        },
+        {
+          "text": "very",
+          "start": 9.762,
+          "end": 10.042
+        },
+        {
+          "text": "può",
+          "start": 10.262,
+          "end": 10.342
+        },
+        {
+          "text": "stare",
+          "start": 10.382,
+          "end": 10.682
+        },
+        {
+          "text": "young,",
+          "start": 10.882,
+          "end": 11.122
+        },
+        {
+          "text": "non",
+          "start": 11.622,
+          "end": 11.742
+        },
+        {
+          "text": "può",
+          "start": 11.782,
+          "end": 11.842
+        },
+        {
+          "text": "stare",
+          "start": 11.882,
+          "end": 12.142
+        },
+        {
+          "text": "cat.",
+          "start": 12.382,
+          "end": 12.622
+        }
+      ]
+    },
+    {
+      "start": 13.262,
+      "end": 14.403,
+      "text": "Quindi young è un aggettivo.",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 13.262,
+          "end": 13.462
+        },
+        {
+          "text": "young",
+          "start": 13.522,
+          "end": 13.742
+        },
+        {
+          "text": "è",
+          "start": 13.842,
+          "end": 13.882
+        },
+        {
+          "text": "un",
+          "start": 13.902,
+          "end": 13.963
+        },
+        {
+          "text": "aggettivo.",
+          "start": 13.983,
+          "end": 14.403
+        }
+      ]
+    },
+    {
+      "start": 15.223,
+      "end": 18.263,
+      "text": "Le parti del discorso si definiscono dal comportamento grammaticale,",
+      "words": [
+        {
+          "text": "Le",
+          "start": 15.223,
+          "end": 15.283
+        },
+        {
+          "text": "parti",
+          "start": 15.323,
+          "end": 15.543
+        },
+        {
+          "text": "del",
+          "start": 15.583,
+          "end": 15.683
+        },
+        {
+          "text": "discorso",
+          "start": 15.703,
+          "end": 16.143
+        },
+        {
+          "text": "si",
+          "start": 16.183,
+          "end": 16.263
+        },
+        {
+          "text": "definiscono",
+          "start": 16.303,
+          "end": 16.763
+        },
+        {
+          "text": "dal",
+          "start": 16.803,
+          "end": 16.923
+        },
+        {
+          "text": "comportamento",
+          "start": 16.963,
+          "end": 17.563
+        },
+        {
+          "text": "grammaticale,",
+          "start": 17.603,
+          "end": 18.263
+        }
+      ]
+    },
+    {
+      "start": 18.603,
+      "end": 20.204,
+      "text": "il significato è solo un indizio.",
+      "words": [
+        {
+          "text": "il",
+          "start": 18.603,
+          "end": 18.683
+        },
+        {
+          "text": "significato",
+          "start": 18.723,
+          "end": 19.323
+        },
+        {
+          "text": "è",
+          "start": 19.363,
+          "end": 19.403
+        },
+        {
+          "text": "solo",
+          "start": 19.483,
+          "end": 19.684
+        },
+        {
+          "text": "un",
+          "start": 19.704,
+          "end": 19.764
+        },
+        {
+          "text": "indizio.",
+          "start": 19.804,
+          "end": 20.204
+        }
+      ]
+    },
+    {
+      "start": 21.184,
+      "end": 22.324,
+      "text": "Alcune classi sono aperte.",
+      "words": [
+        {
+          "text": "Alcune",
+          "start": 21.184,
+          "end": 21.444
+        },
+        {
+          "text": "classi",
+          "start": 21.464,
+          "end": 21.724
+        },
+        {
+          "text": "sono",
+          "start": 21.764,
+          "end": 21.904
+        },
+        {
+          "text": "aperte.",
+          "start": 21.924,
+          "end": 22.324
+        }
+      ]
+    },
+    {
+      "start": 22.724,
+      "end": 24.724,
+      "text": "Di nomi e verbi nuovi ne nascono ogni giorno.",
+      "words": [
+        {
+          "text": "Di",
+          "start": 22.724,
+          "end": 22.784
+        },
+        {
+          "text": "nomi",
+          "start": 22.844,
+          "end": 23.024
+        },
+        {
+          "text": "e",
+          "start": 23.064,
+          "end": 23.104
+        },
+        {
+          "text": "verbi",
+          "start": 23.124,
+          "end": 23.344
+        },
+        {
+          "text": "nuovi",
+          "start": 23.404,
+          "end": 23.664
+        },
+        {
+          "text": "ne",
+          "start": 23.704,
+          "end": 23.764
+        },
+        {
+          "text": "nascono",
+          "start": 23.804,
+          "end": 24.144
+        },
+        {
+          "text": "ogni",
+          "start": 24.244,
+          "end": 24.384
+        },
+        {
+          "text": "giorno.",
+          "start": 24.424,
+          "end": 24.724
+        }
+      ]
+    },
+    {
+      "start": 25.345,
+      "end": 28.505,
+      "text": "Altre sono chiuse: articoli, preposizioni, pronomi.",
+      "words": [
+        {
+          "text": "Altre",
+          "start": 25.345,
+          "end": 25.585
+        },
+        {
+          "text": "sono",
+          "start": 25.625,
+          "end": 25.805
+        },
+        {
+          "text": "chiuse:",
+          "start": 25.845,
+          "end": 26.185
+        },
+        {
+          "text": "articoli,",
+          "start": 26.665,
+          "end": 27.145
+        },
+        {
+          "text": "preposizioni,",
+          "start": 27.285,
+          "end": 28.025
+        },
+        {
+          "text": "pronomi.",
+          "start": 28.125,
+          "end": 28.505
+        }
+      ]
+    },
+    {
+      "start": 29.105,
+      "end": 30.966,
+      "text": "Sono pochissime, ma le usi in continuazione.",
+      "words": [
+        {
+          "text": "Sono",
+          "start": 29.105,
+          "end": 29.265
+        },
+        {
+          "text": "pochissime,",
+          "start": 29.305,
+          "end": 29.785
+        },
+        {
+          "text": "ma",
+          "start": 29.845,
+          "end": 29.905
+        },
+        {
+          "text": "le",
+          "start": 29.965,
+          "end": 30.025
+        },
+        {
+          "text": "usi",
+          "start": 30.065,
+          "end": 30.185
+        },
+        {
+          "text": "in",
+          "start": 30.225,
+          "end": 30.285
+        },
+        {
+          "text": "continuazione.",
+          "start": 30.305,
+          "end": 30.966
+        }
+      ]
+    },
+    {
+      "start": 31.886,
+      "end": 35.966,
+      "text": "L'inventario più usato oggi è Universal Dependencies: diciassette etichette,",
+      "words": [
+        {
+          "text": "L'inventario",
+          "start": 31.886,
+          "end": 32.346
+        },
+        {
+          "text": "più",
+          "start": 32.426,
+          "end": 32.506
+        },
+        {
+          "text": "usato",
+          "start": 32.586,
+          "end": 32.866
+        },
+        {
+          "text": "oggi",
+          "start": 32.946,
+          "end": 33.186
+        },
+        {
+          "text": "è",
+          "start": 33.326,
+          "end": 33.366
+        },
+        {
+          "text": "Universal",
+          "start": 33.526,
+          "end": 33.986
+        },
+        {
+          "text": "Dependencies:",
+          "start": 34.006,
+          "end": 34.646
+        },
+        {
+          "text": "diciassette",
+          "start": 35.066,
+          "end": 35.466
+        },
+        {
+          "text": "etichette,",
+          "start": 35.506,
+          "end": 35.966
+        }
+      ]
+    },
+    {
+      "start": 36.086,
+      "end": 36.887,
+      "text": "più di cento lingue.",
+      "words": [
+        {
+          "text": "più",
+          "start": 36.086,
+          "end": 36.186
+        },
+        {
+          "text": "di",
+          "start": 36.226,
+          "end": 36.286
+        },
+        {
+          "text": "cento",
+          "start": 36.327,
+          "end": 36.567
+        },
+        {
+          "text": "lingue.",
+          "start": 36.607,
+          "end": 36.887
+        }
+      ]
+    },
+    {
+      "start": 37.487,
+      "end": 41.888,
+      "text": "Dice adposizione, e non preposizione, perché in giapponese viene dopo il nome.",
+      "words": [
+        {
+          "text": "Dice",
+          "start": 37.487,
+          "end": 37.707
+        },
+        {
+          "text": "adposizione,",
+          "start": 38.167,
+          "end": 39.027
+        },
+        {
+          "text": "e",
+          "start": 39.347,
+          "end": 39.387
+        },
+        {
+          "text": "non",
+          "start": 39.447,
+          "end": 39.567
+        },
+        {
+          "text": "preposizione,",
+          "start": 39.607,
+          "end": 40.287
+        },
+        {
+          "text": "perché",
+          "start": 40.347,
+          "end": 40.527
+        },
+        {
+          "text": "in",
+          "start": 40.567,
+          "end": 40.607
+        },
+        {
+          "text": "giapponese",
+          "start": 40.627,
+          "end": 41.067
+        },
+        {
+          "text": "viene",
+          "start": 41.127,
+          "end": 41.327
+        },
+        {
+          "text": "dopo",
+          "start": 41.367,
+          "end": 41.527
+        },
+        {
+          "text": "il",
+          "start": 41.567,
+          "end": 41.627
+        },
+        {
+          "text": "nome.",
+          "start": 41.667,
+          "end": 41.888
+        }
+      ]
+    },
+    {
+      "start": 42.848,
+      "end": 45.168,
+      "text": "Il Penn Treebank è più fine, ma parla solo inglese:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 42.848,
+          "end": 42.948
+        },
+        {
+          "text": "Penn",
+          "start": 42.988,
+          "end": 43.148
+        },
+        {
+          "text": "Treebank",
+          "start": 43.188,
+          "end": 43.508
+        },
+        {
+          "text": "è",
+          "start": 43.568,
+          "end": 43.608
+        },
+        {
+          "text": "più",
+          "start": 43.648,
+          "end": 43.748
+        },
+        {
+          "text": "fine,",
+          "start": 43.828,
+          "end": 44.108
+        },
+        {
+          "text": "ma",
+          "start": 44.268,
+          "end": 44.328
+        },
+        {
+          "text": "parla",
+          "start": 44.388,
+          "end": 44.588
+        },
+        {
+          "text": "solo",
+          "start": 44.628,
+          "end": 44.788
+        },
+        {
+          "text": "inglese:",
+          "start": 44.828,
+          "end": 45.168
+        }
+      ]
+    },
+    {
+      "start": 45.648,
+      "end": 47.328,
+      "text": "ha sei etichette diverse per i verbi.",
+      "words": [
+        {
+          "text": "ha",
+          "start": 45.648,
+          "end": 45.708
+        },
+        {
+          "text": "sei",
+          "start": 45.908,
+          "end": 46.068
+        },
+        {
+          "text": "etichette",
+          "start": 46.128,
+          "end": 46.488
+        },
+        {
+          "text": "diverse",
+          "start": 46.528,
+          "end": 46.848
+        },
+        {
+          "text": "per",
+          "start": 46.888,
+          "end": 46.968
+        },
+        {
+          "text": "i",
+          "start": 47.008,
+          "end": 47.048
+        },
+        {
+          "text": "verbi.",
+          "start": 47.028,
+          "end": 47.328
+        }
+      ]
+    },
+    {
+      "start": 47.989,
+      "end": 51.069,
+      "text": "Lo useremo negli esempi, quindi fai amicizia con NN,",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 47.989,
+          "end": 48.049
+        },
+        {
+          "text": "useremo",
+          "start": 48.109,
+          "end": 48.409
+        },
+        {
+          "text": "negli",
+          "start": 48.449,
+          "end": 48.629
+        },
+        {
+          "text": "esempi,",
+          "start": 48.649,
+          "end": 49.009
+        },
+        {
+          "text": "quindi",
+          "start": 49.429,
+          "end": 49.629
+        },
+        {
+          "text": "fai",
+          "start": 49.749,
+          "end": 49.889
+        },
+        {
+          "text": "amicizia",
+          "start": 49.929,
+          "end": 50.329
+        },
+        {
+          "text": "con",
+          "start": 50.369,
+          "end": 50.489
+        },
+        {
+          "text": "NN,",
+          "start": 50.769,
+          "end": 51.069
+        }
+      ]
+    },
+    {
+      "start": 51.469,
+      "end": 54.73,
+      "text": "il nome singolare, VB, il verbo base, e DT,",
+      "words": [
+        {
+          "text": "il",
+          "start": 51.469,
+          "end": 51.549
+        },
+        {
+          "text": "nome",
+          "start": 51.589,
+          "end": 51.749
+        },
+        {
+          "text": "singolare,",
+          "start": 51.809,
+          "end": 52.269
+        },
+        {
+          "text": "VB,",
+          "start": 52.789,
+          "end": 52.969
+        },
+        {
+          "text": "il",
+          "start": 53.41,
+          "end": 53.49
+        },
+        {
+          "text": "verbo",
+          "start": 53.53,
+          "end": 53.73
+        },
+        {
+          "text": "base,",
+          "start": 53.77,
+          "end": 54.05
+        },
+        {
+          "text": "e",
+          "start": 54.27,
+          "end": 54.31
+        },
+        {
+          "text": "DT,",
+          "start": 54.51,
+          "end": 54.73
+        }
+      ]
+    },
+    {
+      "start": 55.23,
+      "end": 55.95,
+      "text": "il determinante.",
+      "words": [
+        {
+          "text": "il",
+          "start": 55.23,
+          "end": 55.31
+        },
+        {
+          "text": "determinante.",
+          "start": 55.35,
+          "end": 55.95
+        }
+      ]
+    }
+  ]
+}

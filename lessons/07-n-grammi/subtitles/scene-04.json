@@ -1,0 +1,821 @@
+{
+  "duration": 53.674,
+  "segments": [
+    {
+      "start": 0.769,
+      "end": 1.689,
+      "text": "Adesso un corpus vero.",
+      "words": [
+        {
+          "text": "Adesso",
+          "start": 0.769,
+          "end": 1.009
+        },
+        {
+          "text": "un",
+          "start": 1.049,
+          "end": 1.109
+        },
+        {
+          "text": "corpus",
+          "start": 1.129,
+          "end": 1.429
+        },
+        {
+          "text": "vero.",
+          "start": 1.489,
+          "end": 1.689
+        }
+      ]
+    },
+    {
+      "start": 2.209,
+      "end": 6.23,
+      "text": "Negli anni novanta, a Berkeley, un sistema rispondeva a domande sui ristoranti.",
+      "words": [
+        {
+          "text": "Negli",
+          "start": 2.209,
+          "end": 2.369
+        },
+        {
+          "text": "anni",
+          "start": 2.389,
+          "end": 2.529
+        },
+        {
+          "text": "novanta,",
+          "start": 2.589,
+          "end": 3.05
+        },
+        {
+          "text": "a",
+          "start": 3.25,
+          "end": 3.29
+        },
+        {
+          "text": "Berkeley,",
+          "start": 3.33,
+          "end": 3.77
+        },
+        {
+          "text": "un",
+          "start": 4.05,
+          "end": 4.17
+        },
+        {
+          "text": "sistema",
+          "start": 4.23,
+          "end": 4.59
+        },
+        {
+          "text": "rispondeva",
+          "start": 4.63,
+          "end": 5.05
+        },
+        {
+          "text": "a",
+          "start": 5.09,
+          "end": 5.13
+        },
+        {
+          "text": "domande",
+          "start": 5.15,
+          "end": 5.45
+        },
+        {
+          "text": "sui",
+          "start": 5.49,
+          "end": 5.63
+        },
+        {
+          "text": "ristoranti.",
+          "start": 5.67,
+          "end": 6.23
+        }
+      ]
+    },
+    {
+      "start": 6.83,
+      "end": 9.75,
+      "text": "Novemila domande, quasi millecinquecento parole diverse.",
+      "words": [
+        {
+          "text": "Novemila",
+          "start": 6.83,
+          "end": 7.19
+        },
+        {
+          "text": "domande,",
+          "start": 7.23,
+          "end": 7.67
+        },
+        {
+          "text": "quasi",
+          "start": 7.83,
+          "end": 8.05
+        },
+        {
+          "text": "millecinquecento",
+          "start": 8.15,
+          "end": 8.99
+        },
+        {
+          "text": "parole",
+          "start": 9.03,
+          "end": 9.29
+        },
+        {
+          "text": "diverse.",
+          "start": 9.33,
+          "end": 9.75
+        }
+      ]
+    },
+    {
+      "start": 10.59,
+      "end": 12.43,
+      "text": "Guarda che cosa finisce dentro questi numeri.",
+      "words": [
+        {
+          "text": "Guarda",
+          "start": 10.59,
+          "end": 10.81
+        },
+        {
+          "text": "che",
+          "start": 10.87,
+          "end": 10.95
+        },
+        {
+          "text": "cosa",
+          "start": 10.99,
+          "end": 11.15
+        },
+        {
+          "text": "finisce",
+          "start": 11.19,
+          "end": 11.49
+        },
+        {
+          "text": "dentro",
+          "start": 11.55,
+          "end": 11.81
+        },
+        {
+          "text": "questi",
+          "start": 11.85,
+          "end": 12.07
+        },
+        {
+          "text": "numeri.",
+          "start": 12.13,
+          "end": 12.43
+        }
+      ]
+    },
+    {
+      "start": 13.33,
+      "end": 15.031,
+      "text": "Una domanda su quattro comincia con I.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 13.33,
+          "end": 13.45
+        },
+        {
+          "text": "domanda",
+          "start": 13.47,
+          "end": 13.73
+        },
+        {
+          "text": "su",
+          "start": 13.79,
+          "end": 13.85
+        },
+        {
+          "text": "quattro",
+          "start": 13.91,
+          "end": 14.191
+        },
+        {
+          "text": "comincia",
+          "start": 14.231,
+          "end": 14.551
+        },
+        {
+          "text": "con",
+          "start": 14.591,
+          "end": 14.711
+        },
+        {
+          "text": "I.",
+          "start": 14.991,
+          "end": 15.031
+        }
+      ]
+    },
+    {
+      "start": 15.511,
+      "end": 17.511,
+      "text": "Dopo I, una volta su tre c'è want:",
+      "words": [
+        {
+          "text": "Dopo",
+          "start": 15.511,
+          "end": 15.691
+        },
+        {
+          "text": "I,",
+          "start": 16.031,
+          "end": 16.071
+        },
+        {
+          "text": "una",
+          "start": 16.291,
+          "end": 16.411
+        },
+        {
+          "text": "volta",
+          "start": 16.451,
+          "end": 16.671
+        },
+        {
+          "text": "su",
+          "start": 16.711,
+          "end": 16.771
+        },
+        {
+          "text": "tre",
+          "start": 16.831,
+          "end": 16.951
+        },
+        {
+          "text": "c'è",
+          "start": 17.011,
+          "end": 17.111
+        },
+        {
+          "text": "want:",
+          "start": 17.231,
+          "end": 17.511
+        }
+      ]
+    },
+    {
+      "start": 18.231,
+      "end": 19.351,
+      "text": "gente che vuole qualcosa.",
+      "words": [
+        {
+          "text": "gente",
+          "start": 18.231,
+          "end": 18.491
+        },
+        {
+          "text": "che",
+          "start": 18.551,
+          "end": 18.631
+        },
+        {
+          "text": "vuole",
+          "start": 18.671,
+          "end": 18.871
+        },
+        {
+          "text": "qualcosa.",
+          "start": 18.911,
+          "end": 19.351
+        }
+      ]
+    },
+    {
+      "start": 19.771,
+      "end": 20.891,
+      "text": "Questo è il compito.",
+      "words": [
+        {
+          "text": "Questo",
+          "start": 19.771,
+          "end": 20.171
+        },
+        {
+          "text": "è",
+          "start": 20.291,
+          "end": 20.331
+        },
+        {
+          "text": "il",
+          "start": 20.391,
+          "end": 20.451
+        },
+        {
+          "text": "compito.",
+          "start": 20.491,
+          "end": 20.891
+        }
+      ]
+    },
+    {
+      "start": 21.791,
+      "end": 24.551,
+      "text": "Dopo to c'è spesso un verbo, come eat: questa è grammatica.",
+      "words": [
+        {
+          "text": "Dopo",
+          "start": 21.791,
+          "end": 21.951
+        },
+        {
+          "text": "to",
+          "start": 22.011,
+          "end": 22.071
+        },
+        {
+          "text": "c'è",
+          "start": 22.131,
+          "end": 22.231
+        },
+        {
+          "text": "spesso",
+          "start": 22.271,
+          "end": 22.511
+        },
+        {
+          "text": "un",
+          "start": 22.531,
+          "end": 22.591
+        },
+        {
+          "text": "verbo,",
+          "start": 22.631,
+          "end": 22.911
+        },
+        {
+          "text": "come",
+          "start": 22.971,
+          "end": 23.151
+        },
+        {
+          "text": "eat:",
+          "start": 23.271,
+          "end": 23.431
+        },
+        {
+          "text": "questa",
+          "start": 23.771,
+          "end": 23.951
+        },
+        {
+          "text": "è",
+          "start": 23.971,
+          "end": 24.011
+        },
+        {
+          "text": "grammatica.",
+          "start": 24.031,
+          "end": 24.551
+        }
+      ]
+    },
+    {
+      "start": 25.392,
+      "end": 29.552,
+      "text": "E chi vuole mangiare cerca il cinese sei volte più spesso dell'inglese.",
+      "words": [
+        {
+          "text": "E",
+          "start": 25.392,
+          "end": 25.432
+        },
+        {
+          "text": "chi",
+          "start": 25.532,
+          "end": 25.632
+        },
+        {
+          "text": "vuole",
+          "start": 25.712,
+          "end": 25.932
+        },
+        {
+          "text": "mangiare",
+          "start": 25.972,
+          "end": 26.492
+        },
+        {
+          "text": "cerca",
+          "start": 26.732,
+          "end": 27.012
+        },
+        {
+          "text": "il",
+          "start": 27.072,
+          "end": 27.132
+        },
+        {
+          "text": "cinese",
+          "start": 27.172,
+          "end": 27.632
+        },
+        {
+          "text": "sei",
+          "start": 27.792,
+          "end": 27.972
+        },
+        {
+          "text": "volte",
+          "start": 28.052,
+          "end": 28.392
+        },
+        {
+          "text": "più",
+          "start": 28.452,
+          "end": 28.532
+        },
+        {
+          "text": "spesso",
+          "start": 28.592,
+          "end": 28.932
+        },
+        {
+          "text": "dell'inglese.",
+          "start": 28.972,
+          "end": 29.552
+        }
+      ]
+    },
+    {
+      "start": 30.052,
+      "end": 31.812,
+      "text": "Questo è il mondo, o almeno Berkeley.",
+      "words": [
+        {
+          "text": "Questo",
+          "start": 30.052,
+          "end": 30.252
+        },
+        {
+          "text": "è",
+          "start": 30.292,
+          "end": 30.332
+        },
+        {
+          "text": "il",
+          "start": 30.352,
+          "end": 30.432
+        },
+        {
+          "text": "mondo,",
+          "start": 30.472,
+          "end": 30.812
+        },
+        {
+          "text": "o",
+          "start": 31.112,
+          "end": 31.152
+        },
+        {
+          "text": "almeno",
+          "start": 31.192,
+          "end": 31.432
+        },
+        {
+          "text": "Berkeley.",
+          "start": 31.472,
+          "end": 31.812
+        }
+      ]
+    },
+    {
+      "start": 32.712,
+      "end": 35.512,
+      "text": "Nessuno ha scritto queste regole: sono cadute fuori dai conteggi.",
+      "words": [
+        {
+          "text": "Nessuno",
+          "start": 32.712,
+          "end": 33.012
+        },
+        {
+          "text": "ha",
+          "start": 33.012,
+          "end": 33.072
+        },
+        {
+          "text": "scritto",
+          "start": 33.092,
+          "end": 33.372
+        },
+        {
+          "text": "queste",
+          "start": 33.412,
+          "end": 33.632
+        },
+        {
+          "text": "regole:",
+          "start": 33.672,
+          "end": 33.972
+        },
+        {
+          "text": "sono",
+          "start": 34.012,
+          "end": 34.172
+        },
+        {
+          "text": "cadute",
+          "start": 34.252,
+          "end": 34.592
+        },
+        {
+          "text": "fuori",
+          "start": 34.632,
+          "end": 34.872
+        },
+        {
+          "text": "dai",
+          "start": 34.932,
+          "end": 35.032
+        },
+        {
+          "text": "conteggi.",
+          "start": 35.052,
+          "end": 35.512
+        }
+      ]
+    },
+    {
+      "start": 36.473,
+      "end": 37.373,
+      "text": "Poi ci sono gli zeri.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 36.473,
+          "end": 36.593
+        },
+        {
+          "text": "ci",
+          "start": 36.613,
+          "end": 36.693
+        },
+        {
+          "text": "sono",
+          "start": 36.733,
+          "end": 36.893
+        },
+        {
+          "text": "gli",
+          "start": 36.893,
+          "end": 37.013
+        },
+        {
+          "text": "zeri.",
+          "start": 37.093,
+          "end": 37.373
+        }
+      ]
+    },
+    {
+      "start": 37.833,
+      "end": 41.753,
+      "text": "To seguito da food è davvero impossibile, o semplicemente non è capitato?",
+      "words": [
+        {
+          "text": "To",
+          "start": 37.833,
+          "end": 37.913
+        },
+        {
+          "text": "seguito",
+          "start": 38.033,
+          "end": 38.353
+        },
+        {
+          "text": "da",
+          "start": 38.413,
+          "end": 38.473
+        },
+        {
+          "text": "food",
+          "start": 38.533,
+          "end": 38.753
+        },
+        {
+          "text": "è",
+          "start": 38.813,
+          "end": 38.853
+        },
+        {
+          "text": "davvero",
+          "start": 38.953,
+          "end": 39.333
+        },
+        {
+          "text": "impossibile,",
+          "start": 39.373,
+          "end": 40.013
+        },
+        {
+          "text": "o",
+          "start": 40.373,
+          "end": 40.413
+        },
+        {
+          "text": "semplicemente",
+          "start": 40.453,
+          "end": 41.053
+        },
+        {
+          "text": "non",
+          "start": 41.093,
+          "end": 41.193
+        },
+        {
+          "text": "è",
+          "start": 41.233,
+          "end": 41.273
+        },
+        {
+          "text": "capitato?",
+          "start": 41.293,
+          "end": 41.753
+        }
+      ]
+    },
+    {
+      "start": 42.473,
+      "end": 43.873,
+      "text": "Il modello non lo sa distinguere.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 42.473,
+          "end": 42.553
+        },
+        {
+          "text": "modello",
+          "start": 42.593,
+          "end": 42.873
+        },
+        {
+          "text": "non",
+          "start": 42.993,
+          "end": 43.113
+        },
+        {
+          "text": "lo",
+          "start": 43.133,
+          "end": 43.193
+        },
+        {
+          "text": "sa",
+          "start": 43.253,
+          "end": 43.313
+        },
+        {
+          "text": "distinguere.",
+          "start": 43.373,
+          "end": 43.873
+        }
+      ]
+    },
+    {
+      "start": 44.793,
+      "end": 48.914,
+      "text": "La probabilità di I want english food è il prodotto di cinque bigrammi:",
+      "words": [
+        {
+          "text": "La",
+          "start": 44.793,
+          "end": 44.873
+        },
+        {
+          "text": "probabilità",
+          "start": 44.913,
+          "end": 45.433
+        },
+        {
+          "text": "di",
+          "start": 45.533,
+          "end": 45.613
+        },
+        {
+          "text": "I",
+          "start": 45.873,
+          "end": 45.913
+        },
+        {
+          "text": "want",
+          "start": 45.973,
+          "end": 46.193
+        },
+        {
+          "text": "english",
+          "start": 46.353,
+          "end": 46.673
+        },
+        {
+          "text": "food",
+          "start": 46.713,
+          "end": 46.933
+        },
+        {
+          "text": "è",
+          "start": 47.213,
+          "end": 47.253
+        },
+        {
+          "text": "il",
+          "start": 47.333,
+          "end": 47.413
+        },
+        {
+          "text": "prodotto",
+          "start": 47.453,
+          "end": 47.854
+        },
+        {
+          "text": "di",
+          "start": 47.914,
+          "end": 47.994
+        },
+        {
+          "text": "cinque",
+          "start": 48.094,
+          "end": 48.434
+        },
+        {
+          "text": "bigrammi:",
+          "start": 48.474,
+          "end": 48.914
+        }
+      ]
+    },
+    {
+      "start": 49.314,
+      "end": 50.874,
+      "text": "circa tre su centomila.",
+      "words": [
+        {
+          "text": "circa",
+          "start": 49.314,
+          "end": 49.574
+        },
+        {
+          "text": "tre",
+          "start": 49.694,
+          "end": 49.834
+        },
+        {
+          "text": "su",
+          "start": 50.134,
+          "end": 50.194
+        },
+        {
+          "text": "centomila.",
+          "start": 50.294,
+          "end": 50.874
+        }
+      ]
+    },
+    {
+      "start": 51.434,
+      "end": 53.174,
+      "text": "Con chinese sarebbe sei volte tanto.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 51.434,
+          "end": 51.574
+        },
+        {
+          "text": "chinese",
+          "start": 51.614,
+          "end": 52.014
+        },
+        {
+          "text": "sarebbe",
+          "start": 52.154,
+          "end": 52.434
+        },
+        {
+          "text": "sei",
+          "start": 52.494,
+          "end": 52.634
+        },
+        {
+          "text": "volte",
+          "start": 52.674,
+          "end": 52.854
+        },
+        {
+          "text": "tanto.",
+          "start": 52.914,
+          "end": 53.174
+        }
+      ]
+    }
+  ]
+}

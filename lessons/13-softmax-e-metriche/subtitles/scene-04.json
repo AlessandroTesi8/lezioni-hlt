@@ -1,0 +1,851 @@
+{
+  "duration": 55.712,
+  "segments": [
+    {
+      "start": 0.822,
+      "end": 2.322,
+      "text": "Con tre classi la matrice cresce.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 0.822,
+          "end": 0.943
+        },
+        {
+          "text": "tre",
+          "start": 0.962,
+          "end": 1.062
+        },
+        {
+          "text": "classi",
+          "start": 1.102,
+          "end": 1.402
+        },
+        {
+          "text": "la",
+          "start": 1.462,
+          "end": 1.502
+        },
+        {
+          "text": "matrice",
+          "start": 1.523,
+          "end": 1.862
+        },
+        {
+          "text": "cresce.",
+          "start": 1.922,
+          "end": 2.322
+        }
+      ]
+    },
+    {
+      "start": 3.004,
+      "end": 5.544,
+      "text": "Sulla riga leggi che cosa ha detto il sistema:",
+      "words": [
+        {
+          "text": "Sulla",
+          "start": 3.004,
+          "end": 3.303
+        },
+        {
+          "text": "riga",
+          "start": 3.364,
+          "end": 3.684
+        },
+        {
+          "text": "leggi",
+          "start": 3.944,
+          "end": 4.203
+        },
+        {
+          "text": "che",
+          "start": 4.303,
+          "end": 4.383
+        },
+        {
+          "text": "cosa",
+          "start": 4.483,
+          "end": 4.684
+        },
+        {
+          "text": "ha",
+          "start": 4.703,
+          "end": 4.743
+        },
+        {
+          "text": "detto",
+          "start": 4.783,
+          "end": 4.983
+        },
+        {
+          "text": "il",
+          "start": 5.023,
+          "end": 5.084
+        },
+        {
+          "text": "sistema:",
+          "start": 5.123,
+          "end": 5.544
+        }
+      ]
+    },
+    {
+      "start": 5.983,
+      "end": 8.444,
+      "text": "diciannove volte urgente, e aveva ragione otto.",
+      "words": [
+        {
+          "text": "diciannove",
+          "start": 5.983,
+          "end": 6.444
+        },
+        {
+          "text": "volte",
+          "start": 6.483,
+          "end": 6.724
+        },
+        {
+          "text": "urgente,",
+          "start": 6.764,
+          "end": 7.203
+        },
+        {
+          "text": "e",
+          "start": 7.364,
+          "end": 7.404
+        },
+        {
+          "text": "aveva",
+          "start": 7.444,
+          "end": 7.644
+        },
+        {
+          "text": "ragione",
+          "start": 7.684,
+          "end": 8.004
+        },
+        {
+          "text": "otto.",
+          "start": 8.103,
+          "end": 8.444
+        }
+      ]
+    },
+    {
+      "start": 8.845,
+      "end": 10.405,
+      "text": "Precision quarantadue per cento.",
+      "words": [
+        {
+          "text": "Precision",
+          "start": 8.845,
+          "end": 9.324
+        },
+        {
+          "text": "quarantadue",
+          "start": 9.444,
+          "end": 9.884
+        },
+        {
+          "text": "per",
+          "start": 9.925,
+          "end": 10.045
+        },
+        {
+          "text": "cento.",
+          "start": 10.104,
+          "end": 10.405
+        }
+      ]
+    },
+    {
+      "start": 11.184,
+      "end": 12.925,
+      "text": "Sulla colonna leggi che cosa era vero:",
+      "words": [
+        {
+          "text": "Sulla",
+          "start": 11.184,
+          "end": 11.364
+        },
+        {
+          "text": "colonna",
+          "start": 11.405,
+          "end": 11.744
+        },
+        {
+          "text": "leggi",
+          "start": 11.785,
+          "end": 12.024
+        },
+        {
+          "text": "che",
+          "start": 12.125,
+          "end": 12.205
+        },
+        {
+          "text": "cosa",
+          "start": 12.304,
+          "end": 12.524
+        },
+        {
+          "text": "era",
+          "start": 12.565,
+          "end": 12.664
+        },
+        {
+          "text": "vero:",
+          "start": 12.705,
+          "end": 12.925
+        }
+      ]
+    },
+    {
+      "start": 13.505,
+      "end": 15.345,
+      "text": "sedici urgenti, trovati otto.",
+      "words": [
+        {
+          "text": "sedici",
+          "start": 13.505,
+          "end": 13.866
+        },
+        {
+          "text": "urgenti,",
+          "start": 13.905,
+          "end": 14.426
+        },
+        {
+          "text": "trovati",
+          "start": 14.605,
+          "end": 14.965
+        },
+        {
+          "text": "otto.",
+          "start": 15.065,
+          "end": 15.345
+        }
+      ]
+    },
+    {
+      "start": 15.806,
+      "end": 16.825,
+      "text": "Recall un mezzo.",
+      "words": [
+        {
+          "text": "Recall",
+          "start": 15.806,
+          "end": 16.166
+        },
+        {
+          "text": "un",
+          "start": 16.345,
+          "end": 16.426
+        },
+        {
+          "text": "mezzo.",
+          "start": 16.506,
+          "end": 16.825
+        }
+      ]
+    },
+    {
+      "start": 17.745,
+      "end": 21.146,
+      "text": "La riga per la precision, la colonna per la recall.",
+      "words": [
+        {
+          "text": "La",
+          "start": 17.745,
+          "end": 17.825
+        },
+        {
+          "text": "riga",
+          "start": 17.886,
+          "end": 18.166
+        },
+        {
+          "text": "per",
+          "start": 18.366,
+          "end": 18.485
+        },
+        {
+          "text": "la",
+          "start": 18.526,
+          "end": 18.605
+        },
+        {
+          "text": "precision,",
+          "start": 18.646,
+          "end": 19.185
+        },
+        {
+          "text": "la",
+          "start": 19.646,
+          "end": 19.706
+        },
+        {
+          "text": "colonna",
+          "start": 19.767,
+          "end": 20.226
+        },
+        {
+          "text": "per",
+          "start": 20.426,
+          "end": 20.566
+        },
+        {
+          "text": "la",
+          "start": 20.646,
+          "end": 20.706
+        },
+        {
+          "text": "recall.",
+          "start": 20.767,
+          "end": 21.146
+        }
+      ]
+    },
+    {
+      "start": 21.887,
+      "end": 25.387,
+      "text": "Controlla sempre come è orientata la tabella, perché non tutti la disegnano uguale.",
+      "words": [
+        {
+          "text": "Controlla",
+          "start": 21.887,
+          "end": 22.267
+        },
+        {
+          "text": "sempre",
+          "start": 22.306,
+          "end": 22.527
+        },
+        {
+          "text": "come",
+          "start": 22.566,
+          "end": 22.706
+        },
+        {
+          "text": "è",
+          "start": 22.726,
+          "end": 22.767
+        },
+        {
+          "text": "orientata",
+          "start": 22.767,
+          "end": 23.107
+        },
+        {
+          "text": "la",
+          "start": 23.167,
+          "end": 23.207
+        },
+        {
+          "text": "tabella,",
+          "start": 23.226,
+          "end": 23.586
+        },
+        {
+          "text": "perché",
+          "start": 23.627,
+          "end": 23.827
+        },
+        {
+          "text": "non",
+          "start": 24.027,
+          "end": 24.167
+        },
+        {
+          "text": "tutti",
+          "start": 24.247,
+          "end": 24.527
+        },
+        {
+          "text": "la",
+          "start": 24.566,
+          "end": 24.627
+        },
+        {
+          "text": "disegnano",
+          "start": 24.667,
+          "end": 25.048
+        },
+        {
+          "text": "uguale.",
+          "start": 25.068,
+          "end": 25.387
+        }
+      ]
+    },
+    {
+      "start": 26.187,
+      "end": 27.827,
+      "text": "Per un numero unico hai due strade.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 26.187,
+          "end": 26.307
+        },
+        {
+          "text": "un",
+          "start": 26.348,
+          "end": 26.408
+        },
+        {
+          "text": "numero",
+          "start": 26.447,
+          "end": 26.687
+        },
+        {
+          "text": "unico",
+          "start": 26.747,
+          "end": 27.008
+        },
+        {
+          "text": "hai",
+          "start": 27.027,
+          "end": 27.148
+        },
+        {
+          "text": "due",
+          "start": 27.208,
+          "end": 27.367
+        },
+        {
+          "text": "strade.",
+          "start": 27.447,
+          "end": 27.827
+        }
+      ]
+    },
+    {
+      "start": 28.607,
+      "end": 31.889,
+      "text": "La macro fa la media fra le classi: ognuna pesa uguale,",
+      "words": [
+        {
+          "text": "La",
+          "start": 28.607,
+          "end": 28.667
+        },
+        {
+          "text": "macro",
+          "start": 28.747,
+          "end": 29.087
+        },
+        {
+          "text": "fa",
+          "start": 29.408,
+          "end": 29.488
+        },
+        {
+          "text": "la",
+          "start": 29.548,
+          "end": 29.607
+        },
+        {
+          "text": "media",
+          "start": 29.628,
+          "end": 29.867
+        },
+        {
+          "text": "fra",
+          "start": 29.887,
+          "end": 29.988
+        },
+        {
+          "text": "le",
+          "start": 30.048,
+          "end": 30.107
+        },
+        {
+          "text": "classi:",
+          "start": 30.148,
+          "end": 30.529
+        },
+        {
+          "text": "ognuna",
+          "start": 31.029,
+          "end": 31.289
+        },
+        {
+          "text": "pesa",
+          "start": 31.328,
+          "end": 31.509
+        },
+        {
+          "text": "uguale,",
+          "start": 31.548,
+          "end": 31.889
+        }
+      ]
+    },
+    {
+      "start": 32.149,
+      "end": 33.108,
+      "text": "anche la più piccola.",
+      "words": [
+        {
+          "text": "anche",
+          "start": 32.149,
+          "end": 32.389
+        },
+        {
+          "text": "la",
+          "start": 32.429,
+          "end": 32.488
+        },
+        {
+          "text": "più",
+          "start": 32.529,
+          "end": 32.628
+        },
+        {
+          "text": "piccola.",
+          "start": 32.708,
+          "end": 33.108
+        }
+      ]
+    },
+    {
+      "start": 33.669,
+      "end": 36.349,
+      "text": "La micro butta tutte le decisioni in un calderone solo:",
+      "words": [
+        {
+          "text": "La",
+          "start": 33.669,
+          "end": 33.748
+        },
+        {
+          "text": "micro",
+          "start": 33.789,
+          "end": 34.048
+        },
+        {
+          "text": "butta",
+          "start": 34.128,
+          "end": 34.369
+        },
+        {
+          "text": "tutte",
+          "start": 34.468,
+          "end": 34.729
+        },
+        {
+          "text": "le",
+          "start": 34.768,
+          "end": 34.828
+        },
+        {
+          "text": "decisioni",
+          "start": 34.869,
+          "end": 35.289
+        },
+        {
+          "text": "in",
+          "start": 35.328,
+          "end": 35.369
+        },
+        {
+          "text": "un",
+          "start": 35.389,
+          "end": 35.468
+        },
+        {
+          "text": "calderone",
+          "start": 35.529,
+          "end": 36.009
+        },
+        {
+          "text": "solo:",
+          "start": 36.069,
+          "end": 36.349
+        }
+      ]
+    },
+    {
+      "start": 36.869,
+      "end": 39.289,
+      "text": "domina la classe più numerosa, qui lo spam.",
+      "words": [
+        {
+          "text": "domina",
+          "start": 36.869,
+          "end": 37.19
+        },
+        {
+          "text": "la",
+          "start": 37.25,
+          "end": 37.309
+        },
+        {
+          "text": "classe",
+          "start": 37.349,
+          "end": 37.69
+        },
+        {
+          "text": "più",
+          "start": 37.729,
+          "end": 37.809
+        },
+        {
+          "text": "numerosa,",
+          "start": 37.869,
+          "end": 38.289
+        },
+        {
+          "text": "qui",
+          "start": 38.489,
+          "end": 38.61
+        },
+        {
+          "text": "lo",
+          "start": 38.849,
+          "end": 38.929
+        },
+        {
+          "text": "spam.",
+          "start": 38.989,
+          "end": 39.289
+        }
+      ]
+    },
+    {
+      "start": 40.13,
+      "end": 42.95,
+      "text": "Se gli urgenti contano, e di solito contano proprio quelli,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 40.13,
+          "end": 40.19
+        },
+        {
+          "text": "gli",
+          "start": 40.19,
+          "end": 40.289
+        },
+        {
+          "text": "urgenti",
+          "start": 40.309,
+          "end": 40.63
+        },
+        {
+          "text": "contano,",
+          "start": 40.69,
+          "end": 41.13
+        },
+        {
+          "text": "e",
+          "start": 41.47,
+          "end": 41.511
+        },
+        {
+          "text": "di",
+          "start": 41.571,
+          "end": 41.631
+        },
+        {
+          "text": "solito",
+          "start": 41.69,
+          "end": 41.95
+        },
+        {
+          "text": "contano",
+          "start": 42.011,
+          "end": 42.31
+        },
+        {
+          "text": "proprio",
+          "start": 42.33,
+          "end": 42.551
+        },
+        {
+          "text": "quelli,",
+          "start": 42.59,
+          "end": 42.95
+        }
+      ]
+    },
+    {
+      "start": 43.39,
+      "end": 46.151,
+      "text": "guarda la macro: la micro ti nasconde che ne perdi la metà.",
+      "words": [
+        {
+          "text": "guarda",
+          "start": 43.39,
+          "end": 43.631
+        },
+        {
+          "text": "la",
+          "start": 43.67,
+          "end": 43.73
+        },
+        {
+          "text": "macro:",
+          "start": 43.75,
+          "end": 44.03
+        },
+        {
+          "text": "la",
+          "start": 44.53,
+          "end": 44.59
+        },
+        {
+          "text": "micro",
+          "start": 44.631,
+          "end": 44.851
+        },
+        {
+          "text": "ti",
+          "start": 44.911,
+          "end": 44.97
+        },
+        {
+          "text": "nasconde",
+          "start": 45.011,
+          "end": 45.39
+        },
+        {
+          "text": "che",
+          "start": 45.411,
+          "end": 45.491
+        },
+        {
+          "text": "ne",
+          "start": 45.511,
+          "end": 45.571
+        },
+        {
+          "text": "perdi",
+          "start": 45.59,
+          "end": 45.83
+        },
+        {
+          "text": "la",
+          "start": 45.87,
+          "end": 45.931
+        },
+        {
+          "text": "metà.",
+          "start": 45.95,
+          "end": 46.151
+        }
+      ]
+    },
+    {
+      "start": 47.172,
+      "end": 50.571,
+      "text": "Un dettaglio elegante: con una sola etichetta per documento,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 47.172,
+          "end": 47.252
+        },
+        {
+          "text": "dettaglio",
+          "start": 47.271,
+          "end": 47.631
+        },
+        {
+          "text": "elegante:",
+          "start": 47.652,
+          "end": 48.152
+        },
+        {
+          "text": "con",
+          "start": 48.691,
+          "end": 48.831
+        },
+        {
+          "text": "una",
+          "start": 48.872,
+          "end": 49.012
+        },
+        {
+          "text": "sola",
+          "start": 49.092,
+          "end": 49.292
+        },
+        {
+          "text": "etichetta",
+          "start": 49.331,
+          "end": 49.752
+        },
+        {
+          "text": "per",
+          "start": 49.792,
+          "end": 49.911
+        },
+        {
+          "text": "documento,",
+          "start": 49.971,
+          "end": 50.571
+        }
+      ]
+    },
+    {
+      "start": 51.012,
+      "end": 55.212,
+      "text": "micro precision, micro recall e accuratezza sono lo stesso numero.",
+      "words": [
+        {
+          "text": "micro",
+          "start": 51.012,
+          "end": 51.271
+        },
+        {
+          "text": "precision,",
+          "start": 51.331,
+          "end": 51.911
+        },
+        {
+          "text": "micro",
+          "start": 52.191,
+          "end": 52.431
+        },
+        {
+          "text": "recall",
+          "start": 52.492,
+          "end": 52.852
+        },
+        {
+          "text": "e",
+          "start": 53.133,
+          "end": 53.173
+        },
+        {
+          "text": "accuratezza",
+          "start": 53.212,
+          "end": 53.872
+        },
+        {
+          "text": "sono",
+          "start": 54.173,
+          "end": 54.352
+        },
+        {
+          "text": "lo",
+          "start": 54.413,
+          "end": 54.492
+        },
+        {
+          "text": "stesso",
+          "start": 54.553,
+          "end": 54.893
+        },
+        {
+          "text": "numero.",
+          "start": 54.952,
+          "end": 55.212
+        }
+      ]
+    }
+  ]
+}

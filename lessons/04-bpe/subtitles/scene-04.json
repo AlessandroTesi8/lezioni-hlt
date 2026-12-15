@@ -1,0 +1,853 @@
+{
+  "duration": 56.218,
+  "segments": [
+    {
+      "start": 0.253,
+      "end": 1.433,
+      "text": "Arriva una parola mai vista.",
+      "words": [
+        {
+          "text": "Arriva",
+          "start": 0.253,
+          "end": 0.513
+        },
+        {
+          "text": "una",
+          "start": 0.553,
+          "end": 0.653
+        },
+        {
+          "text": "parola",
+          "start": 0.693,
+          "end": 0.953
+        },
+        {
+          "text": "mai",
+          "start": 0.993,
+          "end": 1.113
+        },
+        {
+          "text": "vista.",
+          "start": 1.133,
+          "end": 1.433
+        }
+      ]
+    },
+    {
+      "start": 1.853,
+      "end": 2.593,
+      "text": "Come la codifichi?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 1.853,
+          "end": 2.013
+        },
+        {
+          "text": "la",
+          "start": 2.053,
+          "end": 2.113
+        },
+        {
+          "text": "codifichi?",
+          "start": 2.153,
+          "end": 2.593
+        }
+      ]
+    },
+    {
+      "start": 3.334,
+      "end": 7.274,
+      "text": "Riapplichi le fusioni imparate, nello stesso ordine in cui le hai imparate.",
+      "words": [
+        {
+          "text": "Riapplichi",
+          "start": 3.334,
+          "end": 3.894
+        },
+        {
+          "text": "le",
+          "start": 4.014,
+          "end": 4.094
+        },
+        {
+          "text": "fusioni",
+          "start": 4.114,
+          "end": 4.414
+        },
+        {
+          "text": "imparate,",
+          "start": 4.454,
+          "end": 4.954
+        },
+        {
+          "text": "nello",
+          "start": 5.134,
+          "end": 5.334
+        },
+        {
+          "text": "stesso",
+          "start": 5.374,
+          "end": 5.674
+        },
+        {
+          "text": "ordine",
+          "start": 5.734,
+          "end": 6.034
+        },
+        {
+          "text": "in",
+          "start": 6.094,
+          "end": 6.154
+        },
+        {
+          "text": "cui",
+          "start": 6.214,
+          "end": 6.434
+        },
+        {
+          "text": "le",
+          "start": 6.494,
+          "end": 6.574
+        },
+        {
+          "text": "hai",
+          "start": 6.614,
+          "end": 6.734
+        },
+        {
+          "text": "imparate.",
+          "start": 6.754,
+          "end": 7.274
+        }
+      ]
+    },
+    {
+      "start": 7.894,
+      "end": 10.594,
+      "text": "Quante volte le coppie compaiono nel testo nuovo non conta nulla.",
+      "words": [
+        {
+          "text": "Quante",
+          "start": 7.894,
+          "end": 8.114
+        },
+        {
+          "text": "volte",
+          "start": 8.134,
+          "end": 8.334
+        },
+        {
+          "text": "le",
+          "start": 8.354,
+          "end": 8.414
+        },
+        {
+          "text": "coppie",
+          "start": 8.434,
+          "end": 8.674
+        },
+        {
+          "text": "compaiono",
+          "start": 8.714,
+          "end": 9.174
+        },
+        {
+          "text": "nel",
+          "start": 9.234,
+          "end": 9.334
+        },
+        {
+          "text": "testo",
+          "start": 9.374,
+          "end": 9.574
+        },
+        {
+          "text": "nuovo",
+          "start": 9.614,
+          "end": 9.854
+        },
+        {
+          "text": "non",
+          "start": 9.934,
+          "end": 10.054
+        },
+        {
+          "text": "conta",
+          "start": 10.074,
+          "end": 10.294
+        },
+        {
+          "text": "nulla.",
+          "start": 10.334,
+          "end": 10.594
+        }
+      ]
+    },
+    {
+      "start": 10.954,
+      "end": 13.574,
+      "text": "È l'errore più comune all'esame: non si riconta.",
+      "words": [
+        {
+          "text": "È",
+          "start": 10.954,
+          "end": 10.994
+        },
+        {
+          "text": "l'errore",
+          "start": 11.054,
+          "end": 11.374
+        },
+        {
+          "text": "più",
+          "start": 11.414,
+          "end": 11.514
+        },
+        {
+          "text": "comune",
+          "start": 11.574,
+          "end": 11.854
+        },
+        {
+          "text": "all'esame:",
+          "start": 11.894,
+          "end": 12.354
+        },
+        {
+          "text": "non",
+          "start": 12.654,
+          "end": 12.834
+        },
+        {
+          "text": "si",
+          "start": 12.954,
+          "end": 13.034
+        },
+        {
+          "text": "riconta.",
+          "start": 13.094,
+          "end": 13.574
+        }
+      ]
+    },
+    {
+      "start": 14.494,
+      "end": 16.595,
+      "text": "Prendi newer, con lo spazio davanti.",
+      "words": [
+        {
+          "text": "Prendi",
+          "start": 14.494,
+          "end": 14.814
+        },
+        {
+          "text": "newer,",
+          "start": 15.075,
+          "end": 15.495
+        },
+        {
+          "text": "con",
+          "start": 15.675,
+          "end": 15.775
+        },
+        {
+          "text": "lo",
+          "start": 15.795,
+          "end": 15.855
+        },
+        {
+          "text": "spazio",
+          "start": 15.895,
+          "end": 16.175
+        },
+        {
+          "text": "davanti.",
+          "start": 16.195,
+          "end": 16.595
+        }
+      ]
+    },
+    {
+      "start": 17.315,
+      "end": 19.315,
+      "text": "Regola uno: n ed e si fondono.",
+      "words": [
+        {
+          "text": "Regola",
+          "start": 17.315,
+          "end": 17.555
+        },
+        {
+          "text": "uno:",
+          "start": 17.615,
+          "end": 17.735
+        },
+        {
+          "text": "n",
+          "start": 18.195,
+          "end": 18.235
+        },
+        {
+          "text": "ed",
+          "start": 18.475,
+          "end": 18.595
+        },
+        {
+          "text": "e",
+          "start": 18.655,
+          "end": 18.695
+        },
+        {
+          "text": "si",
+          "start": 18.835,
+          "end": 18.915
+        },
+        {
+          "text": "fondono.",
+          "start": 18.955,
+          "end": 19.315
+        }
+      ]
+    },
+    {
+      "start": 19.895,
+      "end": 20.855,
+      "text": "Regola due: new.",
+      "words": [
+        {
+          "text": "Regola",
+          "start": 19.895,
+          "end": 20.155
+        },
+        {
+          "text": "due:",
+          "start": 20.215,
+          "end": 20.375
+        },
+        {
+          "text": "new.",
+          "start": 20.695,
+          "end": 20.855
+        }
+      ]
+    },
+    {
+      "start": 21.675,
+      "end": 24.935,
+      "text": "Le regole tre e quattro, quelle di re, qui non si applicano.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 21.675,
+          "end": 21.735
+        },
+        {
+          "text": "regole",
+          "start": 21.775,
+          "end": 22.035
+        },
+        {
+          "text": "tre",
+          "start": 22.155,
+          "end": 22.315
+        },
+        {
+          "text": "e",
+          "start": 22.355,
+          "end": 22.395
+        },
+        {
+          "text": "quattro,",
+          "start": 22.495,
+          "end": 22.955
+        },
+        {
+          "text": "quelle",
+          "start": 23.095,
+          "end": 23.335
+        },
+        {
+          "text": "di",
+          "start": 23.395,
+          "end": 23.455
+        },
+        {
+          "text": "re,",
+          "start": 23.595,
+          "end": 23.675
+        },
+        {
+          "text": "qui",
+          "start": 23.955,
+          "end": 24.075
+        },
+        {
+          "text": "non",
+          "start": 24.155,
+          "end": 24.275
+        },
+        {
+          "text": "si",
+          "start": 24.335,
+          "end": 24.395
+        },
+        {
+          "text": "applicano.",
+          "start": 24.495,
+          "end": 24.935
+        }
+      ]
+    },
+    {
+      "start": 25.455,
+      "end": 27.636,
+      "text": "Regola cinque: lo spazio si attacca a new.",
+      "words": [
+        {
+          "text": "Regola",
+          "start": 25.455,
+          "end": 25.675
+        },
+        {
+          "text": "cinque:",
+          "start": 25.735,
+          "end": 26.115
+        },
+        {
+          "text": "lo",
+          "start": 26.295,
+          "end": 26.375
+        },
+        {
+          "text": "spazio",
+          "start": 26.435,
+          "end": 26.896
+        },
+        {
+          "text": "si",
+          "start": 26.956,
+          "end": 27.016
+        },
+        {
+          "text": "attacca",
+          "start": 27.056,
+          "end": 27.376
+        },
+        {
+          "text": "a",
+          "start": 27.416,
+          "end": 27.456
+        },
+        {
+          "text": "new.",
+          "start": 27.496,
+          "end": 27.636
+        }
+      ]
+    },
+    {
+      "start": 28.296,
+      "end": 30.976,
+      "text": "Poi nessuna regola vale più, e resta new, e,",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 28.296,
+          "end": 28.456
+        },
+        {
+          "text": "nessuna",
+          "start": 28.616,
+          "end": 28.976
+        },
+        {
+          "text": "regola",
+          "start": 29.016,
+          "end": 29.276
+        },
+        {
+          "text": "vale",
+          "start": 29.296,
+          "end": 29.456
+        },
+        {
+          "text": "più,",
+          "start": 29.496,
+          "end": 29.596
+        },
+        {
+          "text": "e",
+          "start": 29.776,
+          "end": 29.816
+        },
+        {
+          "text": "resta",
+          "start": 29.876,
+          "end": 30.096
+        },
+        {
+          "text": "new,",
+          "start": 30.336,
+          "end": 30.496
+        },
+        {
+          "text": "e,",
+          "start": 30.936,
+          "end": 30.976
+        }
+      ]
+    },
+    {
+      "start": 31.476,
+      "end": 31.716,
+      "text": "erre.",
+      "words": [
+        {
+          "text": "erre.",
+          "start": 31.476,
+          "end": 31.716
+        }
+      ]
+    },
+    {
+      "start": 32.136,
+      "end": 32.616,
+      "text": "Tre token.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 32.136,
+          "end": 32.276
+        },
+        {
+          "text": "token.",
+          "start": 32.336,
+          "end": 32.616
+        }
+      ]
+    },
+    {
+      "start": 33.756,
+      "end": 37.536,
+      "text": "Renewest diventa renew più e, esse, ti.",
+      "words": [
+        {
+          "text": "Renewest",
+          "start": 33.756,
+          "end": 34.436
+        },
+        {
+          "text": "diventa",
+          "start": 34.536,
+          "end": 34.896
+        },
+        {
+          "text": "renew",
+          "start": 35.216,
+          "end": 35.616
+        },
+        {
+          "text": "più",
+          "start": 35.856,
+          "end": 35.996
+        },
+        {
+          "text": "e,",
+          "start": 36.396,
+          "end": 36.436
+        },
+        {
+          "text": "esse,",
+          "start": 36.876,
+          "end": 37.176
+        },
+        {
+          "text": "ti.",
+          "start": 37.436,
+          "end": 37.536
+        }
+      ]
+    },
+    {
+      "start": 38.216,
+      "end": 41.297,
+      "text": "La fusione di esse con e non scatta, perché dopo la esse c'è una ti.",
+      "words": [
+        {
+          "text": "La",
+          "start": 38.216,
+          "end": 38.277
+        },
+        {
+          "text": "fusione",
+          "start": 38.317,
+          "end": 38.597
+        },
+        {
+          "text": "di",
+          "start": 38.637,
+          "end": 38.697
+        },
+        {
+          "text": "esse",
+          "start": 38.777,
+          "end": 38.997
+        },
+        {
+          "text": "con",
+          "start": 39.037,
+          "end": 39.177
+        },
+        {
+          "text": "e",
+          "start": 39.237,
+          "end": 39.277
+        },
+        {
+          "text": "non",
+          "start": 39.337,
+          "end": 39.457
+        },
+        {
+          "text": "scatta,",
+          "start": 39.497,
+          "end": 39.857
+        },
+        {
+          "text": "perché",
+          "start": 39.897,
+          "end": 40.117
+        },
+        {
+          "text": "dopo",
+          "start": 40.177,
+          "end": 40.337
+        },
+        {
+          "text": "la",
+          "start": 40.377,
+          "end": 40.437
+        },
+        {
+          "text": "esse",
+          "start": 40.497,
+          "end": 40.737
+        },
+        {
+          "text": "c'è",
+          "start": 40.817,
+          "end": 40.917
+        },
+        {
+          "text": "una",
+          "start": 40.977,
+          "end": 41.117
+        },
+        {
+          "text": "ti.",
+          "start": 41.197,
+          "end": 41.297
+        }
+      ]
+    },
+    {
+      "start": 42.577,
+      "end": 44.857,
+      "text": "Reset si spezza in re e set.",
+      "words": [
+        {
+          "text": "Reset",
+          "start": 42.577,
+          "end": 43.017
+        },
+        {
+          "text": "si",
+          "start": 43.237,
+          "end": 43.297
+        },
+        {
+          "text": "spezza",
+          "start": 43.357,
+          "end": 43.677
+        },
+        {
+          "text": "in",
+          "start": 43.737,
+          "end": 43.817
+        },
+        {
+          "text": "re",
+          "start": 43.957,
+          "end": 44.037
+        },
+        {
+          "text": "e",
+          "start": 44.477,
+          "end": 44.517
+        },
+        {
+          "text": "set.",
+          "start": 44.617,
+          "end": 44.857
+        }
+      ]
+    },
+    {
+      "start": 45.737,
+      "end": 49.978,
+      "text": "E lower, di cui non conosciamo nessuna coppia, viene scritto lettera per lettera.",
+      "words": [
+        {
+          "text": "E",
+          "start": 45.737,
+          "end": 45.777
+        },
+        {
+          "text": "lower,",
+          "start": 46.117,
+          "end": 46.537
+        },
+        {
+          "text": "di",
+          "start": 46.817,
+          "end": 46.877
+        },
+        {
+          "text": "cui",
+          "start": 46.917,
+          "end": 47.057
+        },
+        {
+          "text": "non",
+          "start": 47.077,
+          "end": 47.177
+        },
+        {
+          "text": "conosciamo",
+          "start": 47.217,
+          "end": 47.597
+        },
+        {
+          "text": "nessuna",
+          "start": 47.677,
+          "end": 48.037
+        },
+        {
+          "text": "coppia,",
+          "start": 48.077,
+          "end": 48.357
+        },
+        {
+          "text": "viene",
+          "start": 48.417,
+          "end": 48.577
+        },
+        {
+          "text": "scritto",
+          "start": 48.617,
+          "end": 48.937
+        },
+        {
+          "text": "lettera",
+          "start": 49.117,
+          "end": 49.457
+        },
+        {
+          "text": "per",
+          "start": 49.497,
+          "end": 49.597
+        },
+        {
+          "text": "lettera.",
+          "start": 49.657,
+          "end": 49.978
+        }
+      ]
+    },
+    {
+      "start": 50.518,
+      "end": 53.238,
+      "text": "Sei token: lungo, ma mai sconosciuto.",
+      "words": [
+        {
+          "text": "Sei",
+          "start": 50.518,
+          "end": 50.718
+        },
+        {
+          "text": "token:",
+          "start": 50.818,
+          "end": 51.158
+        },
+        {
+          "text": "lungo,",
+          "start": 51.798,
+          "end": 52.118
+        },
+        {
+          "text": "ma",
+          "start": 52.278,
+          "end": 52.358
+        },
+        {
+          "text": "mai",
+          "start": 52.518,
+          "end": 52.678
+        },
+        {
+          "text": "sconosciuto.",
+          "start": 52.718,
+          "end": 53.238
+        }
+      ]
+    },
+    {
+      "start": 53.718,
+      "end": 55.718,
+      "text": "È esattamente la rete di sicurezza che volevamo.",
+      "words": [
+        {
+          "text": "È",
+          "start": 53.718,
+          "end": 53.758
+        },
+        {
+          "text": "esattamente",
+          "start": 53.818,
+          "end": 54.318
+        },
+        {
+          "text": "la",
+          "start": 54.358,
+          "end": 54.418
+        },
+        {
+          "text": "rete",
+          "start": 54.458,
+          "end": 54.658
+        },
+        {
+          "text": "di",
+          "start": 54.678,
+          "end": 54.738
+        },
+        {
+          "text": "sicurezza",
+          "start": 54.778,
+          "end": 55.198
+        },
+        {
+          "text": "che",
+          "start": 55.258,
+          "end": 55.318
+        },
+        {
+          "text": "volevamo.",
+          "start": 55.358,
+          "end": 55.718
+        }
+      ]
+    }
+  ]
+}

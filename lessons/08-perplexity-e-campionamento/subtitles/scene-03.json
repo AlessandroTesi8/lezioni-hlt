@@ -1,0 +1,846 @@
+{
+  "duration": 58.36,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 3.6,
+      "text": "Che cosa vuol dire, concretamente, perplexity centonove?",
+      "words": [
+        {
+          "text": "Che",
+          "start": 0.06,
+          "end": 0.14
+        },
+        {
+          "text": "cosa",
+          "start": 0.2,
+          "end": 0.4
+        },
+        {
+          "text": "vuol",
+          "start": 0.46,
+          "end": 0.62
+        },
+        {
+          "text": "dire,",
+          "start": 0.68,
+          "end": 0.94
+        },
+        {
+          "text": "concretamente,",
+          "start": 1.12,
+          "end": 1.88
+        },
+        {
+          "text": "perplexity",
+          "start": 2.26,
+          "end": 2.96
+        },
+        {
+          "text": "centonove?",
+          "start": 3.04,
+          "end": 3.6
+        }
+      ]
+    },
+    {
+      "start": 4.32,
+      "end": 5.881,
+      "text": "Guardiamo una lingua con tre parole.",
+      "words": [
+        {
+          "text": "Guardiamo",
+          "start": 4.32,
+          "end": 4.66
+        },
+        {
+          "text": "una",
+          "start": 4.7,
+          "end": 4.8
+        },
+        {
+          "text": "lingua",
+          "start": 4.86,
+          "end": 5.14
+        },
+        {
+          "text": "con",
+          "start": 5.22,
+          "end": 5.34
+        },
+        {
+          "text": "tre",
+          "start": 5.38,
+          "end": 5.481
+        },
+        {
+          "text": "parole.",
+          "start": 5.561,
+          "end": 5.881
+        }
+      ]
+    },
+    {
+      "start": 6.381,
+      "end": 8.821,
+      "text": "Rosso, blu, verde, e un testo:",
+      "words": [
+        {
+          "text": "Rosso,",
+          "start": 6.381,
+          "end": 6.681
+        },
+        {
+          "text": "blu,",
+          "start": 7.021,
+          "end": 7.141
+        },
+        {
+          "text": "verde,",
+          "start": 7.541,
+          "end": 7.861
+        },
+        {
+          "text": "e",
+          "start": 8.321,
+          "end": 8.361
+        },
+        {
+          "text": "un",
+          "start": 8.401,
+          "end": 8.481
+        },
+        {
+          "text": "testo:",
+          "start": 8.521,
+          "end": 8.821
+        }
+      ]
+    },
+    {
+      "start": 9.401,
+      "end": 10.581,
+      "text": "quattro rossi e un blu.",
+      "words": [
+        {
+          "text": "quattro",
+          "start": 9.401,
+          "end": 9.701
+        },
+        {
+          "text": "rossi",
+          "start": 9.741,
+          "end": 10.041
+        },
+        {
+          "text": "e",
+          "start": 10.281,
+          "end": 10.321
+        },
+        {
+          "text": "un",
+          "start": 10.361,
+          "end": 10.441
+        },
+        {
+          "text": "blu.",
+          "start": 10.461,
+          "end": 10.581
+        }
+      ]
+    },
+    {
+      "start": 11.421,
+      "end": 13.601,
+      "text": "Il modello A dà un terzo a ogni colore.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 11.421,
+          "end": 11.501
+        },
+        {
+          "text": "modello",
+          "start": 11.521,
+          "end": 11.841
+        },
+        {
+          "text": "A",
+          "start": 11.921,
+          "end": 11.961
+        },
+        {
+          "text": "dà",
+          "start": 12.221,
+          "end": 12.301
+        },
+        {
+          "text": "un",
+          "start": 12.401,
+          "end": 12.521
+        },
+        {
+          "text": "terzo",
+          "start": 12.601,
+          "end": 12.941
+        },
+        {
+          "text": "a",
+          "start": 12.961,
+          "end": 13.001
+        },
+        {
+          "text": "ogni",
+          "start": 13.061,
+          "end": 13.221
+        },
+        {
+          "text": "colore.",
+          "start": 13.281,
+          "end": 13.601
+        }
+      ]
+    },
+    {
+      "start": 14.001,
+      "end": 15.841,
+      "text": "La sua perplexity è esattamente tre:",
+      "words": [
+        {
+          "text": "La",
+          "start": 14.001,
+          "end": 14.061
+        },
+        {
+          "text": "sua",
+          "start": 14.101,
+          "end": 14.221
+        },
+        {
+          "text": "perplexity",
+          "start": 14.241,
+          "end": 14.821
+        },
+        {
+          "text": "è",
+          "start": 14.941,
+          "end": 14.981
+        },
+        {
+          "text": "esattamente",
+          "start": 15.061,
+          "end": 15.601
+        },
+        {
+          "text": "tre:",
+          "start": 15.661,
+          "end": 15.841
+        }
+      ]
+    },
+    {
+      "start": 16.442,
+      "end": 18.222,
+      "text": "ogni volta sceglie fra tre possibilità.",
+      "words": [
+        {
+          "text": "ogni",
+          "start": 16.442,
+          "end": 16.562
+        },
+        {
+          "text": "volta",
+          "start": 16.602,
+          "end": 16.862
+        },
+        {
+          "text": "sceglie",
+          "start": 16.882,
+          "end": 17.182
+        },
+        {
+          "text": "fra",
+          "start": 17.242,
+          "end": 17.342
+        },
+        {
+          "text": "tre",
+          "start": 17.442,
+          "end": 17.562
+        },
+        {
+          "text": "possibilità.",
+          "start": 17.642,
+          "end": 18.222
+        }
+      ]
+    },
+    {
+      "start": 18.682,
+      "end": 20.762,
+      "text": "Si chiama fattore di ramificazione.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 18.682,
+          "end": 18.742
+        },
+        {
+          "text": "chiama",
+          "start": 18.782,
+          "end": 18.982
+        },
+        {
+          "text": "fattore",
+          "start": 19.162,
+          "end": 19.662
+        },
+        {
+          "text": "di",
+          "start": 19.802,
+          "end": 19.882
+        },
+        {
+          "text": "ramificazione.",
+          "start": 19.942,
+          "end": 20.762
+        }
+      ]
+    },
+    {
+      "start": 21.702,
+      "end": 24.202,
+      "text": "Il modello B ha imparato che il rosso è frequente,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 21.702,
+          "end": 21.782
+        },
+        {
+          "text": "modello",
+          "start": 21.822,
+          "end": 22.122
+        },
+        {
+          "text": "B",
+          "start": 22.182,
+          "end": 22.222
+        },
+        {
+          "text": "ha",
+          "start": 22.522,
+          "end": 22.582
+        },
+        {
+          "text": "imparato",
+          "start": 22.642,
+          "end": 23.002
+        },
+        {
+          "text": "che",
+          "start": 23.042,
+          "end": 23.102
+        },
+        {
+          "text": "il",
+          "start": 23.162,
+          "end": 23.242
+        },
+        {
+          "text": "rosso",
+          "start": 23.302,
+          "end": 23.522
+        },
+        {
+          "text": "è",
+          "start": 23.562,
+          "end": 23.602
+        },
+        {
+          "text": "frequente,",
+          "start": 23.642,
+          "end": 24.202
+        }
+      ]
+    },
+    {
+      "start": 24.622,
+      "end": 25.882,
+      "text": "e gli dà zero virgola otto.",
+      "words": [
+        {
+          "text": "e",
+          "start": 24.622,
+          "end": 24.662
+        },
+        {
+          "text": "gli",
+          "start": 24.662,
+          "end": 24.782
+        },
+        {
+          "text": "dà",
+          "start": 24.822,
+          "end": 24.902
+        },
+        {
+          "text": "zero",
+          "start": 25.002,
+          "end": 25.202
+        },
+        {
+          "text": "virgola",
+          "start": 25.222,
+          "end": 25.562
+        },
+        {
+          "text": "otto.",
+          "start": 25.642,
+          "end": 25.882
+        }
+      ]
+    },
+    {
+      "start": 26.382,
+      "end": 29.383,
+      "text": "Su questo testo la perplexity scende a uno virgola ottantanove.",
+      "words": [
+        {
+          "text": "Su",
+          "start": 26.382,
+          "end": 26.462
+        },
+        {
+          "text": "questo",
+          "start": 26.502,
+          "end": 26.702
+        },
+        {
+          "text": "testo",
+          "start": 26.742,
+          "end": 26.982
+        },
+        {
+          "text": "la",
+          "start": 27.022,
+          "end": 27.102
+        },
+        {
+          "text": "perplexity",
+          "start": 27.122,
+          "end": 27.683
+        },
+        {
+          "text": "scende",
+          "start": 27.743,
+          "end": 28.003
+        },
+        {
+          "text": "a",
+          "start": 28.063,
+          "end": 28.103
+        },
+        {
+          "text": "uno",
+          "start": 28.183,
+          "end": 28.343
+        },
+        {
+          "text": "virgola",
+          "start": 28.403,
+          "end": 28.743
+        },
+        {
+          "text": "ottantanove.",
+          "start": 28.803,
+          "end": 29.383
+        }
+      ]
+    },
+    {
+      "start": 29.923,
+      "end": 33.183,
+      "text": "I colori possibili sono ancora tre, ma non sono più tutti uguali.",
+      "words": [
+        {
+          "text": "I",
+          "start": 29.923,
+          "end": 29.963
+        },
+        {
+          "text": "colori",
+          "start": 30.003,
+          "end": 30.243
+        },
+        {
+          "text": "possibili",
+          "start": 30.303,
+          "end": 30.723
+        },
+        {
+          "text": "sono",
+          "start": 30.783,
+          "end": 30.923
+        },
+        {
+          "text": "ancora",
+          "start": 30.943,
+          "end": 31.263
+        },
+        {
+          "text": "tre,",
+          "start": 31.323,
+          "end": 31.463
+        },
+        {
+          "text": "ma",
+          "start": 31.943,
+          "end": 32.003
+        },
+        {
+          "text": "non",
+          "start": 32.043,
+          "end": 32.163
+        },
+        {
+          "text": "sono",
+          "start": 32.203,
+          "end": 32.383
+        },
+        {
+          "text": "più",
+          "start": 32.423,
+          "end": 32.523
+        },
+        {
+          "text": "tutti",
+          "start": 32.583,
+          "end": 32.783
+        },
+        {
+          "text": "uguali.",
+          "start": 32.823,
+          "end": 33.183
+        }
+      ]
+    },
+    {
+      "start": 34.123,
+      "end": 38.384,
+      "text": "Il modello D si aspetta il blu, ed è sorpreso quattro volte su cinque.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 34.123,
+          "end": 34.203
+        },
+        {
+          "text": "modello",
+          "start": 34.243,
+          "end": 34.543
+        },
+        {
+          "text": "D",
+          "start": 34.623,
+          "end": 34.663
+        },
+        {
+          "text": "si",
+          "start": 35.143,
+          "end": 35.183
+        },
+        {
+          "text": "aspetta",
+          "start": 35.243,
+          "end": 35.563
+        },
+        {
+          "text": "il",
+          "start": 35.603,
+          "end": 35.663
+        },
+        {
+          "text": "blu,",
+          "start": 35.703,
+          "end": 35.823
+        },
+        {
+          "text": "ed",
+          "start": 36.283,
+          "end": 36.363
+        },
+        {
+          "text": "è",
+          "start": 36.403,
+          "end": 36.443
+        },
+        {
+          "text": "sorpreso",
+          "start": 36.483,
+          "end": 36.923
+        },
+        {
+          "text": "quattro",
+          "start": 37.023,
+          "end": 37.463
+        },
+        {
+          "text": "volte",
+          "start": 37.523,
+          "end": 37.803
+        },
+        {
+          "text": "su",
+          "start": 37.843,
+          "end": 37.903
+        },
+        {
+          "text": "cinque.",
+          "start": 38.003,
+          "end": 38.384
+        }
+      ]
+    },
+    {
+      "start": 38.864,
+      "end": 41.704,
+      "text": "Perplexity sei e sei: peggio che tirare a caso.",
+      "words": [
+        {
+          "text": "Perplexity",
+          "start": 38.864,
+          "end": 39.424
+        },
+        {
+          "text": "sei",
+          "start": 39.564,
+          "end": 39.744
+        },
+        {
+          "text": "e",
+          "start": 39.824,
+          "end": 39.864
+        },
+        {
+          "text": "sei:",
+          "start": 39.944,
+          "end": 40.164
+        },
+        {
+          "text": "peggio",
+          "start": 40.564,
+          "end": 40.904
+        },
+        {
+          "text": "che",
+          "start": 40.944,
+          "end": 41.024
+        },
+        {
+          "text": "tirare",
+          "start": 41.084,
+          "end": 41.344
+        },
+        {
+          "text": "a",
+          "start": 41.384,
+          "end": 41.424
+        },
+        {
+          "text": "caso.",
+          "start": 41.444,
+          "end": 41.704
+        }
+      ]
+    },
+    {
+      "start": 42.564,
+      "end": 43.344,
+      "text": "Ecco come leggerla.",
+      "words": [
+        {
+          "text": "Ecco",
+          "start": 42.564,
+          "end": 42.724
+        },
+        {
+          "text": "come",
+          "start": 42.764,
+          "end": 42.904
+        },
+        {
+          "text": "leggerla.",
+          "start": 42.944,
+          "end": 43.344
+        }
+      ]
+    },
+    {
+      "start": 43.804,
+      "end": 47.724,
+      "text": "Perplexity centonove vuol dire: il modello è incerto come se,",
+      "words": [
+        {
+          "text": "Perplexity",
+          "start": 43.804,
+          "end": 44.344
+        },
+        {
+          "text": "centonove",
+          "start": 44.464,
+          "end": 45.164
+        },
+        {
+          "text": "vuol",
+          "start": 45.584,
+          "end": 45.724
+        },
+        {
+          "text": "dire:",
+          "start": 45.744,
+          "end": 45.944
+        },
+        {
+          "text": "il",
+          "start": 46.324,
+          "end": 46.424
+        },
+        {
+          "text": "modello",
+          "start": 46.464,
+          "end": 46.824
+        },
+        {
+          "text": "è",
+          "start": 46.864,
+          "end": 46.904
+        },
+        {
+          "text": "incerto",
+          "start": 46.944,
+          "end": 47.344
+        },
+        {
+          "text": "come",
+          "start": 47.384,
+          "end": 47.564
+        },
+        {
+          "text": "se,",
+          "start": 47.624,
+          "end": 47.724
+        }
+      ]
+    },
+    {
+      "start": 48.004,
+      "end": 52.285,
+      "text": "a ogni passo, dovesse scegliere fra centonove parole equiprobabili.",
+      "words": [
+        {
+          "text": "a",
+          "start": 48.004,
+          "end": 48.044
+        },
+        {
+          "text": "ogni",
+          "start": 48.124,
+          "end": 48.304
+        },
+        {
+          "text": "passo,",
+          "start": 48.384,
+          "end": 48.764
+        },
+        {
+          "text": "dovesse",
+          "start": 49.265,
+          "end": 49.585
+        },
+        {
+          "text": "scegliere",
+          "start": 49.625,
+          "end": 50.005
+        },
+        {
+          "text": "fra",
+          "start": 50.065,
+          "end": 50.165
+        },
+        {
+          "text": "centonove",
+          "start": 50.305,
+          "end": 50.985
+        },
+        {
+          "text": "parole",
+          "start": 51.045,
+          "end": 51.385
+        },
+        {
+          "text": "equiprobabili.",
+          "start": 51.565,
+          "end": 52.285
+        }
+      ]
+    },
+    {
+      "start": 52.805,
+      "end": 56.345,
+      "text": "Un vocabolario di ventimila parole ridotto, di fatto, a centonove.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 52.805,
+          "end": 52.885
+        },
+        {
+          "text": "vocabolario",
+          "start": 52.925,
+          "end": 53.445
+        },
+        {
+          "text": "di",
+          "start": 53.485,
+          "end": 53.545
+        },
+        {
+          "text": "ventimila",
+          "start": 53.645,
+          "end": 54.125
+        },
+        {
+          "text": "parole",
+          "start": 54.165,
+          "end": 54.505
+        },
+        {
+          "text": "ridotto,",
+          "start": 54.745,
+          "end": 55.085
+        },
+        {
+          "text": "di",
+          "start": 55.125,
+          "end": 55.185
+        },
+        {
+          "text": "fatto,",
+          "start": 55.245,
+          "end": 55.545
+        },
+        {
+          "text": "a",
+          "start": 55.745,
+          "end": 55.785
+        },
+        {
+          "text": "centonove.",
+          "start": 55.845,
+          "end": 56.345
+        }
+      ]
+    }
+  ]
+}

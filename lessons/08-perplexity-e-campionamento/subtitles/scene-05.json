@@ -1,0 +1,884 @@
+{
+  "duration": 61.62,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 0.98,
+      "text": "Facciamo due conti.",
+      "words": [
+        {
+          "text": "Facciamo",
+          "start": 0.08,
+          "end": 0.42
+        },
+        {
+          "text": "due",
+          "start": 0.46,
+          "end": 0.6
+        },
+        {
+          "text": "conti.",
+          "start": 0.64,
+          "end": 0.98
+        }
+      ]
+    },
+    {
+      "start": 1.601,
+      "end": 6.642,
+      "text": "Tutto Shakespeare sono quasi novecentomila token, con ventinovemila parole diverse.",
+      "words": [
+        {
+          "text": "Tutto",
+          "start": 1.601,
+          "end": 1.861
+        },
+        {
+          "text": "Shakespeare",
+          "start": 1.961,
+          "end": 2.461
+        },
+        {
+          "text": "sono",
+          "start": 2.601,
+          "end": 2.761
+        },
+        {
+          "text": "quasi",
+          "start": 2.801,
+          "end": 3.041
+        },
+        {
+          "text": "novecentomila",
+          "start": 3.101,
+          "end": 3.961
+        },
+        {
+          "text": "token,",
+          "start": 4.001,
+          "end": 4.381
+        },
+        {
+          "text": "con",
+          "start": 4.842,
+          "end": 4.982
+        },
+        {
+          "text": "ventinovemila",
+          "start": 5.102,
+          "end": 5.822
+        },
+        {
+          "text": "parole",
+          "start": 5.862,
+          "end": 6.142
+        },
+        {
+          "text": "diverse.",
+          "start": 6.182,
+          "end": 6.642
+        }
+      ]
+    },
+    {
+      "start": 7.182,
+      "end": 10.483,
+      "text": "I bigrammi possibili sono ottocentoquaranta milioni:",
+      "words": [
+        {
+          "text": "I",
+          "start": 7.182,
+          "end": 7.222
+        },
+        {
+          "text": "bigrammi",
+          "start": 7.302,
+          "end": 7.642
+        },
+        {
+          "text": "possibili",
+          "start": 7.683,
+          "end": 8.143
+        },
+        {
+          "text": "sono",
+          "start": 8.403,
+          "end": 8.603
+        },
+        {
+          "text": "ottocentoquaranta",
+          "start": 8.803,
+          "end": 10.003
+        },
+        {
+          "text": "milioni:",
+          "start": 10.043,
+          "end": 10.483
+        }
+      ]
+    },
+    {
+      "start": 11.104,
+      "end": 12.784,
+      "text": "quasi tutta la tabella è vuota.",
+      "words": [
+        {
+          "text": "quasi",
+          "start": 11.104,
+          "end": 11.364
+        },
+        {
+          "text": "tutta",
+          "start": 11.444,
+          "end": 11.684
+        },
+        {
+          "text": "la",
+          "start": 11.724,
+          "end": 11.784
+        },
+        {
+          "text": "tabella",
+          "start": 11.824,
+          "end": 12.164
+        },
+        {
+          "text": "è",
+          "start": 12.364,
+          "end": 12.404
+        },
+        {
+          "text": "vuota.",
+          "start": 12.464,
+          "end": 12.784
+        }
+      ]
+    },
+    {
+      "start": 13.624,
+      "end": 16.285,
+      "text": "Più alzi n, più il modello aderisce al corpus,",
+      "words": [
+        {
+          "text": "Più",
+          "start": 13.624,
+          "end": 13.764
+        },
+        {
+          "text": "alzi",
+          "start": 13.845,
+          "end": 14.125
+        },
+        {
+          "text": "n,",
+          "start": 14.385,
+          "end": 14.425
+        },
+        {
+          "text": "più",
+          "start": 14.705,
+          "end": 14.805
+        },
+        {
+          "text": "il",
+          "start": 14.845,
+          "end": 14.925
+        },
+        {
+          "text": "modello",
+          "start": 14.945,
+          "end": 15.245
+        },
+        {
+          "text": "aderisce",
+          "start": 15.285,
+          "end": 15.645
+        },
+        {
+          "text": "al",
+          "start": 15.685,
+          "end": 15.765
+        },
+        {
+          "text": "corpus,",
+          "start": 15.805,
+          "end": 16.285
+        }
+      ]
+    },
+    {
+      "start": 16.525,
+      "end": 17.386,
+      "text": "fino a ripeterlo.",
+      "words": [
+        {
+          "text": "fino",
+          "start": 16.525,
+          "end": 16.725
+        },
+        {
+          "text": "a",
+          "start": 16.785,
+          "end": 16.825
+        },
+        {
+          "text": "ripeterlo.",
+          "start": 16.866,
+          "end": 17.386
+        }
+      ]
+    },
+    {
+      "start": 17.666,
+      "end": 18.626,
+      "text": "È l'overfitting.",
+      "words": [
+        {
+          "text": "È",
+          "start": 17.666,
+          "end": 17.706
+        },
+        {
+          "text": "l'overfitting.",
+          "start": 17.826,
+          "end": 18.626
+        }
+      ]
+    },
+    {
+      "start": 19.266,
+      "end": 20.847,
+      "text": "E poi conta dove impari.",
+      "words": [
+        {
+          "text": "E",
+          "start": 19.266,
+          "end": 19.306
+        },
+        {
+          "text": "poi",
+          "start": 19.326,
+          "end": 19.486
+        },
+        {
+          "text": "conta",
+          "start": 19.766,
+          "end": 20.047
+        },
+        {
+          "text": "dove",
+          "start": 20.167,
+          "end": 20.387
+        },
+        {
+          "text": "impari.",
+          "start": 20.447,
+          "end": 20.847
+        }
+      ]
+    },
+    {
+      "start": 21.487,
+      "end": 23.968,
+      "text": "Un modello di Shakespeare e uno del Wall Street Journal,",
+      "words": [
+        {
+          "text": "Un",
+          "start": 21.487,
+          "end": 21.567
+        },
+        {
+          "text": "modello",
+          "start": 21.587,
+          "end": 21.887
+        },
+        {
+          "text": "di",
+          "start": 21.907,
+          "end": 21.967
+        },
+        {
+          "text": "Shakespeare",
+          "start": 22.027,
+          "end": 22.487
+        },
+        {
+          "text": "e",
+          "start": 22.727,
+          "end": 22.767
+        },
+        {
+          "text": "uno",
+          "start": 22.807,
+          "end": 22.927
+        },
+        {
+          "text": "del",
+          "start": 22.988,
+          "end": 23.108
+        },
+        {
+          "text": "Wall",
+          "start": 23.148,
+          "end": 23.288
+        },
+        {
+          "text": "Street",
+          "start": 23.348,
+          "end": 23.548
+        },
+        {
+          "text": "Journal,",
+          "start": 23.608,
+          "end": 23.968
+        }
+      ]
+    },
+    {
+      "start": 24.208,
+      "end": 27.309,
+      "text": "entrambi inglesi, generano frasi che non si toccano mai.",
+      "words": [
+        {
+          "text": "entrambi",
+          "start": 24.208,
+          "end": 24.668
+        },
+        {
+          "text": "inglesi,",
+          "start": 24.728,
+          "end": 25.108
+        },
+        {
+          "text": "generano",
+          "start": 25.548,
+          "end": 25.948
+        },
+        {
+          "text": "frasi",
+          "start": 25.968,
+          "end": 26.229
+        },
+        {
+          "text": "che",
+          "start": 26.369,
+          "end": 26.449
+        },
+        {
+          "text": "non",
+          "start": 26.509,
+          "end": 26.609
+        },
+        {
+          "text": "si",
+          "start": 26.649,
+          "end": 26.729
+        },
+        {
+          "text": "toccano",
+          "start": 26.769,
+          "end": 27.069
+        },
+        {
+          "text": "mai.",
+          "start": 27.109,
+          "end": 27.309
+        }
+      ]
+    },
+    {
+      "start": 28.069,
+      "end": 30.93,
+      "text": "Se devi lavorare su tweet o su referti medici,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 28.069,
+          "end": 28.149
+        },
+        {
+          "text": "devi",
+          "start": 28.189,
+          "end": 28.329
+        },
+        {
+          "text": "lavorare",
+          "start": 28.389,
+          "end": 28.709
+        },
+        {
+          "text": "su",
+          "start": 28.769,
+          "end": 28.849
+        },
+        {
+          "text": "tweet",
+          "start": 28.949,
+          "end": 29.31
+        },
+        {
+          "text": "o",
+          "start": 29.79,
+          "end": 29.83
+        },
+        {
+          "text": "su",
+          "start": 29.95,
+          "end": 30.01
+        },
+        {
+          "text": "referti",
+          "start": 30.11,
+          "end": 30.45
+        },
+        {
+          "text": "medici,",
+          "start": 30.51,
+          "end": 30.93
+        }
+      ]
+    },
+    {
+      "start": 31.25,
+      "end": 33.571,
+      "text": "addestra su tweet o su referti medici.",
+      "words": [
+        {
+          "text": "addestra",
+          "start": 31.25,
+          "end": 31.65
+        },
+        {
+          "text": "su",
+          "start": 31.75,
+          "end": 31.83
+        },
+        {
+          "text": "tweet",
+          "start": 31.95,
+          "end": 32.271
+        },
+        {
+          "text": "o",
+          "start": 32.551,
+          "end": 32.591
+        },
+        {
+          "text": "su",
+          "start": 32.651,
+          "end": 32.711
+        },
+        {
+          "text": "referti",
+          "start": 32.811,
+          "end": 33.171
+        },
+        {
+          "text": "medici.",
+          "start": 33.211,
+          "end": 33.571
+        }
+      ]
+    },
+    {
+      "start": 34.391,
+      "end": 36.032,
+      "text": "L'ultimo problema è il più insidioso.",
+      "words": [
+        {
+          "text": "L'ultimo",
+          "start": 34.391,
+          "end": 34.731
+        },
+        {
+          "text": "problema",
+          "start": 34.771,
+          "end": 35.091
+        },
+        {
+          "text": "è",
+          "start": 35.212,
+          "end": 35.252
+        },
+        {
+          "text": "il",
+          "start": 35.272,
+          "end": 35.332
+        },
+        {
+          "text": "più",
+          "start": 35.372,
+          "end": 35.452
+        },
+        {
+          "text": "insidioso.",
+          "start": 35.512,
+          "end": 36.032
+        }
+      ]
+    },
+    {
+      "start": 37.052,
+      "end": 38.773,
+      "text": "Ruby e slippers ci sono,",
+      "words": [
+        {
+          "text": "Ruby",
+          "start": 37.052,
+          "end": 37.252
+        },
+        {
+          "text": "e",
+          "start": 37.572,
+          "end": 37.612
+        },
+        {
+          "text": "slippers",
+          "start": 37.712,
+          "end": 38.172
+        },
+        {
+          "text": "ci",
+          "start": 38.333,
+          "end": 38.433
+        },
+        {
+          "text": "sono,",
+          "start": 38.513,
+          "end": 38.773
+        }
+      ]
+    },
+    {
+      "start": 39.373,
+      "end": 40.193,
+      "text": "ruby slippers no.",
+      "words": [
+        {
+          "text": "ruby",
+          "start": 39.373,
+          "end": 39.573
+        },
+        {
+          "text": "slippers",
+          "start": 39.613,
+          "end": 40.033
+        },
+        {
+          "text": "no.",
+          "start": 40.113,
+          "end": 40.193
+        }
+      ]
+    },
+    {
+      "start": 40.933,
+      "end": 42.394,
+      "text": "Il modello dice probabilità zero,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 40.933,
+          "end": 41.013
+        },
+        {
+          "text": "modello",
+          "start": 41.033,
+          "end": 41.293
+        },
+        {
+          "text": "dice",
+          "start": 41.334,
+          "end": 41.514
+        },
+        {
+          "text": "probabilità",
+          "start": 41.574,
+          "end": 42.034
+        },
+        {
+          "text": "zero,",
+          "start": 42.154,
+          "end": 42.394
+        }
+      ]
+    },
+    {
+      "start": 42.994,
+      "end": 45.795,
+      "text": "e basta uno zero perché tutta la frase valga zero,",
+      "words": [
+        {
+          "text": "e",
+          "start": 42.994,
+          "end": 43.034
+        },
+        {
+          "text": "basta",
+          "start": 43.074,
+          "end": 43.314
+        },
+        {
+          "text": "uno",
+          "start": 43.494,
+          "end": 43.654
+        },
+        {
+          "text": "zero",
+          "start": 43.774,
+          "end": 44.054
+        },
+        {
+          "text": "perché",
+          "start": 44.174,
+          "end": 44.415
+        },
+        {
+          "text": "tutta",
+          "start": 44.535,
+          "end": 44.815
+        },
+        {
+          "text": "la",
+          "start": 44.855,
+          "end": 44.895
+        },
+        {
+          "text": "frase",
+          "start": 44.935,
+          "end": 45.175
+        },
+        {
+          "text": "valga",
+          "start": 45.215,
+          "end": 45.455
+        },
+        {
+          "text": "zero,",
+          "start": 45.535,
+          "end": 45.795
+        }
+      ]
+    },
+    {
+      "start": 46.095,
+      "end": 48.356,
+      "text": "e la perplexity non si possa nemmeno calcolare.",
+      "words": [
+        {
+          "text": "e",
+          "start": 46.095,
+          "end": 46.135
+        },
+        {
+          "text": "la",
+          "start": 46.175,
+          "end": 46.235
+        },
+        {
+          "text": "perplexity",
+          "start": 46.255,
+          "end": 46.815
+        },
+        {
+          "text": "non",
+          "start": 46.975,
+          "end": 47.075
+        },
+        {
+          "text": "si",
+          "start": 47.095,
+          "end": 47.175
+        },
+        {
+          "text": "possa",
+          "start": 47.215,
+          "end": 47.436
+        },
+        {
+          "text": "nemmeno",
+          "start": 47.516,
+          "end": 47.796
+        },
+        {
+          "text": "calcolare.",
+          "start": 47.836,
+          "end": 48.356
+        }
+      ]
+    },
+    {
+      "start": 49.176,
+      "end": 51.717,
+      "text": "Ricorda: perplexity bassa è buona.",
+      "words": [
+        {
+          "text": "Ricorda:",
+          "start": 49.176,
+          "end": 49.556
+        },
+        {
+          "text": "perplexity",
+          "start": 50.096,
+          "end": 50.677
+        },
+        {
+          "text": "bassa",
+          "start": 50.717,
+          "end": 51.037
+        },
+        {
+          "text": "è",
+          "start": 51.297,
+          "end": 51.337
+        },
+        {
+          "text": "buona.",
+          "start": 51.417,
+          "end": 51.717
+        }
+      ]
+    },
+    {
+      "start": 52.337,
+      "end": 53.738,
+      "text": "Il test si usa una volta.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 52.337,
+          "end": 52.417
+        },
+        {
+          "text": "test",
+          "start": 52.497,
+          "end": 52.697
+        },
+        {
+          "text": "si",
+          "start": 52.817,
+          "end": 52.877
+        },
+        {
+          "text": "usa",
+          "start": 52.937,
+          "end": 53.077
+        },
+        {
+          "text": "una",
+          "start": 53.277,
+          "end": 53.417
+        },
+        {
+          "text": "volta.",
+          "start": 53.457,
+          "end": 53.738
+        }
+      ]
+    },
+    {
+      "start": 54.418,
+      "end": 58.319,
+      "text": "E un n grande porta coerenza, ma anche copia e zeri.",
+      "words": [
+        {
+          "text": "E",
+          "start": 54.418,
+          "end": 54.458
+        },
+        {
+          "text": "un",
+          "start": 54.518,
+          "end": 54.598
+        },
+        {
+          "text": "n",
+          "start": 54.938,
+          "end": 54.978
+        },
+        {
+          "text": "grande",
+          "start": 55.058,
+          "end": 55.438
+        },
+        {
+          "text": "porta",
+          "start": 55.638,
+          "end": 55.898
+        },
+        {
+          "text": "coerenza,",
+          "start": 56.018,
+          "end": 56.578
+        },
+        {
+          "text": "ma",
+          "start": 56.999,
+          "end": 57.059
+        },
+        {
+          "text": "anche",
+          "start": 57.119,
+          "end": 57.279
+        },
+        {
+          "text": "copia",
+          "start": 57.359,
+          "end": 57.679
+        },
+        {
+          "text": "e",
+          "start": 57.899,
+          "end": 57.939
+        },
+        {
+          "text": "zeri.",
+          "start": 58.059,
+          "end": 58.319
+        }
+      ]
+    },
+    {
+      "start": 58.979,
+      "end": 61.12,
+      "text": "Nel prossimo capitolo, quegli zeri li riempiamo.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 58.979,
+          "end": 59.079
+        },
+        {
+          "text": "prossimo",
+          "start": 59.119,
+          "end": 59.419
+        },
+        {
+          "text": "capitolo,",
+          "start": 59.459,
+          "end": 59.84
+        },
+        {
+          "text": "quegli",
+          "start": 60.0,
+          "end": 60.2
+        },
+        {
+          "text": "zeri",
+          "start": 60.28,
+          "end": 60.5
+        },
+        {
+          "text": "li",
+          "start": 60.6,
+          "end": 60.66
+        },
+        {
+          "text": "riempiamo.",
+          "start": 60.72,
+          "end": 61.12
+        }
+      ]
+    }
+  ]
+}

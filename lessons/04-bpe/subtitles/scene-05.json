@@ -1,0 +1,892 @@
+{
+  "duration": 64.591,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 2.58,
+      "text": "Nei modelli reali ci sono alcuni accorgimenti.",
+      "words": [
+        {
+          "text": "Nei",
+          "start": 0.08,
+          "end": 0.22
+        },
+        {
+          "text": "modelli",
+          "start": 0.26,
+          "end": 0.58
+        },
+        {
+          "text": "reali",
+          "start": 0.64,
+          "end": 1.02
+        },
+        {
+          "text": "ci",
+          "start": 1.22,
+          "end": 1.32
+        },
+        {
+          "text": "sono",
+          "start": 1.38,
+          "end": 1.56
+        },
+        {
+          "text": "alcuni",
+          "start": 1.6,
+          "end": 1.86
+        },
+        {
+          "text": "accorgimenti.",
+          "start": 1.88,
+          "end": 2.58
+        }
+      ]
+    },
+    {
+      "start": 3.22,
+      "end": 6.561,
+      "text": "BPE non parte dai caratteri ma dai byte di UTF-8.",
+      "words": [
+        {
+          "text": "BPE",
+          "start": 3.22,
+          "end": 3.54
+        },
+        {
+          "text": "non",
+          "start": 3.8,
+          "end": 3.94
+        },
+        {
+          "text": "parte",
+          "start": 4.0,
+          "end": 4.34
+        },
+        {
+          "text": "dai",
+          "start": 4.38,
+          "end": 4.5
+        },
+        {
+          "text": "caratteri",
+          "start": 4.52,
+          "end": 5.0
+        },
+        {
+          "text": "ma",
+          "start": 5.12,
+          "end": 5.2
+        },
+        {
+          "text": "dai",
+          "start": 5.32,
+          "end": 5.46
+        },
+        {
+          "text": "byte",
+          "start": 5.52,
+          "end": 5.88
+        },
+        {
+          "text": "di",
+          "start": 6.02,
+          "end": 6.1
+        },
+        {
+          "text": "UTF-8.",
+          "start": 6.18,
+          "end": 6.561
+        }
+      ]
+    },
+    {
+      "start": 7.721,
+      "end": 11.801,
+      "text": "I simboli di base sono duecentocinquantasei, e qualunque testo,",
+      "words": [
+        {
+          "text": "I",
+          "start": 7.721,
+          "end": 7.761
+        },
+        {
+          "text": "simboli",
+          "start": 7.821,
+          "end": 8.161
+        },
+        {
+          "text": "di",
+          "start": 8.201,
+          "end": 8.261
+        },
+        {
+          "text": "base",
+          "start": 8.321,
+          "end": 8.601
+        },
+        {
+          "text": "sono",
+          "start": 8.661,
+          "end": 8.841
+        },
+        {
+          "text": "duecentocinquantasei,",
+          "start": 8.941,
+          "end": 10.181
+        },
+        {
+          "text": "e",
+          "start": 10.581,
+          "end": 10.621
+        },
+        {
+          "text": "qualunque",
+          "start": 10.761,
+          "end": 11.341
+        },
+        {
+          "text": "testo,",
+          "start": 11.401,
+          "end": 11.801
+        }
+      ]
+    },
+    {
+      "start": 12.121,
+      "end": 14.041,
+      "text": "in qualunque lingua, è rappresentabile.",
+      "words": [
+        {
+          "text": "in",
+          "start": 12.121,
+          "end": 12.201
+        },
+        {
+          "text": "qualunque",
+          "start": 12.261,
+          "end": 12.661
+        },
+        {
+          "text": "lingua,",
+          "start": 12.721,
+          "end": 13.001
+        },
+        {
+          "text": "è",
+          "start": 13.201,
+          "end": 13.241
+        },
+        {
+          "text": "rappresentabile.",
+          "start": 13.321,
+          "end": 14.041
+        }
+      ]
+    },
+    {
+      "start": 15.021,
+      "end": 18.401,
+      "text": "Prima, una espressione regolare spezza il testo in parole,",
+      "words": [
+        {
+          "text": "Prima,",
+          "start": 15.021,
+          "end": 15.241
+        },
+        {
+          "text": "una",
+          "start": 15.741,
+          "end": 15.881
+        },
+        {
+          "text": "espressione",
+          "start": 16.061,
+          "end": 16.501
+        },
+        {
+          "text": "regolare",
+          "start": 16.561,
+          "end": 16.921
+        },
+        {
+          "text": "spezza",
+          "start": 17.001,
+          "end": 17.341
+        },
+        {
+          "text": "il",
+          "start": 17.381,
+          "end": 17.461
+        },
+        {
+          "text": "testo",
+          "start": 17.521,
+          "end": 17.801
+        },
+        {
+          "text": "in",
+          "start": 17.861,
+          "end": 17.941
+        },
+        {
+          "text": "parole,",
+          "start": 17.981,
+          "end": 18.401
+        }
+      ]
+    },
+    {
+      "start": 18.581,
+      "end": 20.222,
+      "text": "punteggiatura e gruppi di cifre.",
+      "words": [
+        {
+          "text": "punteggiatura",
+          "start": 18.581,
+          "end": 19.302
+        },
+        {
+          "text": "e",
+          "start": 19.482,
+          "end": 19.522
+        },
+        {
+          "text": "gruppi",
+          "start": 19.582,
+          "end": 19.802
+        },
+        {
+          "text": "di",
+          "start": 19.842,
+          "end": 19.902
+        },
+        {
+          "text": "cifre.",
+          "start": 19.942,
+          "end": 20.222
+        }
+      ]
+    },
+    {
+      "start": 20.982,
+      "end": 26.882,
+      "text": "Duecentoventiquattromilacentoventitré diventa due token, duecentoventiquattro e centoventitré.",
+      "words": [
+        {
+          "text": "Duecentoventiquattromilacentoventitré",
+          "start": 20.982,
+          "end": 22.902
+        },
+        {
+          "text": "diventa",
+          "start": 23.262,
+          "end": 23.582
+        },
+        {
+          "text": "due",
+          "start": 23.802,
+          "end": 23.962
+        },
+        {
+          "text": "token,",
+          "start": 24.022,
+          "end": 24.322
+        },
+        {
+          "text": "duecentoventiquattro",
+          "start": 24.822,
+          "end": 25.802
+        },
+        {
+          "text": "e",
+          "start": 26.082,
+          "end": 26.122
+        },
+        {
+          "text": "centoventitré.",
+          "start": 26.222,
+          "end": 26.882
+        }
+      ]
+    },
+    {
+      "start": 27.622,
+      "end": 31.002,
+      "text": "Pensaci quando un modello sbaglia una moltiplicazione: i numeri,",
+      "words": [
+        {
+          "text": "Pensaci",
+          "start": 27.622,
+          "end": 27.982
+        },
+        {
+          "text": "quando",
+          "start": 28.042,
+          "end": 28.282
+        },
+        {
+          "text": "un",
+          "start": 28.322,
+          "end": 28.362
+        },
+        {
+          "text": "modello",
+          "start": 28.402,
+          "end": 28.682
+        },
+        {
+          "text": "sbaglia",
+          "start": 28.722,
+          "end": 29.042
+        },
+        {
+          "text": "una",
+          "start": 29.122,
+          "end": 29.222
+        },
+        {
+          "text": "moltiplicazione:",
+          "start": 29.262,
+          "end": 30.082
+        },
+        {
+          "text": "i",
+          "start": 30.602,
+          "end": 30.642
+        },
+        {
+          "text": "numeri,",
+          "start": 30.682,
+          "end": 31.002
+        }
+      ]
+    },
+    {
+      "start": 31.362,
+      "end": 32.703,
+      "text": "interi, non li vede mai.",
+      "words": [
+        {
+          "text": "interi,",
+          "start": 31.362,
+          "end": 31.783
+        },
+        {
+          "text": "non",
+          "start": 32.123,
+          "end": 32.243
+        },
+        {
+          "text": "li",
+          "start": 32.263,
+          "end": 32.303
+        },
+        {
+          "text": "vede",
+          "start": 32.343,
+          "end": 32.483
+        },
+        {
+          "text": "mai.",
+          "start": 32.523,
+          "end": 32.703
+        }
+      ]
+    },
+    {
+      "start": 33.903,
+      "end": 40.623,
+      "text": "I vocabolari arrivano a duecentomila token, e versioni recenti come SuperBPE fondono anche parole diverse,",
+      "words": [
+        {
+          "text": "I",
+          "start": 33.903,
+          "end": 33.943
+        },
+        {
+          "text": "vocabolari",
+          "start": 33.963,
+          "end": 34.543
+        },
+        {
+          "text": "arrivano",
+          "start": 34.803,
+          "end": 35.163
+        },
+        {
+          "text": "a",
+          "start": 35.223,
+          "end": 35.263
+        },
+        {
+          "text": "duecentomila",
+          "start": 35.343,
+          "end": 36.103
+        },
+        {
+          "text": "token,",
+          "start": 36.163,
+          "end": 36.523
+        },
+        {
+          "text": "e",
+          "start": 36.883,
+          "end": 36.923
+        },
+        {
+          "text": "versioni",
+          "start": 36.983,
+          "end": 37.283
+        },
+        {
+          "text": "recenti",
+          "start": 37.363,
+          "end": 37.883
+        },
+        {
+          "text": "come",
+          "start": 37.963,
+          "end": 38.163
+        },
+        {
+          "text": "SuperBPE",
+          "start": 38.243,
+          "end": 38.863
+        },
+        {
+          "text": "fondono",
+          "start": 39.283,
+          "end": 39.603
+        },
+        {
+          "text": "anche",
+          "start": 39.663,
+          "end": 39.823
+        },
+        {
+          "text": "parole",
+          "start": 39.903,
+          "end": 40.143
+        },
+        {
+          "text": "diverse,",
+          "start": 40.183,
+          "end": 40.623
+        }
+      ]
+    },
+    {
+      "start": 40.763,
+      "end": 41.723,
+      "text": "se vanno sempre insieme.",
+      "words": [
+        {
+          "text": "se",
+          "start": 40.763,
+          "end": 40.823
+        },
+        {
+          "text": "vanno",
+          "start": 40.883,
+          "end": 41.063
+        },
+        {
+          "text": "sempre",
+          "start": 41.083,
+          "end": 41.303
+        },
+        {
+          "text": "insieme.",
+          "start": 41.343,
+          "end": 41.723
+        }
+      ]
+    },
+    {
+      "start": 42.563,
+      "end": 43.503,
+      "text": "Ma c'è un problema di equità.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 42.563,
+          "end": 42.623
+        },
+        {
+          "text": "c'è",
+          "start": 42.643,
+          "end": 42.743
+        },
+        {
+          "text": "un",
+          "start": 42.763,
+          "end": 42.803
+        },
+        {
+          "text": "problema",
+          "start": 42.803,
+          "end": 43.083
+        },
+        {
+          "text": "di",
+          "start": 43.123,
+          "end": 43.183
+        },
+        {
+          "text": "equità.",
+          "start": 43.243,
+          "end": 43.503
+        }
+      ]
+    },
+    {
+      "start": 44.123,
+      "end": 46.264,
+      "text": "La stessa ricetta, con lo stesso tokenizer.",
+      "words": [
+        {
+          "text": "La",
+          "start": 44.123,
+          "end": 44.183
+        },
+        {
+          "text": "stessa",
+          "start": 44.223,
+          "end": 44.424
+        },
+        {
+          "text": "ricetta,",
+          "start": 44.464,
+          "end": 44.884
+        },
+        {
+          "text": "con",
+          "start": 45.064,
+          "end": 45.184
+        },
+        {
+          "text": "lo",
+          "start": 45.224,
+          "end": 45.304
+        },
+        {
+          "text": "stesso",
+          "start": 45.344,
+          "end": 45.624
+        },
+        {
+          "text": "tokenizer.",
+          "start": 45.684,
+          "end": 46.264
+        }
+      ]
+    },
+    {
+      "start": 46.644,
+      "end": 47.984,
+      "text": "In inglese diciannove token.",
+      "words": [
+        {
+          "text": "In",
+          "start": 46.644,
+          "end": 46.724
+        },
+        {
+          "text": "inglese",
+          "start": 46.744,
+          "end": 47.084
+        },
+        {
+          "text": "diciannove",
+          "start": 47.224,
+          "end": 47.644
+        },
+        {
+          "text": "token.",
+          "start": 47.684,
+          "end": 47.984
+        }
+      ]
+    },
+    {
+      "start": 48.344,
+      "end": 50.364,
+      "text": "In spagnolo trentatré, per due parole in più.",
+      "words": [
+        {
+          "text": "In",
+          "start": 48.344,
+          "end": 48.424
+        },
+        {
+          "text": "spagnolo",
+          "start": 48.444,
+          "end": 48.804
+        },
+        {
+          "text": "trentatré,",
+          "start": 48.864,
+          "end": 49.324
+        },
+        {
+          "text": "per",
+          "start": 49.604,
+          "end": 49.724
+        },
+        {
+          "text": "due",
+          "start": 49.784,
+          "end": 49.924
+        },
+        {
+          "text": "parole",
+          "start": 49.964,
+          "end": 50.184
+        },
+        {
+          "text": "in",
+          "start": 50.224,
+          "end": 50.264
+        },
+        {
+          "text": "più.",
+          "start": 50.264,
+          "end": 50.364
+        }
+      ]
+    },
+    {
+      "start": 50.904,
+      "end": 51.164,
+      "text": "Perché?",
+      "words": [
+        {
+          "text": "Perché?",
+          "start": 50.904,
+          "end": 51.164
+        }
+      ]
+    },
+    {
+      "start": 51.824,
+      "end": 54.564,
+      "text": "Perché il corpus di addestramento era quasi tutto inglese,",
+      "words": [
+        {
+          "text": "Perché",
+          "start": 51.824,
+          "end": 52.044
+        },
+        {
+          "text": "il",
+          "start": 52.084,
+          "end": 52.144
+        },
+        {
+          "text": "corpus",
+          "start": 52.184,
+          "end": 52.564
+        },
+        {
+          "text": "di",
+          "start": 52.584,
+          "end": 52.644
+        },
+        {
+          "text": "addestramento",
+          "start": 52.684,
+          "end": 53.384
+        },
+        {
+          "text": "era",
+          "start": 53.444,
+          "end": 53.564
+        },
+        {
+          "text": "quasi",
+          "start": 53.644,
+          "end": 53.864
+        },
+        {
+          "text": "tutto",
+          "start": 53.904,
+          "end": 54.124
+        },
+        {
+          "text": "inglese,",
+          "start": 54.184,
+          "end": 54.564
+        }
+      ]
+    },
+    {
+      "start": 54.924,
+      "end": 55.884,
+      "text": "e le fusioni sono andate lì.",
+      "words": [
+        {
+          "text": "e",
+          "start": 54.924,
+          "end": 54.964
+        },
+        {
+          "text": "le",
+          "start": 55.004,
+          "end": 55.064
+        },
+        {
+          "text": "fusioni",
+          "start": 55.084,
+          "end": 55.404
+        },
+        {
+          "text": "sono",
+          "start": 55.444,
+          "end": 55.564
+        },
+        {
+          "text": "andate",
+          "start": 55.584,
+          "end": 55.784
+        },
+        {
+          "text": "lì.",
+          "start": 55.824,
+          "end": 55.884
+        }
+      ]
+    },
+    {
+      "start": 56.704,
+      "end": 60.145,
+      "text": "Chi scrive in un'altra lingua paga di più, riempie prima il contesto,",
+      "words": [
+        {
+          "text": "Chi",
+          "start": 56.704,
+          "end": 56.764
+        },
+        {
+          "text": "scrive",
+          "start": 56.804,
+          "end": 57.085
+        },
+        {
+          "text": "in",
+          "start": 57.105,
+          "end": 57.165
+        },
+        {
+          "text": "un'altra",
+          "start": 57.165,
+          "end": 57.445
+        },
+        {
+          "text": "lingua",
+          "start": 57.485,
+          "end": 57.705
+        },
+        {
+          "text": "paga",
+          "start": 57.745,
+          "end": 57.925
+        },
+        {
+          "text": "di",
+          "start": 57.965,
+          "end": 58.025
+        },
+        {
+          "text": "più,",
+          "start": 58.065,
+          "end": 58.185
+        },
+        {
+          "text": "riempie",
+          "start": 58.605,
+          "end": 58.925
+        },
+        {
+          "text": "prima",
+          "start": 59.045,
+          "end": 59.365
+        },
+        {
+          "text": "il",
+          "start": 59.425,
+          "end": 59.505
+        },
+        {
+          "text": "contesto,",
+          "start": 59.545,
+          "end": 60.145
+        }
+      ]
+    },
+    {
+      "start": 60.345,
+      "end": 61.945,
+      "text": "e ottiene rappresentazioni più povere.",
+      "words": [
+        {
+          "text": "e",
+          "start": 60.345,
+          "end": 60.385
+        },
+        {
+          "text": "ottiene",
+          "start": 60.425,
+          "end": 60.705
+        },
+        {
+          "text": "rappresentazioni",
+          "start": 60.765,
+          "end": 61.405
+        },
+        {
+          "text": "più",
+          "start": 61.425,
+          "end": 61.525
+        },
+        {
+          "text": "povere.",
+          "start": 61.585,
+          "end": 61.945
+        }
+      ]
+    },
+    {
+      "start": 62.885,
+      "end": 64.085,
+      "text": "In italiano succede lo stesso.",
+      "words": [
+        {
+          "text": "In",
+          "start": 62.885,
+          "end": 62.965
+        },
+        {
+          "text": "italiano",
+          "start": 62.985,
+          "end": 63.305
+        },
+        {
+          "text": "succede",
+          "start": 63.345,
+          "end": 63.625
+        },
+        {
+          "text": "lo",
+          "start": 63.685,
+          "end": 63.725
+        },
+        {
+          "text": "stesso.",
+          "start": 63.765,
+          "end": 64.085
+        }
+      ]
+    }
+  ]
+}

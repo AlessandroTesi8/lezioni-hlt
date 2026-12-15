@@ -1,0 +1,849 @@
+{
+  "duration": 59.22,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 2.361,
+      "text": "Fermiamoci a guardare che cosa ci portiamo dietro.",
+      "words": [
+        {
+          "text": "Fermiamoci",
+          "start": 0.04,
+          "end": 0.56
+        },
+        {
+          "text": "a",
+          "start": 0.62,
+          "end": 0.66
+        },
+        {
+          "text": "guardare",
+          "start": 0.68,
+          "end": 1.06
+        },
+        {
+          "text": "che",
+          "start": 1.12,
+          "end": 1.22
+        },
+        {
+          "text": "cosa",
+          "start": 1.3,
+          "end": 1.501
+        },
+        {
+          "text": "ci",
+          "start": 1.541,
+          "end": 1.621
+        },
+        {
+          "text": "portiamo",
+          "start": 1.661,
+          "end": 1.981
+        },
+        {
+          "text": "dietro.",
+          "start": 2.041,
+          "end": 2.361
+        }
+      ]
+    },
+    {
+      "start": 2.981,
+      "end": 6.382,
+      "text": "L'obiettivo non cambierà più: predire il prossimo token.",
+      "words": [
+        {
+          "text": "L'obiettivo",
+          "start": 2.981,
+          "end": 3.501
+        },
+        {
+          "text": "non",
+          "start": 3.721,
+          "end": 3.861
+        },
+        {
+          "text": "cambierà",
+          "start": 3.901,
+          "end": 4.221
+        },
+        {
+          "text": "più:",
+          "start": 4.281,
+          "end": 4.401
+        },
+        {
+          "text": "predire",
+          "start": 4.882,
+          "end": 5.402
+        },
+        {
+          "text": "il",
+          "start": 5.442,
+          "end": 5.502
+        },
+        {
+          "text": "prossimo",
+          "start": 5.522,
+          "end": 5.942
+        },
+        {
+          "text": "token.",
+          "start": 6.002,
+          "end": 6.382
+        }
+      ]
+    },
+    {
+      "start": 7.202,
+      "end": 11.684,
+      "text": "Cambierà la macchina che produce le probabilità, da una tabella di conteggi a una rete",
+      "words": [
+        {
+          "text": "Cambierà",
+          "start": 7.202,
+          "end": 7.523
+        },
+        {
+          "text": "la",
+          "start": 7.603,
+          "end": 7.663
+        },
+        {
+          "text": "macchina",
+          "start": 7.703,
+          "end": 8.083
+        },
+        {
+          "text": "che",
+          "start": 8.143,
+          "end": 8.223
+        },
+        {
+          "text": "produce",
+          "start": 8.283,
+          "end": 8.623
+        },
+        {
+          "text": "le",
+          "start": 8.683,
+          "end": 8.743
+        },
+        {
+          "text": "probabilità,",
+          "start": 8.763,
+          "end": 9.263
+        },
+        {
+          "text": "da",
+          "start": 9.663,
+          "end": 9.743
+        },
+        {
+          "text": "una",
+          "start": 9.803,
+          "end": 9.903
+        },
+        {
+          "text": "tabella",
+          "start": 9.943,
+          "end": 10.223
+        },
+        {
+          "text": "di",
+          "start": 10.263,
+          "end": 10.324
+        },
+        {
+          "text": "conteggi",
+          "start": 10.364,
+          "end": 11.044
+        },
+        {
+          "text": "a",
+          "start": 11.224,
+          "end": 11.264
+        },
+        {
+          "text": "una",
+          "start": 11.344,
+          "end": 11.464
+        },
+        {
+          "text": "rete",
+          "start": 11.504,
+          "end": 11.684
+        }
+      ]
+    },
+    {
+      "start": 11.724,
+      "end": 12.144,
+      "text": "neurale.",
+      "words": [
+        {
+          "text": "neurale.",
+          "start": 11.724,
+          "end": 12.144
+        }
+      ]
+    },
+    {
+      "start": 12.904,
+      "end": 17.186,
+      "text": "La loss che addestra ogni grande modello è la cross-entropy che hai appena visto.",
+      "words": [
+        {
+          "text": "La",
+          "start": 12.904,
+          "end": 12.964
+        },
+        {
+          "text": "loss",
+          "start": 13.004,
+          "end": 13.204
+        },
+        {
+          "text": "che",
+          "start": 13.265,
+          "end": 13.345
+        },
+        {
+          "text": "addestra",
+          "start": 13.385,
+          "end": 13.985
+        },
+        {
+          "text": "ogni",
+          "start": 14.185,
+          "end": 14.505
+        },
+        {
+          "text": "grande",
+          "start": 14.565,
+          "end": 14.885
+        },
+        {
+          "text": "modello",
+          "start": 14.925,
+          "end": 15.385
+        },
+        {
+          "text": "è",
+          "start": 15.565,
+          "end": 15.605
+        },
+        {
+          "text": "la",
+          "start": 15.645,
+          "end": 15.705
+        },
+        {
+          "text": "cross-entropy",
+          "start": 15.745,
+          "end": 16.426
+        },
+        {
+          "text": "che",
+          "start": 16.466,
+          "end": 16.546
+        },
+        {
+          "text": "hai",
+          "start": 16.566,
+          "end": 16.626
+        },
+        {
+          "text": "appena",
+          "start": 16.666,
+          "end": 16.886
+        },
+        {
+          "text": "visto.",
+          "start": 16.906,
+          "end": 17.186
+        }
+      ]
+    },
+    {
+      "start": 17.626,
+      "end": 19.487,
+      "text": "E il metro è ancora la perplexity.",
+      "words": [
+        {
+          "text": "E",
+          "start": 17.626,
+          "end": 17.666
+        },
+        {
+          "text": "il",
+          "start": 17.766,
+          "end": 17.866
+        },
+        {
+          "text": "metro",
+          "start": 17.926,
+          "end": 18.246
+        },
+        {
+          "text": "è",
+          "start": 18.406,
+          "end": 18.446
+        },
+        {
+          "text": "ancora",
+          "start": 18.506,
+          "end": 18.766
+        },
+        {
+          "text": "la",
+          "start": 18.826,
+          "end": 18.866
+        },
+        {
+          "text": "perplexity.",
+          "start": 18.906,
+          "end": 19.487
+        }
+      ]
+    },
+    {
+      "start": 20.607,
+      "end": 23.288,
+      "text": "Che cosa non basta, allora, negli n-grammi?",
+      "words": [
+        {
+          "text": "Che",
+          "start": 20.607,
+          "end": 20.687
+        },
+        {
+          "text": "cosa",
+          "start": 20.787,
+          "end": 21.007
+        },
+        {
+          "text": "non",
+          "start": 21.067,
+          "end": 21.227
+        },
+        {
+          "text": "basta,",
+          "start": 21.287,
+          "end": 21.667
+        },
+        {
+          "text": "allora,",
+          "start": 21.967,
+          "end": 22.388
+        },
+        {
+          "text": "negli",
+          "start": 22.588,
+          "end": 22.768
+        },
+        {
+          "text": "n-grammi?",
+          "start": 22.868,
+          "end": 23.288
+        }
+      ]
+    },
+    {
+      "start": 24.208,
+      "end": 25.609,
+      "text": "Prima di tutto la tabella esplode.",
+      "words": [
+        {
+          "text": "Prima",
+          "start": 24.208,
+          "end": 24.388
+        },
+        {
+          "text": "di",
+          "start": 24.428,
+          "end": 24.488
+        },
+        {
+          "text": "tutto",
+          "start": 24.528,
+          "end": 24.728
+        },
+        {
+          "text": "la",
+          "start": 24.768,
+          "end": 24.828
+        },
+        {
+          "text": "tabella",
+          "start": 24.848,
+          "end": 25.109
+        },
+        {
+          "text": "esplode.",
+          "start": 25.169,
+          "end": 25.609
+        }
+      ]
+    },
+    {
+      "start": 26.149,
+      "end": 31.051,
+      "text": "Con cinquantamila parole, i trigrammi possibili sono centoventicinquemila miliardi.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 26.149,
+          "end": 26.309
+        },
+        {
+          "text": "cinquantamila",
+          "start": 26.349,
+          "end": 27.109
+        },
+        {
+          "text": "parole,",
+          "start": 27.129,
+          "end": 27.469
+        },
+        {
+          "text": "i",
+          "start": 27.769,
+          "end": 27.809
+        },
+        {
+          "text": "trigrammi",
+          "start": 27.829,
+          "end": 28.27
+        },
+        {
+          "text": "possibili",
+          "start": 28.31,
+          "end": 28.75
+        },
+        {
+          "text": "sono",
+          "start": 28.79,
+          "end": 28.97
+        },
+        {
+          "text": "centoventicinquemila",
+          "start": 29.13,
+          "end": 30.49
+        },
+        {
+          "text": "miliardi.",
+          "start": 30.53,
+          "end": 31.051
+        }
+      ]
+    },
+    {
+      "start": 31.791,
+      "end": 33.291,
+      "text": "Ma il limite più profondo è un altro.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 31.791,
+          "end": 31.851
+        },
+        {
+          "text": "il",
+          "start": 31.931,
+          "end": 31.971
+        },
+        {
+          "text": "limite",
+          "start": 31.991,
+          "end": 32.251
+        },
+        {
+          "text": "più",
+          "start": 32.271,
+          "end": 32.351
+        },
+        {
+          "text": "profondo",
+          "start": 32.391,
+          "end": 32.771
+        },
+        {
+          "text": "è",
+          "start": 32.791,
+          "end": 32.831
+        },
+        {
+          "text": "un",
+          "start": 32.871,
+          "end": 32.931
+        },
+        {
+          "text": "altro.",
+          "start": 32.991,
+          "end": 33.291
+        }
+      ]
+    },
+    {
+      "start": 33.952,
+      "end": 37.973,
+      "text": "Se hai visto mille volte the cat sat, e mai the dog sat,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 33.952,
+          "end": 34.012
+        },
+        {
+          "text": "hai",
+          "start": 34.032,
+          "end": 34.092
+        },
+        {
+          "text": "visto",
+          "start": 34.112,
+          "end": 34.312
+        },
+        {
+          "text": "mille",
+          "start": 34.372,
+          "end": 34.552
+        },
+        {
+          "text": "volte",
+          "start": 34.592,
+          "end": 34.912
+        },
+        {
+          "text": "the",
+          "start": 35.232,
+          "end": 35.292
+        },
+        {
+          "text": "cat",
+          "start": 35.352,
+          "end": 35.572
+        },
+        {
+          "text": "sat,",
+          "start": 35.692,
+          "end": 35.972
+        },
+        {
+          "text": "e",
+          "start": 36.432,
+          "end": 36.472
+        },
+        {
+          "text": "mai",
+          "start": 36.532,
+          "end": 36.732
+        },
+        {
+          "text": "the",
+          "start": 37.073,
+          "end": 37.153
+        },
+        {
+          "text": "dog",
+          "start": 37.213,
+          "end": 37.493
+        },
+        {
+          "text": "sat,",
+          "start": 37.693,
+          "end": 37.973
+        }
+      ]
+    },
+    {
+      "start": 38.433,
+      "end": 39.453,
+      "text": "l'n-gramma non ci arriva.",
+      "words": [
+        {
+          "text": "l'n-gramma",
+          "start": 38.433,
+          "end": 38.933
+        },
+        {
+          "text": "non",
+          "start": 38.953,
+          "end": 39.053
+        },
+        {
+          "text": "ci",
+          "start": 39.073,
+          "end": 39.133
+        },
+        {
+          "text": "arriva.",
+          "start": 39.173,
+          "end": 39.453
+        }
+      ]
+    },
+    {
+      "start": 39.974,
+      "end": 43.215,
+      "text": "Per lui gatto e cane sono due etichette senza niente in comune.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 39.974,
+          "end": 40.094
+        },
+        {
+          "text": "lui",
+          "start": 40.154,
+          "end": 40.334
+        },
+        {
+          "text": "gatto",
+          "start": 40.474,
+          "end": 40.814
+        },
+        {
+          "text": "e",
+          "start": 40.874,
+          "end": 40.914
+        },
+        {
+          "text": "cane",
+          "start": 40.994,
+          "end": 41.274
+        },
+        {
+          "text": "sono",
+          "start": 41.314,
+          "end": 41.474
+        },
+        {
+          "text": "due",
+          "start": 41.514,
+          "end": 41.614
+        },
+        {
+          "text": "etichette",
+          "start": 41.654,
+          "end": 42.094
+        },
+        {
+          "text": "senza",
+          "start": 42.174,
+          "end": 42.454
+        },
+        {
+          "text": "niente",
+          "start": 42.494,
+          "end": 42.755
+        },
+        {
+          "text": "in",
+          "start": 42.795,
+          "end": 42.835
+        },
+        {
+          "text": "comune.",
+          "start": 42.875,
+          "end": 43.215
+        }
+      ]
+    },
+    {
+      "start": 43.975,
+      "end": 46.756,
+      "text": "Un modello che sapesse che si somigliano se la caverebbe.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 43.975,
+          "end": 44.055
+        },
+        {
+          "text": "modello",
+          "start": 44.075,
+          "end": 44.415
+        },
+        {
+          "text": "che",
+          "start": 44.455,
+          "end": 44.535
+        },
+        {
+          "text": "sapesse",
+          "start": 44.675,
+          "end": 45.135
+        },
+        {
+          "text": "che",
+          "start": 45.195,
+          "end": 45.255
+        },
+        {
+          "text": "si",
+          "start": 45.315,
+          "end": 45.395
+        },
+        {
+          "text": "somigliano",
+          "start": 45.435,
+          "end": 45.936
+        },
+        {
+          "text": "se",
+          "start": 46.116,
+          "end": 46.176
+        },
+        {
+          "text": "la",
+          "start": 46.216,
+          "end": 46.276
+        },
+        {
+          "text": "caverebbe.",
+          "start": 46.316,
+          "end": 46.756
+        }
+      ]
+    },
+    {
+      "start": 47.296,
+      "end": 48.557,
+      "text": "Ci arriveremo con gli embedding.",
+      "words": [
+        {
+          "text": "Ci",
+          "start": 47.296,
+          "end": 47.356
+        },
+        {
+          "text": "arriveremo",
+          "start": 47.376,
+          "end": 47.796
+        },
+        {
+          "text": "con",
+          "start": 47.856,
+          "end": 47.936
+        },
+        {
+          "text": "gli",
+          "start": 47.956,
+          "end": 48.056
+        },
+        {
+          "text": "embedding.",
+          "start": 48.096,
+          "end": 48.557
+        }
+      ]
+    },
+    {
+      "start": 49.197,
+      "end": 54.178,
+      "text": "Intanto fissa le tre parole chiave: entropia, cross-entropy, perplexity.",
+      "words": [
+        {
+          "text": "Intanto",
+          "start": 49.197,
+          "end": 49.597
+        },
+        {
+          "text": "fissa",
+          "start": 49.717,
+          "end": 50.017
+        },
+        {
+          "text": "le",
+          "start": 50.077,
+          "end": 50.157
+        },
+        {
+          "text": "tre",
+          "start": 50.237,
+          "end": 50.357
+        },
+        {
+          "text": "parole",
+          "start": 50.437,
+          "end": 50.677
+        },
+        {
+          "text": "chiave:",
+          "start": 50.717,
+          "end": 50.997
+        },
+        {
+          "text": "entropia,",
+          "start": 51.538,
+          "end": 51.978
+        },
+        {
+          "text": "cross-entropy,",
+          "start": 52.498,
+          "end": 53.218
+        },
+        {
+          "text": "perplexity.",
+          "start": 53.578,
+          "end": 54.178
+        }
+      ]
+    },
+    {
+      "start": 54.899,
+      "end": 58.72,
+      "text": "Bit minimi, bit spesi, e numero equivalente di scelte.",
+      "words": [
+        {
+          "text": "Bit",
+          "start": 54.899,
+          "end": 55.099
+        },
+        {
+          "text": "minimi,",
+          "start": 55.219,
+          "end": 55.579
+        },
+        {
+          "text": "bit",
+          "start": 56.059,
+          "end": 56.239
+        },
+        {
+          "text": "spesi,",
+          "start": 56.339,
+          "end": 56.739
+        },
+        {
+          "text": "e",
+          "start": 57.139,
+          "end": 57.179
+        },
+        {
+          "text": "numero",
+          "start": 57.38,
+          "end": 57.68
+        },
+        {
+          "text": "equivalente",
+          "start": 57.74,
+          "end": 58.26
+        },
+        {
+          "text": "di",
+          "start": 58.3,
+          "end": 58.36
+        },
+        {
+          "text": "scelte.",
+          "start": 58.38,
+          "end": 58.72
+        }
+      ]
+    }
+  ]
+}

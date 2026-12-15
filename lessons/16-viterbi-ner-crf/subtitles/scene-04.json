@@ -1,0 +1,892 @@
+{
+  "duration": 64.157,
+  "segments": [
+    {
+      "start": 0.692,
+      "end": 2.992,
+      "text": "Nelle entità le parole nuove sono la norma,",
+      "words": [
+        {
+          "text": "Nelle",
+          "start": 0.692,
+          "end": 0.912
+        },
+        {
+          "text": "entità",
+          "start": 0.972,
+          "end": 1.252
+        },
+        {
+          "text": "le",
+          "start": 1.452,
+          "end": 1.532
+        },
+        {
+          "text": "parole",
+          "start": 1.572,
+          "end": 1.872
+        },
+        {
+          "text": "nuove",
+          "start": 1.912,
+          "end": 2.152
+        },
+        {
+          "text": "sono",
+          "start": 2.252,
+          "end": 2.472
+        },
+        {
+          "text": "la",
+          "start": 2.532,
+          "end": 2.572
+        },
+        {
+          "text": "norma,",
+          "start": 2.632,
+          "end": 2.992
+        }
+      ]
+    },
+    {
+      "start": 3.672,
+      "end": 6.272,
+      "text": "e un HMM di una parola mai vista non sa nulla.",
+      "words": [
+        {
+          "text": "e",
+          "start": 3.672,
+          "end": 3.712
+        },
+        {
+          "text": "un",
+          "start": 3.772,
+          "end": 3.852
+        },
+        {
+          "text": "HMM",
+          "start": 3.972,
+          "end": 4.492
+        },
+        {
+          "text": "di",
+          "start": 4.712,
+          "end": 4.772
+        },
+        {
+          "text": "una",
+          "start": 4.812,
+          "end": 4.912
+        },
+        {
+          "text": "parola",
+          "start": 4.952,
+          "end": 5.212
+        },
+        {
+          "text": "mai",
+          "start": 5.272,
+          "end": 5.392
+        },
+        {
+          "text": "vista",
+          "start": 5.452,
+          "end": 5.712
+        },
+        {
+          "text": "non",
+          "start": 5.752,
+          "end": 5.832
+        },
+        {
+          "text": "sa",
+          "start": 5.872,
+          "end": 5.952
+        },
+        {
+          "text": "nulla.",
+          "start": 6.032,
+          "end": 6.272
+        }
+      ]
+    },
+    {
+      "start": 7.112,
+      "end": 9.813,
+      "text": "Eppure gli indizi ci sarebbero: la maiuscola,",
+      "words": [
+        {
+          "text": "Eppure",
+          "start": 7.112,
+          "end": 7.413
+        },
+        {
+          "text": "gli",
+          "start": 7.513,
+          "end": 7.633
+        },
+        {
+          "text": "indizi",
+          "start": 7.673,
+          "end": 8.013
+        },
+        {
+          "text": "ci",
+          "start": 8.073,
+          "end": 8.153
+        },
+        {
+          "text": "sarebbero:",
+          "start": 8.213,
+          "end": 8.633
+        },
+        {
+          "text": "la",
+          "start": 9.173,
+          "end": 9.253
+        },
+        {
+          "text": "maiuscola,",
+          "start": 9.293,
+          "end": 9.813
+        }
+      ]
+    },
+    {
+      "start": 10.393,
+      "end": 10.973,
+      "text": "un Mr.",
+      "words": [
+        {
+          "text": "un",
+          "start": 10.393,
+          "end": 10.493
+        },
+        {
+          "text": "Mr.",
+          "start": 10.573,
+          "end": 10.973
+        }
+      ]
+    },
+    {
+      "start": 11.173,
+      "end": 12.753,
+      "text": "subito prima, un Inc.",
+      "words": [
+        {
+          "text": "subito",
+          "start": 11.173,
+          "end": 11.453
+        },
+        {
+          "text": "prima,",
+          "start": 11.473,
+          "end": 11.713
+        },
+        {
+          "text": "un",
+          "start": 12.273,
+          "end": 12.373
+        },
+        {
+          "text": "Inc.",
+          "start": 12.533,
+          "end": 12.753
+        }
+      ]
+    },
+    {
+      "start": 13.053,
+      "end": 13.573,
+      "text": "subito dopo.",
+      "words": [
+        {
+          "text": "subito",
+          "start": 13.053,
+          "end": 13.333
+        },
+        {
+          "text": "dopo.",
+          "start": 13.373,
+          "end": 13.573
+        }
+      ]
+    },
+    {
+      "start": 14.593,
+      "end": 17.693,
+      "text": "Un modello generativo fatica a infilarli nelle sue due tabelle.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 14.593,
+          "end": 14.653
+        },
+        {
+          "text": "modello",
+          "start": 14.693,
+          "end": 14.953
+        },
+        {
+          "text": "generativo",
+          "start": 15.013,
+          "end": 15.473
+        },
+        {
+          "text": "fatica",
+          "start": 15.653,
+          "end": 16.053
+        },
+        {
+          "text": "a",
+          "start": 16.073,
+          "end": 16.113
+        },
+        {
+          "text": "infilarli",
+          "start": 16.113,
+          "end": 16.613
+        },
+        {
+          "text": "nelle",
+          "start": 16.673,
+          "end": 16.853
+        },
+        {
+          "text": "sue",
+          "start": 16.913,
+          "end": 17.073
+        },
+        {
+          "text": "due",
+          "start": 17.113,
+          "end": 17.253
+        },
+        {
+          "text": "tabelle.",
+          "start": 17.273,
+          "end": 17.693
+        }
+      ]
+    },
+    {
+      "start": 18.773,
+      "end": 21.334,
+      "text": "Il conditional random field cambia approccio:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 18.773,
+          "end": 18.873
+        },
+        {
+          "text": "conditional",
+          "start": 18.953,
+          "end": 19.553
+        },
+        {
+          "text": "random",
+          "start": 19.613,
+          "end": 19.874
+        },
+        {
+          "text": "field",
+          "start": 19.954,
+          "end": 20.274
+        },
+        {
+          "text": "cambia",
+          "start": 20.494,
+          "end": 20.814
+        },
+        {
+          "text": "approccio:",
+          "start": 20.874,
+          "end": 21.334
+        }
+      ]
+    },
+    {
+      "start": 21.954,
+      "end": 25.274,
+      "text": "è discriminativo, mentre l'HMM era generativo.",
+      "words": [
+        {
+          "text": "è",
+          "start": 21.954,
+          "end": 21.994
+        },
+        {
+          "text": "discriminativo,",
+          "start": 22.174,
+          "end": 22.974
+        },
+        {
+          "text": "mentre",
+          "start": 23.514,
+          "end": 23.774
+        },
+        {
+          "text": "l'HMM",
+          "start": 23.834,
+          "end": 24.354
+        },
+        {
+          "text": "era",
+          "start": 24.534,
+          "end": 24.674
+        },
+        {
+          "text": "generativo.",
+          "start": 24.754,
+          "end": 25.274
+        }
+      ]
+    },
+    {
+      "start": 25.894,
+      "end": 27.754,
+      "text": "Non genera le parole, le guarda.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 25.894,
+          "end": 26.034
+        },
+        {
+          "text": "genera",
+          "start": 26.094,
+          "end": 26.414
+        },
+        {
+          "text": "le",
+          "start": 26.474,
+          "end": 26.534
+        },
+        {
+          "text": "parole,",
+          "start": 26.554,
+          "end": 26.874
+        },
+        {
+          "text": "le",
+          "start": 27.254,
+          "end": 27.334
+        },
+        {
+          "text": "guarda.",
+          "start": 27.394,
+          "end": 27.754
+        }
+      ]
+    },
+    {
+      "start": 28.474,
+      "end": 30.694,
+      "text": "Dà un punteggio a tutta la sequenza di etichette,",
+      "words": [
+        {
+          "text": "Dà",
+          "start": 28.474,
+          "end": 28.534
+        },
+        {
+          "text": "un",
+          "start": 28.614,
+          "end": 28.674
+        },
+        {
+          "text": "punteggio",
+          "start": 28.694,
+          "end": 29.094
+        },
+        {
+          "text": "a",
+          "start": 29.154,
+          "end": 29.194
+        },
+        {
+          "text": "tutta",
+          "start": 29.294,
+          "end": 29.574
+        },
+        {
+          "text": "la",
+          "start": 29.634,
+          "end": 29.694
+        },
+        {
+          "text": "sequenza",
+          "start": 29.754,
+          "end": 30.114
+        },
+        {
+          "text": "di",
+          "start": 30.154,
+          "end": 30.214
+        },
+        {
+          "text": "etichette,",
+          "start": 30.234,
+          "end": 30.694
+        }
+      ]
+    },
+    {
+      "start": 31.334,
+      "end": 33.995,
+      "text": "somma pesata di feature, poi esponenziale,",
+      "words": [
+        {
+          "text": "somma",
+          "start": 31.334,
+          "end": 31.594
+        },
+        {
+          "text": "pesata",
+          "start": 31.654,
+          "end": 31.974
+        },
+        {
+          "text": "di",
+          "start": 32.014,
+          "end": 32.074
+        },
+        {
+          "text": "feature,",
+          "start": 32.134,
+          "end": 32.515
+        },
+        {
+          "text": "poi",
+          "start": 33.035,
+          "end": 33.215
+        },
+        {
+          "text": "esponenziale,",
+          "start": 33.275,
+          "end": 33.995
+        }
+      ]
+    },
+    {
+      "start": 34.575,
+      "end": 37.695,
+      "text": "poi divide per la somma su tutte le sequenze possibili.",
+      "words": [
+        {
+          "text": "poi",
+          "start": 34.575,
+          "end": 34.735
+        },
+        {
+          "text": "divide",
+          "start": 34.855,
+          "end": 35.135
+        },
+        {
+          "text": "per",
+          "start": 35.195,
+          "end": 35.335
+        },
+        {
+          "text": "la",
+          "start": 35.395,
+          "end": 35.475
+        },
+        {
+          "text": "somma",
+          "start": 35.555,
+          "end": 35.895
+        },
+        {
+          "text": "su",
+          "start": 36.095,
+          "end": 36.175
+        },
+        {
+          "text": "tutte",
+          "start": 36.335,
+          "end": 36.655
+        },
+        {
+          "text": "le",
+          "start": 36.715,
+          "end": 36.775
+        },
+        {
+          "text": "sequenze",
+          "start": 36.835,
+          "end": 37.175
+        },
+        {
+          "text": "possibili.",
+          "start": 37.215,
+          "end": 37.695
+        }
+      ]
+    },
+    {
+      "start": 38.935,
+      "end": 39.795,
+      "text": "Ti ricorda qualcosa?",
+      "words": [
+        {
+          "text": "Ti",
+          "start": 38.935,
+          "end": 39.015
+        },
+        {
+          "text": "ricorda",
+          "start": 39.055,
+          "end": 39.335
+        },
+        {
+          "text": "qualcosa?",
+          "start": 39.375,
+          "end": 39.795
+        }
+      ]
+    },
+    {
+      "start": 40.695,
+      "end": 43.535,
+      "text": "È una regressione logistica multinomiale gigante,",
+      "words": [
+        {
+          "text": "È",
+          "start": 40.695,
+          "end": 40.735
+        },
+        {
+          "text": "una",
+          "start": 40.795,
+          "end": 40.935
+        },
+        {
+          "text": "regressione",
+          "start": 41.015,
+          "end": 41.595
+        },
+        {
+          "text": "logistica",
+          "start": 41.655,
+          "end": 42.155
+        },
+        {
+          "text": "multinomiale",
+          "start": 42.215,
+          "end": 42.875
+        },
+        {
+          "text": "gigante,",
+          "start": 42.975,
+          "end": 43.535
+        }
+      ]
+    },
+    {
+      "start": 44.095,
+      "end": 46.676,
+      "text": "in cui ogni classe è un'intera sequenza.",
+      "words": [
+        {
+          "text": "in",
+          "start": 44.095,
+          "end": 44.155
+        },
+        {
+          "text": "cui",
+          "start": 44.175,
+          "end": 44.315
+        },
+        {
+          "text": "ogni",
+          "start": 44.515,
+          "end": 44.755
+        },
+        {
+          "text": "classe",
+          "start": 44.835,
+          "end": 45.296
+        },
+        {
+          "text": "è",
+          "start": 45.496,
+          "end": 45.536
+        },
+        {
+          "text": "un'intera",
+          "start": 45.616,
+          "end": 46.136
+        },
+        {
+          "text": "sequenza.",
+          "start": 46.196,
+          "end": 46.676
+        }
+      ]
+    },
+    {
+      "start": 47.656,
+      "end": 51.596,
+      "text": "Ogni feature può guardare tutta la frase, ma solo due etichette vicine.",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 47.656,
+          "end": 47.816
+        },
+        {
+          "text": "feature",
+          "start": 47.896,
+          "end": 48.276
+        },
+        {
+          "text": "può",
+          "start": 48.376,
+          "end": 48.456
+        },
+        {
+          "text": "guardare",
+          "start": 48.516,
+          "end": 48.876
+        },
+        {
+          "text": "tutta",
+          "start": 48.976,
+          "end": 49.216
+        },
+        {
+          "text": "la",
+          "start": 49.256,
+          "end": 49.316
+        },
+        {
+          "text": "frase,",
+          "start": 49.336,
+          "end": 49.616
+        },
+        {
+          "text": "ma",
+          "start": 50.056,
+          "end": 50.136
+        },
+        {
+          "text": "solo",
+          "start": 50.316,
+          "end": 50.556
+        },
+        {
+          "text": "due",
+          "start": 50.696,
+          "end": 50.836
+        },
+        {
+          "text": "etichette",
+          "start": 50.876,
+          "end": 51.236
+        },
+        {
+          "text": "vicine.",
+          "start": 51.276,
+          "end": 51.596
+        }
+      ]
+    },
+    {
+      "start": 52.716,
+      "end": 56.616,
+      "text": "Tu scrivi dei modelli, i template, e le feature si generano da sole,",
+      "words": [
+        {
+          "text": "Tu",
+          "start": 52.716,
+          "end": 52.796
+        },
+        {
+          "text": "scrivi",
+          "start": 52.856,
+          "end": 53.116
+        },
+        {
+          "text": "dei",
+          "start": 53.176,
+          "end": 53.296
+        },
+        {
+          "text": "modelli,",
+          "start": 53.336,
+          "end": 53.716
+        },
+        {
+          "text": "i",
+          "start": 54.036,
+          "end": 54.076
+        },
+        {
+          "text": "template,",
+          "start": 54.096,
+          "end": 54.616
+        },
+        {
+          "text": "e",
+          "start": 55.116,
+          "end": 55.156
+        },
+        {
+          "text": "le",
+          "start": 55.196,
+          "end": 55.276
+        },
+        {
+          "text": "feature",
+          "start": 55.316,
+          "end": 55.616
+        },
+        {
+          "text": "si",
+          "start": 55.656,
+          "end": 55.736
+        },
+        {
+          "text": "generano",
+          "start": 55.796,
+          "end": 56.216
+        },
+        {
+          "text": "da",
+          "start": 56.256,
+          "end": 56.316
+        },
+        {
+          "text": "sole,",
+          "start": 56.376,
+          "end": 56.616
+        }
+      ]
+    },
+    {
+      "start": 56.976,
+      "end": 57.517,
+      "text": "a migliaia.",
+      "words": [
+        {
+          "text": "a",
+          "start": 56.976,
+          "end": 57.016
+        },
+        {
+          "text": "migliaia.",
+          "start": 57.056,
+          "end": 57.517
+        }
+      ]
+    },
+    {
+      "start": 58.277,
+      "end": 62.917,
+      "text": "Anche la forma della parola: una sigla con cifre e maiuscole si riconosce pur senza",
+      "words": [
+        {
+          "text": "Anche",
+          "start": 58.277,
+          "end": 58.497
+        },
+        {
+          "text": "la",
+          "start": 58.577,
+          "end": 58.637
+        },
+        {
+          "text": "forma",
+          "start": 58.697,
+          "end": 58.917
+        },
+        {
+          "text": "della",
+          "start": 58.957,
+          "end": 59.117
+        },
+        {
+          "text": "parola:",
+          "start": 59.157,
+          "end": 59.457
+        },
+        {
+          "text": "una",
+          "start": 59.977,
+          "end": 60.097
+        },
+        {
+          "text": "sigla",
+          "start": 60.177,
+          "end": 60.477
+        },
+        {
+          "text": "con",
+          "start": 60.557,
+          "end": 60.717
+        },
+        {
+          "text": "cifre",
+          "start": 60.797,
+          "end": 61.057
+        },
+        {
+          "text": "e",
+          "start": 61.077,
+          "end": 61.117
+        },
+        {
+          "text": "maiuscole",
+          "start": 61.157,
+          "end": 61.637
+        },
+        {
+          "text": "si",
+          "start": 61.837,
+          "end": 61.897
+        },
+        {
+          "text": "riconosce",
+          "start": 61.937,
+          "end": 62.377
+        },
+        {
+          "text": "pur",
+          "start": 62.477,
+          "end": 62.617
+        },
+        {
+          "text": "senza",
+          "start": 62.697,
+          "end": 62.917
+        }
+      ]
+    },
+    {
+      "start": 62.957,
+      "end": 63.657,
+      "text": "averla mai vista.",
+      "words": [
+        {
+          "text": "averla",
+          "start": 62.957,
+          "end": 63.197
+        },
+        {
+          "text": "mai",
+          "start": 63.237,
+          "end": 63.357
+        },
+        {
+          "text": "vista.",
+          "start": 63.397,
+          "end": 63.657
+        }
+      ]
+    }
+  ]
+}

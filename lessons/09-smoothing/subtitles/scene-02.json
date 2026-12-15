@@ -1,0 +1,944 @@
+{
+  "duration": 63.779,
+  "segments": [
+    {
+      "start": 1.209,
+      "end": 2.249,
+      "text": "Il metodo più semplice:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 1.209,
+          "end": 1.289
+        },
+        {
+          "text": "metodo",
+          "start": 1.349,
+          "end": 1.629
+        },
+        {
+          "text": "più",
+          "start": 1.669,
+          "end": 1.749
+        },
+        {
+          "text": "semplice:",
+          "start": 1.829,
+          "end": 2.249
+        }
+      ]
+    },
+    {
+      "start": 2.889,
+      "end": 5.169,
+      "text": "fai finta di aver visto tutto una volta in più.",
+      "words": [
+        {
+          "text": "fai",
+          "start": 2.889,
+          "end": 3.009
+        },
+        {
+          "text": "finta",
+          "start": 3.069,
+          "end": 3.369
+        },
+        {
+          "text": "di",
+          "start": 3.389,
+          "end": 3.449
+        },
+        {
+          "text": "aver",
+          "start": 3.469,
+          "end": 3.629
+        },
+        {
+          "text": "visto",
+          "start": 3.669,
+          "end": 3.909
+        },
+        {
+          "text": "tutto",
+          "start": 4.049,
+          "end": 4.389
+        },
+        {
+          "text": "una",
+          "start": 4.529,
+          "end": 4.669
+        },
+        {
+          "text": "volta",
+          "start": 4.729,
+          "end": 4.949
+        },
+        {
+          "text": "in",
+          "start": 4.989,
+          "end": 5.029
+        },
+        {
+          "text": "più.",
+          "start": 5.049,
+          "end": 5.169
+        }
+      ]
+    },
+    {
+      "start": 5.869,
+      "end": 7.73,
+      "text": "Aggiungi uno a ogni conteggio.",
+      "words": [
+        {
+          "text": "Aggiungi",
+          "start": 5.869,
+          "end": 6.269
+        },
+        {
+          "text": "uno",
+          "start": 6.489,
+          "end": 6.669
+        },
+        {
+          "text": "a",
+          "start": 6.99,
+          "end": 7.03
+        },
+        {
+          "text": "ogni",
+          "start": 7.09,
+          "end": 7.23
+        },
+        {
+          "text": "conteggio.",
+          "start": 7.27,
+          "end": 7.73
+        }
+      ]
+    },
+    {
+      "start": 8.49,
+      "end": 9.69,
+      "text": "Con i bigrammi è uguale:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 8.49,
+          "end": 8.61
+        },
+        {
+          "text": "i",
+          "start": 8.65,
+          "end": 8.69
+        },
+        {
+          "text": "bigrammi",
+          "start": 8.71,
+          "end": 9.11
+        },
+        {
+          "text": "è",
+          "start": 9.23,
+          "end": 9.27
+        },
+        {
+          "text": "uguale:",
+          "start": 9.33,
+          "end": 9.69
+        }
+      ]
+    },
+    {
+      "start": 10.27,
+      "end": 12.61,
+      "text": "più uno sopra, più V sotto.",
+      "words": [
+        {
+          "text": "più",
+          "start": 10.27,
+          "end": 10.41
+        },
+        {
+          "text": "uno",
+          "start": 10.53,
+          "end": 10.71
+        },
+        {
+          "text": "sopra,",
+          "start": 10.87,
+          "end": 11.17
+        },
+        {
+          "text": "più",
+          "start": 11.63,
+          "end": 11.75
+        },
+        {
+          "text": "V",
+          "start": 11.89,
+          "end": 11.93
+        },
+        {
+          "text": "sotto.",
+          "start": 12.31,
+          "end": 12.61
+        }
+      ]
+    },
+    {
+      "start": 13.391,
+      "end": 15.411,
+      "text": "Quel V è il pezzo che tutti dimenticano.",
+      "words": [
+        {
+          "text": "Quel",
+          "start": 13.391,
+          "end": 13.571
+        },
+        {
+          "text": "V",
+          "start": 13.651,
+          "end": 13.691
+        },
+        {
+          "text": "è",
+          "start": 13.911,
+          "end": 13.951
+        },
+        {
+          "text": "il",
+          "start": 14.011,
+          "end": 14.071
+        },
+        {
+          "text": "pezzo",
+          "start": 14.131,
+          "end": 14.371
+        },
+        {
+          "text": "che",
+          "start": 14.411,
+          "end": 14.491
+        },
+        {
+          "text": "tutti",
+          "start": 14.571,
+          "end": 14.791
+        },
+        {
+          "text": "dimenticano.",
+          "start": 14.831,
+          "end": 15.411
+        }
+      ]
+    },
+    {
+      "start": 16.011,
+      "end": 19.092,
+      "text": "Hai aggiunto uno a ciascuna delle V parole possibili,",
+      "words": [
+        {
+          "text": "Hai",
+          "start": 16.011,
+          "end": 16.111
+        },
+        {
+          "text": "aggiunto",
+          "start": 16.151,
+          "end": 16.511
+        },
+        {
+          "text": "uno",
+          "start": 16.751,
+          "end": 16.991
+        },
+        {
+          "text": "a",
+          "start": 17.191,
+          "end": 17.231
+        },
+        {
+          "text": "ciascuna",
+          "start": 17.291,
+          "end": 17.651
+        },
+        {
+          "text": "delle",
+          "start": 17.691,
+          "end": 17.911
+        },
+        {
+          "text": "V",
+          "start": 18.031,
+          "end": 18.071
+        },
+        {
+          "text": "parole",
+          "start": 18.231,
+          "end": 18.531
+        },
+        {
+          "text": "possibili,",
+          "start": 18.571,
+          "end": 19.092
+        }
+      ]
+    },
+    {
+      "start": 19.412,
+      "end": 21.192,
+      "text": "quindi hai V osservazioni in più.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 19.412,
+          "end": 19.732
+        },
+        {
+          "text": "hai",
+          "start": 19.992,
+          "end": 20.152
+        },
+        {
+          "text": "V",
+          "start": 20.272,
+          "end": 20.312
+        },
+        {
+          "text": "osservazioni",
+          "start": 20.472,
+          "end": 20.992
+        },
+        {
+          "text": "in",
+          "start": 21.032,
+          "end": 21.072
+        },
+        {
+          "text": "più.",
+          "start": 21.092,
+          "end": 21.192
+        }
+      ]
+    },
+    {
+      "start": 21.992,
+      "end": 25.053,
+      "text": "Se non lo metti, la somma supera uno, e non hai più una distribuzione.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 21.992,
+          "end": 22.072
+        },
+        {
+          "text": "non",
+          "start": 22.112,
+          "end": 22.192
+        },
+        {
+          "text": "lo",
+          "start": 22.212,
+          "end": 22.272
+        },
+        {
+          "text": "metti,",
+          "start": 22.312,
+          "end": 22.532
+        },
+        {
+          "text": "la",
+          "start": 22.612,
+          "end": 22.652
+        },
+        {
+          "text": "somma",
+          "start": 22.712,
+          "end": 22.932
+        },
+        {
+          "text": "supera",
+          "start": 22.992,
+          "end": 23.252
+        },
+        {
+          "text": "uno,",
+          "start": 23.332,
+          "end": 23.492
+        },
+        {
+          "text": "e",
+          "start": 23.852,
+          "end": 23.892
+        },
+        {
+          "text": "non",
+          "start": 23.932,
+          "end": 24.032
+        },
+        {
+          "text": "hai",
+          "start": 24.052,
+          "end": 24.132
+        },
+        {
+          "text": "più",
+          "start": 24.172,
+          "end": 24.252
+        },
+        {
+          "text": "una",
+          "start": 24.272,
+          "end": 24.372
+        },
+        {
+          "text": "distribuzione.",
+          "start": 24.412,
+          "end": 25.053
+        }
+      ]
+    },
+    {
+      "start": 25.993,
+      "end": 28.653,
+      "text": "Torniamo a Sam, con undici continuazioni possibili.",
+      "words": [
+        {
+          "text": "Torniamo",
+          "start": 25.993,
+          "end": 26.333
+        },
+        {
+          "text": "a",
+          "start": 26.373,
+          "end": 26.413
+        },
+        {
+          "text": "Sam,",
+          "start": 26.473,
+          "end": 26.673
+        },
+        {
+          "text": "con",
+          "start": 26.913,
+          "end": 27.053
+        },
+        {
+          "text": "undici",
+          "start": 27.233,
+          "end": 27.573
+        },
+        {
+          "text": "continuazioni",
+          "start": 27.613,
+          "end": 28.153
+        },
+        {
+          "text": "possibili.",
+          "start": 28.193,
+          "end": 28.653
+        }
+      ]
+    },
+    {
+      "start": 29.573,
+      "end": 32.394,
+      "text": "P di Sam dopo am era un mezzo.",
+      "words": [
+        {
+          "text": "P",
+          "start": 29.573,
+          "end": 29.613
+        },
+        {
+          "text": "di",
+          "start": 29.953,
+          "end": 30.013
+        },
+        {
+          "text": "Sam",
+          "start": 30.133,
+          "end": 30.353
+        },
+        {
+          "text": "dopo",
+          "start": 30.513,
+          "end": 30.714
+        },
+        {
+          "text": "am",
+          "start": 30.914,
+          "end": 31.074
+        },
+        {
+          "text": "era",
+          "start": 31.474,
+          "end": 31.634
+        },
+        {
+          "text": "un",
+          "start": 31.954,
+          "end": 32.034
+        },
+        {
+          "text": "mezzo.",
+          "start": 32.094,
+          "end": 32.394
+        }
+      ]
+    },
+    {
+      "start": 33.014,
+      "end": 35.874,
+      "text": "Adesso è uno più uno, diviso due più undici:",
+      "words": [
+        {
+          "text": "Adesso",
+          "start": 33.014,
+          "end": 33.314
+        },
+        {
+          "text": "è",
+          "start": 33.394,
+          "end": 33.434
+        },
+        {
+          "text": "uno",
+          "start": 33.654,
+          "end": 33.794
+        },
+        {
+          "text": "più",
+          "start": 33.854,
+          "end": 33.974
+        },
+        {
+          "text": "uno,",
+          "start": 34.074,
+          "end": 34.234
+        },
+        {
+          "text": "diviso",
+          "start": 34.474,
+          "end": 34.794
+        },
+        {
+          "text": "due",
+          "start": 34.934,
+          "end": 35.134
+        },
+        {
+          "text": "più",
+          "start": 35.374,
+          "end": 35.474
+        },
+        {
+          "text": "undici:",
+          "start": 35.554,
+          "end": 35.874
+        }
+      ]
+    },
+    {
+      "start": 36.454,
+      "end": 38.575,
+      "text": "due tredicesimi, quindici per cento.",
+      "words": [
+        {
+          "text": "due",
+          "start": 36.454,
+          "end": 36.635
+        },
+        {
+          "text": "tredicesimi,",
+          "start": 36.695,
+          "end": 37.335
+        },
+        {
+          "text": "quindici",
+          "start": 37.655,
+          "end": 38.075
+        },
+        {
+          "text": "per",
+          "start": 38.135,
+          "end": 38.235
+        },
+        {
+          "text": "cento.",
+          "start": 38.275,
+          "end": 38.575
+        }
+      ]
+    },
+    {
+      "start": 39.695,
+      "end": 42.375,
+      "text": "P di like dopo I era zero.",
+      "words": [
+        {
+          "text": "P",
+          "start": 39.695,
+          "end": 39.735
+        },
+        {
+          "text": "di",
+          "start": 39.975,
+          "end": 40.035
+        },
+        {
+          "text": "like",
+          "start": 40.295,
+          "end": 40.655
+        },
+        {
+          "text": "dopo",
+          "start": 40.775,
+          "end": 40.955
+        },
+        {
+          "text": "I",
+          "start": 41.355,
+          "end": 41.395
+        },
+        {
+          "text": "era",
+          "start": 41.775,
+          "end": 41.915
+        },
+        {
+          "text": "zero.",
+          "start": 42.115,
+          "end": 42.375
+        }
+      ]
+    },
+    {
+      "start": 42.996,
+      "end": 44.336,
+      "text": "Adesso è un quattordicesimo.",
+      "words": [
+        {
+          "text": "Adesso",
+          "start": 42.996,
+          "end": 43.256
+        },
+        {
+          "text": "è",
+          "start": 43.316,
+          "end": 43.356
+        },
+        {
+          "text": "un",
+          "start": 43.376,
+          "end": 43.456
+        },
+        {
+          "text": "quattordicesimo.",
+          "start": 43.476,
+          "end": 44.336
+        }
+      ]
+    },
+    {
+      "start": 45.156,
+      "end": 48.617,
+      "text": "La frase I like green eggs and ham, che prima era impossibile,",
+      "words": [
+        {
+          "text": "La",
+          "start": 45.156,
+          "end": 45.216
+        },
+        {
+          "text": "frase",
+          "start": 45.256,
+          "end": 45.516
+        },
+        {
+          "text": "I",
+          "start": 45.856,
+          "end": 45.896
+        },
+        {
+          "text": "like",
+          "start": 45.936,
+          "end": 46.216
+        },
+        {
+          "text": "green",
+          "start": 46.256,
+          "end": 46.456
+        },
+        {
+          "text": "eggs",
+          "start": 46.496,
+          "end": 46.656
+        },
+        {
+          "text": "and",
+          "start": 46.716,
+          "end": 46.816
+        },
+        {
+          "text": "ham,",
+          "start": 46.836,
+          "end": 46.996
+        },
+        {
+          "text": "che",
+          "start": 47.296,
+          "end": 47.376
+        },
+        {
+          "text": "prima",
+          "start": 47.416,
+          "end": 47.596
+        },
+        {
+          "text": "era",
+          "start": 47.656,
+          "end": 47.756
+        },
+        {
+          "text": "impossibile,",
+          "start": 47.876,
+          "end": 48.617
+        }
+      ]
+    },
+    {
+      "start": 48.857,
+      "end": 50.017,
+      "text": "ha finalmente una probabilità.",
+      "words": [
+        {
+          "text": "ha",
+          "start": 48.857,
+          "end": 48.897
+        },
+        {
+          "text": "finalmente",
+          "start": 48.957,
+          "end": 49.397
+        },
+        {
+          "text": "una",
+          "start": 49.417,
+          "end": 49.517
+        },
+        {
+          "text": "probabilità.",
+          "start": 49.537,
+          "end": 50.017
+        }
+      ]
+    },
+    {
+      "start": 50.777,
+      "end": 51.497,
+      "text": "Missione compiuta?",
+      "words": [
+        {
+          "text": "Missione",
+          "start": 50.777,
+          "end": 51.077
+        },
+        {
+          "text": "compiuta?",
+          "start": 51.117,
+          "end": 51.497
+        }
+      ]
+    },
+    {
+      "start": 52.677,
+      "end": 53.137,
+      "text": "Non proprio.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 52.677,
+          "end": 52.797
+        },
+        {
+          "text": "proprio.",
+          "start": 52.837,
+          "end": 53.137
+        }
+      ]
+    },
+    {
+      "start": 53.977,
+      "end": 56.778,
+      "text": "Sam è crollato dal cinquanta al quindici per cento.",
+      "words": [
+        {
+          "text": "Sam",
+          "start": 53.977,
+          "end": 54.157
+        },
+        {
+          "text": "è",
+          "start": 54.237,
+          "end": 54.277
+        },
+        {
+          "text": "crollato",
+          "start": 54.337,
+          "end": 54.738
+        },
+        {
+          "text": "dal",
+          "start": 54.778,
+          "end": 54.918
+        },
+        {
+          "text": "cinquanta",
+          "start": 55.018,
+          "end": 55.718
+        },
+        {
+          "text": "al",
+          "start": 55.738,
+          "end": 55.838
+        },
+        {
+          "text": "quindici",
+          "start": 55.898,
+          "end": 56.218
+        },
+        {
+          "text": "per",
+          "start": 56.278,
+          "end": 56.378
+        },
+        {
+          "text": "cento.",
+          "start": 56.458,
+          "end": 56.778
+        }
+      ]
+    },
+    {
+      "start": 57.298,
+      "end": 59.718,
+      "text": "Gli abbiamo portato via più di due terzi della probabilità,",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 57.298,
+          "end": 57.378
+        },
+        {
+          "text": "abbiamo",
+          "start": 57.398,
+          "end": 57.598
+        },
+        {
+          "text": "portato",
+          "start": 57.658,
+          "end": 57.938
+        },
+        {
+          "text": "via",
+          "start": 57.978,
+          "end": 58.098
+        },
+        {
+          "text": "più",
+          "start": 58.158,
+          "end": 58.258
+        },
+        {
+          "text": "di",
+          "start": 58.298,
+          "end": 58.358
+        },
+        {
+          "text": "due",
+          "start": 58.398,
+          "end": 58.538
+        },
+        {
+          "text": "terzi",
+          "start": 58.578,
+          "end": 58.938
+        },
+        {
+          "text": "della",
+          "start": 58.998,
+          "end": 59.158
+        },
+        {
+          "text": "probabilità,",
+          "start": 59.198,
+          "end": 59.718
+        }
+      ]
+    },
+    {
+      "start": 59.898,
+      "end": 63.279,
+      "text": "per darla a parole che dopo am, probabilmente, non compariranno mai.",
+      "words": [
+        {
+          "text": "per",
+          "start": 59.898,
+          "end": 60.038
+        },
+        {
+          "text": "darla",
+          "start": 60.078,
+          "end": 60.338
+        },
+        {
+          "text": "a",
+          "start": 60.358,
+          "end": 60.398
+        },
+        {
+          "text": "parole",
+          "start": 60.419,
+          "end": 60.699
+        },
+        {
+          "text": "che",
+          "start": 60.739,
+          "end": 60.819
+        },
+        {
+          "text": "dopo",
+          "start": 60.899,
+          "end": 61.099
+        },
+        {
+          "text": "am,",
+          "start": 61.179,
+          "end": 61.279
+        },
+        {
+          "text": "probabilmente,",
+          "start": 61.799,
+          "end": 62.319
+        },
+        {
+          "text": "non",
+          "start": 62.379,
+          "end": 62.479
+        },
+        {
+          "text": "compariranno",
+          "start": 62.519,
+          "end": 63.059
+        },
+        {
+          "text": "mai.",
+          "start": 63.099,
+          "end": 63.279
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,839 @@
+{
+  "duration": 53.047,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 2.04,
+      "text": "Come entra un testo in una rete?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 0.02,
+          "end": 0.18
+        },
+        {
+          "text": "entra",
+          "start": 0.3,
+          "end": 0.6
+        },
+        {
+          "text": "un",
+          "start": 0.68,
+          "end": 0.78
+        },
+        {
+          "text": "testo",
+          "start": 0.88,
+          "end": 1.3
+        },
+        {
+          "text": "in",
+          "start": 1.46,
+          "end": 1.54
+        },
+        {
+          "text": "una",
+          "start": 1.6,
+          "end": 1.72
+        },
+        {
+          "text": "rete?",
+          "start": 1.78,
+          "end": 2.04
+        }
+      ]
+    },
+    {
+      "start": 2.92,
+      "end": 5.621,
+      "text": "Ogni token ha una riga nella matrice degli embedding,",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 2.92,
+          "end": 3.08
+        },
+        {
+          "text": "token",
+          "start": 3.14,
+          "end": 3.42
+        },
+        {
+          "text": "ha",
+          "start": 3.52,
+          "end": 3.58
+        },
+        {
+          "text": "una",
+          "start": 3.66,
+          "end": 3.761
+        },
+        {
+          "text": "riga",
+          "start": 3.821,
+          "end": 4.081
+        },
+        {
+          "text": "nella",
+          "start": 4.321,
+          "end": 4.501
+        },
+        {
+          "text": "matrice",
+          "start": 4.521,
+          "end": 4.861
+        },
+        {
+          "text": "degli",
+          "start": 4.901,
+          "end": 5.061
+        },
+        {
+          "text": "embedding,",
+          "start": 5.081,
+          "end": 5.621
+        }
+      ]
+    },
+    {
+      "start": 6.021,
+      "end": 6.881,
+      "text": "e tu la vai a prendere.",
+      "words": [
+        {
+          "text": "e",
+          "start": 6.021,
+          "end": 6.061
+        },
+        {
+          "text": "tu",
+          "start": 6.101,
+          "end": 6.161
+        },
+        {
+          "text": "la",
+          "start": 6.221,
+          "end": 6.281
+        },
+        {
+          "text": "vai",
+          "start": 6.301,
+          "end": 6.421
+        },
+        {
+          "text": "a",
+          "start": 6.461,
+          "end": 6.501
+        },
+        {
+          "text": "prendere.",
+          "start": 6.521,
+          "end": 6.881
+        }
+      ]
+    },
+    {
+      "start": 7.521,
+      "end": 11.282,
+      "text": "Sulla carta è una moltiplicazione, in pratica un accesso a una tabella.",
+      "words": [
+        {
+          "text": "Sulla",
+          "start": 7.521,
+          "end": 7.701
+        },
+        {
+          "text": "carta",
+          "start": 7.721,
+          "end": 8.021
+        },
+        {
+          "text": "è",
+          "start": 8.121,
+          "end": 8.161
+        },
+        {
+          "text": "una",
+          "start": 8.201,
+          "end": 8.301
+        },
+        {
+          "text": "moltiplicazione,",
+          "start": 8.341,
+          "end": 9.101
+        },
+        {
+          "text": "in",
+          "start": 9.361,
+          "end": 9.421
+        },
+        {
+          "text": "pratica",
+          "start": 9.461,
+          "end": 9.841
+        },
+        {
+          "text": "un",
+          "start": 9.981,
+          "end": 10.061
+        },
+        {
+          "text": "accesso",
+          "start": 10.101,
+          "end": 10.621
+        },
+        {
+          "text": "a",
+          "start": 10.661,
+          "end": 10.701
+        },
+        {
+          "text": "una",
+          "start": 10.741,
+          "end": 10.861
+        },
+        {
+          "text": "tabella.",
+          "start": 10.881,
+          "end": 11.282
+        }
+      ]
+    },
+    {
+      "start": 11.982,
+      "end": 14.162,
+      "text": "E questa tabella si impara insieme al resto.",
+      "words": [
+        {
+          "text": "E",
+          "start": 11.982,
+          "end": 12.022
+        },
+        {
+          "text": "questa",
+          "start": 12.062,
+          "end": 12.262
+        },
+        {
+          "text": "tabella",
+          "start": 12.302,
+          "end": 12.642
+        },
+        {
+          "text": "si",
+          "start": 12.702,
+          "end": 12.782
+        },
+        {
+          "text": "impara",
+          "start": 12.862,
+          "end": 13.322
+        },
+        {
+          "text": "insieme",
+          "start": 13.442,
+          "end": 13.762
+        },
+        {
+          "text": "al",
+          "start": 13.782,
+          "end": 13.842
+        },
+        {
+          "text": "resto.",
+          "start": 13.882,
+          "end": 14.162
+        }
+      ]
+    },
+    {
+      "start": 15.282,
+      "end": 18.562,
+      "text": "Ma le frasi hanno lunghezze diverse, e la rete vuole una dimensione fissa.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 15.282,
+          "end": 15.342
+        },
+        {
+          "text": "le",
+          "start": 15.462,
+          "end": 15.522
+        },
+        {
+          "text": "frasi",
+          "start": 15.542,
+          "end": 15.762
+        },
+        {
+          "text": "hanno",
+          "start": 15.802,
+          "end": 15.942
+        },
+        {
+          "text": "lunghezze",
+          "start": 15.982,
+          "end": 16.302
+        },
+        {
+          "text": "diverse,",
+          "start": 16.322,
+          "end": 16.722
+        },
+        {
+          "text": "e",
+          "start": 17.062,
+          "end": 17.102
+        },
+        {
+          "text": "la",
+          "start": 17.142,
+          "end": 17.202
+        },
+        {
+          "text": "rete",
+          "start": 17.242,
+          "end": 17.402
+        },
+        {
+          "text": "vuole",
+          "start": 17.442,
+          "end": 17.602
+        },
+        {
+          "text": "una",
+          "start": 17.642,
+          "end": 17.742
+        },
+        {
+          "text": "dimensione",
+          "start": 17.762,
+          "end": 18.202
+        },
+        {
+          "text": "fissa.",
+          "start": 18.242,
+          "end": 18.562
+        }
+      ]
+    },
+    {
+      "start": 19.483,
+      "end": 21.203,
+      "text": "Per classificare fai la media dei vettori:",
+      "words": [
+        {
+          "text": "Per",
+          "start": 19.483,
+          "end": 19.603
+        },
+        {
+          "text": "classificare",
+          "start": 19.623,
+          "end": 20.203
+        },
+        {
+          "text": "fai",
+          "start": 20.243,
+          "end": 20.363
+        },
+        {
+          "text": "la",
+          "start": 20.403,
+          "end": 20.443
+        },
+        {
+          "text": "media",
+          "start": 20.483,
+          "end": 20.703
+        },
+        {
+          "text": "dei",
+          "start": 20.723,
+          "end": 20.823
+        },
+        {
+          "text": "vettori:",
+          "start": 20.823,
+          "end": 21.203
+        }
+      ]
+    },
+    {
+      "start": 21.803,
+      "end": 23.103,
+      "text": "conta quali parole ci sono.",
+      "words": [
+        {
+          "text": "conta",
+          "start": 21.803,
+          "end": 22.043
+        },
+        {
+          "text": "quali",
+          "start": 22.143,
+          "end": 22.383
+        },
+        {
+          "text": "parole",
+          "start": 22.423,
+          "end": 22.703
+        },
+        {
+          "text": "ci",
+          "start": 22.743,
+          "end": 22.823
+        },
+        {
+          "text": "sono.",
+          "start": 22.863,
+          "end": 23.103
+        }
+      ]
+    },
+    {
+      "start": 23.703,
+      "end": 26.484,
+      "text": "Perdi l'ordine, ma è una base sorprendentemente forte.",
+      "words": [
+        {
+          "text": "Perdi",
+          "start": 23.703,
+          "end": 23.943
+        },
+        {
+          "text": "l'ordine,",
+          "start": 23.983,
+          "end": 24.423
+        },
+        {
+          "text": "ma",
+          "start": 24.583,
+          "end": 24.643
+        },
+        {
+          "text": "è",
+          "start": 24.783,
+          "end": 24.823
+        },
+        {
+          "text": "una",
+          "start": 24.883,
+          "end": 24.983
+        },
+        {
+          "text": "base",
+          "start": 25.023,
+          "end": 25.223
+        },
+        {
+          "text": "sorprendentemente",
+          "start": 25.283,
+          "end": 26.123
+        },
+        {
+          "text": "forte.",
+          "start": 26.163,
+          "end": 26.484
+        }
+      ]
+    },
+    {
+      "start": 27.364,
+      "end": 31.664,
+      "text": "Per predire la prossima parola l'ordine serve, quindi concateni le ultime N.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 27.364,
+          "end": 27.484
+        },
+        {
+          "text": "predire",
+          "start": 27.524,
+          "end": 27.824
+        },
+        {
+          "text": "la",
+          "start": 27.864,
+          "end": 27.924
+        },
+        {
+          "text": "prossima",
+          "start": 27.944,
+          "end": 28.284
+        },
+        {
+          "text": "parola",
+          "start": 28.324,
+          "end": 28.664
+        },
+        {
+          "text": "l'ordine",
+          "start": 28.744,
+          "end": 29.064
+        },
+        {
+          "text": "serve,",
+          "start": 29.124,
+          "end": 29.464
+        },
+        {
+          "text": "quindi",
+          "start": 30.004,
+          "end": 30.224
+        },
+        {
+          "text": "concateni",
+          "start": 30.484,
+          "end": 30.984
+        },
+        {
+          "text": "le",
+          "start": 31.044,
+          "end": 31.104
+        },
+        {
+          "text": "ultime",
+          "start": 31.144,
+          "end": 31.404
+        },
+        {
+          "text": "N.",
+          "start": 31.624,
+          "end": 31.664
+        }
+      ]
+    },
+    {
+      "start": 32.224,
+      "end": 34.545,
+      "text": "È il primo modello linguistico neurale, del duemilatré.",
+      "words": [
+        {
+          "text": "È",
+          "start": 32.224,
+          "end": 32.264
+        },
+        {
+          "text": "il",
+          "start": 32.324,
+          "end": 32.384
+        },
+        {
+          "text": "primo",
+          "start": 32.424,
+          "end": 32.624
+        },
+        {
+          "text": "modello",
+          "start": 32.664,
+          "end": 32.944
+        },
+        {
+          "text": "linguistico",
+          "start": 32.984,
+          "end": 33.424
+        },
+        {
+          "text": "neurale,",
+          "start": 33.464,
+          "end": 33.845
+        },
+        {
+          "text": "del",
+          "start": 33.985,
+          "end": 34.105
+        },
+        {
+          "text": "duemilatré.",
+          "start": 34.125,
+          "end": 34.545
+        }
+      ]
+    },
+    {
+      "start": 35.125,
+      "end": 37.005,
+      "text": "Ed ecco il vantaggio sugli n-grammi.",
+      "words": [
+        {
+          "text": "Ed",
+          "start": 35.125,
+          "end": 35.205
+        },
+        {
+          "text": "ecco",
+          "start": 35.245,
+          "end": 35.365
+        },
+        {
+          "text": "il",
+          "start": 35.405,
+          "end": 35.465
+        },
+        {
+          "text": "vantaggio",
+          "start": 35.485,
+          "end": 35.905
+        },
+        {
+          "text": "sugli",
+          "start": 35.965,
+          "end": 36.245
+        },
+        {
+          "text": "n-grammi.",
+          "start": 36.485,
+          "end": 37.005
+        }
+      ]
+    },
+    {
+      "start": 37.665,
+      "end": 39.565,
+      "text": "Nel training il gatto veniva sfamato,",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 37.665,
+          "end": 37.785
+        },
+        {
+          "text": "training",
+          "start": 37.825,
+          "end": 38.245
+        },
+        {
+          "text": "il",
+          "start": 38.425,
+          "end": 38.485
+        },
+        {
+          "text": "gatto",
+          "start": 38.545,
+          "end": 38.805
+        },
+        {
+          "text": "veniva",
+          "start": 38.825,
+          "end": 39.105
+        },
+        {
+          "text": "sfamato,",
+          "start": 39.145,
+          "end": 39.565
+        }
+      ]
+    },
+    {
+      "start": 40.145,
+      "end": 40.565,
+      "text": "il cane no.",
+      "words": [
+        {
+          "text": "il",
+          "start": 40.145,
+          "end": 40.225
+        },
+        {
+          "text": "cane",
+          "start": 40.265,
+          "end": 40.445
+        },
+        {
+          "text": "no.",
+          "start": 40.505,
+          "end": 40.565
+        }
+      ]
+    },
+    {
+      "start": 41.506,
+      "end": 45.646,
+      "text": "Ma cane e gatto stanno vicini, e quello che vale per uno si trasferisce all'altro.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 41.506,
+          "end": 41.566
+        },
+        {
+          "text": "cane",
+          "start": 41.666,
+          "end": 41.926
+        },
+        {
+          "text": "e",
+          "start": 42.066,
+          "end": 42.106
+        },
+        {
+          "text": "gatto",
+          "start": 42.146,
+          "end": 42.386
+        },
+        {
+          "text": "stanno",
+          "start": 42.446,
+          "end": 42.686
+        },
+        {
+          "text": "vicini,",
+          "start": 42.726,
+          "end": 43.066
+        },
+        {
+          "text": "e",
+          "start": 43.426,
+          "end": 43.466
+        },
+        {
+          "text": "quello",
+          "start": 43.486,
+          "end": 43.646
+        },
+        {
+          "text": "che",
+          "start": 43.666,
+          "end": 43.746
+        },
+        {
+          "text": "vale",
+          "start": 43.826,
+          "end": 44.026
+        },
+        {
+          "text": "per",
+          "start": 44.066,
+          "end": 44.186
+        },
+        {
+          "text": "uno",
+          "start": 44.246,
+          "end": 44.406
+        },
+        {
+          "text": "si",
+          "start": 44.626,
+          "end": 44.686
+        },
+        {
+          "text": "trasferisce",
+          "start": 44.746,
+          "end": 45.206
+        },
+        {
+          "text": "all'altro.",
+          "start": 45.246,
+          "end": 45.646
+        }
+      ]
+    },
+    {
+      "start": 46.286,
+      "end": 47.526,
+      "text": "Lo smoothing non poteva farlo.",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 46.286,
+          "end": 46.346
+        },
+        {
+          "text": "smoothing",
+          "start": 46.386,
+          "end": 46.746
+        },
+        {
+          "text": "non",
+          "start": 46.806,
+          "end": 46.906
+        },
+        {
+          "text": "poteva",
+          "start": 46.926,
+          "end": 47.186
+        },
+        {
+          "text": "farlo.",
+          "start": 47.226,
+          "end": 47.526
+        }
+      ]
+    },
+    {
+      "start": 48.326,
+      "end": 52.547,
+      "text": "Un dettaglio pratico: i riempitivi vanno mascherati, o sporcano la media in silenzio.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 48.326,
+          "end": 48.406
+        },
+        {
+          "text": "dettaglio",
+          "start": 48.446,
+          "end": 48.747
+        },
+        {
+          "text": "pratico:",
+          "start": 48.787,
+          "end": 49.167
+        },
+        {
+          "text": "i",
+          "start": 49.327,
+          "end": 49.367
+        },
+        {
+          "text": "riempitivi",
+          "start": 49.407,
+          "end": 49.907
+        },
+        {
+          "text": "vanno",
+          "start": 49.947,
+          "end": 50.187
+        },
+        {
+          "text": "mascherati,",
+          "start": 50.227,
+          "end": 50.767
+        },
+        {
+          "text": "o",
+          "start": 51.207,
+          "end": 51.247
+        },
+        {
+          "text": "sporcano",
+          "start": 51.287,
+          "end": 51.687
+        },
+        {
+          "text": "la",
+          "start": 51.747,
+          "end": 51.787
+        },
+        {
+          "text": "media",
+          "start": 51.827,
+          "end": 52.007
+        },
+        {
+          "text": "in",
+          "start": 52.047,
+          "end": 52.107
+        },
+        {
+          "text": "silenzio.",
+          "start": 52.127,
+          "end": 52.547
+        }
+      ]
+    }
+  ]
+}

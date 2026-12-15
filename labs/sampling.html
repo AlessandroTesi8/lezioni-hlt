@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Generare e scalare</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Generare e scalare</h1><p>Lezioni 15 e 17 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Temperatura, top-k e top-p</h2>
+<p class="lead">Scegli il contesto, poi taglia e deforma. In grigio i token esclusi.</p>
+<div class="btns" id="gd"><button data-d="0" class="on">Esempio delle slide</button><button data-d="1">Modello sicuro</button><button data-d="2">Modello incerto</button></div>
+<label class="ctl"><span class="n">temperatura τ</span><input type="range" id="gt" min="0.1" max="5" step="0.1" value="1"><output id="gto"></output></label>
+<label class="ctl"><span class="n">top-k</span><input type="range" id="gk" min="1" max="12" step="1" value="12"><output id="gko"></output></label>
+<label class="ctl"><span class="n">top-p</span><input type="range" id="gp" min="0.05" max="1" step="0.01" value="1"><output id="gpo"></output></label>
+<div class="row"><div class="col" id="gb"></div><div class="col"><div class="btns"><button id="g1">Estrai 1</button><button id="g200">Estrai 200</button></div><div class="calc" id="go"></div></div></div>
+</section>
+<section class="card">
+<h2>2 · Calcolatrice di un LLM</h2>
+<p class="lead">Parametri, memoria della KV cache, dati consigliati. Scegli un modello o muovi i cursori.</p>
+<div class="btns" id="lm"><button data-m="48,1600,50,1">GPT-2 XL</button><button data-m="96,12288,50,2">GPT-3</button><button data-m="12,768,50,1">piccolo</button></div>
+<label class="ctl"><span class="n">strati L</span><input type="range" id="lL" min="4" max="128" step="4" value="96"><output id="lLo"></output></label>
+<label class="ctl"><span class="n">larghezza d</span><input type="range" id="ld" min="256" max="16384" step="64" value="12288"><output id="ldo"></output></label>
+<label class="ctl"><span class="n">vocabolario (migliaia)</span><input type="range" id="lv" min="10" max="200" step="10" value="50"><output id="lvo"></output></label>
+<label class="ctl"><span class="n">contesto (migliaia)</span><input type="range" id="lc" min="1" max="128" step="1" value="2"><output id="lco"></output></label>
+<div class="calc" id="lo"></div><div id="lb"></div>
+</section>
+<section class="card">
+<h2>3 · Parametri o dati?</h2>
+<p class="lead">Budget di calcolo fisso, C = 6·N·D. La curva è il modello a due termini di Hoffmann et al., con costanti ricalibrate (non quelle del fit riportato nelle slide di L20): guarda la forma, non i decimali.</p>
+<label class="ctl"><span class="n">log₁₀ del budget C</span><input type="range" id="hc" min="20" max="26" step="0.25" value="23.75"><output id="hco"></output></label>
+<canvas id="hp" width="760" height="260"></canvas><div class="calc" id="ho"></div>
+</section>
+</main>
+<script>
+const D = [[["all", "the", "your", "that"], [1.2, 0.9, 0.1, -0.5]], [["Pisa", "Babele", "Londra", "controllo", "avorio", "guardia", "Hanoi", "lancio", "Eiffel", "acqua"], [6, 2.6, 2.1, 1.8, 1, 0.6, 0.4, 0.2, 0, -0.4]], [["un", "il", "che", "Marco", "una", "tua", "due", "come", "qualcuno", "la", "tre", "passare"], [1.4, 1.35, 1.2, 1.1, 1.05, 1, 0.9, 0.85, 0.8, 0.7, 0.5, 0.4]]];
+let di = 0, cnt = {}, tot = 0;
+const dist = () => { const [w, u] = D[di], p0 = softmax(u, val("gt")), k = val("gk"), pp = val("gp"); let c = 0; const keep = p0.map((p, i) => { const ok = i < k && c < pp - 1e-9; c += p; return ok; }); const s = p0.reduce((a, p, i) => a + (keep[i] ? p : 0), 0); return { w, p0, keep, p: p0.map((p, i) => (keep[i] ? p / s : 0)) }; };
+const gd = () => { const { w, p0, keep, p } = dist(); bars($("#gb"), w.map((x, i) => [x, keep[i] ? p[i] : p0[i], keep[i] ? "var(--blue)" : "var(--line)", keep[i] ? f2(p[i], 3) : "escluso"])); const n = keep.filter(Boolean).length; $("#go").innerHTML = `candidati rimasti: ${n} su ${w.length}\n${tot ? `estratti ${tot}:\n${w.filter((x) => cnt[x]).map((x) => `${x} ${cnt[x]} (${f2((100 * cnt[x]) / tot, 0)}%)`).join("\n")}` : "nessuna estrazione"}`; };
+const rs = () => { cnt = {}; tot = 0; gd(); };
+const ex = (n) => { const { w, p } = dist(); for (let i = 0; i < n; i++) { let r = Math.random(), j = 0; while (j < p.length - 1 && (r -= p[j]) >= 0) j++; cnt[w[j]] = (cnt[w[j]] || 0) + 1; tot++; } gd(); };
+$("#g1").onclick = () => ex(1); $("#g200").onclick = () => ex(200);
+$$("#gd button").forEach((b) => (b.onclick = () => { di = +b.dataset.d; $$("#gd button").forEach((x) => x.classList.toggle("on", x === b)); rs(); })); on("gt gk gp", rs);
+// 2
+const big = (x) => (x >= 1e12 ? f2(x / 1e12) + " T" : x >= 1e9 ? f2(x / 1e9) + " B" : f2(x / 1e6) + " M");
+$$("#lm button").forEach((b) => (b.onclick = () => { b.dataset.m.split(",").forEach((v, i) => ($(["#lL", "#ld", "#lv", "#lc"][i]).value = v)); ld_(); }));
+const ld_ = () => { const L = val("lL"), d = val("ld"), V = val("lv") * 1e3, c = val("lc") * 1024, at = 4 * L * d * d, ff = 8 * L * d * d, em = V * d, N = at + ff + em, kv = 2 * L * d * 2; $("#lo").innerHTML = `12·L·d² = ${big(at + ff)}   |V|·d = ${big(em)}\n<b>parametri ≈ ${big(N)}</b>   a 16 bit: ${f2((2 * N) / 1e9, 1)} GB\nKV cache: ${f2(kv / 1e6)} MB per token → <b>${f2((kv * c) / 1e9)} GB</b> per una sequenza di ${c} token\nregola dei 20 token per parametro: ${big(20 * N)} di token`; bars($("#lb"), [["attention", at / N], ["feedforward", ff / N, "var(--acc)"], ["embedding", em / N, "var(--green)"]]); };
+on("lL ld lv lc", ld_);
+// 3
+on("hc", () => { const C = 10 ** val("hc"), f = (x) => { const N = 10 ** x, d = C / 6 / N; return 1.82 + 482 / N ** 0.348 + 2085 / d ** 0.366; }; let b = 7; for (let x = 7; x <= 13; x += 0.01) if (f(x) < f(b)) b = x; const y0 = f(b) - 0.1; plot($("#hp"), [{ f, color: "#2a6fdb" }], [7, 13, y0, y0 + 1.5], { marks: [[b, f(b), "#c24f1c", "ottimo"]], xl: "log₁₀ N", yl: "loss prevista" }); const N = 10 ** b, d = C / 6 / N; $("#ho").innerHTML = `ottimo: N ≈ ${big(N)} parametri, D ≈ ${big(d)} token, rapporto ${f2(d / N, 0)}\na sinistra: modello troppo piccolo. A destra: modello che legge troppo poco.`; });
+</script>
+</body></html>

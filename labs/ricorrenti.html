@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive" /><meta name="viewport" content="width=device-width, initial-scale=1"><title>Reti ricorrenti</title>
+<script src="embed.js"></script><link rel="stylesheet" href="stile.css"><script src="util.js"></script></head>
+<body>
+<header><h1>Reti ricorrenti</h1><p>Lezione 24 · <a href="../ripasso.html#laboratori">← tutti i laboratori</a></p></header>
+<main>
+<section class="card">
+<h2>1 · Gradiente contro distanza</h2>
+<p class="lead">Quanto segnale torna indietro di k passi. Scala logaritmica: ogni tacca vale 10 volte.</p>
+<label class="ctl"><span class="n">peso ricorrente u</span><input type="range" id="gu" min="0.1" max="2" step="0.05" value="0.5"><output id="guo"></output></label>
+<label class="ctl"><span class="n">stato h (costante)</span><input type="range" id="gh" min="0" max="0.95" step="0.05" value="0"><output id="gho"></output></label>
+<label class="ctl"><span class="n">porta f della LSTM</span><input type="range" id="gf" min="0.5" max="1" step="0.01" value="0.98"><output id="gfo"></output></label>
+<canvas id="gc" width="560" height="240"></canvas>
+<div class="calc" id="go"></div>
+</section>
+<section class="card">
+<h2>2 · Una cella LSTM, porta per porta</h2>
+<p class="lead">Qui le porte le muovi tu. Nella rete vera le calcolano h e x.</p>
+<label class="ctl"><span class="n">contesto vecchio c</span><input type="range" id="lc" min="-4" max="4" step="0.1" value="2"><output id="lco"></output></label>
+<label class="ctl"><span class="n">forget f</span><input type="range" id="lf" min="0" max="1" step="0.05" value="0.9"><output id="lfo"></output></label>
+<label class="ctl"><span class="n">input i</span><input type="range" id="li" min="0" max="1" step="0.05" value="0.5"><output id="lio"></output></label>
+<label class="ctl"><span class="n">novità g</span><input type="range" id="lg" min="-1" max="1" step="0.05" value="0.8"><output id="lgo"></output></label>
+<label class="ctl"><span class="n">output o</span><input type="range" id="lo" min="0" max="1" step="0.05" value="0.5"><output id="loo"></output></label>
+<div class="calc" id="lr"></div>
+<canvas id="lp" width="560" height="200"></canvas>
+</section>
+<section class="card">
+<h2>3 · Il decoder guarda gli stati dell'encoder</h2>
+<p class="lead">Tre stati dell'encoder fissi. Muovi lo stato del decoder.</p>
+<label class="ctl"><span class="n">h del decoder, 1</span><input type="range" id="a1" min="-3" max="3" step="0.1" value="1"><output id="a1o"></output></label>
+<label class="ctl"><span class="n">h del decoder, 2</span><input type="range" id="a2" min="-3" max="3" step="0.1" value="0"><output id="a2o"></output></label>
+<div id="ab"></div>
+<div class="calc" id="ao"></div>
+</section>
+</main>
+<script>
+on("gu gh gf", () => {
+  const u = val("gu"), h = val("gh"), f = val("gf"), r = u * (1 - h * h), cl = (x) => Math.max(-12, Math.min(8, x)), P = (q) => Array.from({ length: 31 }, (_, k) => [k, cl(k * Math.log10(q))]);
+  plot($("#gc"), [{ pts: P(r), color: "#c24f1c" }, { pts: P(f), color: "#2a6fdb" }], [0, 30, -12, 8], { xl: "passi indietro k (arancio: RNN, blu: contesto LSTM)", yl: "log₁₀" });
+  const e = (x) => (x >= 0.001 && x < 1e5 ? f2(x, 3) : x.toExponential(1));
+  $("#go").innerHTML = `fattore RNN per passo: u·(1 − h²) = <b>${f2(r, 3)}</b>\ndopo 10 passi: RNN ${e(r ** 10)}   LSTM ${e(f ** 10)}\ndopo 20 passi: RNN ${e(r ** 20)}   LSTM ${e(f ** 20)}\ndopo 100 passi: RNN ${e(r ** 100)}   LSTM ${e(f ** 100)}`;
+});
+on("lc lf li lg lo", () => {
+  const c = val("lc"), f = val("lf"), i = val("li"), g = val("lg"), o = val("lo"), n = f * c + i * g, t = [[0, c]], s = [[0, o * Math.tanh(c)]]; let x = c;
+  for (let k = 1; k <= 20; k++) { x = f * x + i * g; t.push([k, x]); s.push([k, o * Math.tanh(x)]); }
+  $("#lr").innerHTML = `c nuovo = ${f2(f)}·${f2(c, 1)} + ${f2(i)}·${f2(g)} = <b>${f2(n)}</b>\nh = ${f2(o)}·tanh(${f2(n)}) = <b>${f2(o * Math.tanh(n))}</b>\nsotto: le stesse porte ripetute per 20 passi`;
+  const m = Math.max(4, ...t.map((p) => Math.abs(p[1])));
+  plot($("#lp"), [{ pts: t, color: "#2a6fdb" }, { pts: s, color: "#c24f1c" }], [0, 20, -m, m], { xl: "passi (blu: c, arancio: h)", yl: "" });
+});
+on("a1 a2", () => {
+  const d = [val("a1"), val("a2")], H = [[2, 0], [1, 1], [0, 2]], s = H.map((h) => h[0] * d[0] + h[1] * d[1]), a = softmax(s), c = [0, 1].map((j) => a.reduce((t, w, i) => t + w * H[i][j], 0));
+  bars($("#ab"), H.map((h, i) => [`h${i + 1} = [${h}]`, a[i], "var(--acc)"]));
+  $("#ao").innerHTML = `punteggi: ${s.map((x) => f2(x, 1)).join(", ")}\n<b>contesto = [${c.map((x) => f2(x)).join(", ")}]</b>`;
+});
+</script>
+</body></html>

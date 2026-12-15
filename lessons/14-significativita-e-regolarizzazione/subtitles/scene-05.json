@@ -1,0 +1,831 @@
+{
+  "duration": 58.69,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 2.56,
+      "text": "Il guinzaglio si chiama regolarizzazione.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.06,
+          "end": 0.12
+        },
+        {
+          "text": "guinzaglio",
+          "start": 0.18,
+          "end": 0.76
+        },
+        {
+          "text": "si",
+          "start": 0.82,
+          "end": 0.9
+        },
+        {
+          "text": "chiama",
+          "start": 0.94,
+          "end": 1.18
+        },
+        {
+          "text": "regolarizzazione.",
+          "start": 1.52,
+          "end": 2.56
+        }
+      ]
+    },
+    {
+      "start": 3.341,
+      "end": 7.881,
+      "text": "Massimizzi l'adattamento ai dati, ma sottrai una penalità che cresce con i pesi.",
+      "words": [
+        {
+          "text": "Massimizzi",
+          "start": 3.341,
+          "end": 3.841
+        },
+        {
+          "text": "l'adattamento",
+          "start": 3.881,
+          "end": 4.381
+        },
+        {
+          "text": "ai",
+          "start": 4.421,
+          "end": 4.501
+        },
+        {
+          "text": "dati,",
+          "start": 4.521,
+          "end": 4.841
+        },
+        {
+          "text": "ma",
+          "start": 5.201,
+          "end": 5.261
+        },
+        {
+          "text": "sottrai",
+          "start": 5.461,
+          "end": 5.821
+        },
+        {
+          "text": "una",
+          "start": 5.881,
+          "end": 6.021
+        },
+        {
+          "text": "penalità",
+          "start": 6.121,
+          "end": 6.641
+        },
+        {
+          "text": "che",
+          "start": 6.901,
+          "end": 6.981
+        },
+        {
+          "text": "cresce",
+          "start": 7.061,
+          "end": 7.341
+        },
+        {
+          "text": "con",
+          "start": 7.381,
+          "end": 7.501
+        },
+        {
+          "text": "i",
+          "start": 7.541,
+          "end": 7.581
+        },
+        {
+          "text": "pesi.",
+          "start": 7.601,
+          "end": 7.881
+        }
+      ]
+    },
+    {
+      "start": 8.541,
+      "end": 11.122,
+      "text": "Un peso grande sopravvive solo se si guadagna il posto.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 8.541,
+          "end": 8.601
+        },
+        {
+          "text": "peso",
+          "start": 8.621,
+          "end": 8.822
+        },
+        {
+          "text": "grande",
+          "start": 8.882,
+          "end": 9.162
+        },
+        {
+          "text": "sopravvive",
+          "start": 9.222,
+          "end": 9.662
+        },
+        {
+          "text": "solo",
+          "start": 9.842,
+          "end": 10.102
+        },
+        {
+          "text": "se",
+          "start": 10.162,
+          "end": 10.222
+        },
+        {
+          "text": "si",
+          "start": 10.262,
+          "end": 10.342
+        },
+        {
+          "text": "guadagna",
+          "start": 10.382,
+          "end": 10.702
+        },
+        {
+          "text": "il",
+          "start": 10.722,
+          "end": 10.782
+        },
+        {
+          "text": "posto.",
+          "start": 10.802,
+          "end": 11.122
+        }
+      ]
+    },
+    {
+      "start": 11.962,
+      "end": 15.443,
+      "text": "Alfa è il prezzo: più è alto, più i pesi restano piccoli.",
+      "words": [
+        {
+          "text": "Alfa",
+          "start": 11.962,
+          "end": 12.262
+        },
+        {
+          "text": "è",
+          "start": 12.462,
+          "end": 12.502
+        },
+        {
+          "text": "il",
+          "start": 12.542,
+          "end": 12.622
+        },
+        {
+          "text": "prezzo:",
+          "start": 12.662,
+          "end": 13.002
+        },
+        {
+          "text": "più",
+          "start": 13.482,
+          "end": 13.582
+        },
+        {
+          "text": "è",
+          "start": 13.662,
+          "end": 13.702
+        },
+        {
+          "text": "alto,",
+          "start": 13.782,
+          "end": 14.062
+        },
+        {
+          "text": "più",
+          "start": 14.242,
+          "end": 14.362
+        },
+        {
+          "text": "i",
+          "start": 14.402,
+          "end": 14.442
+        },
+        {
+          "text": "pesi",
+          "start": 14.462,
+          "end": 14.683
+        },
+        {
+          "text": "restano",
+          "start": 14.783,
+          "end": 15.083
+        },
+        {
+          "text": "piccoli.",
+          "start": 15.123,
+          "end": 15.443
+        }
+      ]
+    },
+    {
+      "start": 15.963,
+      "end": 17.423,
+      "text": "Si sceglie sul development set.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 15.963,
+          "end": 16.043
+        },
+        {
+          "text": "sceglie",
+          "start": 16.063,
+          "end": 16.323
+        },
+        {
+          "text": "sul",
+          "start": 16.403,
+          "end": 16.563
+        },
+        {
+          "text": "development",
+          "start": 16.603,
+          "end": 17.123
+        },
+        {
+          "text": "set.",
+          "start": 17.163,
+          "end": 17.423
+        }
+      ]
+    },
+    {
+      "start": 18.543,
+      "end": 20.303,
+      "text": "La L2 somma i quadrati.",
+      "words": [
+        {
+          "text": "La",
+          "start": 18.543,
+          "end": 18.623
+        },
+        {
+          "text": "L2",
+          "start": 18.883,
+          "end": 18.923
+        },
+        {
+          "text": "somma",
+          "start": 19.483,
+          "end": 19.723
+        },
+        {
+          "text": "i",
+          "start": 19.763,
+          "end": 19.803
+        },
+        {
+          "text": "quadrati.",
+          "start": 19.843,
+          "end": 20.303
+        }
+      ]
+    },
+    {
+      "start": 20.824,
+      "end": 24.004,
+      "text": "I pesi grandi costano moltissimo, quelli piccoli quasi nulla:",
+      "words": [
+        {
+          "text": "I",
+          "start": 20.824,
+          "end": 20.864
+        },
+        {
+          "text": "pesi",
+          "start": 20.884,
+          "end": 21.064
+        },
+        {
+          "text": "grandi",
+          "start": 21.104,
+          "end": 21.384
+        },
+        {
+          "text": "costano",
+          "start": 21.444,
+          "end": 21.784
+        },
+        {
+          "text": "moltissimo,",
+          "start": 21.824,
+          "end": 22.384
+        },
+        {
+          "text": "quelli",
+          "start": 22.684,
+          "end": 22.884
+        },
+        {
+          "text": "piccoli",
+          "start": 22.924,
+          "end": 23.264
+        },
+        {
+          "text": "quasi",
+          "start": 23.384,
+          "end": 23.664
+        },
+        {
+          "text": "nulla:",
+          "start": 23.724,
+          "end": 24.004
+        }
+      ]
+    },
+    {
+      "start": 24.444,
+      "end": 25.684,
+      "text": "ottieni tanti pesi piccoli.",
+      "words": [
+        {
+          "text": "ottieni",
+          "start": 24.444,
+          "end": 24.724
+        },
+        {
+          "text": "tanti",
+          "start": 24.844,
+          "end": 25.064
+        },
+        {
+          "text": "pesi",
+          "start": 25.104,
+          "end": 25.304
+        },
+        {
+          "text": "piccoli.",
+          "start": 25.344,
+          "end": 25.684
+        }
+      ]
+    },
+    {
+      "start": 26.685,
+      "end": 31.325,
+      "text": "La L1 somma i valori assoluti, e anche un peso minuscolo costa qualcosa.",
+      "words": [
+        {
+          "text": "La",
+          "start": 26.685,
+          "end": 26.765
+        },
+        {
+          "text": "L1",
+          "start": 26.945,
+          "end": 26.985
+        },
+        {
+          "text": "somma",
+          "start": 27.525,
+          "end": 27.765
+        },
+        {
+          "text": "i",
+          "start": 27.825,
+          "end": 27.865
+        },
+        {
+          "text": "valori",
+          "start": 27.905,
+          "end": 28.245
+        },
+        {
+          "text": "assoluti,",
+          "start": 28.285,
+          "end": 28.805
+        },
+        {
+          "text": "e",
+          "start": 29.185,
+          "end": 29.225
+        },
+        {
+          "text": "anche",
+          "start": 29.265,
+          "end": 29.425
+        },
+        {
+          "text": "un",
+          "start": 29.445,
+          "end": 29.505
+        },
+        {
+          "text": "peso",
+          "start": 29.545,
+          "end": 29.765
+        },
+        {
+          "text": "minuscolo",
+          "start": 29.825,
+          "end": 30.365
+        },
+        {
+          "text": "costa",
+          "start": 30.485,
+          "end": 30.765
+        },
+        {
+          "text": "qualcosa.",
+          "start": 30.805,
+          "end": 31.325
+        }
+      ]
+    },
+    {
+      "start": 31.965,
+      "end": 35.646,
+      "text": "Molti finiscono esattamente a zero, e quelle feature spariscono.",
+      "words": [
+        {
+          "text": "Molti",
+          "start": 31.965,
+          "end": 32.206
+        },
+        {
+          "text": "finiscono",
+          "start": 32.266,
+          "end": 32.706
+        },
+        {
+          "text": "esattamente",
+          "start": 32.846,
+          "end": 33.426
+        },
+        {
+          "text": "a",
+          "start": 33.466,
+          "end": 33.506
+        },
+        {
+          "text": "zero,",
+          "start": 33.566,
+          "end": 33.806
+        },
+        {
+          "text": "e",
+          "start": 34.266,
+          "end": 34.306
+        },
+        {
+          "text": "quelle",
+          "start": 34.386,
+          "end": 34.586
+        },
+        {
+          "text": "feature",
+          "start": 34.646,
+          "end": 34.966
+        },
+        {
+          "text": "spariscono.",
+          "start": 35.106,
+          "end": 35.646
+        }
+      ]
+    },
+    {
+      "start": 36.106,
+      "end": 37.066,
+      "text": "Fa anche selezione.",
+      "words": [
+        {
+          "text": "Fa",
+          "start": 36.106,
+          "end": 36.186
+        },
+        {
+          "text": "anche",
+          "start": 36.286,
+          "end": 36.506
+        },
+        {
+          "text": "selezione.",
+          "start": 36.546,
+          "end": 37.066
+        }
+      ]
+    },
+    {
+      "start": 37.927,
+      "end": 41.307,
+      "text": "C'è una lettura bayesiana: è come dire, prima di vedere i dati,",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 37.927,
+          "end": 38.027
+        },
+        {
+          "text": "una",
+          "start": 38.087,
+          "end": 38.207
+        },
+        {
+          "text": "lettura",
+          "start": 38.247,
+          "end": 38.527
+        },
+        {
+          "text": "bayesiana:",
+          "start": 38.567,
+          "end": 39.107
+        },
+        {
+          "text": "è",
+          "start": 39.647,
+          "end": 39.687
+        },
+        {
+          "text": "come",
+          "start": 39.727,
+          "end": 39.907
+        },
+        {
+          "text": "dire,",
+          "start": 39.967,
+          "end": 40.187
+        },
+        {
+          "text": "prima",
+          "start": 40.307,
+          "end": 40.547
+        },
+        {
+          "text": "di",
+          "start": 40.587,
+          "end": 40.647
+        },
+        {
+          "text": "vedere",
+          "start": 40.687,
+          "end": 40.927
+        },
+        {
+          "text": "i",
+          "start": 40.967,
+          "end": 41.007
+        },
+        {
+          "text": "dati,",
+          "start": 41.027,
+          "end": 41.307
+        }
+      ]
+    },
+    {
+      "start": 41.667,
+      "end": 43.828,
+      "text": "che i pesi ti aspetti siano vicini a zero.",
+      "words": [
+        {
+          "text": "che",
+          "start": 41.667,
+          "end": 41.747
+        },
+        {
+          "text": "i",
+          "start": 41.807,
+          "end": 41.847
+        },
+        {
+          "text": "pesi",
+          "start": 41.887,
+          "end": 42.127
+        },
+        {
+          "text": "ti",
+          "start": 42.207,
+          "end": 42.267
+        },
+        {
+          "text": "aspetti",
+          "start": 42.327,
+          "end": 42.707
+        },
+        {
+          "text": "siano",
+          "start": 42.747,
+          "end": 42.987
+        },
+        {
+          "text": "vicini",
+          "start": 43.107,
+          "end": 43.427
+        },
+        {
+          "text": "a",
+          "start": 43.487,
+          "end": 43.527
+        },
+        {
+          "text": "zero.",
+          "start": 43.587,
+          "end": 43.828
+        }
+      ]
+    },
+    {
+      "start": 44.748,
+      "end": 45.408,
+      "text": "Ricapitolando.",
+      "words": [
+        {
+          "text": "Ricapitolando.",
+          "start": 44.748,
+          "end": 45.408
+        }
+      ]
+    },
+    {
+      "start": 45.988,
+      "end": 48.848,
+      "text": "Il p-value misura la sorpresa sotto l'ipotesi nulla.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 45.988,
+          "end": 46.068
+        },
+        {
+          "text": "p-value",
+          "start": 46.128,
+          "end": 46.588
+        },
+        {
+          "text": "misura",
+          "start": 46.728,
+          "end": 47.028
+        },
+        {
+          "text": "la",
+          "start": 47.088,
+          "end": 47.148
+        },
+        {
+          "text": "sorpresa",
+          "start": 47.188,
+          "end": 47.628
+        },
+        {
+          "text": "sotto",
+          "start": 47.748,
+          "end": 48.008
+        },
+        {
+          "text": "l'ipotesi",
+          "start": 48.048,
+          "end": 48.488
+        },
+        {
+          "text": "nulla.",
+          "start": 48.548,
+          "end": 48.848
+        }
+      ]
+    },
+    {
+      "start": 49.428,
+      "end": 51.389,
+      "text": "Il bootstrap crea test virtuali.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 49.428,
+          "end": 49.508
+        },
+        {
+          "text": "bootstrap",
+          "start": 49.569,
+          "end": 50.049
+        },
+        {
+          "text": "crea",
+          "start": 50.249,
+          "end": 50.469
+        },
+        {
+          "text": "test",
+          "start": 50.549,
+          "end": 50.769
+        },
+        {
+          "text": "virtuali.",
+          "start": 50.869,
+          "end": 51.389
+        }
+      ]
+    },
+    {
+      "start": 51.929,
+      "end": 54.709,
+      "text": "E alfa tiene bassi i pesi, ma non il bias.",
+      "words": [
+        {
+          "text": "E",
+          "start": 51.929,
+          "end": 51.969
+        },
+        {
+          "text": "alfa",
+          "start": 52.029,
+          "end": 52.249
+        },
+        {
+          "text": "tiene",
+          "start": 52.389,
+          "end": 52.589
+        },
+        {
+          "text": "bassi",
+          "start": 52.669,
+          "end": 52.969
+        },
+        {
+          "text": "i",
+          "start": 52.989,
+          "end": 53.029
+        },
+        {
+          "text": "pesi,",
+          "start": 53.029,
+          "end": 53.329
+        },
+        {
+          "text": "ma",
+          "start": 53.609,
+          "end": 53.709
+        },
+        {
+          "text": "non",
+          "start": 53.849,
+          "end": 54.069
+        },
+        {
+          "text": "il",
+          "start": 54.129,
+          "end": 54.209
+        },
+        {
+          "text": "bias.",
+          "start": 54.269,
+          "end": 54.709
+        }
+      ]
+    },
+    {
+      "start": 55.43,
+      "end": 58.19,
+      "text": "Dal prossimo capitolo, un'etichetta per ogni parola.",
+      "words": [
+        {
+          "text": "Dal",
+          "start": 55.43,
+          "end": 55.55
+        },
+        {
+          "text": "prossimo",
+          "start": 55.59,
+          "end": 55.91
+        },
+        {
+          "text": "capitolo,",
+          "start": 55.95,
+          "end": 56.35
+        },
+        {
+          "text": "un'etichetta",
+          "start": 56.67,
+          "end": 57.37
+        },
+        {
+          "text": "per",
+          "start": 57.47,
+          "end": 57.61
+        },
+        {
+          "text": "ogni",
+          "start": 57.65,
+          "end": 57.83
+        },
+        {
+          "text": "parola.",
+          "start": 57.89,
+          "end": 58.19
+        }
+      ]
+    }
+  ]
+}

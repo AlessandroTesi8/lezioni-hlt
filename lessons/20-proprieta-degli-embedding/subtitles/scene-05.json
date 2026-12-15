@@ -1,0 +1,734 @@
+{
+  "duration": 50.999,
+  "segments": [
+    {
+      "start": 0.716,
+      "end": 3.176,
+      "text": "Come fai a sapere se i tuoi vettori valgono qualcosa?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 0.716,
+          "end": 0.876
+        },
+        {
+          "text": "fai",
+          "start": 0.896,
+          "end": 1.036
+        },
+        {
+          "text": "a",
+          "start": 1.056,
+          "end": 1.096
+        },
+        {
+          "text": "sapere",
+          "start": 1.116,
+          "end": 1.376
+        },
+        {
+          "text": "se",
+          "start": 1.456,
+          "end": 1.516
+        },
+        {
+          "text": "i",
+          "start": 1.576,
+          "end": 1.616
+        },
+        {
+          "text": "tuoi",
+          "start": 1.636,
+          "end": 1.816
+        },
+        {
+          "text": "vettori",
+          "start": 1.856,
+          "end": 2.336
+        },
+        {
+          "text": "valgono",
+          "start": 2.376,
+          "end": 2.656
+        },
+        {
+          "text": "qualcosa?",
+          "start": 2.696,
+          "end": 3.176
+        }
+      ]
+    },
+    {
+      "start": 3.936,
+      "end": 6.556,
+      "text": "Il modo più serio è usarli: mettili in un sistema vero,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 3.936,
+          "end": 4.016
+        },
+        {
+          "text": "modo",
+          "start": 4.036,
+          "end": 4.196
+        },
+        {
+          "text": "più",
+          "start": 4.216,
+          "end": 4.296
+        },
+        {
+          "text": "serio",
+          "start": 4.376,
+          "end": 4.616
+        },
+        {
+          "text": "è",
+          "start": 4.656,
+          "end": 4.696
+        },
+        {
+          "text": "usarli:",
+          "start": 4.696,
+          "end": 5.096
+        },
+        {
+          "text": "mettili",
+          "start": 5.516,
+          "end": 5.836
+        },
+        {
+          "text": "in",
+          "start": 5.856,
+          "end": 5.896
+        },
+        {
+          "text": "un",
+          "start": 5.936,
+          "end": 5.996
+        },
+        {
+          "text": "sistema",
+          "start": 6.036,
+          "end": 6.316
+        },
+        {
+          "text": "vero,",
+          "start": 6.376,
+          "end": 6.556
+        }
+      ]
+    },
+    {
+      "start": 6.656,
+      "end": 7.516,
+      "text": "e guarda se migliora.",
+      "words": [
+        {
+          "text": "e",
+          "start": 6.656,
+          "end": 6.696
+        },
+        {
+          "text": "guarda",
+          "start": 6.736,
+          "end": 6.976
+        },
+        {
+          "text": "se",
+          "start": 7.036,
+          "end": 7.096
+        },
+        {
+          "text": "migliora.",
+          "start": 7.156,
+          "end": 7.516
+        }
+      ]
+    },
+    {
+      "start": 7.896,
+      "end": 9.276,
+      "text": "È la valutazione estrinseca.",
+      "words": [
+        {
+          "text": "È",
+          "start": 7.896,
+          "end": 7.936
+        },
+        {
+          "text": "la",
+          "start": 8.016,
+          "end": 8.076
+        },
+        {
+          "text": "valutazione",
+          "start": 8.096,
+          "end": 8.596
+        },
+        {
+          "text": "estrinseca.",
+          "start": 8.636,
+          "end": 9.276
+        }
+      ]
+    },
+    {
+      "start": 9.896,
+      "end": 13.496,
+      "text": "Quella intrinseca confronta i coseni con i voti dati da persone.",
+      "words": [
+        {
+          "text": "Quella",
+          "start": 9.896,
+          "end": 10.116
+        },
+        {
+          "text": "intrinseca",
+          "start": 10.256,
+          "end": 10.876
+        },
+        {
+          "text": "confronta",
+          "start": 11.176,
+          "end": 11.596
+        },
+        {
+          "text": "i",
+          "start": 11.636,
+          "end": 11.676
+        },
+        {
+          "text": "coseni",
+          "start": 11.676,
+          "end": 12.096
+        },
+        {
+          "text": "con",
+          "start": 12.236,
+          "end": 12.376
+        },
+        {
+          "text": "i",
+          "start": 12.436,
+          "end": 12.476
+        },
+        {
+          "text": "voti",
+          "start": 12.496,
+          "end": 12.716
+        },
+        {
+          "text": "dati",
+          "start": 12.776,
+          "end": 12.936
+        },
+        {
+          "text": "da",
+          "start": 12.976,
+          "end": 13.036
+        },
+        {
+          "text": "persone.",
+          "start": 13.096,
+          "end": 13.496
+        }
+      ]
+    },
+    {
+      "start": 14.117,
+      "end": 16.437,
+      "text": "WordSim chiede quanto due parole sono legate.",
+      "words": [
+        {
+          "text": "WordSim",
+          "start": 14.117,
+          "end": 14.557
+        },
+        {
+          "text": "chiede",
+          "start": 14.717,
+          "end": 14.957
+        },
+        {
+          "text": "quanto",
+          "start": 15.037,
+          "end": 15.397
+        },
+        {
+          "text": "due",
+          "start": 15.437,
+          "end": 15.577
+        },
+        {
+          "text": "parole",
+          "start": 15.597,
+          "end": 15.857
+        },
+        {
+          "text": "sono",
+          "start": 15.897,
+          "end": 16.037
+        },
+        {
+          "text": "legate.",
+          "start": 16.097,
+          "end": 16.437
+        }
+      ]
+    },
+    {
+      "start": 16.997,
+      "end": 19.617,
+      "text": "SimLex è più severo: vuole solo la somiglianza.",
+      "words": [
+        {
+          "text": "SimLex",
+          "start": 16.997,
+          "end": 17.357
+        },
+        {
+          "text": "è",
+          "start": 17.537,
+          "end": 17.577
+        },
+        {
+          "text": "più",
+          "start": 17.617,
+          "end": 17.717
+        },
+        {
+          "text": "severo:",
+          "start": 17.817,
+          "end": 18.177
+        },
+        {
+          "text": "vuole",
+          "start": 18.377,
+          "end": 18.537
+        },
+        {
+          "text": "solo",
+          "start": 18.697,
+          "end": 18.917
+        },
+        {
+          "text": "la",
+          "start": 18.957,
+          "end": 19.017
+        },
+        {
+          "text": "somiglianza.",
+          "start": 19.057,
+          "end": 19.617
+        }
+      ]
+    },
+    {
+      "start": 20.097,
+      "end": 21.777,
+      "text": "Tazza e boccale sì, tazza e caffè no.",
+      "words": [
+        {
+          "text": "Tazza",
+          "start": 20.097,
+          "end": 20.317
+        },
+        {
+          "text": "e",
+          "start": 20.337,
+          "end": 20.377
+        },
+        {
+          "text": "boccale",
+          "start": 20.377,
+          "end": 20.697
+        },
+        {
+          "text": "sì,",
+          "start": 20.757,
+          "end": 20.857
+        },
+        {
+          "text": "tazza",
+          "start": 21.077,
+          "end": 21.297
+        },
+        {
+          "text": "e",
+          "start": 21.337,
+          "end": 21.377
+        },
+        {
+          "text": "caffè",
+          "start": 21.377,
+          "end": 21.617
+        },
+        {
+          "text": "no.",
+          "start": 21.697,
+          "end": 21.777
+        }
+      ]
+    },
+    {
+      "start": 22.497,
+      "end": 23.757,
+      "text": "E poi le domande del TOEFL.",
+      "words": [
+        {
+          "text": "E",
+          "start": 22.497,
+          "end": 22.537
+        },
+        {
+          "text": "poi",
+          "start": 22.577,
+          "end": 22.737
+        },
+        {
+          "text": "le",
+          "start": 22.897,
+          "end": 22.957
+        },
+        {
+          "text": "domande",
+          "start": 22.997,
+          "end": 23.257
+        },
+        {
+          "text": "del",
+          "start": 23.297,
+          "end": 23.417
+        },
+        {
+          "text": "TOEFL.",
+          "start": 23.457,
+          "end": 23.757
+        }
+      ]
+    },
+    {
+      "start": 24.517,
+      "end": 28.217,
+      "text": "Tutti hanno un limite: presentano le parole isolate, senza contesto.",
+      "words": [
+        {
+          "text": "Tutti",
+          "start": 24.517,
+          "end": 24.757
+        },
+        {
+          "text": "hanno",
+          "start": 24.797,
+          "end": 24.977
+        },
+        {
+          "text": "un",
+          "start": 25.017,
+          "end": 25.077
+        },
+        {
+          "text": "limite:",
+          "start": 25.117,
+          "end": 25.457
+        },
+        {
+          "text": "presentano",
+          "start": 25.717,
+          "end": 26.177
+        },
+        {
+          "text": "le",
+          "start": 26.237,
+          "end": 26.297
+        },
+        {
+          "text": "parole",
+          "start": 26.337,
+          "end": 26.617
+        },
+        {
+          "text": "isolate,",
+          "start": 26.757,
+          "end": 27.277
+        },
+        {
+          "text": "senza",
+          "start": 27.497,
+          "end": 27.717
+        },
+        {
+          "text": "contesto.",
+          "start": 27.757,
+          "end": 28.217
+        }
+      ]
+    },
+    {
+      "start": 29.058,
+      "end": 29.638,
+      "text": "Ricapitolando.",
+      "words": [
+        {
+          "text": "Ricapitolando.",
+          "start": 29.058,
+          "end": 29.638
+        }
+      ]
+    },
+    {
+      "start": 31.178,
+      "end": 33.458,
+      "text": "Finestra corta per parole simili.",
+      "words": [
+        {
+          "text": "Finestra",
+          "start": 31.178,
+          "end": 31.678
+        },
+        {
+          "text": "corta",
+          "start": 31.778,
+          "end": 32.218
+        },
+        {
+          "text": "per",
+          "start": 32.478,
+          "end": 32.618
+        },
+        {
+          "text": "parole",
+          "start": 32.678,
+          "end": 32.998
+        },
+        {
+          "text": "simili.",
+          "start": 33.078,
+          "end": 33.458
+        }
+      ]
+    },
+    {
+      "start": 34.198,
+      "end": 36.198,
+      "text": "FastText per le parole nuove.",
+      "words": [
+        {
+          "text": "FastText",
+          "start": 34.198,
+          "end": 34.898
+        },
+        {
+          "text": "per",
+          "start": 35.218,
+          "end": 35.318
+        },
+        {
+          "text": "le",
+          "start": 35.378,
+          "end": 35.438
+        },
+        {
+          "text": "parole",
+          "start": 35.458,
+          "end": 35.758
+        },
+        {
+          "text": "nuove.",
+          "start": 35.838,
+          "end": 36.198
+        }
+      ]
+    },
+    {
+      "start": 36.978,
+      "end": 39.258,
+      "text": "Analogie, escludendo gli ingressi.",
+      "words": [
+        {
+          "text": "Analogie,",
+          "start": 36.978,
+          "end": 37.638
+        },
+        {
+          "text": "escludendo",
+          "start": 38.018,
+          "end": 38.578
+        },
+        {
+          "text": "gli",
+          "start": 38.598,
+          "end": 38.738
+        },
+        {
+          "text": "ingressi.",
+          "start": 38.798,
+          "end": 39.258
+        }
+      ]
+    },
+    {
+      "start": 39.938,
+      "end": 42.578,
+      "text": "E un vettore solo per tutti i sensi.",
+      "words": [
+        {
+          "text": "E",
+          "start": 39.938,
+          "end": 39.978
+        },
+        {
+          "text": "un",
+          "start": 40.318,
+          "end": 40.418
+        },
+        {
+          "text": "vettore",
+          "start": 40.458,
+          "end": 40.878
+        },
+        {
+          "text": "solo",
+          "start": 41.058,
+          "end": 41.358
+        },
+        {
+          "text": "per",
+          "start": 41.618,
+          "end": 41.758
+        },
+        {
+          "text": "tutti",
+          "start": 41.818,
+          "end": 42.058
+        },
+        {
+          "text": "i",
+          "start": 42.118,
+          "end": 42.158
+        },
+        {
+          "text": "sensi.",
+          "start": 42.198,
+          "end": 42.578
+        }
+      ]
+    },
+    {
+      "start": 43.499,
+      "end": 46.499,
+      "text": "Ora abbiamo numeri buoni da dare in pasto a una macchina.",
+      "words": [
+        {
+          "text": "Ora",
+          "start": 43.499,
+          "end": 43.619
+        },
+        {
+          "text": "abbiamo",
+          "start": 43.939,
+          "end": 44.219
+        },
+        {
+          "text": "numeri",
+          "start": 44.299,
+          "end": 44.579
+        },
+        {
+          "text": "buoni",
+          "start": 44.659,
+          "end": 44.979
+        },
+        {
+          "text": "da",
+          "start": 45.119,
+          "end": 45.179
+        },
+        {
+          "text": "dare",
+          "start": 45.239,
+          "end": 45.399
+        },
+        {
+          "text": "in",
+          "start": 45.439,
+          "end": 45.479
+        },
+        {
+          "text": "pasto",
+          "start": 45.519,
+          "end": 45.799
+        },
+        {
+          "text": "a",
+          "start": 45.839,
+          "end": 45.879
+        },
+        {
+          "text": "una",
+          "start": 45.899,
+          "end": 46.019
+        },
+        {
+          "text": "macchina.",
+          "start": 46.059,
+          "end": 46.499
+        }
+      ]
+    },
+    {
+      "start": 47.059,
+      "end": 50.499,
+      "text": "È tempo di costruire la macchina: una rete neurale.",
+      "words": [
+        {
+          "text": "È",
+          "start": 47.059,
+          "end": 47.099
+        },
+        {
+          "text": "tempo",
+          "start": 47.259,
+          "end": 47.579
+        },
+        {
+          "text": "di",
+          "start": 47.679,
+          "end": 47.739
+        },
+        {
+          "text": "costruire",
+          "start": 47.859,
+          "end": 48.499
+        },
+        {
+          "text": "la",
+          "start": 48.719,
+          "end": 48.779
+        },
+        {
+          "text": "macchina:",
+          "start": 48.819,
+          "end": 49.199
+        },
+        {
+          "text": "una",
+          "start": 49.619,
+          "end": 49.779
+        },
+        {
+          "text": "rete",
+          "start": 49.819,
+          "end": 50.039
+        },
+        {
+          "text": "neurale.",
+          "start": 50.079,
+          "end": 50.499
+        }
+      ]
+    }
+  ]
+}

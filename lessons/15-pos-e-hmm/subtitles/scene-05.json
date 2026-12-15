@@ -1,0 +1,752 @@
+{
+  "duration": 53.53,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 3.061,
+      "text": "Abbiamo una frase, e vogliamo i tag più probabili.",
+      "words": [
+        {
+          "text": "Abbiamo",
+          "start": 0.04,
+          "end": 0.28
+        },
+        {
+          "text": "una",
+          "start": 0.3,
+          "end": 0.4
+        },
+        {
+          "text": "frase,",
+          "start": 0.44,
+          "end": 0.82
+        },
+        {
+          "text": "e",
+          "start": 1.28,
+          "end": 1.32
+        },
+        {
+          "text": "vogliamo",
+          "start": 1.46,
+          "end": 1.78
+        },
+        {
+          "text": "i",
+          "start": 1.86,
+          "end": 1.9000000000000001
+        },
+        {
+          "text": "tag",
+          "start": 1.94,
+          "end": 2.16
+        },
+        {
+          "text": "più",
+          "start": 2.36,
+          "end": 2.48
+        },
+        {
+          "text": "probabili.",
+          "start": 2.54,
+          "end": 3.061
+        }
+      ]
+    },
+    {
+      "start": 3.701,
+      "end": 6.941,
+      "text": "Cerchiamo la sequenza di etichette che massimizza la probabilità,",
+      "words": [
+        {
+          "text": "Cerchiamo",
+          "start": 3.701,
+          "end": 4.081
+        },
+        {
+          "text": "la",
+          "start": 4.161,
+          "end": 4.221
+        },
+        {
+          "text": "sequenza",
+          "start": 4.261,
+          "end": 4.601
+        },
+        {
+          "text": "di",
+          "start": 4.641,
+          "end": 4.701
+        },
+        {
+          "text": "etichette",
+          "start": 4.721,
+          "end": 5.121
+        },
+        {
+          "text": "che",
+          "start": 5.181,
+          "end": 5.281
+        },
+        {
+          "text": "massimizza",
+          "start": 5.441,
+          "end": 6.241
+        },
+        {
+          "text": "la",
+          "start": 6.321,
+          "end": 6.381
+        },
+        {
+          "text": "probabilità,",
+          "start": 6.401,
+          "end": 6.941
+        }
+      ]
+    },
+    {
+      "start": 7.441,
+      "end": 8.102,
+      "text": "date le parole.",
+      "words": [
+        {
+          "text": "date",
+          "start": 7.441,
+          "end": 7.661
+        },
+        {
+          "text": "le",
+          "start": 7.701,
+          "end": 7.761
+        },
+        {
+          "text": "parole.",
+          "start": 7.781,
+          "end": 8.102
+        }
+      ]
+    },
+    {
+      "start": 9.022,
+      "end": 13.062,
+      "text": "Giriamo con Bayes, come in Naive Bayes, e buttiamo il denominatore,",
+      "words": [
+        {
+          "text": "Giriamo",
+          "start": 9.022,
+          "end": 9.362
+        },
+        {
+          "text": "con",
+          "start": 9.422,
+          "end": 9.542
+        },
+        {
+          "text": "Bayes,",
+          "start": 9.582,
+          "end": 9.942
+        },
+        {
+          "text": "come",
+          "start": 10.282,
+          "end": 10.482
+        },
+        {
+          "text": "in",
+          "start": 10.562,
+          "end": 10.642
+        },
+        {
+          "text": "Naive",
+          "start": 10.682,
+          "end": 10.962
+        },
+        {
+          "text": "Bayes,",
+          "start": 11.002,
+          "end": 11.342
+        },
+        {
+          "text": "e",
+          "start": 11.782,
+          "end": 11.822
+        },
+        {
+          "text": "buttiamo",
+          "start": 11.922,
+          "end": 12.302
+        },
+        {
+          "text": "il",
+          "start": 12.342,
+          "end": 12.402
+        },
+        {
+          "text": "denominatore,",
+          "start": 12.422,
+          "end": 13.062
+        }
+      ]
+    },
+    {
+      "start": 13.343,
+      "end": 14.623,
+      "text": "che è uguale per tutte le sequenze.",
+      "words": [
+        {
+          "text": "che",
+          "start": 13.343,
+          "end": 13.423
+        },
+        {
+          "text": "è",
+          "start": 13.463,
+          "end": 13.503
+        },
+        {
+          "text": "uguale",
+          "start": 13.503,
+          "end": 13.743
+        },
+        {
+          "text": "per",
+          "start": 13.763,
+          "end": 13.863
+        },
+        {
+          "text": "tutte",
+          "start": 13.903,
+          "end": 14.083
+        },
+        {
+          "text": "le",
+          "start": 14.123,
+          "end": 14.163
+        },
+        {
+          "text": "sequenze.",
+          "start": 14.203,
+          "end": 14.623
+        }
+      ]
+    },
+    {
+      "start": 15.463,
+      "end": 16.803,
+      "text": "Poi usiamo le due ipotesi:",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 15.463,
+          "end": 15.603
+        },
+        {
+          "text": "usiamo",
+          "start": 15.783,
+          "end": 16.083
+        },
+        {
+          "text": "le",
+          "start": 16.123,
+          "end": 16.183
+        },
+        {
+          "text": "due",
+          "start": 16.223,
+          "end": 16.343
+        },
+        {
+          "text": "ipotesi:",
+          "start": 16.383,
+          "end": 16.803
+        }
+      ]
+    },
+    {
+      "start": 17.583,
+      "end": 22.384,
+      "text": "l'emissione si spezza parola per parola, la transizione coppia per coppia.",
+      "words": [
+        {
+          "text": "l'emissione",
+          "start": 17.583,
+          "end": 18.123
+        },
+        {
+          "text": "si",
+          "start": 18.323,
+          "end": 18.403
+        },
+        {
+          "text": "spezza",
+          "start": 18.443,
+          "end": 18.784
+        },
+        {
+          "text": "parola",
+          "start": 18.904,
+          "end": 19.264
+        },
+        {
+          "text": "per",
+          "start": 19.364,
+          "end": 19.504
+        },
+        {
+          "text": "parola,",
+          "start": 19.564,
+          "end": 19.904
+        },
+        {
+          "text": "la",
+          "start": 20.404,
+          "end": 20.464
+        },
+        {
+          "text": "transizione",
+          "start": 20.504,
+          "end": 21.124
+        },
+        {
+          "text": "coppia",
+          "start": 21.324,
+          "end": 21.724
+        },
+        {
+          "text": "per",
+          "start": 21.844,
+          "end": 21.964
+        },
+        {
+          "text": "coppia.",
+          "start": 22.044,
+          "end": 22.384
+        }
+      ]
+    },
+    {
+      "start": 23.264,
+      "end": 25.705,
+      "text": "Resta un prodotto di numeri che stanno già nelle due tabelle.",
+      "words": [
+        {
+          "text": "Resta",
+          "start": 23.264,
+          "end": 23.444
+        },
+        {
+          "text": "un",
+          "start": 23.484,
+          "end": 23.544
+        },
+        {
+          "text": "prodotto",
+          "start": 23.544,
+          "end": 23.864
+        },
+        {
+          "text": "di",
+          "start": 23.905,
+          "end": 23.965
+        },
+        {
+          "text": "numeri",
+          "start": 24.005,
+          "end": 24.285
+        },
+        {
+          "text": "che",
+          "start": 24.325,
+          "end": 24.425
+        },
+        {
+          "text": "stanno",
+          "start": 24.485,
+          "end": 24.725
+        },
+        {
+          "text": "già",
+          "start": 24.785,
+          "end": 24.885
+        },
+        {
+          "text": "nelle",
+          "start": 25.005,
+          "end": 25.185
+        },
+        {
+          "text": "due",
+          "start": 25.205,
+          "end": 25.305
+        },
+        {
+          "text": "tabelle.",
+          "start": 25.325,
+          "end": 25.705
+        }
+      ]
+    },
+    {
+      "start": 26.485,
+      "end": 26.845,
+      "text": "Facile?",
+      "words": [
+        {
+          "text": "Facile?",
+          "start": 26.485,
+          "end": 26.845
+        }
+      ]
+    },
+    {
+      "start": 27.905,
+      "end": 28.965,
+      "text": "Calcolare un prodotto sì.",
+      "words": [
+        {
+          "text": "Calcolare",
+          "start": 27.905,
+          "end": 28.365
+        },
+        {
+          "text": "un",
+          "start": 28.385,
+          "end": 28.445
+        },
+        {
+          "text": "prodotto",
+          "start": 28.465,
+          "end": 28.825
+        },
+        {
+          "text": "sì.",
+          "start": 28.865,
+          "end": 28.965
+        }
+      ]
+    },
+    {
+      "start": 29.626,
+      "end": 30.946,
+      "text": "Trovare il migliore no.",
+      "words": [
+        {
+          "text": "Trovare",
+          "start": 29.626,
+          "end": 29.926
+        },
+        {
+          "text": "il",
+          "start": 29.966,
+          "end": 30.006
+        },
+        {
+          "text": "migliore",
+          "start": 30.046,
+          "end": 30.486
+        },
+        {
+          "text": "no.",
+          "start": 30.846,
+          "end": 30.946
+        }
+      ]
+    },
+    {
+      "start": 32.206,
+      "end": 37.927,
+      "text": "Con quarantacinque etichette e venti parole, le sequenze possibili sono quarantacinque alla venti:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 32.206,
+          "end": 32.346
+        },
+        {
+          "text": "quarantacinque",
+          "start": 32.386,
+          "end": 32.966
+        },
+        {
+          "text": "etichette",
+          "start": 33.006,
+          "end": 33.566
+        },
+        {
+          "text": "e",
+          "start": 33.746,
+          "end": 33.786
+        },
+        {
+          "text": "venti",
+          "start": 33.846,
+          "end": 34.086
+        },
+        {
+          "text": "parole,",
+          "start": 34.126,
+          "end": 34.506
+        },
+        {
+          "text": "le",
+          "start": 34.967,
+          "end": 35.027
+        },
+        {
+          "text": "sequenze",
+          "start": 35.067,
+          "end": 35.407
+        },
+        {
+          "text": "possibili",
+          "start": 35.467,
+          "end": 35.947
+        },
+        {
+          "text": "sono",
+          "start": 36.007,
+          "end": 36.167
+        },
+        {
+          "text": "quarantacinque",
+          "start": 36.247,
+          "end": 37.107
+        },
+        {
+          "text": "alla",
+          "start": 37.167,
+          "end": 37.347
+        },
+        {
+          "text": "venti:",
+          "start": 37.427,
+          "end": 37.927
+        }
+      ]
+    },
+    {
+      "start": 38.387,
+      "end": 40.408,
+      "text": "più dei granelli di sabbia della Terra.",
+      "words": [
+        {
+          "text": "più",
+          "start": 38.387,
+          "end": 38.567
+        },
+        {
+          "text": "dei",
+          "start": 38.707,
+          "end": 38.847
+        },
+        {
+          "text": "granelli",
+          "start": 38.887,
+          "end": 39.347
+        },
+        {
+          "text": "di",
+          "start": 39.407,
+          "end": 39.467
+        },
+        {
+          "text": "sabbia",
+          "start": 39.507,
+          "end": 39.807
+        },
+        {
+          "text": "della",
+          "start": 39.848,
+          "end": 40.028
+        },
+        {
+          "text": "Terra.",
+          "start": 40.068,
+          "end": 40.408
+        }
+      ]
+    },
+    {
+      "start": 41.408,
+      "end": 45.349,
+      "text": "Ma abbiamo già visto un problema con infiniti percorsi risolto da una tabellina.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 41.408,
+          "end": 41.468
+        },
+        {
+          "text": "abbiamo",
+          "start": 41.528,
+          "end": 41.788
+        },
+        {
+          "text": "già",
+          "start": 41.848,
+          "end": 41.928
+        },
+        {
+          "text": "visto",
+          "start": 41.988,
+          "end": 42.168
+        },
+        {
+          "text": "un",
+          "start": 42.208,
+          "end": 42.268
+        },
+        {
+          "text": "problema",
+          "start": 42.288,
+          "end": 42.628
+        },
+        {
+          "text": "con",
+          "start": 42.688,
+          "end": 42.828
+        },
+        {
+          "text": "infiniti",
+          "start": 42.868,
+          "end": 43.328
+        },
+        {
+          "text": "percorsi",
+          "start": 43.368,
+          "end": 43.928
+        },
+        {
+          "text": "risolto",
+          "start": 44.108,
+          "end": 44.488
+        },
+        {
+          "text": "da",
+          "start": 44.548,
+          "end": 44.608
+        },
+        {
+          "text": "una",
+          "start": 44.688,
+          "end": 44.788
+        },
+        {
+          "text": "tabellina.",
+          "start": 44.828,
+          "end": 45.349
+        }
+      ]
+    },
+    {
+      "start": 45.809,
+      "end": 47.249,
+      "text": "Ti ricordi la distanza di edit?",
+      "words": [
+        {
+          "text": "Ti",
+          "start": 45.809,
+          "end": 45.889
+        },
+        {
+          "text": "ricordi",
+          "start": 45.929,
+          "end": 46.289
+        },
+        {
+          "text": "la",
+          "start": 46.369,
+          "end": 46.429
+        },
+        {
+          "text": "distanza",
+          "start": 46.469,
+          "end": 46.849
+        },
+        {
+          "text": "di",
+          "start": 46.889,
+          "end": 46.949
+        },
+        {
+          "text": "edit?",
+          "start": 47.009,
+          "end": 47.249
+        }
+      ]
+    },
+    {
+      "start": 48.049,
+      "end": 53.03,
+      "text": "Teniamo stretti i quattro pezzi dell'HMM, e nel prossimo capitolo riempiamo la tabella.",
+      "words": [
+        {
+          "text": "Teniamo",
+          "start": 48.049,
+          "end": 48.329
+        },
+        {
+          "text": "stretti",
+          "start": 48.429,
+          "end": 48.769
+        },
+        {
+          "text": "i",
+          "start": 48.809,
+          "end": 48.849
+        },
+        {
+          "text": "quattro",
+          "start": 48.869,
+          "end": 49.129
+        },
+        {
+          "text": "pezzi",
+          "start": 49.149,
+          "end": 49.409
+        },
+        {
+          "text": "dell'HMM,",
+          "start": 49.449,
+          "end": 50.209
+        },
+        {
+          "text": "e",
+          "start": 50.73,
+          "end": 50.77
+        },
+        {
+          "text": "nel",
+          "start": 50.87,
+          "end": 51.01
+        },
+        {
+          "text": "prossimo",
+          "start": 51.05,
+          "end": 51.37
+        },
+        {
+          "text": "capitolo",
+          "start": 51.41,
+          "end": 51.83
+        },
+        {
+          "text": "riempiamo",
+          "start": 52.03,
+          "end": 52.53
+        },
+        {
+          "text": "la",
+          "start": 52.59,
+          "end": 52.65
+        },
+        {
+          "text": "tabella.",
+          "start": 52.67,
+          "end": 53.03
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,735 @@
+{
+  "duration": 45.824,
+  "segments": [
+    {
+      "start": 0.898,
+      "end": 2.118,
+      "text": "I gradienti, li conosci già.",
+      "words": [
+        {
+          "text": "I",
+          "start": 0.898,
+          "end": 0.9380000000000001
+        },
+        {
+          "text": "gradienti,",
+          "start": 0.978,
+          "end": 1.438
+        },
+        {
+          "text": "li",
+          "start": 1.578,
+          "end": 1.658
+        },
+        {
+          "text": "conosci",
+          "start": 1.678,
+          "end": 1.978
+        },
+        {
+          "text": "già.",
+          "start": 2.018,
+          "end": 2.118
+        }
+      ]
+    },
+    {
+      "start": 2.418,
+      "end": 4.358,
+      "text": "Predetto meno vero, per l'ingresso.",
+      "words": [
+        {
+          "text": "Predetto",
+          "start": 2.418,
+          "end": 2.918
+        },
+        {
+          "text": "meno",
+          "start": 2.958,
+          "end": 3.118
+        },
+        {
+          "text": "vero,",
+          "start": 3.158,
+          "end": 3.438
+        },
+        {
+          "text": "per",
+          "start": 3.598,
+          "end": 3.718
+        },
+        {
+          "text": "l'ingresso.",
+          "start": 3.778,
+          "end": 4.358
+        }
+      ]
+    },
+    {
+      "start": 4.878,
+      "end": 7.839,
+      "text": "Per il vero vicino l'etichetta è uno, quindi sigmoide meno uno.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 4.878,
+          "end": 4.978
+        },
+        {
+          "text": "il",
+          "start": 5.019,
+          "end": 5.099
+        },
+        {
+          "text": "vero",
+          "start": 5.139,
+          "end": 5.299
+        },
+        {
+          "text": "vicino",
+          "start": 5.319,
+          "end": 5.699
+        },
+        {
+          "text": "l'etichetta",
+          "start": 5.739,
+          "end": 6.179
+        },
+        {
+          "text": "è",
+          "start": 6.219,
+          "end": 6.259
+        },
+        {
+          "text": "uno,",
+          "start": 6.319,
+          "end": 6.499
+        },
+        {
+          "text": "quindi",
+          "start": 6.679,
+          "end": 6.879
+        },
+        {
+          "text": "sigmoide",
+          "start": 6.959,
+          "end": 7.379
+        },
+        {
+          "text": "meno",
+          "start": 7.439,
+          "end": 7.599
+        },
+        {
+          "text": "uno.",
+          "start": 7.679,
+          "end": 7.839
+        }
+      ]
+    },
+    {
+      "start": 8.519,
+      "end": 11.019,
+      "text": "Per il falso è zero, quindi sigmoide e basta.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 8.519,
+          "end": 8.639
+        },
+        {
+          "text": "il",
+          "start": 8.659,
+          "end": 8.739
+        },
+        {
+          "text": "falso",
+          "start": 8.779,
+          "end": 9.059
+        },
+        {
+          "text": "è",
+          "start": 9.099,
+          "end": 9.139
+        },
+        {
+          "text": "zero,",
+          "start": 9.199,
+          "end": 9.479
+        },
+        {
+          "text": "quindi",
+          "start": 9.659,
+          "end": 9.879
+        },
+        {
+          "text": "sigmoide",
+          "start": 9.939,
+          "end": 10.439
+        },
+        {
+          "text": "e",
+          "start": 10.559,
+          "end": 10.599
+        },
+        {
+          "text": "basta.",
+          "start": 10.659,
+          "end": 11.019
+        }
+      ]
+    },
+    {
+      "start": 11.899,
+      "end": 15.22,
+      "text": "L'ingresso, visto dal contesto, è il vettore della parola centrale.",
+      "words": [
+        {
+          "text": "L'ingresso,",
+          "start": 11.899,
+          "end": 12.32
+        },
+        {
+          "text": "visto",
+          "start": 12.38,
+          "end": 12.56
+        },
+        {
+          "text": "dal",
+          "start": 12.6,
+          "end": 12.7
+        },
+        {
+          "text": "contesto,",
+          "start": 12.72,
+          "end": 13.3
+        },
+        {
+          "text": "è",
+          "start": 13.52,
+          "end": 13.56
+        },
+        {
+          "text": "il",
+          "start": 13.64,
+          "end": 13.72
+        },
+        {
+          "text": "vettore",
+          "start": 13.78,
+          "end": 14.16
+        },
+        {
+          "text": "della",
+          "start": 14.2,
+          "end": 14.38
+        },
+        {
+          "text": "parola",
+          "start": 14.42,
+          "end": 14.68
+        },
+        {
+          "text": "centrale.",
+          "start": 14.72,
+          "end": 15.22
+        }
+      ]
+    },
+    {
+      "start": 15.92,
+      "end": 18.38,
+      "text": "E per la parola centrale si sommano i contributi di tutti.",
+      "words": [
+        {
+          "text": "E",
+          "start": 15.92,
+          "end": 15.96
+        },
+        {
+          "text": "per",
+          "start": 15.98,
+          "end": 16.08
+        },
+        {
+          "text": "la",
+          "start": 16.12,
+          "end": 16.16
+        },
+        {
+          "text": "parola",
+          "start": 16.2,
+          "end": 16.44
+        },
+        {
+          "text": "centrale",
+          "start": 16.48,
+          "end": 16.94
+        },
+        {
+          "text": "si",
+          "start": 17.0,
+          "end": 17.06
+        },
+        {
+          "text": "sommano",
+          "start": 17.12,
+          "end": 17.4
+        },
+        {
+          "text": "i",
+          "start": 17.44,
+          "end": 17.48
+        },
+        {
+          "text": "contributi",
+          "start": 17.48,
+          "end": 17.96
+        },
+        {
+          "text": "di",
+          "start": 18.0,
+          "end": 18.06
+        },
+        {
+          "text": "tutti.",
+          "start": 18.1,
+          "end": 18.38
+        }
+      ]
+    },
+    {
+      "start": 19.3,
+      "end": 21.881,
+      "text": "Un passo con i vettori di prima, più un secondo estraneo:",
+      "words": [
+        {
+          "text": "Un",
+          "start": 19.3,
+          "end": 19.38
+        },
+        {
+          "text": "passo",
+          "start": 19.42,
+          "end": 19.641
+        },
+        {
+          "text": "con",
+          "start": 19.681,
+          "end": 19.801
+        },
+        {
+          "text": "i",
+          "start": 19.821,
+          "end": 19.861
+        },
+        {
+          "text": "vettori",
+          "start": 19.881,
+          "end": 20.161
+        },
+        {
+          "text": "di",
+          "start": 20.201,
+          "end": 20.261
+        },
+        {
+          "text": "prima,",
+          "start": 20.281,
+          "end": 20.541
+        },
+        {
+          "text": "più",
+          "start": 20.701,
+          "end": 20.801
+        },
+        {
+          "text": "un",
+          "start": 20.841,
+          "end": 20.921
+        },
+        {
+          "text": "secondo",
+          "start": 20.981,
+          "end": 21.321
+        },
+        {
+          "text": "estraneo:",
+          "start": 21.381,
+          "end": 21.881
+        }
+      ]
+    },
+    {
+      "start": 22.161,
+      "end": 22.621,
+      "text": "Tolstoy.",
+      "words": [
+        {
+          "text": "Tolstoy.",
+          "start": 22.161,
+          "end": 22.621
+        }
+      ]
+    },
+    {
+      "start": 23.221,
+      "end": 25.801,
+      "text": "Il prodotto con jam sale da uno a uno e mezzo.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 23.221,
+          "end": 23.301
+        },
+        {
+          "text": "prodotto",
+          "start": 23.341,
+          "end": 23.681
+        },
+        {
+          "text": "con",
+          "start": 23.741,
+          "end": 23.901
+        },
+        {
+          "text": "jam",
+          "start": 23.981,
+          "end": 24.221
+        },
+        {
+          "text": "sale",
+          "start": 24.461,
+          "end": 24.661
+        },
+        {
+          "text": "da",
+          "start": 24.681,
+          "end": 24.761
+        },
+        {
+          "text": "uno",
+          "start": 24.861,
+          "end": 25.001
+        },
+        {
+          "text": "a",
+          "start": 25.121,
+          "end": 25.161
+        },
+        {
+          "text": "uno",
+          "start": 25.221,
+          "end": 25.321
+        },
+        {
+          "text": "e",
+          "start": 25.361,
+          "end": 25.401
+        },
+        {
+          "text": "mezzo.",
+          "start": 25.461,
+          "end": 25.801
+        }
+      ]
+    },
+    {
+      "start": 26.261,
+      "end": 28.982,
+      "text": "Quello con matrix scende, e anche quello con Tolstoy.",
+      "words": [
+        {
+          "text": "Quello",
+          "start": 26.261,
+          "end": 26.461
+        },
+        {
+          "text": "con",
+          "start": 26.481,
+          "end": 26.621
+        },
+        {
+          "text": "matrix",
+          "start": 26.661,
+          "end": 27.042
+        },
+        {
+          "text": "scende,",
+          "start": 27.222,
+          "end": 27.622
+        },
+        {
+          "text": "e",
+          "start": 27.902,
+          "end": 27.942
+        },
+        {
+          "text": "anche",
+          "start": 27.962,
+          "end": 28.122
+        },
+        {
+          "text": "quello",
+          "start": 28.142,
+          "end": 28.342
+        },
+        {
+          "text": "con",
+          "start": 28.362,
+          "end": 28.482
+        },
+        {
+          "text": "Tolstoy.",
+          "start": 28.542,
+          "end": 28.982
+        }
+      ]
+    },
+    {
+      "start": 29.602,
+      "end": 31.202,
+      "text": "La loss quasi si dimezza.",
+      "words": [
+        {
+          "text": "La",
+          "start": 29.602,
+          "end": 29.662
+        },
+        {
+          "text": "loss",
+          "start": 29.702,
+          "end": 29.942
+        },
+        {
+          "text": "quasi",
+          "start": 30.222,
+          "end": 30.602
+        },
+        {
+          "text": "si",
+          "start": 30.662,
+          "end": 30.742
+        },
+        {
+          "text": "dimezza.",
+          "start": 30.782,
+          "end": 31.202
+        }
+      ]
+    },
+    {
+      "start": 32.182,
+      "end": 36.743,
+      "text": "Attenzione a un dettaglio d'esame: tutti i gradienti si calcolano con i valori vecchi,",
+      "words": [
+        {
+          "text": "Attenzione",
+          "start": 32.182,
+          "end": 32.582
+        },
+        {
+          "text": "a",
+          "start": 32.602,
+          "end": 32.642
+        },
+        {
+          "text": "un",
+          "start": 32.642,
+          "end": 32.702
+        },
+        {
+          "text": "dettaglio",
+          "start": 32.702,
+          "end": 33.022
+        },
+        {
+          "text": "d'esame:",
+          "start": 33.062,
+          "end": 33.442
+        },
+        {
+          "text": "tutti",
+          "start": 33.902,
+          "end": 34.283
+        },
+        {
+          "text": "i",
+          "start": 34.363,
+          "end": 34.403
+        },
+        {
+          "text": "gradienti",
+          "start": 34.443,
+          "end": 35.063
+        },
+        {
+          "text": "si",
+          "start": 35.223,
+          "end": 35.303
+        },
+        {
+          "text": "calcolano",
+          "start": 35.363,
+          "end": 35.803
+        },
+        {
+          "text": "con",
+          "start": 35.843,
+          "end": 35.963
+        },
+        {
+          "text": "i",
+          "start": 36.003,
+          "end": 36.043
+        },
+        {
+          "text": "valori",
+          "start": 36.063,
+          "end": 36.323
+        },
+        {
+          "text": "vecchi,",
+          "start": 36.383,
+          "end": 36.743
+        }
+      ]
+    },
+    {
+      "start": 37.143,
+      "end": 38.483,
+      "text": "poi si aggiorna tutto insieme.",
+      "words": [
+        {
+          "text": "poi",
+          "start": 37.143,
+          "end": 37.343
+        },
+        {
+          "text": "si",
+          "start": 37.523,
+          "end": 37.583
+        },
+        {
+          "text": "aggiorna",
+          "start": 37.603,
+          "end": 37.923
+        },
+        {
+          "text": "tutto",
+          "start": 37.963,
+          "end": 38.143
+        },
+        {
+          "text": "insieme.",
+          "start": 38.163,
+          "end": 38.483
+        }
+      ]
+    },
+    {
+      "start": 40.023,
+      "end": 43.004,
+      "text": "Ripeti per miliardi di coppie, partendo da vettori casuali,",
+      "words": [
+        {
+          "text": "Ripeti",
+          "start": 40.023,
+          "end": 40.283
+        },
+        {
+          "text": "per",
+          "start": 40.323,
+          "end": 40.443
+        },
+        {
+          "text": "miliardi",
+          "start": 40.543,
+          "end": 41.083
+        },
+        {
+          "text": "di",
+          "start": 41.123,
+          "end": 41.183
+        },
+        {
+          "text": "coppie,",
+          "start": 41.243,
+          "end": 41.624
+        },
+        {
+          "text": "partendo",
+          "start": 41.684,
+          "end": 42.044
+        },
+        {
+          "text": "da",
+          "start": 42.064,
+          "end": 42.124
+        },
+        {
+          "text": "vettori",
+          "start": 42.164,
+          "end": 42.464
+        },
+        {
+          "text": "casuali,",
+          "start": 42.484,
+          "end": 43.004
+        }
+      ]
+    },
+    {
+      "start": 43.404,
+      "end": 45.324,
+      "text": "e le parole si mettono in ordine da sole.",
+      "words": [
+        {
+          "text": "e",
+          "start": 43.404,
+          "end": 43.444
+        },
+        {
+          "text": "le",
+          "start": 43.544,
+          "end": 43.604
+        },
+        {
+          "text": "parole",
+          "start": 43.644,
+          "end": 43.944
+        },
+        {
+          "text": "si",
+          "start": 44.024,
+          "end": 44.104
+        },
+        {
+          "text": "mettono",
+          "start": 44.144,
+          "end": 44.464
+        },
+        {
+          "text": "in",
+          "start": 44.504,
+          "end": 44.564
+        },
+        {
+          "text": "ordine",
+          "start": 44.604,
+          "end": 44.904
+        },
+        {
+          "text": "da",
+          "start": 44.944,
+          "end": 45.004
+        },
+        {
+          "text": "sole.",
+          "start": 45.084,
+          "end": 45.324
+        }
+      ]
+    }
+  ]
+}

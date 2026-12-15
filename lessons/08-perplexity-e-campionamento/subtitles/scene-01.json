@@ -1,0 +1,866 @@
+{
+  "duration": 54.956,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 4.101,
+      "text": "Un modello che ripete a memoria i suoi dati e crolla su tutto il resto",
+      "words": [
+        {
+          "text": "Un",
+          "start": 0.04,
+          "end": 0.12
+        },
+        {
+          "text": "modello",
+          "start": 0.16,
+          "end": 0.54
+        },
+        {
+          "text": "che",
+          "start": 0.64,
+          "end": 0.72
+        },
+        {
+          "text": "ripete",
+          "start": 0.84,
+          "end": 1.14
+        },
+        {
+          "text": "a",
+          "start": 1.18,
+          "end": 1.22
+        },
+        {
+          "text": "memoria",
+          "start": 1.26,
+          "end": 1.66
+        },
+        {
+          "text": "i",
+          "start": 1.74,
+          "end": 1.78
+        },
+        {
+          "text": "suoi",
+          "start": 1.8,
+          "end": 1.96
+        },
+        {
+          "text": "dati",
+          "start": 2.0,
+          "end": 2.38
+        },
+        {
+          "text": "e",
+          "start": 2.62,
+          "end": 2.66
+        },
+        {
+          "text": "crolla",
+          "start": 2.781,
+          "end": 3.181
+        },
+        {
+          "text": "su",
+          "start": 3.261,
+          "end": 3.321
+        },
+        {
+          "text": "tutto",
+          "start": 3.421,
+          "end": 3.641
+        },
+        {
+          "text": "il",
+          "start": 3.681,
+          "end": 3.721
+        },
+        {
+          "text": "resto",
+          "start": 3.781,
+          "end": 4.101
+        }
+      ]
+    },
+    {
+      "start": 4.201,
+      "end": 5.081,
+      "text": "non serve a nessuno.",
+      "words": [
+        {
+          "text": "non",
+          "start": 4.201,
+          "end": 4.341
+        },
+        {
+          "text": "serve",
+          "start": 4.381,
+          "end": 4.601
+        },
+        {
+          "text": "a",
+          "start": 4.641,
+          "end": 4.681
+        },
+        {
+          "text": "nessuno.",
+          "start": 4.701,
+          "end": 5.081
+        }
+      ]
+    },
+    {
+      "start": 5.741,
+      "end": 7.641,
+      "text": "Per accorgercene dividiamo i dati in tre.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 5.741,
+          "end": 5.861
+        },
+        {
+          "text": "accorgercene",
+          "start": 5.881,
+          "end": 6.541
+        },
+        {
+          "text": "dividiamo",
+          "start": 6.701,
+          "end": 7.061
+        },
+        {
+          "text": "i",
+          "start": 7.121,
+          "end": 7.1610000000000005
+        },
+        {
+          "text": "dati",
+          "start": 7.161,
+          "end": 7.361
+        },
+        {
+          "text": "in",
+          "start": 7.401,
+          "end": 7.461
+        },
+        {
+          "text": "tre.",
+          "start": 7.501,
+          "end": 7.641
+        }
+      ]
+    },
+    {
+      "start": 8.342,
+      "end": 11.622,
+      "text": "Dal training impari i parametri: per gli n-grammi, i conteggi.",
+      "words": [
+        {
+          "text": "Dal",
+          "start": 8.342,
+          "end": 8.482
+        },
+        {
+          "text": "training",
+          "start": 8.522,
+          "end": 8.902
+        },
+        {
+          "text": "impari",
+          "start": 9.042,
+          "end": 9.342
+        },
+        {
+          "text": "i",
+          "start": 9.382,
+          "end": 9.422
+        },
+        {
+          "text": "parametri:",
+          "start": 9.442,
+          "end": 9.922
+        },
+        {
+          "text": "per",
+          "start": 10.282,
+          "end": 10.402
+        },
+        {
+          "text": "gli",
+          "start": 10.422,
+          "end": 10.522
+        },
+        {
+          "text": "n-grammi,",
+          "start": 10.622,
+          "end": 11.002
+        },
+        {
+          "text": "i",
+          "start": 11.102,
+          "end": 11.142
+        },
+        {
+          "text": "conteggi.",
+          "start": 11.182,
+          "end": 11.622
+        }
+      ]
+    },
+    {
+      "start": 12.162,
+      "end": 14.323,
+      "text": "Sul development fai tutte le prove che vuoi.",
+      "words": [
+        {
+          "text": "Sul",
+          "start": 12.162,
+          "end": 12.302
+        },
+        {
+          "text": "development",
+          "start": 12.322,
+          "end": 12.882
+        },
+        {
+          "text": "fai",
+          "start": 13.062,
+          "end": 13.243
+        },
+        {
+          "text": "tutte",
+          "start": 13.363,
+          "end": 13.623
+        },
+        {
+          "text": "le",
+          "start": 13.663,
+          "end": 13.723
+        },
+        {
+          "text": "prove",
+          "start": 13.743,
+          "end": 13.943
+        },
+        {
+          "text": "che",
+          "start": 13.983,
+          "end": 14.043
+        },
+        {
+          "text": "vuoi.",
+          "start": 14.083,
+          "end": 14.323
+        }
+      ]
+    },
+    {
+      "start": 14.963,
+      "end": 17.483,
+      "text": "Il test lo apri una volta sola, quando hai finito.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 14.963,
+          "end": 15.043
+        },
+        {
+          "text": "test",
+          "start": 15.123,
+          "end": 15.383
+        },
+        {
+          "text": "lo",
+          "start": 15.543,
+          "end": 15.623
+        },
+        {
+          "text": "apri",
+          "start": 15.663,
+          "end": 15.823
+        },
+        {
+          "text": "una",
+          "start": 15.963,
+          "end": 16.083
+        },
+        {
+          "text": "volta",
+          "start": 16.103,
+          "end": 16.323
+        },
+        {
+          "text": "sola,",
+          "start": 16.383,
+          "end": 16.603
+        },
+        {
+          "text": "quando",
+          "start": 16.863,
+          "end": 17.063
+        },
+        {
+          "text": "hai",
+          "start": 17.083,
+          "end": 17.143
+        },
+        {
+          "text": "finito.",
+          "start": 17.163,
+          "end": 17.483
+        }
+      ]
+    },
+    {
+      "start": 18.223,
+      "end": 21.844,
+      "text": "La regola d'oro: il test non deve mai finire nell'addestramento.",
+      "words": [
+        {
+          "text": "La",
+          "start": 18.223,
+          "end": 18.283
+        },
+        {
+          "text": "regola",
+          "start": 18.323,
+          "end": 18.564
+        },
+        {
+          "text": "d'oro:",
+          "start": 18.604,
+          "end": 18.864
+        },
+        {
+          "text": "il",
+          "start": 19.104,
+          "end": 19.204
+        },
+        {
+          "text": "test",
+          "start": 19.284,
+          "end": 19.544
+        },
+        {
+          "text": "non",
+          "start": 19.624,
+          "end": 19.744
+        },
+        {
+          "text": "deve",
+          "start": 19.784,
+          "end": 19.984
+        },
+        {
+          "text": "mai",
+          "start": 20.184,
+          "end": 20.464
+        },
+        {
+          "text": "finire",
+          "start": 20.644,
+          "end": 21.004
+        },
+        {
+          "text": "nell'addestramento.",
+          "start": 21.044,
+          "end": 21.844
+        }
+      ]
+    },
+    {
+      "start": 22.464,
+      "end": 25.645,
+      "text": "E anche guardarlo venti volte, scegliendo ogni volta la versione migliore,",
+      "words": [
+        {
+          "text": "E",
+          "start": 22.464,
+          "end": 22.504
+        },
+        {
+          "text": "anche",
+          "start": 22.544,
+          "end": 22.724
+        },
+        {
+          "text": "guardarlo",
+          "start": 22.784,
+          "end": 23.164
+        },
+        {
+          "text": "venti",
+          "start": 23.204,
+          "end": 23.444
+        },
+        {
+          "text": "volte,",
+          "start": 23.484,
+          "end": 23.885
+        },
+        {
+          "text": "scegliendo",
+          "start": 23.965,
+          "end": 24.325
+        },
+        {
+          "text": "ogni",
+          "start": 24.365,
+          "end": 24.505
+        },
+        {
+          "text": "volta",
+          "start": 24.545,
+          "end": 24.785
+        },
+        {
+          "text": "la",
+          "start": 24.825,
+          "end": 24.885
+        },
+        {
+          "text": "versione",
+          "start": 24.885,
+          "end": 25.205
+        },
+        {
+          "text": "migliore,",
+          "start": 25.245,
+          "end": 25.645
+        }
+      ]
+    },
+    {
+      "start": 26.005,
+      "end": 28.085,
+      "text": "è un modo lento di addestrarcisi sopra.",
+      "words": [
+        {
+          "text": "è",
+          "start": 26.005,
+          "end": 26.045
+        },
+        {
+          "text": "un",
+          "start": 26.165,
+          "end": 26.245
+        },
+        {
+          "text": "modo",
+          "start": 26.305,
+          "end": 26.505
+        },
+        {
+          "text": "lento",
+          "start": 26.565,
+          "end": 26.885
+        },
+        {
+          "text": "di",
+          "start": 26.945,
+          "end": 27.005
+        },
+        {
+          "text": "addestrarcisi",
+          "start": 27.045,
+          "end": 27.765
+        },
+        {
+          "text": "sopra.",
+          "start": 27.805,
+          "end": 28.085
+        }
+      ]
+    },
+    {
+      "start": 28.825,
+      "end": 29.986,
+      "text": "Poi, che cosa misuri?",
+      "words": [
+        {
+          "text": "Poi,",
+          "start": 28.825,
+          "end": 29.005
+        },
+        {
+          "text": "che",
+          "start": 29.226,
+          "end": 29.306
+        },
+        {
+          "text": "cosa",
+          "start": 29.426,
+          "end": 29.626
+        },
+        {
+          "text": "misuri?",
+          "start": 29.666,
+          "end": 29.986
+        }
+      ]
+    },
+    {
+      "start": 30.786,
+      "end": 35.767,
+      "text": "La prova vera è estrinseca: metti il modello dentro il riconoscitore vocale e guardi se",
+      "words": [
+        {
+          "text": "La",
+          "start": 30.786,
+          "end": 30.846
+        },
+        {
+          "text": "prova",
+          "start": 30.886,
+          "end": 31.086
+        },
+        {
+          "text": "vera",
+          "start": 31.146,
+          "end": 31.366
+        },
+        {
+          "text": "è",
+          "start": 31.546,
+          "end": 31.586
+        },
+        {
+          "text": "estrinseca:",
+          "start": 31.666,
+          "end": 32.346
+        },
+        {
+          "text": "metti",
+          "start": 32.806,
+          "end": 33.026
+        },
+        {
+          "text": "il",
+          "start": 33.066,
+          "end": 33.106
+        },
+        {
+          "text": "modello",
+          "start": 33.146,
+          "end": 33.486
+        },
+        {
+          "text": "dentro",
+          "start": 33.526,
+          "end": 33.826
+        },
+        {
+          "text": "il",
+          "start": 33.886,
+          "end": 33.946
+        },
+        {
+          "text": "riconoscitore",
+          "start": 34.006,
+          "end": 34.587
+        },
+        {
+          "text": "vocale",
+          "start": 34.627,
+          "end": 35.047
+        },
+        {
+          "text": "e",
+          "start": 35.327,
+          "end": 35.367
+        },
+        {
+          "text": "guardi",
+          "start": 35.407,
+          "end": 35.647
+        },
+        {
+          "text": "se",
+          "start": 35.707,
+          "end": 35.767
+        }
+      ]
+    },
+    {
+      "start": 35.827,
+      "end": 36.927,
+      "text": "il riconoscitore migliora.",
+      "words": [
+        {
+          "text": "il",
+          "start": 35.827,
+          "end": 35.887
+        },
+        {
+          "text": "riconoscitore",
+          "start": 35.927,
+          "end": 36.527
+        },
+        {
+          "text": "migliora.",
+          "start": 36.567,
+          "end": 36.927
+        }
+      ]
+    },
+    {
+      "start": 37.407,
+      "end": 39.107,
+      "text": "Affidabile, ma lunga e costosa.",
+      "words": [
+        {
+          "text": "Affidabile,",
+          "start": 37.407,
+          "end": 37.987
+        },
+        {
+          "text": "ma",
+          "start": 38.207,
+          "end": 38.267
+        },
+        {
+          "text": "lunga",
+          "start": 38.327,
+          "end": 38.547
+        },
+        {
+          "text": "e",
+          "start": 38.587,
+          "end": 38.627
+        },
+        {
+          "text": "costosa.",
+          "start": 38.647,
+          "end": 39.107
+        }
+      ]
+    },
+    {
+      "start": 39.928,
+      "end": 42.288,
+      "text": "La prova intrinseca misura il modello da solo.",
+      "words": [
+        {
+          "text": "La",
+          "start": 39.928,
+          "end": 39.988
+        },
+        {
+          "text": "prova",
+          "start": 40.028,
+          "end": 40.208
+        },
+        {
+          "text": "intrinseca",
+          "start": 40.268,
+          "end": 40.968
+        },
+        {
+          "text": "misura",
+          "start": 41.128,
+          "end": 41.428
+        },
+        {
+          "text": "il",
+          "start": 41.448,
+          "end": 41.508
+        },
+        {
+          "text": "modello",
+          "start": 41.528,
+          "end": 41.848
+        },
+        {
+          "text": "da",
+          "start": 41.928,
+          "end": 41.988
+        },
+        {
+          "text": "solo.",
+          "start": 42.048,
+          "end": 42.288
+        }
+      ]
+    },
+    {
+      "start": 42.848,
+      "end": 44.628,
+      "text": "Veloce, perfetta per provare idee.",
+      "words": [
+        {
+          "text": "Veloce,",
+          "start": 42.848,
+          "end": 43.228
+        },
+        {
+          "text": "perfetta",
+          "start": 43.468,
+          "end": 43.888
+        },
+        {
+          "text": "per",
+          "start": 43.928,
+          "end": 44.028
+        },
+        {
+          "text": "provare",
+          "start": 44.068,
+          "end": 44.348
+        },
+        {
+          "text": "idee.",
+          "start": 44.388,
+          "end": 44.628
+        }
+      ]
+    },
+    {
+      "start": 45.149,
+      "end": 48.169,
+      "text": "Ma quando puoi, confermala con una prova sul compito reale.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 45.149,
+          "end": 45.209
+        },
+        {
+          "text": "quando",
+          "start": 45.389,
+          "end": 45.629
+        },
+        {
+          "text": "puoi,",
+          "start": 45.689,
+          "end": 45.949
+        },
+        {
+          "text": "confermala",
+          "start": 46.209,
+          "end": 46.749
+        },
+        {
+          "text": "con",
+          "start": 46.789,
+          "end": 46.909
+        },
+        {
+          "text": "una",
+          "start": 46.929,
+          "end": 47.049
+        },
+        {
+          "text": "prova",
+          "start": 47.069,
+          "end": 47.269
+        },
+        {
+          "text": "sul",
+          "start": 47.329,
+          "end": 47.449
+        },
+        {
+          "text": "compito",
+          "start": 47.489,
+          "end": 47.809
+        },
+        {
+          "text": "reale.",
+          "start": 47.849,
+          "end": 48.169
+        }
+      ]
+    },
+    {
+      "start": 49.049,
+      "end": 53.15,
+      "text": "La metrica intrinseca per eccellenza, anche per i modelli neurali più grandi,",
+      "words": [
+        {
+          "text": "La",
+          "start": 49.049,
+          "end": 49.109
+        },
+        {
+          "text": "metrica",
+          "start": 49.149,
+          "end": 49.489
+        },
+        {
+          "text": "intrinseca",
+          "start": 49.549,
+          "end": 50.169
+        },
+        {
+          "text": "per",
+          "start": 50.21,
+          "end": 50.33
+        },
+        {
+          "text": "eccellenza,",
+          "start": 50.37,
+          "end": 51.03
+        },
+        {
+          "text": "anche",
+          "start": 51.49,
+          "end": 51.67
+        },
+        {
+          "text": "per",
+          "start": 51.73,
+          "end": 51.83
+        },
+        {
+          "text": "i",
+          "start": 51.87,
+          "end": 51.91
+        },
+        {
+          "text": "modelli",
+          "start": 51.93,
+          "end": 52.21
+        },
+        {
+          "text": "neurali",
+          "start": 52.25,
+          "end": 52.61
+        },
+        {
+          "text": "più",
+          "start": 52.65,
+          "end": 52.75
+        },
+        {
+          "text": "grandi,",
+          "start": 52.77,
+          "end": 53.15
+        }
+      ]
+    },
+    {
+      "start": 53.29,
+      "end": 54.37,
+      "text": "è la perplexity.",
+      "words": [
+        {
+          "text": "è",
+          "start": 53.29,
+          "end": 53.33
+        },
+        {
+          "text": "la",
+          "start": 53.49,
+          "end": 53.57
+        },
+        {
+          "text": "perplexity.",
+          "start": 53.63,
+          "end": 54.37
+        }
+      ]
+    }
+  ]
+}

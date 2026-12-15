@@ -1,0 +1,754 @@
+{
+  "duration": 54.269,
+  "segments": [
+    {
+      "start": 0.142,
+      "end": 1.663,
+      "text": "Mettiamo in ordine la rete completa.",
+      "words": [
+        {
+          "text": "Mettiamo",
+          "start": 0.142,
+          "end": 0.422
+        },
+        {
+          "text": "in",
+          "start": 0.462,
+          "end": 0.522
+        },
+        {
+          "text": "ordine",
+          "start": 0.562,
+          "end": 0.842
+        },
+        {
+          "text": "la",
+          "start": 0.942,
+          "end": 1.002
+        },
+        {
+          "text": "rete",
+          "start": 1.042,
+          "end": 1.202
+        },
+        {
+          "text": "completa.",
+          "start": 1.222,
+          "end": 1.663
+        }
+      ]
+    },
+    {
+      "start": 2.483,
+      "end": 5.463,
+      "text": "L'ingresso passa in uno strato nascosto, che dà acca.",
+      "words": [
+        {
+          "text": "L'ingresso",
+          "start": 2.483,
+          "end": 2.963
+        },
+        {
+          "text": "passa",
+          "start": 3.023,
+          "end": 3.243
+        },
+        {
+          "text": "in",
+          "start": 3.283,
+          "end": 3.343
+        },
+        {
+          "text": "uno",
+          "start": 3.383,
+          "end": 3.503
+        },
+        {
+          "text": "strato",
+          "start": 3.543,
+          "end": 3.823
+        },
+        {
+          "text": "nascosto,",
+          "start": 3.863,
+          "end": 4.443
+        },
+        {
+          "text": "che",
+          "start": 4.563,
+          "end": 4.643
+        },
+        {
+          "text": "dà",
+          "start": 4.683,
+          "end": 4.783
+        },
+        {
+          "text": "acca.",
+          "start": 5.103,
+          "end": 5.463
+        }
+      ]
+    },
+    {
+      "start": 6.103,
+      "end": 9.143,
+      "text": "Una seconda matrice lo trasforma in punteggi, i logit.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 6.103,
+          "end": 6.243
+        },
+        {
+          "text": "seconda",
+          "start": 6.283,
+          "end": 6.563
+        },
+        {
+          "text": "matrice",
+          "start": 6.603,
+          "end": 6.983
+        },
+        {
+          "text": "lo",
+          "start": 7.063,
+          "end": 7.143
+        },
+        {
+          "text": "trasforma",
+          "start": 7.183,
+          "end": 7.603
+        },
+        {
+          "text": "in",
+          "start": 7.663,
+          "end": 7.743
+        },
+        {
+          "text": "punteggi,",
+          "start": 7.783,
+          "end": 8.383
+        },
+        {
+          "text": "i",
+          "start": 8.643,
+          "end": 8.683
+        },
+        {
+          "text": "logit.",
+          "start": 8.723,
+          "end": 9.143
+        }
+      ]
+    },
+    {
+      "start": 9.924,
+      "end": 12.024,
+      "text": "La softmax li fa diventare probabilità.",
+      "words": [
+        {
+          "text": "La",
+          "start": 9.924,
+          "end": 9.984
+        },
+        {
+          "text": "softmax",
+          "start": 10.044,
+          "end": 10.544
+        },
+        {
+          "text": "li",
+          "start": 10.864,
+          "end": 10.924
+        },
+        {
+          "text": "fa",
+          "start": 10.964,
+          "end": 11.024
+        },
+        {
+          "text": "diventare",
+          "start": 11.084,
+          "end": 11.444
+        },
+        {
+          "text": "probabilità.",
+          "start": 11.484,
+          "end": 12.024
+        }
+      ]
+    },
+    {
+      "start": 13.144,
+      "end": 15.984,
+      "text": "Ogni unità di uno strato vede tutte quelle dello strato prima,",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 13.144,
+          "end": 13.284
+        },
+        {
+          "text": "unità",
+          "start": 13.324,
+          "end": 13.544
+        },
+        {
+          "text": "di",
+          "start": 13.584,
+          "end": 13.624
+        },
+        {
+          "text": "uno",
+          "start": 13.664,
+          "end": 13.784
+        },
+        {
+          "text": "strato",
+          "start": 13.844,
+          "end": 14.204
+        },
+        {
+          "text": "vede",
+          "start": 14.344,
+          "end": 14.544
+        },
+        {
+          "text": "tutte",
+          "start": 14.644,
+          "end": 14.944
+        },
+        {
+          "text": "quelle",
+          "start": 14.964,
+          "end": 15.164
+        },
+        {
+          "text": "dello",
+          "start": 15.184,
+          "end": 15.364
+        },
+        {
+          "text": "strato",
+          "start": 15.424,
+          "end": 15.684
+        },
+        {
+          "text": "prima,",
+          "start": 15.724,
+          "end": 15.984
+        }
+      ]
+    },
+    {
+      "start": 16.244,
+      "end": 19.245,
+      "text": "e niente torna indietro: per questo feedforward.",
+      "words": [
+        {
+          "text": "e",
+          "start": 16.244,
+          "end": 16.284
+        },
+        {
+          "text": "niente",
+          "start": 16.404,
+          "end": 16.824
+        },
+        {
+          "text": "torna",
+          "start": 16.884,
+          "end": 17.124
+        },
+        {
+          "text": "indietro:",
+          "start": 17.164,
+          "end": 17.565
+        },
+        {
+          "text": "per",
+          "start": 17.905,
+          "end": 18.045
+        },
+        {
+          "text": "questo",
+          "start": 18.085,
+          "end": 18.365
+        },
+        {
+          "text": "feedforward.",
+          "start": 18.485,
+          "end": 19.245
+        }
+      ]
+    },
+    {
+      "start": 20.245,
+      "end": 23.545,
+      "text": "Logit è una parola che useremo di continuo: punteggi grezzi,",
+      "words": [
+        {
+          "text": "Logit",
+          "start": 20.245,
+          "end": 20.565
+        },
+        {
+          "text": "è",
+          "start": 20.725,
+          "end": 20.765
+        },
+        {
+          "text": "una",
+          "start": 20.805,
+          "end": 20.905
+        },
+        {
+          "text": "parola",
+          "start": 20.945,
+          "end": 21.185
+        },
+        {
+          "text": "che",
+          "start": 21.225,
+          "end": 21.285
+        },
+        {
+          "text": "useremo",
+          "start": 21.325,
+          "end": 21.645
+        },
+        {
+          "text": "di",
+          "start": 21.685,
+          "end": 21.745
+        },
+        {
+          "text": "continuo:",
+          "start": 21.785,
+          "end": 22.245
+        },
+        {
+          "text": "punteggi",
+          "start": 22.725,
+          "end": 23.125
+        },
+        {
+          "text": "grezzi,",
+          "start": 23.185,
+          "end": 23.545
+        }
+      ]
+    },
+    {
+      "start": 23.765,
+      "end": 24.825,
+      "text": "prima della softmax.",
+      "words": [
+        {
+          "text": "prima",
+          "start": 23.765,
+          "end": 24.105
+        },
+        {
+          "text": "della",
+          "start": 24.145,
+          "end": 24.325
+        },
+        {
+          "text": "softmax.",
+          "start": 24.385,
+          "end": 24.825
+        }
+      ]
+    },
+    {
+      "start": 25.405,
+      "end": 28.306,
+      "text": "Possono essere negativi, e contano solo le differenze.",
+      "words": [
+        {
+          "text": "Possono",
+          "start": 25.405,
+          "end": 25.706
+        },
+        {
+          "text": "essere",
+          "start": 25.746,
+          "end": 25.966
+        },
+        {
+          "text": "negativi,",
+          "start": 26.026,
+          "end": 26.466
+        },
+        {
+          "text": "e",
+          "start": 26.906,
+          "end": 26.946
+        },
+        {
+          "text": "contano",
+          "start": 26.986,
+          "end": 27.286
+        },
+        {
+          "text": "solo",
+          "start": 27.346,
+          "end": 27.546
+        },
+        {
+          "text": "le",
+          "start": 27.606,
+          "end": 27.686
+        },
+        {
+          "text": "differenze.",
+          "start": 27.726,
+          "end": 28.306
+        }
+      ]
+    },
+    {
+      "start": 29.106,
+      "end": 29.986,
+      "text": "Poi le forme.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 29.106,
+          "end": 29.286
+        },
+        {
+          "text": "le",
+          "start": 29.486,
+          "end": 29.566
+        },
+        {
+          "text": "forme.",
+          "start": 29.626,
+          "end": 29.986
+        }
+      ]
+    },
+    {
+      "start": 31.206,
+      "end": 36.787,
+      "text": "Un esempio è un vettore; un gruppo di m esempi è una matrice con m",
+      "words": [
+        {
+          "text": "Un",
+          "start": 31.206,
+          "end": 31.306
+        },
+        {
+          "text": "esempio",
+          "start": 31.346,
+          "end": 31.806
+        },
+        {
+          "text": "è",
+          "start": 32.126,
+          "end": 32.166
+        },
+        {
+          "text": "un",
+          "start": 32.246,
+          "end": 32.306
+        },
+        {
+          "text": "vettore;",
+          "start": 32.346,
+          "end": 32.766
+        },
+        {
+          "text": "un",
+          "start": 33.286,
+          "end": 33.366
+        },
+        {
+          "text": "gruppo",
+          "start": 33.426,
+          "end": 33.707
+        },
+        {
+          "text": "di",
+          "start": 33.767,
+          "end": 33.847
+        },
+        {
+          "text": "m",
+          "start": 34.247,
+          "end": 34.287
+        },
+        {
+          "text": "esempi",
+          "start": 34.407,
+          "end": 34.887
+        },
+        {
+          "text": "è",
+          "start": 35.207,
+          "end": 35.247
+        },
+        {
+          "text": "una",
+          "start": 35.347,
+          "end": 35.487
+        },
+        {
+          "text": "matrice",
+          "start": 35.567,
+          "end": 35.987
+        },
+        {
+          "text": "con",
+          "start": 36.127,
+          "end": 36.287
+        },
+        {
+          "text": "m",
+          "start": 36.747,
+          "end": 36.787
+        }
+      ]
+    },
+    {
+      "start": 36.907,
+      "end": 37.167,
+      "text": "righe.",
+      "words": [
+        {
+          "text": "righe.",
+          "start": 36.907,
+          "end": 37.167
+        }
+      ]
+    },
+    {
+      "start": 38.247,
+      "end": 42.128,
+      "text": "Le matrici dei pesi non cambiano mai, qualunque sia il batch.",
+      "words": [
+        {
+          "text": "Le",
+          "start": 38.247,
+          "end": 38.307
+        },
+        {
+          "text": "matrici",
+          "start": 38.347,
+          "end": 38.727
+        },
+        {
+          "text": "dei",
+          "start": 38.767,
+          "end": 38.887
+        },
+        {
+          "text": "pesi",
+          "start": 38.947,
+          "end": 39.287
+        },
+        {
+          "text": "non",
+          "start": 39.607,
+          "end": 39.747
+        },
+        {
+          "text": "cambiano",
+          "start": 39.807,
+          "end": 40.227
+        },
+        {
+          "text": "mai,",
+          "start": 40.327,
+          "end": 40.607
+        },
+        {
+          "text": "qualunque",
+          "start": 41.107,
+          "end": 41.567
+        },
+        {
+          "text": "sia",
+          "start": 41.627,
+          "end": 41.727
+        },
+        {
+          "text": "il",
+          "start": 41.768,
+          "end": 41.828
+        },
+        {
+          "text": "batch.",
+          "start": 41.868,
+          "end": 42.128
+        }
+      ]
+    },
+    {
+      "start": 42.928,
+      "end": 47.848,
+      "text": "Scrivere le dimensioni accanto a ogni simbolo è l'abitudine che ti risparmierà più ore di",
+      "words": [
+        {
+          "text": "Scrivere",
+          "start": 42.928,
+          "end": 43.308
+        },
+        {
+          "text": "le",
+          "start": 43.348,
+          "end": 43.408
+        },
+        {
+          "text": "dimensioni",
+          "start": 43.448,
+          "end": 44.068
+        },
+        {
+          "text": "accanto",
+          "start": 44.128,
+          "end": 44.488
+        },
+        {
+          "text": "a",
+          "start": 44.508,
+          "end": 44.548
+        },
+        {
+          "text": "ogni",
+          "start": 44.588,
+          "end": 44.748
+        },
+        {
+          "text": "simbolo",
+          "start": 44.868,
+          "end": 45.288
+        },
+        {
+          "text": "è",
+          "start": 45.588,
+          "end": 45.628
+        },
+        {
+          "text": "l'abitudine",
+          "start": 45.688,
+          "end": 46.208
+        },
+        {
+          "text": "che",
+          "start": 46.248,
+          "end": 46.348
+        },
+        {
+          "text": "ti",
+          "start": 46.428,
+          "end": 46.508
+        },
+        {
+          "text": "risparmierà",
+          "start": 46.548,
+          "end": 47.088
+        },
+        {
+          "text": "più",
+          "start": 47.248,
+          "end": 47.448
+        },
+        {
+          "text": "ore",
+          "start": 47.608,
+          "end": 47.748
+        },
+        {
+          "text": "di",
+          "start": 47.788,
+          "end": 47.848
+        }
+      ]
+    },
+    {
+      "start": 47.888,
+      "end": 48.228,
+      "text": "debug.",
+      "words": [
+        {
+          "text": "debug.",
+          "start": 47.888,
+          "end": 48.228
+        }
+      ]
+    },
+    {
+      "start": 49.308,
+      "end": 50.669,
+      "text": "E la regressione logistica?",
+      "words": [
+        {
+          "text": "E",
+          "start": 49.308,
+          "end": 49.348
+        },
+        {
+          "text": "la",
+          "start": 49.628,
+          "end": 49.688
+        },
+        {
+          "text": "regressione",
+          "start": 49.728,
+          "end": 50.149
+        },
+        {
+          "text": "logistica?",
+          "start": 50.189,
+          "end": 50.669
+        }
+      ]
+    },
+    {
+      "start": 51.349,
+      "end": 53.769,
+      "text": "È questa stessa rete, senza strati nascosti.",
+      "words": [
+        {
+          "text": "È",
+          "start": 51.349,
+          "end": 51.389
+        },
+        {
+          "text": "questa",
+          "start": 51.449,
+          "end": 51.689
+        },
+        {
+          "text": "stessa",
+          "start": 51.729,
+          "end": 52.009
+        },
+        {
+          "text": "rete,",
+          "start": 52.049,
+          "end": 52.249
+        },
+        {
+          "text": "senza",
+          "start": 52.689,
+          "end": 52.969
+        },
+        {
+          "text": "strati",
+          "start": 53.029,
+          "end": 53.309
+        },
+        {
+          "text": "nascosti.",
+          "start": 53.349,
+          "end": 53.769
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,838 @@
+{
+  "duration": 54.79,
+  "segments": [
+    {
+      "start": 0.12,
+      "end": 1.42,
+      "text": "Come risponde il classificatore?",
+      "words": [
+        {
+          "text": "Come",
+          "start": 0.12,
+          "end": 0.28
+        },
+        {
+          "text": "risponde",
+          "start": 0.32,
+          "end": 0.66
+        },
+        {
+          "text": "il",
+          "start": 0.68,
+          "end": 0.74
+        },
+        {
+          "text": "classificatore?",
+          "start": 0.76,
+          "end": 1.42
+        }
+      ]
+    },
+    {
+      "start": 2.52,
+      "end": 6.821,
+      "text": "Con un'ipotesi semplice: una parola sta bene vicino a un'altra se i loro vettori si",
+      "words": [
+        {
+          "text": "Con",
+          "start": 2.52,
+          "end": 2.66
+        },
+        {
+          "text": "un'ipotesi",
+          "start": 2.68,
+          "end": 3.12
+        },
+        {
+          "text": "semplice:",
+          "start": 3.18,
+          "end": 3.62
+        },
+        {
+          "text": "una",
+          "start": 4.08,
+          "end": 4.22
+        },
+        {
+          "text": "parola",
+          "start": 4.26,
+          "end": 4.52
+        },
+        {
+          "text": "sta",
+          "start": 4.58,
+          "end": 4.7
+        },
+        {
+          "text": "bene",
+          "start": 4.78,
+          "end": 4.96
+        },
+        {
+          "text": "vicino",
+          "start": 5.02,
+          "end": 5.281
+        },
+        {
+          "text": "a",
+          "start": 5.301,
+          "end": 5.341
+        },
+        {
+          "text": "un'altra",
+          "start": 5.361,
+          "end": 5.821
+        },
+        {
+          "text": "se",
+          "start": 6.021,
+          "end": 6.081
+        },
+        {
+          "text": "i",
+          "start": 6.121,
+          "end": 6.1610000000000005
+        },
+        {
+          "text": "loro",
+          "start": 6.181,
+          "end": 6.321
+        },
+        {
+          "text": "vettori",
+          "start": 6.361,
+          "end": 6.701
+        },
+        {
+          "text": "si",
+          "start": 6.741,
+          "end": 6.821
+        }
+      ]
+    },
+    {
+      "start": 6.881,
+      "end": 7.341,
+      "text": "somigliano.",
+      "words": [
+        {
+          "text": "somigliano.",
+          "start": 6.881,
+          "end": 7.341
+        }
+      ]
+    },
+    {
+      "start": 7.921,
+      "end": 10.081,
+      "text": "E somigliarsi vuol dire prodotto scalare alto.",
+      "words": [
+        {
+          "text": "E",
+          "start": 7.921,
+          "end": 7.961
+        },
+        {
+          "text": "somigliarsi",
+          "start": 8.041,
+          "end": 8.541
+        },
+        {
+          "text": "vuol",
+          "start": 8.581,
+          "end": 8.701
+        },
+        {
+          "text": "dire",
+          "start": 8.741,
+          "end": 8.901
+        },
+        {
+          "text": "prodotto",
+          "start": 8.961,
+          "end": 9.361
+        },
+        {
+          "text": "scalare",
+          "start": 9.401,
+          "end": 9.721
+        },
+        {
+          "text": "alto.",
+          "start": 9.821,
+          "end": 10.081
+        }
+      ]
+    },
+    {
+      "start": 10.902,
+      "end": 13.462,
+      "text": "Il prodotto scalare va da meno infinito a più infinito,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 10.902,
+          "end": 10.982
+        },
+        {
+          "text": "prodotto",
+          "start": 11.022,
+          "end": 11.342
+        },
+        {
+          "text": "scalare",
+          "start": 11.362,
+          "end": 11.702
+        },
+        {
+          "text": "va",
+          "start": 11.742,
+          "end": 11.822
+        },
+        {
+          "text": "da",
+          "start": 11.882,
+          "end": 11.962
+        },
+        {
+          "text": "meno",
+          "start": 12.062,
+          "end": 12.242
+        },
+        {
+          "text": "infinito",
+          "start": 12.322,
+          "end": 12.742
+        },
+        {
+          "text": "a",
+          "start": 12.782,
+          "end": 12.822
+        },
+        {
+          "text": "più",
+          "start": 12.862,
+          "end": 12.942
+        },
+        {
+          "text": "infinito,",
+          "start": 13.022,
+          "end": 13.462
+        }
+      ]
+    },
+    {
+      "start": 13.842,
+      "end": 15.242,
+      "text": "quindi lo passi nella sigmoide.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 13.842,
+          "end": 14.122
+        },
+        {
+          "text": "lo",
+          "start": 14.162,
+          "end": 14.222
+        },
+        {
+          "text": "passi",
+          "start": 14.262,
+          "end": 14.502
+        },
+        {
+          "text": "nella",
+          "start": 14.542,
+          "end": 14.722
+        },
+        {
+          "text": "sigmoide.",
+          "start": 14.762,
+          "end": 15.242
+        }
+      ]
+    },
+    {
+      "start": 15.883,
+      "end": 20.543,
+      "text": "È la regressione logistica del capitolo undici, ma qui anche gli ingressi sono da imparare.",
+      "words": [
+        {
+          "text": "È",
+          "start": 15.883,
+          "end": 15.923
+        },
+        {
+          "text": "la",
+          "start": 15.983,
+          "end": 16.043
+        },
+        {
+          "text": "regressione",
+          "start": 16.103,
+          "end": 16.543
+        },
+        {
+          "text": "logistica",
+          "start": 16.583,
+          "end": 17.003
+        },
+        {
+          "text": "del",
+          "start": 17.043,
+          "end": 17.143
+        },
+        {
+          "text": "capitolo",
+          "start": 17.183,
+          "end": 17.543
+        },
+        {
+          "text": "undici,",
+          "start": 17.623,
+          "end": 17.923
+        },
+        {
+          "text": "ma",
+          "start": 18.383,
+          "end": 18.443
+        },
+        {
+          "text": "qui",
+          "start": 18.523,
+          "end": 18.643
+        },
+        {
+          "text": "anche",
+          "start": 18.863,
+          "end": 19.083
+        },
+        {
+          "text": "gli",
+          "start": 19.123,
+          "end": 19.223
+        },
+        {
+          "text": "ingressi",
+          "start": 19.263,
+          "end": 19.743
+        },
+        {
+          "text": "sono",
+          "start": 19.783,
+          "end": 19.943
+        },
+        {
+          "text": "da",
+          "start": 19.983,
+          "end": 20.043
+        },
+        {
+          "text": "imparare.",
+          "start": 20.083,
+          "end": 20.543
+        }
+      ]
+    },
+    {
+      "start": 21.444,
+      "end": 22.444,
+      "text": "Tre vettori giocattolo.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 21.444,
+          "end": 21.564
+        },
+        {
+          "text": "vettori",
+          "start": 21.644,
+          "end": 21.924
+        },
+        {
+          "text": "giocattolo.",
+          "start": 21.964,
+          "end": 22.444
+        }
+      ]
+    },
+    {
+      "start": 23.204,
+      "end": 25.744,
+      "text": "Apricot con jam: mezzo più mezzo, uno.",
+      "words": [
+        {
+          "text": "Apricot",
+          "start": 23.204,
+          "end": 23.564
+        },
+        {
+          "text": "con",
+          "start": 23.624,
+          "end": 23.764
+        },
+        {
+          "text": "jam:",
+          "start": 23.804,
+          "end": 24.004
+        },
+        {
+          "text": "mezzo",
+          "start": 24.584,
+          "end": 24.804
+        },
+        {
+          "text": "più",
+          "start": 24.844,
+          "end": 24.924
+        },
+        {
+          "text": "mezzo,",
+          "start": 25.024,
+          "end": 25.344
+        },
+        {
+          "text": "uno.",
+          "start": 25.564,
+          "end": 25.744
+        }
+      ]
+    },
+    {
+      "start": 26.105,
+      "end": 27.865,
+      "text": "Sigmoide, settantatré per cento.",
+      "words": [
+        {
+          "text": "Sigmoide,",
+          "start": 26.105,
+          "end": 26.645
+        },
+        {
+          "text": "settantatré",
+          "start": 26.865,
+          "end": 27.345
+        },
+        {
+          "text": "per",
+          "start": 27.405,
+          "end": 27.505
+        },
+        {
+          "text": "cento.",
+          "start": 27.565,
+          "end": 27.865
+        }
+      ]
+    },
+    {
+      "start": 28.645,
+      "end": 32.386,
+      "text": "Apricot con matrix: meno un quarto, quarantaquattro per cento.",
+      "words": [
+        {
+          "text": "Apricot",
+          "start": 28.645,
+          "end": 29.005
+        },
+        {
+          "text": "con",
+          "start": 29.065,
+          "end": 29.165
+        },
+        {
+          "text": "matrix:",
+          "start": 29.225,
+          "end": 29.585
+        },
+        {
+          "text": "meno",
+          "start": 30.225,
+          "end": 30.385
+        },
+        {
+          "text": "un",
+          "start": 30.445,
+          "end": 30.505
+        },
+        {
+          "text": "quarto,",
+          "start": 30.565,
+          "end": 30.965
+        },
+        {
+          "text": "quarantaquattro",
+          "start": 31.366,
+          "end": 31.906
+        },
+        {
+          "text": "per",
+          "start": 31.946,
+          "end": 32.046
+        },
+        {
+          "text": "cento.",
+          "start": 32.106,
+          "end": 32.386
+        }
+      ]
+    },
+    {
+      "start": 33.206,
+      "end": 34.546,
+      "text": "C'è un dettaglio che sorprende.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 33.206,
+          "end": 33.326
+        },
+        {
+          "text": "un",
+          "start": 33.406,
+          "end": 33.466
+        },
+        {
+          "text": "dettaglio",
+          "start": 33.506,
+          "end": 33.866
+        },
+        {
+          "text": "che",
+          "start": 33.886,
+          "end": 33.966
+        },
+        {
+          "text": "sorprende.",
+          "start": 34.026,
+          "end": 34.546
+        }
+      ]
+    },
+    {
+      "start": 35.166,
+      "end": 38.527,
+      "text": "Ogni parola ha due vettori: uno per quando è la protagonista,",
+      "words": [
+        {
+          "text": "Ogni",
+          "start": 35.166,
+          "end": 35.346
+        },
+        {
+          "text": "parola",
+          "start": 35.446,
+          "end": 35.846
+        },
+        {
+          "text": "ha",
+          "start": 35.986,
+          "end": 36.046
+        },
+        {
+          "text": "due",
+          "start": 36.146,
+          "end": 36.267
+        },
+        {
+          "text": "vettori:",
+          "start": 36.307,
+          "end": 36.727
+        },
+        {
+          "text": "uno",
+          "start": 37.207,
+          "end": 37.347
+        },
+        {
+          "text": "per",
+          "start": 37.387,
+          "end": 37.487
+        },
+        {
+          "text": "quando",
+          "start": 37.527,
+          "end": 37.727
+        },
+        {
+          "text": "è",
+          "start": 37.767,
+          "end": 37.807
+        },
+        {
+          "text": "la",
+          "start": 37.807,
+          "end": 37.867
+        },
+        {
+          "text": "protagonista,",
+          "start": 37.907,
+          "end": 38.527
+        }
+      ]
+    },
+    {
+      "start": 39.107,
+      "end": 40.427,
+      "text": "uno per quando fa da contesto.",
+      "words": [
+        {
+          "text": "uno",
+          "start": 39.107,
+          "end": 39.247
+        },
+        {
+          "text": "per",
+          "start": 39.287,
+          "end": 39.387
+        },
+        {
+          "text": "quando",
+          "start": 39.427,
+          "end": 39.647
+        },
+        {
+          "text": "fa",
+          "start": 39.687,
+          "end": 39.747
+        },
+        {
+          "text": "da",
+          "start": 39.807,
+          "end": 39.867
+        },
+        {
+          "text": "contesto.",
+          "start": 39.907,
+          "end": 40.427
+        }
+      ]
+    },
+    {
+      "start": 41.107,
+      "end": 41.367,
+      "text": "Perché?",
+      "words": [
+        {
+          "text": "Perché?",
+          "start": 41.107,
+          "end": 41.367
+        }
+      ]
+    },
+    {
+      "start": 42.248,
+      "end": 44.948,
+      "text": "Anche perché una parola raramente sta vicino a sé stessa,",
+      "words": [
+        {
+          "text": "Anche",
+          "start": 42.248,
+          "end": 42.428
+        },
+        {
+          "text": "perché",
+          "start": 42.468,
+          "end": 42.688
+        },
+        {
+          "text": "una",
+          "start": 42.768,
+          "end": 42.868
+        },
+        {
+          "text": "parola",
+          "start": 42.908,
+          "end": 43.208
+        },
+        {
+          "text": "raramente",
+          "start": 43.348,
+          "end": 43.868
+        },
+        {
+          "text": "sta",
+          "start": 43.908,
+          "end": 44.008
+        },
+        {
+          "text": "vicino",
+          "start": 44.068,
+          "end": 44.308
+        },
+        {
+          "text": "a",
+          "start": 44.328,
+          "end": 44.368
+        },
+        {
+          "text": "sé",
+          "start": 44.408,
+          "end": 44.468
+        },
+        {
+          "text": "stessa,",
+          "start": 44.528,
+          "end": 44.948
+        }
+      ]
+    },
+    {
+      "start": 45.388,
+      "end": 47.649,
+      "text": "e con un vettore solo il modello sarebbe in difficoltà.",
+      "words": [
+        {
+          "text": "e",
+          "start": 45.388,
+          "end": 45.428
+        },
+        {
+          "text": "con",
+          "start": 45.468,
+          "end": 45.588
+        },
+        {
+          "text": "un",
+          "start": 45.628,
+          "end": 45.688
+        },
+        {
+          "text": "vettore",
+          "start": 45.728,
+          "end": 46.028
+        },
+        {
+          "text": "solo",
+          "start": 46.088,
+          "end": 46.348
+        },
+        {
+          "text": "il",
+          "start": 46.408,
+          "end": 46.468
+        },
+        {
+          "text": "modello",
+          "start": 46.508,
+          "end": 46.809
+        },
+        {
+          "text": "sarebbe",
+          "start": 46.829,
+          "end": 47.109
+        },
+        {
+          "text": "in",
+          "start": 47.129,
+          "end": 47.169
+        },
+        {
+          "text": "difficoltà.",
+          "start": 47.189,
+          "end": 47.649
+        }
+      ]
+    },
+    {
+      "start": 48.449,
+      "end": 52.33,
+      "text": "E per una finestra intera si assume che i vicini siano indipendenti,",
+      "words": [
+        {
+          "text": "E",
+          "start": 48.449,
+          "end": 48.489
+        },
+        {
+          "text": "per",
+          "start": 48.569,
+          "end": 48.689
+        },
+        {
+          "text": "una",
+          "start": 48.729,
+          "end": 48.829
+        },
+        {
+          "text": "finestra",
+          "start": 48.869,
+          "end": 49.229
+        },
+        {
+          "text": "intera",
+          "start": 49.289,
+          "end": 49.729
+        },
+        {
+          "text": "si",
+          "start": 50.129,
+          "end": 50.169
+        },
+        {
+          "text": "assume",
+          "start": 50.189,
+          "end": 50.449
+        },
+        {
+          "text": "che",
+          "start": 50.489,
+          "end": 50.569
+        },
+        {
+          "text": "i",
+          "start": 50.589,
+          "end": 50.629
+        },
+        {
+          "text": "vicini",
+          "start": 50.649,
+          "end": 50.949
+        },
+        {
+          "text": "siano",
+          "start": 51.009,
+          "end": 51.229
+        },
+        {
+          "text": "indipendenti,",
+          "start": 51.389,
+          "end": 52.33
+        }
+      ]
+    },
+    {
+      "start": 52.61,
+      "end": 54.29,
+      "text": "quindi si sommano i logaritmi.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 52.61,
+          "end": 52.85
+        },
+        {
+          "text": "si",
+          "start": 52.91,
+          "end": 52.99
+        },
+        {
+          "text": "sommano",
+          "start": 53.11,
+          "end": 53.57
+        },
+        {
+          "text": "i",
+          "start": 53.75,
+          "end": 53.79
+        },
+        {
+          "text": "logaritmi.",
+          "start": 53.83,
+          "end": 54.29
+        }
+      ]
+    }
+  ]
+}

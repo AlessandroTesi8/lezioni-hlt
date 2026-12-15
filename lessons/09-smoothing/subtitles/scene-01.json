@@ -1,0 +1,807 @@
+{
+  "duration": 55.769,
+  "segments": [
+    {
+      "start": 0.06,
+      "end": 4.401,
+      "text": "Nel corpus, dopo denied the, hai visto sette parole.",
+      "words": [
+        {
+          "text": "Nel",
+          "start": 0.06,
+          "end": 0.22
+        },
+        {
+          "text": "corpus,",
+          "start": 0.28,
+          "end": 0.74
+        },
+        {
+          "text": "dopo",
+          "start": 0.96,
+          "end": 1.2
+        },
+        {
+          "text": "denied",
+          "start": 1.64,
+          "end": 2.14
+        },
+        {
+          "text": "the,",
+          "start": 2.38,
+          "end": 2.5
+        },
+        {
+          "text": "hai",
+          "start": 3.001,
+          "end": 3.121
+        },
+        {
+          "text": "visto",
+          "start": 3.161,
+          "end": 3.441
+        },
+        {
+          "text": "sette",
+          "start": 3.641,
+          "end": 3.981
+        },
+        {
+          "text": "parole.",
+          "start": 4.041,
+          "end": 4.401
+        }
+      ]
+    },
+    {
+      "start": 4.881,
+      "end": 10.242,
+      "text": "Tre volte allegations, due reports, una claims, una request.",
+      "words": [
+        {
+          "text": "Tre",
+          "start": 4.881,
+          "end": 5.001
+        },
+        {
+          "text": "volte",
+          "start": 5.081,
+          "end": 5.361
+        },
+        {
+          "text": "allegations,",
+          "start": 5.441,
+          "end": 6.161
+        },
+        {
+          "text": "due",
+          "start": 6.521,
+          "end": 6.721
+        },
+        {
+          "text": "reports,",
+          "start": 6.921,
+          "end": 7.481
+        },
+        {
+          "text": "una",
+          "start": 7.941,
+          "end": 8.121
+        },
+        {
+          "text": "claims,",
+          "start": 8.421,
+          "end": 8.901
+        },
+        {
+          "text": "una",
+          "start": 9.342,
+          "end": 9.502
+        },
+        {
+          "text": "request.",
+          "start": 9.802,
+          "end": 10.242
+        }
+      ]
+    },
+    {
+      "start": 11.142,
+      "end": 14.422,
+      "text": "La massima verosimiglianza divide tutto fra loro quattro.",
+      "words": [
+        {
+          "text": "La",
+          "start": 11.142,
+          "end": 11.202
+        },
+        {
+          "text": "massima",
+          "start": 11.242,
+          "end": 11.562
+        },
+        {
+          "text": "verosimiglianza",
+          "start": 11.602,
+          "end": 12.342
+        },
+        {
+          "text": "divide",
+          "start": 12.522,
+          "end": 12.822
+        },
+        {
+          "text": "tutto",
+          "start": 13.022,
+          "end": 13.462
+        },
+        {
+          "text": "fra",
+          "start": 13.682,
+          "end": 13.802
+        },
+        {
+          "text": "loro",
+          "start": 13.882,
+          "end": 14.022
+        },
+        {
+          "text": "quattro.",
+          "start": 14.062,
+          "end": 14.422
+        }
+      ]
+    },
+    {
+      "start": 15.263,
+      "end": 17.863,
+      "text": "Outcome, che pure sarebbe perfetta, prende zero.",
+      "words": [
+        {
+          "text": "Outcome,",
+          "start": 15.263,
+          "end": 15.663
+        },
+        {
+          "text": "che",
+          "start": 15.763,
+          "end": 15.843
+        },
+        {
+          "text": "pure",
+          "start": 15.883,
+          "end": 16.063
+        },
+        {
+          "text": "sarebbe",
+          "start": 16.103,
+          "end": 16.363
+        },
+        {
+          "text": "perfetta,",
+          "start": 16.443,
+          "end": 16.983
+        },
+        {
+          "text": "prende",
+          "start": 17.223,
+          "end": 17.503
+        },
+        {
+          "text": "zero.",
+          "start": 17.623,
+          "end": 17.863
+        }
+      ]
+    },
+    {
+      "start": 18.703,
+      "end": 21.544,
+      "text": "Lo smoothing toglie mezzo conteggio a ciascuna delle quattro,",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 18.703,
+          "end": 18.783
+        },
+        {
+          "text": "smoothing",
+          "start": 18.823,
+          "end": 19.263
+        },
+        {
+          "text": "toglie",
+          "start": 19.383,
+          "end": 19.623
+        },
+        {
+          "text": "mezzo",
+          "start": 19.703,
+          "end": 19.943
+        },
+        {
+          "text": "conteggio",
+          "start": 19.983,
+          "end": 20.383
+        },
+        {
+          "text": "a",
+          "start": 20.423,
+          "end": 20.463
+        },
+        {
+          "text": "ciascuna",
+          "start": 20.503,
+          "end": 20.884
+        },
+        {
+          "text": "delle",
+          "start": 20.924,
+          "end": 21.104
+        },
+        {
+          "text": "quattro,",
+          "start": 21.144,
+          "end": 21.544
+        }
+      ]
+    },
+    {
+      "start": 21.904,
+      "end": 24.664,
+      "text": "e mette da parte due conteggi per tutte le altre.",
+      "words": [
+        {
+          "text": "e",
+          "start": 21.904,
+          "end": 21.944
+        },
+        {
+          "text": "mette",
+          "start": 22.004,
+          "end": 22.184
+        },
+        {
+          "text": "da",
+          "start": 22.224,
+          "end": 22.284
+        },
+        {
+          "text": "parte",
+          "start": 22.344,
+          "end": 22.604
+        },
+        {
+          "text": "due",
+          "start": 22.784,
+          "end": 22.984
+        },
+        {
+          "text": "conteggi",
+          "start": 23.044,
+          "end": 23.604
+        },
+        {
+          "text": "per",
+          "start": 23.684,
+          "end": 23.804
+        },
+        {
+          "text": "tutte",
+          "start": 23.944,
+          "end": 24.224
+        },
+        {
+          "text": "le",
+          "start": 24.264,
+          "end": 24.324
+        },
+        {
+          "text": "altre.",
+          "start": 24.384,
+          "end": 24.664
+        }
+      ]
+    },
+    {
+      "start": 25.304,
+      "end": 26.744,
+      "text": "Il totale è ancora sette.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 25.304,
+          "end": 25.404
+        },
+        {
+          "text": "totale",
+          "start": 25.424,
+          "end": 25.764
+        },
+        {
+          "text": "è",
+          "start": 25.884,
+          "end": 25.924
+        },
+        {
+          "text": "ancora",
+          "start": 26.004,
+          "end": 26.364
+        },
+        {
+          "text": "sette.",
+          "start": 26.424,
+          "end": 26.744
+        }
+      ]
+    },
+    {
+      "start": 27.685,
+      "end": 31.405,
+      "text": "È un'operazione alla Robin Hood: rubi un po' di probabilità agli eventi ricchi,",
+      "words": [
+        {
+          "text": "È",
+          "start": 27.685,
+          "end": 27.725
+        },
+        {
+          "text": "un'operazione",
+          "start": 27.805,
+          "end": 28.385
+        },
+        {
+          "text": "alla",
+          "start": 28.425,
+          "end": 28.565
+        },
+        {
+          "text": "Robin",
+          "start": 28.605,
+          "end": 28.865
+        },
+        {
+          "text": "Hood:",
+          "start": 28.865,
+          "end": 29.045
+        },
+        {
+          "text": "rubi",
+          "start": 29.485,
+          "end": 29.665
+        },
+        {
+          "text": "un",
+          "start": 29.705,
+          "end": 29.785
+        },
+        {
+          "text": "po'",
+          "start": 29.805,
+          "end": 29.885
+        },
+        {
+          "text": "di",
+          "start": 29.965,
+          "end": 30.025
+        },
+        {
+          "text": "probabilità",
+          "start": 30.085,
+          "end": 30.565
+        },
+        {
+          "text": "agli",
+          "start": 30.625,
+          "end": 30.745
+        },
+        {
+          "text": "eventi",
+          "start": 30.765,
+          "end": 31.065
+        },
+        {
+          "text": "ricchi,",
+          "start": 31.105,
+          "end": 31.405
+        }
+      ]
+    },
+    {
+      "start": 31.685,
+      "end": 33.626,
+      "text": "e la dai a quelli che non hai mai incontrato.",
+      "words": [
+        {
+          "text": "e",
+          "start": 31.685,
+          "end": 31.725
+        },
+        {
+          "text": "la",
+          "start": 31.805,
+          "end": 31.885
+        },
+        {
+          "text": "dai",
+          "start": 31.925,
+          "end": 32.045
+        },
+        {
+          "text": "a",
+          "start": 32.085,
+          "end": 32.125
+        },
+        {
+          "text": "quelli",
+          "start": 32.165,
+          "end": 32.385
+        },
+        {
+          "text": "che",
+          "start": 32.445,
+          "end": 32.525
+        },
+        {
+          "text": "non",
+          "start": 32.565,
+          "end": 32.685
+        },
+        {
+          "text": "hai",
+          "start": 32.705,
+          "end": 32.826
+        },
+        {
+          "text": "mai",
+          "start": 32.926,
+          "end": 33.066
+        },
+        {
+          "text": "incontrato.",
+          "start": 33.086,
+          "end": 33.626
+        }
+      ]
+    },
+    {
+      "start": 34.166,
+      "end": 37.946,
+      "text": "Il modello spiega un po' peggio il training, e molto meglio il resto del mondo.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 34.166,
+          "end": 34.246
+        },
+        {
+          "text": "modello",
+          "start": 34.286,
+          "end": 34.606
+        },
+        {
+          "text": "spiega",
+          "start": 34.646,
+          "end": 34.906
+        },
+        {
+          "text": "un",
+          "start": 34.966,
+          "end": 35.046
+        },
+        {
+          "text": "po'",
+          "start": 35.106,
+          "end": 35.186
+        },
+        {
+          "text": "peggio",
+          "start": 35.246,
+          "end": 35.506
+        },
+        {
+          "text": "il",
+          "start": 35.546,
+          "end": 35.606
+        },
+        {
+          "text": "training,",
+          "start": 35.646,
+          "end": 36.066
+        },
+        {
+          "text": "e",
+          "start": 36.466,
+          "end": 36.506
+        },
+        {
+          "text": "molto",
+          "start": 36.626,
+          "end": 36.926
+        },
+        {
+          "text": "meglio",
+          "start": 36.966,
+          "end": 37.186
+        },
+        {
+          "text": "il",
+          "start": 37.206,
+          "end": 37.266
+        },
+        {
+          "text": "resto",
+          "start": 37.306,
+          "end": 37.506
+        },
+        {
+          "text": "del",
+          "start": 37.526,
+          "end": 37.646
+        },
+        {
+          "text": "mondo.",
+          "start": 37.686,
+          "end": 37.946
+        }
+      ]
+    },
+    {
+      "start": 38.987,
+      "end": 41.347,
+      "text": "Non confondere questo problema con le parole sconosciute.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 38.987,
+          "end": 39.087
+        },
+        {
+          "text": "confondere",
+          "start": 39.127,
+          "end": 39.567
+        },
+        {
+          "text": "questo",
+          "start": 39.607,
+          "end": 39.827
+        },
+        {
+          "text": "problema",
+          "start": 39.867,
+          "end": 40.207
+        },
+        {
+          "text": "con",
+          "start": 40.267,
+          "end": 40.367
+        },
+        {
+          "text": "le",
+          "start": 40.407,
+          "end": 40.467
+        },
+        {
+          "text": "parole",
+          "start": 40.487,
+          "end": 40.727
+        },
+        {
+          "text": "sconosciute.",
+          "start": 40.787,
+          "end": 41.347
+        }
+      ]
+    },
+    {
+      "start": 41.827,
+      "end": 44.287,
+      "text": "Quelle una volta diventavano un token speciale, unk.",
+      "words": [
+        {
+          "text": "Quelle",
+          "start": 41.827,
+          "end": 42.027
+        },
+        {
+          "text": "una",
+          "start": 42.067,
+          "end": 42.167
+        },
+        {
+          "text": "volta",
+          "start": 42.207,
+          "end": 42.407
+        },
+        {
+          "text": "diventavano",
+          "start": 42.447,
+          "end": 42.887
+        },
+        {
+          "text": "un",
+          "start": 42.907,
+          "end": 42.967
+        },
+        {
+          "text": "token",
+          "start": 43.007,
+          "end": 43.267
+        },
+        {
+          "text": "speciale,",
+          "start": 43.287,
+          "end": 43.747
+        },
+        {
+          "text": "unk.",
+          "start": 44.047,
+          "end": 44.287
+        }
+      ]
+    },
+    {
+      "start": 45.228,
+      "end": 47.128,
+      "text": "Con i subword ogni token è noto.",
+      "words": [
+        {
+          "text": "Con",
+          "start": 45.228,
+          "end": 45.368
+        },
+        {
+          "text": "i",
+          "start": 45.388,
+          "end": 45.428
+        },
+        {
+          "text": "subword",
+          "start": 45.468,
+          "end": 45.888
+        },
+        {
+          "text": "ogni",
+          "start": 46.168,
+          "end": 46.408
+        },
+        {
+          "text": "token",
+          "start": 46.468,
+          "end": 46.768
+        },
+        {
+          "text": "è",
+          "start": 46.808,
+          "end": 46.848
+        },
+        {
+          "text": "noto.",
+          "start": 46.868,
+          "end": 47.128
+        }
+      ]
+    },
+    {
+      "start": 47.848,
+      "end": 50.588,
+      "text": "Ma le combinazioni di token, quelle no: sono infinite,",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 47.848,
+          "end": 47.908
+        },
+        {
+          "text": "le",
+          "start": 47.968,
+          "end": 48.048
+        },
+        {
+          "text": "combinazioni",
+          "start": 48.088,
+          "end": 48.628
+        },
+        {
+          "text": "di",
+          "start": 48.668,
+          "end": 48.728
+        },
+        {
+          "text": "token,",
+          "start": 48.768,
+          "end": 49.028
+        },
+        {
+          "text": "quelle",
+          "start": 49.088,
+          "end": 49.288
+        },
+        {
+          "text": "no:",
+          "start": 49.328,
+          "end": 49.408
+        },
+        {
+          "text": "sono",
+          "start": 49.828,
+          "end": 49.988
+        },
+        {
+          "text": "infinite,",
+          "start": 50.048,
+          "end": 50.588
+        }
+      ]
+    },
+    {
+      "start": 50.889,
+      "end": 51.849,
+      "text": "e quasi tutte nuove.",
+      "words": [
+        {
+          "text": "e",
+          "start": 50.889,
+          "end": 50.929
+        },
+        {
+          "text": "quasi",
+          "start": 51.049,
+          "end": 51.309
+        },
+        {
+          "text": "tutte",
+          "start": 51.369,
+          "end": 51.569
+        },
+        {
+          "text": "nuove.",
+          "start": 51.609,
+          "end": 51.849
+        }
+      ]
+    },
+    {
+      "start": 52.669,
+      "end": 55.269,
+      "text": "Vediamo tre modi di distribuire la refurtiva.",
+      "words": [
+        {
+          "text": "Vediamo",
+          "start": 52.669,
+          "end": 52.989
+        },
+        {
+          "text": "tre",
+          "start": 53.149,
+          "end": 53.309
+        },
+        {
+          "text": "modi",
+          "start": 53.409,
+          "end": 53.709
+        },
+        {
+          "text": "di",
+          "start": 53.889,
+          "end": 53.969
+        },
+        {
+          "text": "distribuire",
+          "start": 54.069,
+          "end": 54.649
+        },
+        {
+          "text": "la",
+          "start": 54.709,
+          "end": 54.749
+        },
+        {
+          "text": "refurtiva.",
+          "start": 54.789,
+          "end": 55.269
+        }
+      ]
+    }
+  ]
+}

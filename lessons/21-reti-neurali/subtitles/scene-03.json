@@ -1,0 +1,744 @@
+{
+  "duration": 53.227,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 1.64,
+      "text": "Aggiungiamo due unità nascoste.",
+      "words": [
+        {
+          "text": "Aggiungiamo",
+          "start": 0.02,
+          "end": 0.52
+        },
+        {
+          "text": "due",
+          "start": 0.6,
+          "end": 0.76
+        },
+        {
+          "text": "unità",
+          "start": 0.82,
+          "end": 1.06
+        },
+        {
+          "text": "nascoste.",
+          "start": 1.12,
+          "end": 1.64
+        }
+      ]
+    },
+    {
+      "start": 2.24,
+      "end": 5.501,
+      "text": "Entrambe sommano i due ingressi; la seconda toglie uno.",
+      "words": [
+        {
+          "text": "Entrambe",
+          "start": 2.24,
+          "end": 2.68
+        },
+        {
+          "text": "sommano",
+          "start": 2.78,
+          "end": 3.18
+        },
+        {
+          "text": "i",
+          "start": 3.24,
+          "end": 3.2800000000000002
+        },
+        {
+          "text": "due",
+          "start": 3.32,
+          "end": 3.44
+        },
+        {
+          "text": "ingressi;",
+          "start": 3.48,
+          "end": 4.0
+        },
+        {
+          "text": "la",
+          "start": 4.441,
+          "end": 4.481
+        },
+        {
+          "text": "seconda",
+          "start": 4.541,
+          "end": 4.901
+        },
+        {
+          "text": "toglie",
+          "start": 4.961,
+          "end": 5.221
+        },
+        {
+          "text": "uno.",
+          "start": 5.321,
+          "end": 5.501
+        }
+      ]
+    },
+    {
+      "start": 6.121,
+      "end": 9.221,
+      "text": "Poi l'uscita prende la prima, meno due volte la seconda.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 6.121,
+          "end": 6.281
+        },
+        {
+          "text": "l'uscita",
+          "start": 6.321,
+          "end": 6.741
+        },
+        {
+          "text": "prende",
+          "start": 6.801,
+          "end": 7.041
+        },
+        {
+          "text": "la",
+          "start": 7.101,
+          "end": 7.161
+        },
+        {
+          "text": "prima,",
+          "start": 7.221,
+          "end": 7.541
+        },
+        {
+          "text": "meno",
+          "start": 7.921,
+          "end": 8.121
+        },
+        {
+          "text": "due",
+          "start": 8.241,
+          "end": 8.381
+        },
+        {
+          "text": "volte",
+          "start": 8.421,
+          "end": 8.661
+        },
+        {
+          "text": "la",
+          "start": 8.701,
+          "end": 8.761
+        },
+        {
+          "text": "seconda.",
+          "start": 8.801,
+          "end": 9.221
+        }
+      ]
+    },
+    {
+      "start": 10.181,
+      "end": 11.681,
+      "text": "Zero zero: tutto spento.",
+      "words": [
+        {
+          "text": "Zero",
+          "start": 10.181,
+          "end": 10.381
+        },
+        {
+          "text": "zero:",
+          "start": 10.461,
+          "end": 10.721
+        },
+        {
+          "text": "tutto",
+          "start": 11.001,
+          "end": 11.221
+        },
+        {
+          "text": "spento.",
+          "start": 11.261,
+          "end": 11.681
+        }
+      ]
+    },
+    {
+      "start": 12.482,
+      "end": 14.902,
+      "text": "Zero uno: la prima fa uno, la seconda fa zero.",
+      "words": [
+        {
+          "text": "Zero",
+          "start": 12.482,
+          "end": 12.682
+        },
+        {
+          "text": "uno:",
+          "start": 12.802,
+          "end": 12.982
+        },
+        {
+          "text": "la",
+          "start": 13.282,
+          "end": 13.342
+        },
+        {
+          "text": "prima",
+          "start": 13.382,
+          "end": 13.562
+        },
+        {
+          "text": "fa",
+          "start": 13.622,
+          "end": 13.722
+        },
+        {
+          "text": "uno,",
+          "start": 13.822,
+          "end": 13.962
+        },
+        {
+          "text": "la",
+          "start": 14.102,
+          "end": 14.162
+        },
+        {
+          "text": "seconda",
+          "start": 14.202,
+          "end": 14.482
+        },
+        {
+          "text": "fa",
+          "start": 14.522,
+          "end": 14.582
+        },
+        {
+          "text": "zero.",
+          "start": 14.682,
+          "end": 14.902
+        }
+      ]
+    },
+    {
+      "start": 15.102,
+      "end": 15.662,
+      "text": "Uscita uno.",
+      "words": [
+        {
+          "text": "Uscita",
+          "start": 15.102,
+          "end": 15.402
+        },
+        {
+          "text": "uno.",
+          "start": 15.502,
+          "end": 15.662
+        }
+      ]
+    },
+    {
+      "start": 16.462,
+      "end": 17.742,
+      "text": "Uno zero: identico.",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 16.462,
+          "end": 16.602
+        },
+        {
+          "text": "zero:",
+          "start": 16.702,
+          "end": 16.922
+        },
+        {
+          "text": "identico.",
+          "start": 17.202,
+          "end": 17.742
+        }
+      ]
+    },
+    {
+      "start": 18.562,
+      "end": 21.423,
+      "text": "Uno uno: la prima fa due, la seconda uno.",
+      "words": [
+        {
+          "text": "Uno",
+          "start": 18.562,
+          "end": 18.722
+        },
+        {
+          "text": "uno:",
+          "start": 18.842,
+          "end": 19.022
+        },
+        {
+          "text": "la",
+          "start": 19.582,
+          "end": 19.642
+        },
+        {
+          "text": "prima",
+          "start": 19.682,
+          "end": 19.882
+        },
+        {
+          "text": "fa",
+          "start": 19.942,
+          "end": 20.022
+        },
+        {
+          "text": "due,",
+          "start": 20.122,
+          "end": 20.343
+        },
+        {
+          "text": "la",
+          "start": 20.723,
+          "end": 20.783
+        },
+        {
+          "text": "seconda",
+          "start": 20.843,
+          "end": 21.163
+        },
+        {
+          "text": "uno.",
+          "start": 21.263,
+          "end": 21.423
+        }
+      ]
+    },
+    {
+      "start": 22.023,
+      "end": 23.303,
+      "text": "Due meno due, zero.",
+      "words": [
+        {
+          "text": "Due",
+          "start": 22.023,
+          "end": 22.243
+        },
+        {
+          "text": "meno",
+          "start": 22.303,
+          "end": 22.463
+        },
+        {
+          "text": "due,",
+          "start": 22.523,
+          "end": 22.703
+        },
+        {
+          "text": "zero.",
+          "start": 23.083,
+          "end": 23.303
+        }
+      ]
+    },
+    {
+      "start": 23.823,
+      "end": 24.263,
+      "text": "Funziona.",
+      "words": [
+        {
+          "text": "Funziona.",
+          "start": 23.823,
+          "end": 24.263
+        }
+      ]
+    },
+    {
+      "start": 25.263,
+      "end": 28.564,
+      "text": "Ma non guardare solo le uscite, guarda la colonna di mezzo.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 25.263,
+          "end": 25.323
+        },
+        {
+          "text": "non",
+          "start": 25.463,
+          "end": 25.583
+        },
+        {
+          "text": "guardare",
+          "start": 25.623,
+          "end": 25.983
+        },
+        {
+          "text": "solo",
+          "start": 26.083,
+          "end": 26.303
+        },
+        {
+          "text": "le",
+          "start": 26.343,
+          "end": 26.423
+        },
+        {
+          "text": "uscite,",
+          "start": 26.483,
+          "end": 27.023
+        },
+        {
+          "text": "guarda",
+          "start": 27.423,
+          "end": 27.663
+        },
+        {
+          "text": "la",
+          "start": 27.703,
+          "end": 27.763
+        },
+        {
+          "text": "colonna",
+          "start": 27.783,
+          "end": 28.103
+        },
+        {
+          "text": "di",
+          "start": 28.123,
+          "end": 28.183
+        },
+        {
+          "text": "mezzo.",
+          "start": 28.244,
+          "end": 28.564
+        }
+      ]
+    },
+    {
+      "start": 29.264,
+      "end": 31.824,
+      "text": "I due ingressi che volevano la stessa risposta",
+      "words": [
+        {
+          "text": "I",
+          "start": 29.264,
+          "end": 29.304
+        },
+        {
+          "text": "due",
+          "start": 29.364,
+          "end": 29.544
+        },
+        {
+          "text": "ingressi",
+          "start": 29.604,
+          "end": 30.224
+        },
+        {
+          "text": "che",
+          "start": 30.284,
+          "end": 30.364
+        },
+        {
+          "text": "volevano",
+          "start": 30.404,
+          "end": 30.744
+        },
+        {
+          "text": "la",
+          "start": 30.804,
+          "end": 30.864
+        },
+        {
+          "text": "stessa",
+          "start": 30.924,
+          "end": 31.224
+        },
+        {
+          "text": "risposta",
+          "start": 31.284,
+          "end": 31.824
+        }
+      ]
+    },
+    {
+      "start": 32.384,
+      "end": 33.904,
+      "text": "sono finiti nello stesso punto.",
+      "words": [
+        {
+          "text": "sono",
+          "start": 32.384,
+          "end": 32.564
+        },
+        {
+          "text": "finiti",
+          "start": 32.624,
+          "end": 32.924
+        },
+        {
+          "text": "nello",
+          "start": 32.984,
+          "end": 33.204
+        },
+        {
+          "text": "stesso",
+          "start": 33.244,
+          "end": 33.524
+        },
+        {
+          "text": "punto.",
+          "start": 33.584,
+          "end": 33.904
+        }
+      ]
+    },
+    {
+      "start": 34.704,
+      "end": 39.465,
+      "text": "Lo strato nascosto ha piegato il foglio, e adesso una riga dritta basta.",
+      "words": [
+        {
+          "text": "Lo",
+          "start": 34.704,
+          "end": 34.784
+        },
+        {
+          "text": "strato",
+          "start": 34.844,
+          "end": 35.124
+        },
+        {
+          "text": "nascosto",
+          "start": 35.164,
+          "end": 35.724
+        },
+        {
+          "text": "ha",
+          "start": 36.104,
+          "end": 36.184
+        },
+        {
+          "text": "piegato",
+          "start": 36.304,
+          "end": 36.665
+        },
+        {
+          "text": "il",
+          "start": 36.705,
+          "end": 36.765
+        },
+        {
+          "text": "foglio,",
+          "start": 36.805,
+          "end": 37.165
+        },
+        {
+          "text": "e",
+          "start": 37.705,
+          "end": 37.745
+        },
+        {
+          "text": "adesso",
+          "start": 37.785,
+          "end": 38.185
+        },
+        {
+          "text": "una",
+          "start": 38.425,
+          "end": 38.545
+        },
+        {
+          "text": "riga",
+          "start": 38.585,
+          "end": 38.765
+        },
+        {
+          "text": "dritta",
+          "start": 38.805,
+          "end": 39.105
+        },
+        {
+          "text": "basta.",
+          "start": 39.145,
+          "end": 39.465
+        }
+      ]
+    },
+    {
+      "start": 40.545,
+      "end": 42.685,
+      "text": "Questa è l'idea più importante del capitolo.",
+      "words": [
+        {
+          "text": "Questa",
+          "start": 40.545,
+          "end": 40.985
+        },
+        {
+          "text": "è",
+          "start": 41.225,
+          "end": 41.265
+        },
+        {
+          "text": "l'idea",
+          "start": 41.305,
+          "end": 41.545
+        },
+        {
+          "text": "più",
+          "start": 41.605,
+          "end": 41.685
+        },
+        {
+          "text": "importante",
+          "start": 41.725,
+          "end": 42.125
+        },
+        {
+          "text": "del",
+          "start": 42.145,
+          "end": 42.265
+        },
+        {
+          "text": "capitolo.",
+          "start": 42.285,
+          "end": 42.685
+        }
+      ]
+    },
+    {
+      "start": 43.345,
+      "end": 47.946,
+      "text": "Gli strati nascosti servono a costruire rappresentazioni in cui il compito è facile.",
+      "words": [
+        {
+          "text": "Gli",
+          "start": 43.345,
+          "end": 43.485
+        },
+        {
+          "text": "strati",
+          "start": 43.525,
+          "end": 43.785
+        },
+        {
+          "text": "nascosti",
+          "start": 43.845,
+          "end": 44.386
+        },
+        {
+          "text": "servono",
+          "start": 44.566,
+          "end": 44.906
+        },
+        {
+          "text": "a",
+          "start": 44.906,
+          "end": 44.946
+        },
+        {
+          "text": "costruire",
+          "start": 44.966,
+          "end": 45.446
+        },
+        {
+          "text": "rappresentazioni",
+          "start": 45.566,
+          "end": 46.626
+        },
+        {
+          "text": "in",
+          "start": 46.786,
+          "end": 46.866
+        },
+        {
+          "text": "cui",
+          "start": 46.926,
+          "end": 47.046
+        },
+        {
+          "text": "il",
+          "start": 47.066,
+          "end": 47.106
+        },
+        {
+          "text": "compito",
+          "start": 47.146,
+          "end": 47.446
+        },
+        {
+          "text": "è",
+          "start": 47.466,
+          "end": 47.506
+        },
+        {
+          "text": "facile.",
+          "start": 47.566,
+          "end": 47.946
+        }
+      ]
+    },
+    {
+      "start": 48.486,
+      "end": 52.727,
+      "text": "La ritroverai negli embedding, nell'attention, in ogni strato di un transformer.",
+      "words": [
+        {
+          "text": "La",
+          "start": 48.486,
+          "end": 48.546
+        },
+        {
+          "text": "ritroverai",
+          "start": 48.586,
+          "end": 49.026
+        },
+        {
+          "text": "negli",
+          "start": 49.086,
+          "end": 49.266
+        },
+        {
+          "text": "embedding,",
+          "start": 49.286,
+          "end": 49.786
+        },
+        {
+          "text": "nell'attention,",
+          "start": 50.006,
+          "end": 50.666
+        },
+        {
+          "text": "in",
+          "start": 50.966,
+          "end": 51.086
+        },
+        {
+          "text": "ogni",
+          "start": 51.146,
+          "end": 51.426
+        },
+        {
+          "text": "strato",
+          "start": 51.506,
+          "end": 51.886
+        },
+        {
+          "text": "di",
+          "start": 51.926,
+          "end": 51.986
+        },
+        {
+          "text": "un",
+          "start": 52.026,
+          "end": 52.086
+        },
+        {
+          "text": "transformer.",
+          "start": 52.126,
+          "end": 52.727
+        }
+      ]
+    }
+  ]
+}

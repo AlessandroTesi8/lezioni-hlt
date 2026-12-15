@@ -1,0 +1,752 @@
+{
+  "duration": 48.888,
+  "segments": [
+    {
+      "start": 0.703,
+      "end": 2.023,
+      "text": "La PMI ha un vizio.",
+      "words": [
+        {
+          "text": "La",
+          "start": 0.703,
+          "end": 0.763
+        },
+        {
+          "text": "PMI",
+          "start": 0.803,
+          "end": 1.263
+        },
+        {
+          "text": "ha",
+          "start": 1.483,
+          "end": 1.5230000000000001
+        },
+        {
+          "text": "un",
+          "start": 1.583,
+          "end": 1.663
+        },
+        {
+          "text": "vizio.",
+          "start": 1.703,
+          "end": 2.023
+        }
+      ]
+    },
+    {
+      "start": 2.643,
+      "end": 5.844,
+      "text": "Una parola rarissima, vista una volta sola accanto a un'altra,",
+      "words": [
+        {
+          "text": "Una",
+          "start": 2.643,
+          "end": 2.763
+        },
+        {
+          "text": "parola",
+          "start": 2.803,
+          "end": 3.083
+        },
+        {
+          "text": "rarissima,",
+          "start": 3.283,
+          "end": 3.884
+        },
+        {
+          "text": "vista",
+          "start": 4.164,
+          "end": 4.364
+        },
+        {
+          "text": "una",
+          "start": 4.484,
+          "end": 4.604
+        },
+        {
+          "text": "volta",
+          "start": 4.644,
+          "end": 4.844
+        },
+        {
+          "text": "sola",
+          "start": 4.884,
+          "end": 5.064
+        },
+        {
+          "text": "accanto",
+          "start": 5.104,
+          "end": 5.404
+        },
+        {
+          "text": "a",
+          "start": 5.424,
+          "end": 5.464
+        },
+        {
+          "text": "un'altra,",
+          "start": 5.484,
+          "end": 5.844
+        }
+      ]
+    },
+    {
+      "start": 6.084,
+      "end": 9.024,
+      "text": "sembra legatissima: il denominatore è minuscolo.",
+      "words": [
+        {
+          "text": "sembra",
+          "start": 6.084,
+          "end": 6.304
+        },
+        {
+          "text": "legatissima:",
+          "start": 6.504,
+          "end": 7.204
+        },
+        {
+          "text": "il",
+          "start": 7.644,
+          "end": 7.724
+        },
+        {
+          "text": "denominatore",
+          "start": 7.744,
+          "end": 8.324
+        },
+        {
+          "text": "è",
+          "start": 8.444,
+          "end": 8.484
+        },
+        {
+          "text": "minuscolo.",
+          "start": 8.544,
+          "end": 9.024
+        }
+      ]
+    },
+    {
+      "start": 9.504,
+      "end": 12.704,
+      "text": "Il rimedio è gonfiare un po' le probabilità dei contesti rari,",
+      "words": [
+        {
+          "text": "Il",
+          "start": 9.504,
+          "end": 9.564
+        },
+        {
+          "text": "rimedio",
+          "start": 9.604,
+          "end": 9.904
+        },
+        {
+          "text": "è",
+          "start": 10.124,
+          "end": 10.164
+        },
+        {
+          "text": "gonfiare",
+          "start": 10.264,
+          "end": 10.824
+        },
+        {
+          "text": "un",
+          "start": 10.864,
+          "end": 10.924
+        },
+        {
+          "text": "po'",
+          "start": 10.984,
+          "end": 11.064
+        },
+        {
+          "text": "le",
+          "start": 11.124,
+          "end": 11.204
+        },
+        {
+          "text": "probabilità",
+          "start": 11.244,
+          "end": 11.764
+        },
+        {
+          "text": "dei",
+          "start": 11.884,
+          "end": 12.004
+        },
+        {
+          "text": "contesti",
+          "start": 12.024,
+          "end": 12.424
+        },
+        {
+          "text": "rari,",
+          "start": 12.484,
+          "end": 12.704
+        }
+      ]
+    },
+    {
+      "start": 13.084,
+      "end": 15.385,
+      "text": "elevando i conteggi a zero virgola settantacinque.",
+      "words": [
+        {
+          "text": "elevando",
+          "start": 13.084,
+          "end": 13.404
+        },
+        {
+          "text": "i",
+          "start": 13.425,
+          "end": 13.465
+        },
+        {
+          "text": "conteggi",
+          "start": 13.485,
+          "end": 13.885
+        },
+        {
+          "text": "a",
+          "start": 14.065,
+          "end": 14.105
+        },
+        {
+          "text": "zero",
+          "start": 14.205,
+          "end": 14.385
+        },
+        {
+          "text": "virgola",
+          "start": 14.425,
+          "end": 14.685
+        },
+        {
+          "text": "settantacinque.",
+          "start": 14.725,
+          "end": 15.385
+        }
+      ]
+    },
+    {
+      "start": 16.045,
+      "end": 18.065,
+      "text": "Un evento all'uno per cento diventa il tre.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 16.045,
+          "end": 16.105
+        },
+        {
+          "text": "evento",
+          "start": 16.145,
+          "end": 16.425
+        },
+        {
+          "text": "all'uno",
+          "start": 16.565,
+          "end": 16.945
+        },
+        {
+          "text": "per",
+          "start": 16.985,
+          "end": 17.105
+        },
+        {
+          "text": "cento",
+          "start": 17.165,
+          "end": 17.485
+        },
+        {
+          "text": "diventa",
+          "start": 17.525,
+          "end": 17.825
+        },
+        {
+          "text": "il",
+          "start": 17.865,
+          "end": 17.925
+        },
+        {
+          "text": "tre.",
+          "start": 17.945,
+          "end": 18.065
+        }
+      ]
+    },
+    {
+      "start": 18.805,
+      "end": 21.565,
+      "text": "Ricordati questo zero settantacinque, perché fra poco torna.",
+      "words": [
+        {
+          "text": "Ricordati",
+          "start": 18.805,
+          "end": 19.225
+        },
+        {
+          "text": "questo",
+          "start": 19.265,
+          "end": 19.465
+        },
+        {
+          "text": "zero",
+          "start": 19.525,
+          "end": 19.665
+        },
+        {
+          "text": "settantacinque,",
+          "start": 19.705,
+          "end": 20.325
+        },
+        {
+          "text": "perché",
+          "start": 20.565,
+          "end": 20.785
+        },
+        {
+          "text": "fra",
+          "start": 20.845,
+          "end": 20.945
+        },
+        {
+          "text": "poco",
+          "start": 21.005,
+          "end": 21.205
+        },
+        {
+          "text": "torna.",
+          "start": 21.265,
+          "end": 21.565
+        }
+      ]
+    },
+    {
+      "start": 22.625,
+      "end": 24.606,
+      "text": "E adesso la tabella da sapere a memoria.",
+      "words": [
+        {
+          "text": "E",
+          "start": 22.625,
+          "end": 22.665
+        },
+        {
+          "text": "adesso",
+          "start": 22.705,
+          "end": 23.005
+        },
+        {
+          "text": "la",
+          "start": 23.125,
+          "end": 23.185
+        },
+        {
+          "text": "tabella",
+          "start": 23.225,
+          "end": 23.546
+        },
+        {
+          "text": "da",
+          "start": 23.686,
+          "end": 23.746
+        },
+        {
+          "text": "sapere",
+          "start": 23.806,
+          "end": 24.086
+        },
+        {
+          "text": "a",
+          "start": 24.126,
+          "end": 24.166
+        },
+        {
+          "text": "memoria.",
+          "start": 24.226,
+          "end": 24.606
+        }
+      ]
+    },
+    {
+      "start": 25.146,
+      "end": 30.126,
+      "text": "Per tf-idf il contesto è il documento intero, per PPMI sono le parole vicine.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 25.146,
+          "end": 25.246
+        },
+        {
+          "text": "tf-idf",
+          "start": 25.286,
+          "end": 25.946
+        },
+        {
+          "text": "il",
+          "start": 26.286,
+          "end": 26.366
+        },
+        {
+          "text": "contesto",
+          "start": 26.386,
+          "end": 26.786
+        },
+        {
+          "text": "è",
+          "start": 26.826,
+          "end": 26.866
+        },
+        {
+          "text": "il",
+          "start": 26.906,
+          "end": 26.966
+        },
+        {
+          "text": "documento",
+          "start": 26.986,
+          "end": 27.366
+        },
+        {
+          "text": "intero,",
+          "start": 27.406,
+          "end": 27.746
+        },
+        {
+          "text": "per",
+          "start": 28.106,
+          "end": 28.246
+        },
+        {
+          "text": "PPMI",
+          "start": 28.306,
+          "end": 28.986
+        },
+        {
+          "text": "sono",
+          "start": 29.146,
+          "end": 29.326
+        },
+        {
+          "text": "le",
+          "start": 29.366,
+          "end": 29.446
+        },
+        {
+          "text": "parole",
+          "start": 29.466,
+          "end": 29.746
+        },
+        {
+          "text": "vicine.",
+          "start": 29.786,
+          "end": 30.126
+        }
+      ]
+    },
+    {
+      "start": 30.646,
+      "end": 31.846,
+      "text": "Quindi matrici diverse.",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 30.646,
+          "end": 30.866
+        },
+        {
+          "text": "matrici",
+          "start": 31.006,
+          "end": 31.366
+        },
+        {
+          "text": "diverse.",
+          "start": 31.406,
+          "end": 31.846
+        }
+      ]
+    },
+    {
+      "start": 32.386,
+      "end": 35.127,
+      "text": "Una premia ciò che è frequente qui e raro altrove,",
+      "words": [
+        {
+          "text": "Una",
+          "start": 32.386,
+          "end": 32.546
+        },
+        {
+          "text": "premia",
+          "start": 32.606,
+          "end": 32.886
+        },
+        {
+          "text": "ciò",
+          "start": 33.066,
+          "end": 33.186
+        },
+        {
+          "text": "che",
+          "start": 33.246,
+          "end": 33.326
+        },
+        {
+          "text": "è",
+          "start": 33.386,
+          "end": 33.426
+        },
+        {
+          "text": "frequente",
+          "start": 33.487,
+          "end": 33.927
+        },
+        {
+          "text": "qui",
+          "start": 34.007,
+          "end": 34.167
+        },
+        {
+          "text": "e",
+          "start": 34.387,
+          "end": 34.427
+        },
+        {
+          "text": "raro",
+          "start": 34.527,
+          "end": 34.707
+        },
+        {
+          "text": "altrove,",
+          "start": 34.747,
+          "end": 35.127
+        }
+      ]
+    },
+    {
+      "start": 35.547,
+      "end": 37.127,
+      "text": "l'altra ciò che si incontra più del caso.",
+      "words": [
+        {
+          "text": "l'altra",
+          "start": 35.547,
+          "end": 35.827
+        },
+        {
+          "text": "ciò",
+          "start": 35.907,
+          "end": 35.987
+        },
+        {
+          "text": "che",
+          "start": 36.027,
+          "end": 36.107
+        },
+        {
+          "text": "si",
+          "start": 36.147,
+          "end": 36.207
+        },
+        {
+          "text": "incontra",
+          "start": 36.247,
+          "end": 36.547
+        },
+        {
+          "text": "più",
+          "start": 36.607,
+          "end": 36.687
+        },
+        {
+          "text": "del",
+          "start": 36.727,
+          "end": 36.847
+        },
+        {
+          "text": "caso.",
+          "start": 36.887,
+          "end": 37.127
+        }
+      ]
+    },
+    {
+      "start": 37.867,
+      "end": 40.887,
+      "text": "Una serve a cercare documenti, l'altra a trovare parole simili.",
+      "words": [
+        {
+          "text": "Una",
+          "start": 37.867,
+          "end": 38.027
+        },
+        {
+          "text": "serve",
+          "start": 38.067,
+          "end": 38.287
+        },
+        {
+          "text": "a",
+          "start": 38.347,
+          "end": 38.387
+        },
+        {
+          "text": "cercare",
+          "start": 38.407,
+          "end": 38.707
+        },
+        {
+          "text": "documenti,",
+          "start": 38.747,
+          "end": 39.247
+        },
+        {
+          "text": "l'altra",
+          "start": 39.507,
+          "end": 39.807
+        },
+        {
+          "text": "a",
+          "start": 39.907,
+          "end": 39.947
+        },
+        {
+          "text": "trovare",
+          "start": 40.007,
+          "end": 40.287
+        },
+        {
+          "text": "parole",
+          "start": 40.307,
+          "end": 40.547
+        },
+        {
+          "text": "simili.",
+          "start": 40.587,
+          "end": 40.887
+        }
+      ]
+    },
+    {
+      "start": 41.487,
+      "end": 43.127,
+      "text": "Alla fine, sempre il coseno.",
+      "words": [
+        {
+          "text": "Alla",
+          "start": 41.487,
+          "end": 41.627
+        },
+        {
+          "text": "fine,",
+          "start": 41.647,
+          "end": 41.827
+        },
+        {
+          "text": "sempre",
+          "start": 42.067,
+          "end": 42.487
+        },
+        {
+          "text": "il",
+          "start": 42.627,
+          "end": 42.707
+        },
+        {
+          "text": "coseno.",
+          "start": 42.767,
+          "end": 43.127
+        }
+      ]
+    },
+    {
+      "start": 43.748,
+      "end": 45.568,
+      "text": "Ma i vettori restano lunghi cinquantamila.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 43.748,
+          "end": 43.808
+        },
+        {
+          "text": "i",
+          "start": 43.928,
+          "end": 43.968
+        },
+        {
+          "text": "vettori",
+          "start": 43.988,
+          "end": 44.288
+        },
+        {
+          "text": "restano",
+          "start": 44.328,
+          "end": 44.628
+        },
+        {
+          "text": "lunghi",
+          "start": 44.668,
+          "end": 44.868
+        },
+        {
+          "text": "cinquantamila.",
+          "start": 44.908,
+          "end": 45.568
+        }
+      ]
+    },
+    {
+      "start": 46.168,
+      "end": 48.388,
+      "text": "E se invece di contare, provassimo a indovinare?",
+      "words": [
+        {
+          "text": "E",
+          "start": 46.168,
+          "end": 46.208
+        },
+        {
+          "text": "se",
+          "start": 46.268,
+          "end": 46.328
+        },
+        {
+          "text": "invece",
+          "start": 46.388,
+          "end": 46.608
+        },
+        {
+          "text": "di",
+          "start": 46.648,
+          "end": 46.708
+        },
+        {
+          "text": "contare,",
+          "start": 46.748,
+          "end": 47.188
+        },
+        {
+          "text": "provassimo",
+          "start": 47.488,
+          "end": 47.888
+        },
+        {
+          "text": "a",
+          "start": 47.908,
+          "end": 47.948
+        },
+        {
+          "text": "indovinare?",
+          "start": 47.948,
+          "end": 48.388
+        }
+      ]
+    }
+  ]
+}

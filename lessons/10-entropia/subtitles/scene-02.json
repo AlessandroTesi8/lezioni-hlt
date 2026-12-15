@@ -1,0 +1,896 @@
+{
+  "duration": 55.607,
+  "segments": [
+    {
+      "start": 0.417,
+      "end": 1.017,
+      "text": "E per una lingua?",
+      "words": [
+        {
+          "text": "E",
+          "start": 0.417,
+          "end": 0.457
+        },
+        {
+          "text": "per",
+          "start": 0.497,
+          "end": 0.597
+        },
+        {
+          "text": "una",
+          "start": 0.617,
+          "end": 0.717
+        },
+        {
+          "text": "lingua?",
+          "start": 0.777,
+          "end": 1.017
+        }
+      ]
+    },
+    {
+      "start": 2.057,
+      "end": 4.718,
+      "text": "La variabile non è più il cavallo, è la sequenza di parole.",
+      "words": [
+        {
+          "text": "La",
+          "start": 2.057,
+          "end": 2.117
+        },
+        {
+          "text": "variabile",
+          "start": 2.157,
+          "end": 2.558
+        },
+        {
+          "text": "non",
+          "start": 2.598,
+          "end": 2.698
+        },
+        {
+          "text": "è",
+          "start": 2.718,
+          "end": 2.758
+        },
+        {
+          "text": "più",
+          "start": 2.778,
+          "end": 2.878
+        },
+        {
+          "text": "il",
+          "start": 2.918,
+          "end": 2.978
+        },
+        {
+          "text": "cavallo,",
+          "start": 2.998,
+          "end": 3.418
+        },
+        {
+          "text": "è",
+          "start": 3.558,
+          "end": 3.598
+        },
+        {
+          "text": "la",
+          "start": 3.678,
+          "end": 3.738
+        },
+        {
+          "text": "sequenza",
+          "start": 3.818,
+          "end": 4.298
+        },
+        {
+          "text": "di",
+          "start": 4.338,
+          "end": 4.398
+        },
+        {
+          "text": "parole.",
+          "start": 4.418,
+          "end": 4.718
+        }
+      ]
+    },
+    {
+      "start": 5.458,
+      "end": 8.819,
+      "text": "Calcolo l'entropia di tutte le sequenze lunghe n, e divido per n:",
+      "words": [
+        {
+          "text": "Calcolo",
+          "start": 5.458,
+          "end": 5.818
+        },
+        {
+          "text": "l'entropia",
+          "start": 5.858,
+          "end": 6.278
+        },
+        {
+          "text": "di",
+          "start": 6.338,
+          "end": 6.398
+        },
+        {
+          "text": "tutte",
+          "start": 6.458,
+          "end": 6.698
+        },
+        {
+          "text": "le",
+          "start": 6.718,
+          "end": 6.798
+        },
+        {
+          "text": "sequenze",
+          "start": 6.838,
+          "end": 7.238
+        },
+        {
+          "text": "lunghe",
+          "start": 7.278,
+          "end": 7.498
+        },
+        {
+          "text": "n,",
+          "start": 7.678,
+          "end": 7.718
+        },
+        {
+          "text": "e",
+          "start": 8.199,
+          "end": 8.239
+        },
+        {
+          "text": "divido",
+          "start": 8.279,
+          "end": 8.519
+        },
+        {
+          "text": "per",
+          "start": 8.559,
+          "end": 8.679
+        },
+        {
+          "text": "n:",
+          "start": 8.779,
+          "end": 8.819
+        }
+      ]
+    },
+    {
+      "start": 9.459,
+      "end": 10.339,
+      "text": "entropia per parola.",
+      "words": [
+        {
+          "text": "entropia",
+          "start": 9.459,
+          "end": 9.859
+        },
+        {
+          "text": "per",
+          "start": 9.899,
+          "end": 9.999
+        },
+        {
+          "text": "parola.",
+          "start": 10.039,
+          "end": 10.339
+        }
+      ]
+    },
+    {
+      "start": 11.279,
+      "end": 14.98,
+      "text": "Poi lascio crescere n all'infinito, perché una lingua produce testi senza fine.",
+      "words": [
+        {
+          "text": "Poi",
+          "start": 11.279,
+          "end": 11.419
+        },
+        {
+          "text": "lascio",
+          "start": 11.439,
+          "end": 11.639
+        },
+        {
+          "text": "crescere",
+          "start": 11.659,
+          "end": 12.059
+        },
+        {
+          "text": "n",
+          "start": 12.079,
+          "end": 12.119
+        },
+        {
+          "text": "all'infinito,",
+          "start": 12.219,
+          "end": 12.779
+        },
+        {
+          "text": "perché",
+          "start": 13.099,
+          "end": 13.299
+        },
+        {
+          "text": "una",
+          "start": 13.359,
+          "end": 13.459
+        },
+        {
+          "text": "lingua",
+          "start": 13.499,
+          "end": 13.76
+        },
+        {
+          "text": "produce",
+          "start": 13.8,
+          "end": 14.12
+        },
+        {
+          "text": "testi",
+          "start": 14.18,
+          "end": 14.44
+        },
+        {
+          "text": "senza",
+          "start": 14.48,
+          "end": 14.7
+        },
+        {
+          "text": "fine.",
+          "start": 14.76,
+          "end": 14.98
+        }
+      ]
+    },
+    {
+      "start": 16.02,
+      "end": 18.34,
+      "text": "Bella definizione, impossibile da calcolare.",
+      "words": [
+        {
+          "text": "Bella",
+          "start": 16.02,
+          "end": 16.2
+        },
+        {
+          "text": "definizione,",
+          "start": 16.24,
+          "end": 16.76
+        },
+        {
+          "text": "impossibile",
+          "start": 17.24,
+          "end": 17.7
+        },
+        {
+          "text": "da",
+          "start": 17.74,
+          "end": 17.78
+        },
+        {
+          "text": "calcolare.",
+          "start": 17.84,
+          "end": 18.34
+        }
+      ]
+    },
+    {
+      "start": 18.88,
+      "end": 20.821,
+      "text": "Dovresti sommare su tutti i testi possibili.",
+      "words": [
+        {
+          "text": "Dovresti",
+          "start": 18.88,
+          "end": 19.201
+        },
+        {
+          "text": "sommare",
+          "start": 19.241,
+          "end": 19.541
+        },
+        {
+          "text": "su",
+          "start": 19.581,
+          "end": 19.661
+        },
+        {
+          "text": "tutti",
+          "start": 19.781,
+          "end": 19.981
+        },
+        {
+          "text": "i",
+          "start": 20.021,
+          "end": 20.061
+        },
+        {
+          "text": "testi",
+          "start": 20.061,
+          "end": 20.301
+        },
+        {
+          "text": "possibili.",
+          "start": 20.361,
+          "end": 20.821
+        }
+      ]
+    },
+    {
+      "start": 21.821,
+      "end": 23.601,
+      "text": "Qui arriva un teorema che sembra un regalo.",
+      "words": [
+        {
+          "text": "Qui",
+          "start": 21.821,
+          "end": 21.921
+        },
+        {
+          "text": "arriva",
+          "start": 21.981,
+          "end": 22.201
+        },
+        {
+          "text": "un",
+          "start": 22.261,
+          "end": 22.341
+        },
+        {
+          "text": "teorema",
+          "start": 22.361,
+          "end": 22.701
+        },
+        {
+          "text": "che",
+          "start": 22.761,
+          "end": 22.841
+        },
+        {
+          "text": "sembra",
+          "start": 22.921,
+          "end": 23.121
+        },
+        {
+          "text": "un",
+          "start": 23.181,
+          "end": 23.241
+        },
+        {
+          "text": "regalo.",
+          "start": 23.261,
+          "end": 23.601
+        }
+      ]
+    },
+    {
+      "start": 24.421,
+      "end": 27.622,
+      "text": "Se il processo è abbastanza regolare, cioè stazionario ed ergodico,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 24.421,
+          "end": 24.481
+        },
+        {
+          "text": "il",
+          "start": 24.521,
+          "end": 24.581
+        },
+        {
+          "text": "processo",
+          "start": 24.601,
+          "end": 24.942
+        },
+        {
+          "text": "è",
+          "start": 24.982,
+          "end": 25.022
+        },
+        {
+          "text": "abbastanza",
+          "start": 25.022,
+          "end": 25.402
+        },
+        {
+          "text": "regolare,",
+          "start": 25.462,
+          "end": 25.942
+        },
+        {
+          "text": "cioè",
+          "start": 26.182,
+          "end": 26.322
+        },
+        {
+          "text": "stazionario",
+          "start": 26.462,
+          "end": 27.022
+        },
+        {
+          "text": "ed",
+          "start": 27.062,
+          "end": 27.122
+        },
+        {
+          "text": "ergodico,",
+          "start": 27.142,
+          "end": 27.622
+        }
+      ]
+    },
+    {
+      "start": 28.282,
+      "end": 32.023,
+      "text": "non serve sommare: basta una sola sequenza, purché lunghissima.",
+      "words": [
+        {
+          "text": "non",
+          "start": 28.282,
+          "end": 28.402
+        },
+        {
+          "text": "serve",
+          "start": 28.422,
+          "end": 28.642
+        },
+        {
+          "text": "sommare:",
+          "start": 28.682,
+          "end": 29.042
+        },
+        {
+          "text": "basta",
+          "start": 29.702,
+          "end": 29.922
+        },
+        {
+          "text": "una",
+          "start": 29.982,
+          "end": 30.082
+        },
+        {
+          "text": "sola",
+          "start": 30.142,
+          "end": 30.303
+        },
+        {
+          "text": "sequenza,",
+          "start": 30.343,
+          "end": 30.743
+        },
+        {
+          "text": "purché",
+          "start": 31.043,
+          "end": 31.283
+        },
+        {
+          "text": "lunghissima.",
+          "start": 31.503,
+          "end": 32.023
+        }
+      ]
+    },
+    {
+      "start": 33.023,
+      "end": 35.884,
+      "text": "L'idea è che un testo molto lungo contiene già tutti i pezzi,",
+      "words": [
+        {
+          "text": "L'idea",
+          "start": 33.023,
+          "end": 33.303
+        },
+        {
+          "text": "è",
+          "start": 33.523,
+          "end": 33.563
+        },
+        {
+          "text": "che",
+          "start": 33.603,
+          "end": 33.683
+        },
+        {
+          "text": "un",
+          "start": 33.723,
+          "end": 33.783
+        },
+        {
+          "text": "testo",
+          "start": 33.803,
+          "end": 34.003
+        },
+        {
+          "text": "molto",
+          "start": 34.043,
+          "end": 34.243
+        },
+        {
+          "text": "lungo",
+          "start": 34.283,
+          "end": 34.503
+        },
+        {
+          "text": "contiene",
+          "start": 34.563,
+          "end": 34.943
+        },
+        {
+          "text": "già",
+          "start": 35.023,
+          "end": 35.103
+        },
+        {
+          "text": "tutti",
+          "start": 35.223,
+          "end": 35.423
+        },
+        {
+          "text": "i",
+          "start": 35.483,
+          "end": 35.523
+        },
+        {
+          "text": "pezzi,",
+          "start": 35.523,
+          "end": 35.884
+        }
+      ]
+    },
+    {
+      "start": 36.164,
+      "end": 37.544,
+      "text": "ognuno con la sua giusta frequenza.",
+      "words": [
+        {
+          "text": "ognuno",
+          "start": 36.164,
+          "end": 36.464
+        },
+        {
+          "text": "con",
+          "start": 36.524,
+          "end": 36.624
+        },
+        {
+          "text": "la",
+          "start": 36.644,
+          "end": 36.704
+        },
+        {
+          "text": "sua",
+          "start": 36.724,
+          "end": 36.824
+        },
+        {
+          "text": "giusta",
+          "start": 36.864,
+          "end": 37.064
+        },
+        {
+          "text": "frequenza.",
+          "start": 37.104,
+          "end": 37.544
+        }
+      ]
+    },
+    {
+      "start": 38.584,
+      "end": 42.205,
+      "text": "Stazionario vuol dire che le probabilità non cambiano se ti sposti avanti nel testo.",
+      "words": [
+        {
+          "text": "Stazionario",
+          "start": 38.584,
+          "end": 39.104
+        },
+        {
+          "text": "vuol",
+          "start": 39.124,
+          "end": 39.264
+        },
+        {
+          "text": "dire",
+          "start": 39.284,
+          "end": 39.444
+        },
+        {
+          "text": "che",
+          "start": 39.484,
+          "end": 39.564
+        },
+        {
+          "text": "le",
+          "start": 39.604,
+          "end": 39.664
+        },
+        {
+          "text": "probabilità",
+          "start": 39.684,
+          "end": 40.164
+        },
+        {
+          "text": "non",
+          "start": 40.284,
+          "end": 40.404
+        },
+        {
+          "text": "cambiano",
+          "start": 40.464,
+          "end": 40.924
+        },
+        {
+          "text": "se",
+          "start": 40.964,
+          "end": 41.044
+        },
+        {
+          "text": "ti",
+          "start": 41.084,
+          "end": 41.144
+        },
+        {
+          "text": "sposti",
+          "start": 41.184,
+          "end": 41.425
+        },
+        {
+          "text": "avanti",
+          "start": 41.465,
+          "end": 41.705
+        },
+        {
+          "text": "nel",
+          "start": 41.745,
+          "end": 41.865
+        },
+        {
+          "text": "testo.",
+          "start": 41.905,
+          "end": 42.205
+        }
+      ]
+    },
+    {
+      "start": 42.825,
+      "end": 43.725,
+      "text": "Per gli n-grammi è vero.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 42.825,
+          "end": 42.925
+        },
+        {
+          "text": "gli",
+          "start": 42.945,
+          "end": 43.025
+        },
+        {
+          "text": "n-grammi",
+          "start": 43.125,
+          "end": 43.445
+        },
+        {
+          "text": "è",
+          "start": 43.485,
+          "end": 43.525
+        },
+        {
+          "text": "vero.",
+          "start": 43.525,
+          "end": 43.725
+        }
+      ]
+    },
+    {
+      "start": 44.105,
+      "end": 44.925,
+      "text": "Per la lingua vera no:",
+      "words": [
+        {
+          "text": "Per",
+          "start": 44.105,
+          "end": 44.225
+        },
+        {
+          "text": "la",
+          "start": 44.265,
+          "end": 44.325
+        },
+        {
+          "text": "lingua",
+          "start": 44.365,
+          "end": 44.565
+        },
+        {
+          "text": "vera",
+          "start": 44.605,
+          "end": 44.785
+        },
+        {
+          "text": "no:",
+          "start": 44.825,
+          "end": 44.925
+        }
+      ]
+    },
+    {
+      "start": 45.845,
+      "end": 48.866,
+      "text": "il nome dell'assassino dipende da un indizio di trecento pagine prima.",
+      "words": [
+        {
+          "text": "il",
+          "start": 45.845,
+          "end": 45.925
+        },
+        {
+          "text": "nome",
+          "start": 45.965,
+          "end": 46.145
+        },
+        {
+          "text": "dell'assassino",
+          "start": 46.185,
+          "end": 46.805
+        },
+        {
+          "text": "dipende",
+          "start": 46.845,
+          "end": 47.146
+        },
+        {
+          "text": "da",
+          "start": 47.186,
+          "end": 47.226
+        },
+        {
+          "text": "un",
+          "start": 47.266,
+          "end": 47.346
+        },
+        {
+          "text": "indizio",
+          "start": 47.366,
+          "end": 47.746
+        },
+        {
+          "text": "di",
+          "start": 47.786,
+          "end": 47.846
+        },
+        {
+          "text": "trecento",
+          "start": 47.926,
+          "end": 48.306
+        },
+        {
+          "text": "pagine",
+          "start": 48.346,
+          "end": 48.606
+        },
+        {
+          "text": "prima.",
+          "start": 48.626,
+          "end": 48.866
+        }
+      ]
+    },
+    {
+      "start": 49.906,
+      "end": 53.887,
+      "text": "Ma come approssimazione funziona, ed è ciò che ci permette di usare un test set",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 49.906,
+          "end": 49.966
+        },
+        {
+          "text": "come",
+          "start": 50.086,
+          "end": 50.226
+        },
+        {
+          "text": "approssimazione",
+          "start": 50.246,
+          "end": 50.886
+        },
+        {
+          "text": "funziona,",
+          "start": 50.906,
+          "end": 51.346
+        },
+        {
+          "text": "ed",
+          "start": 51.826,
+          "end": 51.906
+        },
+        {
+          "text": "è",
+          "start": 51.946,
+          "end": 51.986
+        },
+        {
+          "text": "ciò",
+          "start": 52.026,
+          "end": 52.126
+        },
+        {
+          "text": "che",
+          "start": 52.186,
+          "end": 52.266
+        },
+        {
+          "text": "ci",
+          "start": 52.306,
+          "end": 52.386
+        },
+        {
+          "text": "permette",
+          "start": 52.427,
+          "end": 52.747
+        },
+        {
+          "text": "di",
+          "start": 52.767,
+          "end": 52.827
+        },
+        {
+          "text": "usare",
+          "start": 52.867,
+          "end": 53.127
+        },
+        {
+          "text": "un",
+          "start": 53.167,
+          "end": 53.247
+        },
+        {
+          "text": "test",
+          "start": 53.307,
+          "end": 53.547
+        },
+        {
+          "text": "set",
+          "start": 53.687,
+          "end": 53.887
+        }
+      ]
+    },
+    {
+      "start": 54.167,
+      "end": 55.107,
+      "text": "al posto dell'infinito.",
+      "words": [
+        {
+          "text": "al",
+          "start": 54.167,
+          "end": 54.267
+        },
+        {
+          "text": "posto",
+          "start": 54.307,
+          "end": 54.547
+        },
+        {
+          "text": "dell'infinito.",
+          "start": 54.567,
+          "end": 55.107
+        }
+      ]
+    }
+  ]
+}

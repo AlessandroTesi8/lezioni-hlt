@@ -1,0 +1,809 @@
+{
+  "duration": 52.02,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 3.401,
+      "text": "Se i dati sono pochi, un test set piccolo è poco affidabile,",
+      "words": [
+        {
+          "text": "Se",
+          "start": 0.08,
+          "end": 0.16
+        },
+        {
+          "text": "i",
+          "start": 0.24,
+          "end": 0.28
+        },
+        {
+          "text": "dati",
+          "start": 0.32,
+          "end": 0.56
+        },
+        {
+          "text": "sono",
+          "start": 0.64,
+          "end": 0.8
+        },
+        {
+          "text": "pochi,",
+          "start": 0.88,
+          "end": 1.22
+        },
+        {
+          "text": "un",
+          "start": 1.581,
+          "end": 1.681
+        },
+        {
+          "text": "test",
+          "start": 1.761,
+          "end": 1.961
+        },
+        {
+          "text": "set",
+          "start": 2.001,
+          "end": 2.161
+        },
+        {
+          "text": "piccolo",
+          "start": 2.241,
+          "end": 2.561
+        },
+        {
+          "text": "è",
+          "start": 2.601,
+          "end": 2.641
+        },
+        {
+          "text": "poco",
+          "start": 2.681,
+          "end": 2.861
+        },
+        {
+          "text": "affidabile,",
+          "start": 2.881,
+          "end": 3.401
+        }
+      ]
+    },
+    {
+      "start": 3.942,
+      "end": 5.602,
+      "text": "e uno grande ti svuota il training.",
+      "words": [
+        {
+          "text": "e",
+          "start": 3.942,
+          "end": 3.982
+        },
+        {
+          "text": "uno",
+          "start": 4.062,
+          "end": 4.202
+        },
+        {
+          "text": "grande",
+          "start": 4.222,
+          "end": 4.582
+        },
+        {
+          "text": "ti",
+          "start": 4.742,
+          "end": 4.822
+        },
+        {
+          "text": "svuota",
+          "start": 4.862,
+          "end": 5.122
+        },
+        {
+          "text": "il",
+          "start": 5.162,
+          "end": 5.202
+        },
+        {
+          "text": "training.",
+          "start": 5.222,
+          "end": 5.602
+        }
+      ]
+    },
+    {
+      "start": 6.382,
+      "end": 8.303,
+      "text": "La cross-validation risolve a turni.",
+      "words": [
+        {
+          "text": "La",
+          "start": 6.382,
+          "end": 6.442
+        },
+        {
+          "text": "cross-validation",
+          "start": 6.503,
+          "end": 7.223
+        },
+        {
+          "text": "risolve",
+          "start": 7.303,
+          "end": 7.643
+        },
+        {
+          "text": "a",
+          "start": 7.803,
+          "end": 7.843
+        },
+        {
+          "text": "turni.",
+          "start": 7.923,
+          "end": 8.303
+        }
+      ]
+    },
+    {
+      "start": 9.164,
+      "end": 13.025,
+      "text": "Dividi in dieci parti, addestri su nove, provi sulla decima,",
+      "words": [
+        {
+          "text": "Dividi",
+          "start": 9.164,
+          "end": 9.424
+        },
+        {
+          "text": "in",
+          "start": 9.484,
+          "end": 9.544
+        },
+        {
+          "text": "dieci",
+          "start": 9.584,
+          "end": 9.804
+        },
+        {
+          "text": "parti,",
+          "start": 9.844,
+          "end": 10.224
+        },
+        {
+          "text": "addestri",
+          "start": 10.644,
+          "end": 11.084
+        },
+        {
+          "text": "su",
+          "start": 11.164,
+          "end": 11.244
+        },
+        {
+          "text": "nove,",
+          "start": 11.324,
+          "end": 11.624
+        },
+        {
+          "text": "provi",
+          "start": 11.965,
+          "end": 12.305
+        },
+        {
+          "text": "sulla",
+          "start": 12.365,
+          "end": 12.565
+        },
+        {
+          "text": "decima,",
+          "start": 12.625,
+          "end": 13.025
+        }
+      ]
+    },
+    {
+      "start": 13.285,
+      "end": 16.546,
+      "text": "in rosso, e ripeti dieci volte cambiando la parte.",
+      "words": [
+        {
+          "text": "in",
+          "start": 13.285,
+          "end": 13.385
+        },
+        {
+          "text": "rosso,",
+          "start": 13.445,
+          "end": 13.765
+        },
+        {
+          "text": "e",
+          "start": 14.446,
+          "end": 14.486
+        },
+        {
+          "text": "ripeti",
+          "start": 14.566,
+          "end": 14.886
+        },
+        {
+          "text": "dieci",
+          "start": 14.966,
+          "end": 15.246
+        },
+        {
+          "text": "volte",
+          "start": 15.286,
+          "end": 15.606
+        },
+        {
+          "text": "cambiando",
+          "start": 15.786,
+          "end": 16.106
+        },
+        {
+          "text": "la",
+          "start": 16.126,
+          "end": 16.186
+        },
+        {
+          "text": "parte.",
+          "start": 16.206,
+          "end": 16.546
+        }
+      ]
+    },
+    {
+      "start": 17.247,
+      "end": 20.468,
+      "text": "Alla fine ogni documento è stato testato esattamente una volta.",
+      "words": [
+        {
+          "text": "Alla",
+          "start": 17.247,
+          "end": 17.387
+        },
+        {
+          "text": "fine",
+          "start": 17.407,
+          "end": 17.607
+        },
+        {
+          "text": "ogni",
+          "start": 17.787,
+          "end": 17.967
+        },
+        {
+          "text": "documento",
+          "start": 18.047,
+          "end": 18.587
+        },
+        {
+          "text": "è",
+          "start": 18.707,
+          "end": 18.747
+        },
+        {
+          "text": "stato",
+          "start": 18.787,
+          "end": 18.987
+        },
+        {
+          "text": "testato",
+          "start": 19.047,
+          "end": 19.367
+        },
+        {
+          "text": "esattamente",
+          "start": 19.427,
+          "end": 19.988
+        },
+        {
+          "text": "una",
+          "start": 20.028,
+          "end": 20.128
+        },
+        {
+          "text": "volta.",
+          "start": 20.148,
+          "end": 20.468
+        }
+      ]
+    },
+    {
+      "start": 21.428,
+      "end": 22.008,
+      "text": "C'è un prezzo.",
+      "words": [
+        {
+          "text": "C'è",
+          "start": 21.428,
+          "end": 21.528
+        },
+        {
+          "text": "un",
+          "start": 21.568,
+          "end": 21.608
+        },
+        {
+          "text": "prezzo.",
+          "start": 21.628,
+          "end": 22.008
+        }
+      ]
+    },
+    {
+      "start": 22.509,
+      "end": 27.17,
+      "text": "Se tutto è test, non puoi guardare niente: e senza guardare i dati è difficile",
+      "words": [
+        {
+          "text": "Se",
+          "start": 22.509,
+          "end": 22.569
+        },
+        {
+          "text": "tutto",
+          "start": 22.749,
+          "end": 23.029
+        },
+        {
+          "text": "è",
+          "start": 23.089,
+          "end": 23.129
+        },
+        {
+          "text": "test,",
+          "start": 23.209,
+          "end": 23.549
+        },
+        {
+          "text": "non",
+          "start": 23.869,
+          "end": 23.989
+        },
+        {
+          "text": "puoi",
+          "start": 24.009,
+          "end": 24.129
+        },
+        {
+          "text": "guardare",
+          "start": 24.149,
+          "end": 24.469
+        },
+        {
+          "text": "niente:",
+          "start": 24.529,
+          "end": 24.93
+        },
+        {
+          "text": "e",
+          "start": 25.33,
+          "end": 25.37
+        },
+        {
+          "text": "senza",
+          "start": 25.49,
+          "end": 25.73
+        },
+        {
+          "text": "guardare",
+          "start": 25.77,
+          "end": 26.09
+        },
+        {
+          "text": "i",
+          "start": 26.13,
+          "end": 26.17
+        },
+        {
+          "text": "dati",
+          "start": 26.17,
+          "end": 26.43
+        },
+        {
+          "text": "è",
+          "start": 26.63,
+          "end": 26.67
+        },
+        {
+          "text": "difficile",
+          "start": 26.73,
+          "end": 27.17
+        }
+      ]
+    },
+    {
+      "start": 27.211,
+      "end": 28.251,
+      "text": "inventare buone feature.",
+      "words": [
+        {
+          "text": "inventare",
+          "start": 27.211,
+          "end": 27.631
+        },
+        {
+          "text": "buone",
+          "start": 27.691,
+          "end": 27.871
+        },
+        {
+          "text": "feature.",
+          "start": 27.911,
+          "end": 28.251
+        }
+      ]
+    },
+    {
+      "start": 28.771,
+      "end": 30.712,
+      "text": "Se sbirci, il risultato è gonfiato.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 28.771,
+          "end": 28.851
+        },
+        {
+          "text": "sbirci,",
+          "start": 28.911,
+          "end": 29.391
+        },
+        {
+          "text": "il",
+          "start": 29.611,
+          "end": 29.691
+        },
+        {
+          "text": "risultato",
+          "start": 29.711,
+          "end": 30.092
+        },
+        {
+          "text": "è",
+          "start": 30.132,
+          "end": 30.172
+        },
+        {
+          "text": "gonfiato.",
+          "start": 30.192,
+          "end": 30.712
+        }
+      ]
+    },
+    {
+      "start": 31.832,
+      "end": 33.153,
+      "text": "Il compromesso che usano tutti:",
+      "words": [
+        {
+          "text": "Il",
+          "start": 31.832,
+          "end": 31.932
+        },
+        {
+          "text": "compromesso",
+          "start": 31.992,
+          "end": 32.473
+        },
+        {
+          "text": "che",
+          "start": 32.513,
+          "end": 32.573
+        },
+        {
+          "text": "usano",
+          "start": 32.613,
+          "end": 32.813
+        },
+        {
+          "text": "tutti:",
+          "start": 32.873,
+          "end": 33.153
+        }
+      ]
+    },
+    {
+      "start": 33.713,
+      "end": 37.935,
+      "text": "metti in cassaforte un test fisso, e fai la cross-validation solo dentro il resto.",
+      "words": [
+        {
+          "text": "metti",
+          "start": 33.713,
+          "end": 33.953
+        },
+        {
+          "text": "in",
+          "start": 34.033,
+          "end": 34.093
+        },
+        {
+          "text": "cassaforte",
+          "start": 34.113,
+          "end": 34.653
+        },
+        {
+          "text": "un",
+          "start": 34.693,
+          "end": 34.753
+        },
+        {
+          "text": "test",
+          "start": 34.793,
+          "end": 34.994
+        },
+        {
+          "text": "fisso,",
+          "start": 35.074,
+          "end": 35.454
+        },
+        {
+          "text": "e",
+          "start": 35.774,
+          "end": 35.814
+        },
+        {
+          "text": "fai",
+          "start": 35.834,
+          "end": 35.994
+        },
+        {
+          "text": "la",
+          "start": 36.034,
+          "end": 36.094
+        },
+        {
+          "text": "cross-validation",
+          "start": 36.134,
+          "end": 36.794
+        },
+        {
+          "text": "solo",
+          "start": 36.954,
+          "end": 37.174
+        },
+        {
+          "text": "dentro",
+          "start": 37.214,
+          "end": 37.474
+        },
+        {
+          "text": "il",
+          "start": 37.514,
+          "end": 37.574
+        },
+        {
+          "text": "resto.",
+          "start": 37.615,
+          "end": 37.935
+        }
+      ]
+    },
+    {
+      "start": 38.435,
+      "end": 40.236,
+      "text": "Il test lo apri una volta, alla fine.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 38.435,
+          "end": 38.515
+        },
+        {
+          "text": "test",
+          "start": 38.555,
+          "end": 38.775
+        },
+        {
+          "text": "lo",
+          "start": 38.915,
+          "end": 38.975
+        },
+        {
+          "text": "apri",
+          "start": 39.015,
+          "end": 39.175
+        },
+        {
+          "text": "una",
+          "start": 39.215,
+          "end": 39.315
+        },
+        {
+          "text": "volta,",
+          "start": 39.355,
+          "end": 39.655
+        },
+        {
+          "text": "alla",
+          "start": 39.815,
+          "end": 39.975
+        },
+        {
+          "text": "fine.",
+          "start": 40.015,
+          "end": 40.236
+        }
+      ]
+    },
+    {
+      "start": 41.736,
+      "end": 42.356,
+      "text": "Abbiamo i numeri.",
+      "words": [
+        {
+          "text": "Abbiamo",
+          "start": 41.736,
+          "end": 41.976
+        },
+        {
+          "text": "i",
+          "start": 42.016,
+          "end": 42.056
+        },
+        {
+          "text": "numeri.",
+          "start": 42.076,
+          "end": 42.356
+        }
+      ]
+    },
+    {
+      "start": 42.877,
+      "end": 45.518,
+      "text": "Ma se il sistema A batte B di due punti,",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 42.877,
+          "end": 42.937
+        },
+        {
+          "text": "se",
+          "start": 43.177,
+          "end": 43.237
+        },
+        {
+          "text": "il",
+          "start": 43.277,
+          "end": 43.337
+        },
+        {
+          "text": "sistema",
+          "start": 43.377,
+          "end": 43.717
+        },
+        {
+          "text": "A",
+          "start": 43.957,
+          "end": 43.997
+        },
+        {
+          "text": "batte",
+          "start": 44.337,
+          "end": 44.577
+        },
+        {
+          "text": "B",
+          "start": 44.677,
+          "end": 44.717
+        },
+        {
+          "text": "di",
+          "start": 44.857,
+          "end": 44.917
+        },
+        {
+          "text": "due",
+          "start": 44.957,
+          "end": 45.097
+        },
+        {
+          "text": "punti,",
+          "start": 45.137,
+          "end": 45.518
+        }
+      ]
+    },
+    {
+      "start": 46.018,
+      "end": 48.799,
+      "text": "è davvero migliore, o ha avuto fortuna con quel test?",
+      "words": [
+        {
+          "text": "è",
+          "start": 46.018,
+          "end": 46.058
+        },
+        {
+          "text": "davvero",
+          "start": 46.078,
+          "end": 46.358
+        },
+        {
+          "text": "migliore,",
+          "start": 46.398,
+          "end": 46.838
+        },
+        {
+          "text": "o",
+          "start": 47.378,
+          "end": 47.418
+        },
+        {
+          "text": "ha",
+          "start": 47.398,
+          "end": 47.458
+        },
+        {
+          "text": "avuto",
+          "start": 47.478,
+          "end": 47.698
+        },
+        {
+          "text": "fortuna",
+          "start": 47.758,
+          "end": 48.179
+        },
+        {
+          "text": "con",
+          "start": 48.219,
+          "end": 48.319
+        },
+        {
+          "text": "quel",
+          "start": 48.359,
+          "end": 48.499
+        },
+        {
+          "text": "test?",
+          "start": 48.519,
+          "end": 48.799
+        }
+      ]
+    },
+    {
+      "start": 49.679,
+      "end": 51.52,
+      "text": "Per rispondere serve un po' di statistica.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 49.679,
+          "end": 49.779
+        },
+        {
+          "text": "rispondere",
+          "start": 49.819,
+          "end": 50.279
+        },
+        {
+          "text": "serve",
+          "start": 50.499,
+          "end": 50.72
+        },
+        {
+          "text": "un",
+          "start": 50.76,
+          "end": 50.8
+        },
+        {
+          "text": "po'",
+          "start": 50.82,
+          "end": 50.86
+        },
+        {
+          "text": "di",
+          "start": 50.92,
+          "end": 50.98
+        },
+        {
+          "text": "statistica.",
+          "start": 51.02,
+          "end": 51.52
+        }
+      ]
+    }
+  ]
+}

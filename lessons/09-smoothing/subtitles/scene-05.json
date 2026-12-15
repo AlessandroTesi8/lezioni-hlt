@@ -1,0 +1,931 @@
+{
+  "duration": 69.63,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 2.8,
+      "text": "L'alternativa a mescolare è ripiegare.",
+      "words": [
+        {
+          "text": "L'alternativa",
+          "start": 0.04,
+          "end": 0.68
+        },
+        {
+          "text": "a",
+          "start": 0.72,
+          "end": 0.76
+        },
+        {
+          "text": "mescolare",
+          "start": 0.8,
+          "end": 1.42
+        },
+        {
+          "text": "è",
+          "start": 1.9,
+          "end": 1.94
+        },
+        {
+          "text": "ripiegare.",
+          "start": 2.12,
+          "end": 2.8
+        }
+      ]
+    },
+    {
+      "start": 3.501,
+      "end": 5.701,
+      "text": "Se il trigramma ha dei conteggi, usi quello.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 3.501,
+          "end": 3.561
+        },
+        {
+          "text": "il",
+          "start": 3.601,
+          "end": 3.681
+        },
+        {
+          "text": "trigramma",
+          "start": 3.701,
+          "end": 4.141
+        },
+        {
+          "text": "ha",
+          "start": 4.161,
+          "end": 4.201
+        },
+        {
+          "text": "dei",
+          "start": 4.261,
+          "end": 4.361
+        },
+        {
+          "text": "conteggi,",
+          "start": 4.401,
+          "end": 4.941
+        },
+        {
+          "text": "usi",
+          "start": 5.181,
+          "end": 5.341
+        },
+        {
+          "text": "quello.",
+          "start": 5.381,
+          "end": 5.701
+        }
+      ]
+    },
+    {
+      "start": 6.261,
+      "end": 12.222,
+      "text": "Se no scendi al bigramma, poi all'unigramma, e a ogni gradino moltiplichi per zero virgola",
+      "words": [
+        {
+          "text": "Se",
+          "start": 6.261,
+          "end": 6.341
+        },
+        {
+          "text": "no",
+          "start": 6.401,
+          "end": 6.461
+        },
+        {
+          "text": "scendi",
+          "start": 6.581,
+          "end": 6.861
+        },
+        {
+          "text": "al",
+          "start": 6.881,
+          "end": 6.961
+        },
+        {
+          "text": "bigramma,",
+          "start": 7.001,
+          "end": 7.401
+        },
+        {
+          "text": "poi",
+          "start": 7.821,
+          "end": 7.981
+        },
+        {
+          "text": "all'unigramma,",
+          "start": 8.041,
+          "end": 8.641
+        },
+        {
+          "text": "e",
+          "start": 9.081,
+          "end": 9.121
+        },
+        {
+          "text": "a",
+          "start": 9.181,
+          "end": 9.221
+        },
+        {
+          "text": "ogni",
+          "start": 9.401,
+          "end": 9.681
+        },
+        {
+          "text": "gradino",
+          "start": 9.741,
+          "end": 10.161
+        },
+        {
+          "text": "moltiplichi",
+          "start": 10.442,
+          "end": 11.082
+        },
+        {
+          "text": "per",
+          "start": 11.142,
+          "end": 11.282
+        },
+        {
+          "text": "zero",
+          "start": 11.482,
+          "end": 11.782
+        },
+        {
+          "text": "virgola",
+          "start": 11.842,
+          "end": 12.222
+        }
+      ]
+    },
+    {
+      "start": 12.282,
+      "end": 12.642,
+      "text": "quattro.",
+      "words": [
+        {
+          "text": "quattro.",
+          "start": 12.282,
+          "end": 12.642
+        }
+      ]
+    },
+    {
+      "start": 13.402,
+      "end": 14.782,
+      "text": "Si chiama stupid backoff,",
+      "words": [
+        {
+          "text": "Si",
+          "start": 13.402,
+          "end": 13.482
+        },
+        {
+          "text": "chiama",
+          "start": 13.522,
+          "end": 13.762
+        },
+        {
+          "text": "stupid",
+          "start": 13.942,
+          "end": 14.362
+        },
+        {
+          "text": "backoff,",
+          "start": 14.402,
+          "end": 14.782
+        }
+      ]
+    },
+    {
+      "start": 15.382,
+      "end": 16.302,
+      "text": "ed è stupido davvero.",
+      "words": [
+        {
+          "text": "ed",
+          "start": 15.382,
+          "end": 15.482
+        },
+        {
+          "text": "è",
+          "start": 15.522,
+          "end": 15.562
+        },
+        {
+          "text": "stupido",
+          "start": 15.602,
+          "end": 15.922
+        },
+        {
+          "text": "davvero.",
+          "start": 15.962,
+          "end": 16.302
+        }
+      ]
+    },
+    {
+      "start": 17.323,
+      "end": 21.243,
+      "text": "Dopo Sam I, la parola am ha un trigramma:",
+      "words": [
+        {
+          "text": "Dopo",
+          "start": 17.323,
+          "end": 17.543
+        },
+        {
+          "text": "Sam",
+          "start": 17.863,
+          "end": 18.103
+        },
+        {
+          "text": "I,",
+          "start": 18.603,
+          "end": 18.643
+        },
+        {
+          "text": "la",
+          "start": 19.343,
+          "end": 19.403
+        },
+        {
+          "text": "parola",
+          "start": 19.463,
+          "end": 19.743
+        },
+        {
+          "text": "am",
+          "start": 19.983,
+          "end": 20.143
+        },
+        {
+          "text": "ha",
+          "start": 20.523,
+          "end": 20.583
+        },
+        {
+          "text": "un",
+          "start": 20.663,
+          "end": 20.743
+        },
+        {
+          "text": "trigramma:",
+          "start": 20.783,
+          "end": 21.243
+        }
+      ]
+    },
+    {
+      "start": 21.643,
+      "end": 22.263,
+      "text": "punteggio uno.",
+      "words": [
+        {
+          "text": "punteggio",
+          "start": 21.643,
+          "end": 22.023
+        },
+        {
+          "text": "uno.",
+          "start": 22.103,
+          "end": 22.263
+        }
+      ]
+    },
+    {
+      "start": 23.083,
+      "end": 24.524,
+      "text": "Do ha solo il bigramma:",
+      "words": [
+        {
+          "text": "Do",
+          "start": 23.083,
+          "end": 23.283
+        },
+        {
+          "text": "ha",
+          "start": 23.683,
+          "end": 23.723
+        },
+        {
+          "text": "solo",
+          "start": 23.843,
+          "end": 24.003
+        },
+        {
+          "text": "il",
+          "start": 24.043,
+          "end": 24.103
+        },
+        {
+          "text": "bigramma:",
+          "start": 24.123,
+          "end": 24.524
+        }
+      ]
+    },
+    {
+      "start": 25.184,
+      "end": 26.984,
+      "text": "zero virgola quattro per un terzo.",
+      "words": [
+        {
+          "text": "zero",
+          "start": 25.184,
+          "end": 25.384
+        },
+        {
+          "text": "virgola",
+          "start": 25.424,
+          "end": 25.704
+        },
+        {
+          "text": "quattro",
+          "start": 25.744,
+          "end": 26.084
+        },
+        {
+          "text": "per",
+          "start": 26.204,
+          "end": 26.344
+        },
+        {
+          "text": "un",
+          "start": 26.484,
+          "end": 26.564
+        },
+        {
+          "text": "terzo.",
+          "start": 26.624,
+          "end": 26.984
+        }
+      ]
+    },
+    {
+      "start": 27.764,
+      "end": 29.124,
+      "text": "Sam nessuno dei due:",
+      "words": [
+        {
+          "text": "Sam",
+          "start": 27.764,
+          "end": 27.984
+        },
+        {
+          "text": "nessuno",
+          "start": 28.444,
+          "end": 28.784
+        },
+        {
+          "text": "dei",
+          "start": 28.804,
+          "end": 28.924
+        },
+        {
+          "text": "due:",
+          "start": 28.944,
+          "end": 29.124
+        }
+      ]
+    },
+    {
+      "start": 29.684,
+      "end": 31.925,
+      "text": "scende due gradini, e prende quasi niente.",
+      "words": [
+        {
+          "text": "scende",
+          "start": 29.684,
+          "end": 29.984
+        },
+        {
+          "text": "due",
+          "start": 30.064,
+          "end": 30.224
+        },
+        {
+          "text": "gradini,",
+          "start": 30.284,
+          "end": 30.704
+        },
+        {
+          "text": "e",
+          "start": 31.064,
+          "end": 31.104
+        },
+        {
+          "text": "prende",
+          "start": 31.125,
+          "end": 31.345
+        },
+        {
+          "text": "quasi",
+          "start": 31.385,
+          "end": 31.565
+        },
+        {
+          "text": "niente.",
+          "start": 31.605,
+          "end": 31.925
+        }
+      ]
+    },
+    {
+      "start": 33.045,
+      "end": 35.265,
+      "text": "Se sommi tutto viene uno e ventisette.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 33.045,
+          "end": 33.125
+        },
+        {
+          "text": "sommi",
+          "start": 33.225,
+          "end": 33.465
+        },
+        {
+          "text": "tutto",
+          "start": 33.525,
+          "end": 33.805
+        },
+        {
+          "text": "viene",
+          "start": 33.865,
+          "end": 34.065
+        },
+        {
+          "text": "uno",
+          "start": 34.265,
+          "end": 34.445
+        },
+        {
+          "text": "e",
+          "start": 34.485,
+          "end": 34.525
+        },
+        {
+          "text": "ventisette.",
+          "start": 34.585,
+          "end": 35.265
+        }
+      ]
+    },
+    {
+      "start": 35.785,
+      "end": 38.005,
+      "text": "Quindi non è una probabilità, è un punteggio.",
+      "words": [
+        {
+          "text": "Quindi",
+          "start": 35.785,
+          "end": 36.005
+        },
+        {
+          "text": "non",
+          "start": 36.065,
+          "end": 36.205
+        },
+        {
+          "text": "è",
+          "start": 36.245,
+          "end": 36.285
+        },
+        {
+          "text": "una",
+          "start": 36.325,
+          "end": 36.445
+        },
+        {
+          "text": "probabilità,",
+          "start": 36.465,
+          "end": 36.985
+        },
+        {
+          "text": "è",
+          "start": 37.345,
+          "end": 37.385
+        },
+        {
+          "text": "un",
+          "start": 37.425,
+          "end": 37.485
+        },
+        {
+          "text": "punteggio.",
+          "start": 37.525,
+          "end": 38.005
+        }
+      ]
+    },
+    {
+      "start": 38.866,
+      "end": 41.666,
+      "text": "Per farne una, dovresti prima scontare gli ordini alti,",
+      "words": [
+        {
+          "text": "Per",
+          "start": 38.866,
+          "end": 38.986
+        },
+        {
+          "text": "farne",
+          "start": 39.026,
+          "end": 39.226
+        },
+        {
+          "text": "una,",
+          "start": 39.286,
+          "end": 39.426
+        },
+        {
+          "text": "dovresti",
+          "start": 39.626,
+          "end": 39.986
+        },
+        {
+          "text": "prima",
+          "start": 40.086,
+          "end": 40.386
+        },
+        {
+          "text": "scontare",
+          "start": 40.446,
+          "end": 40.886
+        },
+        {
+          "text": "gli",
+          "start": 40.906,
+          "end": 41.006
+        },
+        {
+          "text": "ordini",
+          "start": 41.046,
+          "end": 41.306
+        },
+        {
+          "text": "alti,",
+          "start": 41.406,
+          "end": 41.666
+        }
+      ]
+    },
+    {
+      "start": 42.106,
+      "end": 43.306,
+      "text": "e mettere da parte la massa.",
+      "words": [
+        {
+          "text": "e",
+          "start": 42.106,
+          "end": 42.146
+        },
+        {
+          "text": "mettere",
+          "start": 42.206,
+          "end": 42.466
+        },
+        {
+          "text": "da",
+          "start": 42.506,
+          "end": 42.566
+        },
+        {
+          "text": "parte",
+          "start": 42.606,
+          "end": 42.846
+        },
+        {
+          "text": "la",
+          "start": 42.886,
+          "end": 42.946
+        },
+        {
+          "text": "massa.",
+          "start": 42.986,
+          "end": 43.306
+        }
+      ]
+    },
+    {
+      "start": 44.106,
+      "end": 47.487,
+      "text": "Ma su corpora enormi, questo trucco senza scrupoli funziona benissimo.",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 44.106,
+          "end": 44.166
+        },
+        {
+          "text": "su",
+          "start": 44.266,
+          "end": 44.346
+        },
+        {
+          "text": "corpora",
+          "start": 44.426,
+          "end": 44.786
+        },
+        {
+          "text": "enormi,",
+          "start": 44.866,
+          "end": 45.227
+        },
+        {
+          "text": "questo",
+          "start": 45.347,
+          "end": 45.567
+        },
+        {
+          "text": "trucco",
+          "start": 45.607,
+          "end": 45.847
+        },
+        {
+          "text": "senza",
+          "start": 45.907,
+          "end": 46.147
+        },
+        {
+          "text": "scrupoli",
+          "start": 46.207,
+          "end": 46.607
+        },
+        {
+          "text": "funziona",
+          "start": 46.647,
+          "end": 46.987
+        },
+        {
+          "text": "benissimo.",
+          "start": 47.027,
+          "end": 47.487
+        }
+      ]
+    },
+    {
+      "start": 48.567,
+      "end": 48.987,
+      "text": "Riassumo.",
+      "words": [
+        {
+          "text": "Riassumo.",
+          "start": 48.567,
+          "end": 48.987
+        }
+      ]
+    },
+    {
+      "start": 49.867,
+      "end": 54.228,
+      "text": "Laplace aggiunge uno sopra e V sotto, e svuota i contesti rari.",
+      "words": [
+        {
+          "text": "Laplace",
+          "start": 49.867,
+          "end": 50.307
+        },
+        {
+          "text": "aggiunge",
+          "start": 50.567,
+          "end": 50.967
+        },
+        {
+          "text": "uno",
+          "start": 51.127,
+          "end": 51.287
+        },
+        {
+          "text": "sopra",
+          "start": 51.347,
+          "end": 51.627
+        },
+        {
+          "text": "e",
+          "start": 51.847,
+          "end": 51.887
+        },
+        {
+          "text": "V",
+          "start": 51.988,
+          "end": 52.028
+        },
+        {
+          "text": "sotto,",
+          "start": 52.188,
+          "end": 52.528
+        },
+        {
+          "text": "e",
+          "start": 53.048,
+          "end": 53.088
+        },
+        {
+          "text": "svuota",
+          "start": 53.168,
+          "end": 53.488
+        },
+        {
+          "text": "i",
+          "start": 53.528,
+          "end": 53.568
+        },
+        {
+          "text": "contesti",
+          "start": 53.568,
+          "end": 53.948
+        },
+        {
+          "text": "rari.",
+          "start": 54.008,
+          "end": 54.228
+        }
+      ]
+    },
+    {
+      "start": 55.008,
+      "end": 58.889,
+      "text": "L'interpolazione mescola sempre tutto, e resta una distribuzione.",
+      "words": [
+        {
+          "text": "L'interpolazione",
+          "start": 55.008,
+          "end": 55.748
+        },
+        {
+          "text": "mescola",
+          "start": 55.848,
+          "end": 56.208
+        },
+        {
+          "text": "sempre",
+          "start": 56.388,
+          "end": 56.808
+        },
+        {
+          "text": "tutto,",
+          "start": 56.868,
+          "end": 57.168
+        },
+        {
+          "text": "e",
+          "start": 57.528,
+          "end": 57.568
+        },
+        {
+          "text": "resta",
+          "start": 57.648,
+          "end": 57.888
+        },
+        {
+          "text": "una",
+          "start": 57.928,
+          "end": 58.028
+        },
+        {
+          "text": "distribuzione.",
+          "start": 58.108,
+          "end": 58.889
+        }
+      ]
+    },
+    {
+      "start": 59.709,
+      "end": 61.649,
+      "text": "Il backoff scende solo quando serve.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 59.709,
+          "end": 59.789
+        },
+        {
+          "text": "backoff",
+          "start": 59.849,
+          "end": 60.169
+        },
+        {
+          "text": "scende",
+          "start": 60.269,
+          "end": 60.529
+        },
+        {
+          "text": "solo",
+          "start": 60.689,
+          "end": 60.989
+        },
+        {
+          "text": "quando",
+          "start": 61.049,
+          "end": 61.289
+        },
+        {
+          "text": "serve.",
+          "start": 61.349,
+          "end": 61.649
+        }
+      ]
+    },
+    {
+      "start": 62.449,
+      "end": 66.31,
+      "text": "I modelli neurali, poi, risolveranno gli zeri in modo radicalmente diverso:",
+      "words": [
+        {
+          "text": "I",
+          "start": 62.449,
+          "end": 62.489
+        },
+        {
+          "text": "modelli",
+          "start": 62.529,
+          "end": 62.809
+        },
+        {
+          "text": "neurali,",
+          "start": 62.849,
+          "end": 63.349
+        },
+        {
+          "text": "poi,",
+          "start": 63.409,
+          "end": 63.649
+        },
+        {
+          "text": "risolveranno",
+          "start": 63.849,
+          "end": 64.389
+        },
+        {
+          "text": "gli",
+          "start": 64.409,
+          "end": 64.529
+        },
+        {
+          "text": "zeri",
+          "start": 64.629,
+          "end": 64.849
+        },
+        {
+          "text": "in",
+          "start": 64.869,
+          "end": 64.909
+        },
+        {
+          "text": "modo",
+          "start": 64.949,
+          "end": 65.149
+        },
+        {
+          "text": "radicalmente",
+          "start": 65.229,
+          "end": 65.85
+        },
+        {
+          "text": "diverso:",
+          "start": 65.89,
+          "end": 66.31
+        }
+      ]
+    },
+    {
+      "start": 66.79,
+      "end": 69.13,
+      "text": "condividendo informazione fra parole simili.",
+      "words": [
+        {
+          "text": "condividendo",
+          "start": 66.79,
+          "end": 67.43
+        },
+        {
+          "text": "informazione",
+          "start": 67.47,
+          "end": 68.17
+        },
+        {
+          "text": "fra",
+          "start": 68.33,
+          "end": 68.43
+        },
+        {
+          "text": "parole",
+          "start": 68.51,
+          "end": 68.77
+        },
+        {
+          "text": "simili.",
+          "start": 68.83,
+          "end": 69.13
+        }
+      ]
+    }
+  ]
+}

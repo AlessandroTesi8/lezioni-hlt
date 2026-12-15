@@ -1,0 +1,852 @@
+{
+  "duration": 62.011,
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 1.0,
+      "text": "Completa questa frase.",
+      "words": [
+        {
+          "text": "Completa",
+          "start": 0.02,
+          "end": 0.38
+        },
+        {
+          "text": "questa",
+          "start": 0.42,
+          "end": 0.64
+        },
+        {
+          "text": "frase.",
+          "start": 0.68,
+          "end": 1.0
+        }
+      ]
+    },
+    {
+      "start": 1.64,
+      "end": 5.321,
+      "text": "Una bottiglia di… Ti vengono in mente acqua,",
+      "words": [
+        {
+          "text": "Una",
+          "start": 1.64,
+          "end": 1.78
+        },
+        {
+          "text": "bottiglia",
+          "start": 1.84,
+          "end": 2.38
+        },
+        {
+          "text": "di…",
+          "start": 2.5,
+          "end": 2.62
+        },
+        {
+          "text": "Ti",
+          "start": 3.981,
+          "end": 4.041
+        },
+        {
+          "text": "vengono",
+          "start": 4.081,
+          "end": 4.321
+        },
+        {
+          "text": "in",
+          "start": 4.361,
+          "end": 4.401
+        },
+        {
+          "text": "mente",
+          "start": 4.421,
+          "end": 4.721
+        },
+        {
+          "text": "acqua,",
+          "start": 4.901,
+          "end": 5.321
+        }
+      ]
+    },
+    {
+      "start": 5.961,
+      "end": 7.781,
+      "text": "vino, forse vetro.",
+      "words": [
+        {
+          "text": "vino,",
+          "start": 5.961,
+          "end": 6.281
+        },
+        {
+          "text": "forse",
+          "start": 6.941,
+          "end": 7.201
+        },
+        {
+          "text": "vetro.",
+          "start": 7.481,
+          "end": 7.781
+        }
+      ]
+    },
+    {
+      "start": 8.722,
+      "end": 11.042,
+      "text": "Non hai una risposta sola: hai delle preferenze.",
+      "words": [
+        {
+          "text": "Non",
+          "start": 8.722,
+          "end": 8.842
+        },
+        {
+          "text": "hai",
+          "start": 8.862,
+          "end": 9.002
+        },
+        {
+          "text": "una",
+          "start": 9.042,
+          "end": 9.142
+        },
+        {
+          "text": "risposta",
+          "start": 9.182,
+          "end": 9.522
+        },
+        {
+          "text": "sola:",
+          "start": 9.582,
+          "end": 9.822
+        },
+        {
+          "text": "hai",
+          "start": 10.142,
+          "end": 10.282
+        },
+        {
+          "text": "delle",
+          "start": 10.322,
+          "end": 10.502
+        },
+        {
+          "text": "preferenze.",
+          "start": 10.522,
+          "end": 11.042
+        }
+      ]
+    },
+    {
+      "start": 11.862,
+      "end": 17.683,
+      "text": "Un modello linguistico fa esattamente questo: prende un contesto e restituisce una probabilità per ogni",
+      "words": [
+        {
+          "text": "Un",
+          "start": 11.862,
+          "end": 11.942
+        },
+        {
+          "text": "modello",
+          "start": 11.962,
+          "end": 12.282
+        },
+        {
+          "text": "linguistico",
+          "start": 12.342,
+          "end": 12.942
+        },
+        {
+          "text": "fa",
+          "start": 13.002,
+          "end": 13.062
+        },
+        {
+          "text": "esattamente",
+          "start": 13.122,
+          "end": 13.582
+        },
+        {
+          "text": "questo:",
+          "start": 13.622,
+          "end": 13.902
+        },
+        {
+          "text": "prende",
+          "start": 14.363,
+          "end": 14.643
+        },
+        {
+          "text": "un",
+          "start": 14.683,
+          "end": 14.763
+        },
+        {
+          "text": "contesto",
+          "start": 14.803,
+          "end": 15.403
+        },
+        {
+          "text": "e",
+          "start": 15.763,
+          "end": 15.803
+        },
+        {
+          "text": "restituisce",
+          "start": 15.843,
+          "end": 16.403
+        },
+        {
+          "text": "una",
+          "start": 16.463,
+          "end": 16.583
+        },
+        {
+          "text": "probabilità",
+          "start": 16.623,
+          "end": 17.143
+        },
+        {
+          "text": "per",
+          "start": 17.283,
+          "end": 17.423
+        },
+        {
+          "text": "ogni",
+          "start": 17.483,
+          "end": 17.683
+        }
+      ]
+    },
+    {
+      "start": 17.743,
+      "end": 18.503,
+      "text": "parola possibile.",
+      "words": [
+        {
+          "text": "parola",
+          "start": 17.743,
+          "end": 18.003
+        },
+        {
+          "text": "possibile.",
+          "start": 18.023,
+          "end": 18.503
+        }
+      ]
+    },
+    {
+      "start": 19.403,
+      "end": 20.944,
+      "text": "Acqua, quarantadue per cento.",
+      "words": [
+        {
+          "text": "Acqua,",
+          "start": 19.403,
+          "end": 19.663
+        },
+        {
+          "text": "quarantadue",
+          "start": 20.043,
+          "end": 20.484
+        },
+        {
+          "text": "per",
+          "start": 20.504,
+          "end": 20.604
+        },
+        {
+          "text": "cento.",
+          "start": 20.644,
+          "end": 20.944
+        }
+      ]
+    },
+    {
+      "start": 21.624,
+      "end": 22.624,
+      "text": "Vino, trentuno.",
+      "words": [
+        {
+          "text": "Vino,",
+          "start": 21.624,
+          "end": 21.884
+        },
+        {
+          "text": "trentuno.",
+          "start": 22.184,
+          "end": 22.624
+        }
+      ]
+    },
+    {
+      "start": 23.184,
+      "end": 26.265,
+      "text": "Pazienza, tre: strano, ma non impossibile.",
+      "words": [
+        {
+          "text": "Pazienza,",
+          "start": 23.184,
+          "end": 24.004
+        },
+        {
+          "text": "tre:",
+          "start": 24.304,
+          "end": 24.444
+        },
+        {
+          "text": "strano,",
+          "start": 24.944,
+          "end": 25.304
+        },
+        {
+          "text": "ma",
+          "start": 25.404,
+          "end": 25.484
+        },
+        {
+          "text": "non",
+          "start": 25.584,
+          "end": 25.704
+        },
+        {
+          "text": "impossibile.",
+          "start": 25.724,
+          "end": 26.265
+        }
+      ]
+    },
+    {
+      "start": 26.885,
+      "end": 28.745,
+      "text": "E quello che resta va a tutte le altre parole,",
+      "words": [
+        {
+          "text": "E",
+          "start": 26.885,
+          "end": 26.925
+        },
+        {
+          "text": "quello",
+          "start": 26.985,
+          "end": 27.165
+        },
+        {
+          "text": "che",
+          "start": 27.185,
+          "end": 27.245
+        },
+        {
+          "text": "resta",
+          "start": 27.325,
+          "end": 27.605
+        },
+        {
+          "text": "va",
+          "start": 27.745,
+          "end": 27.805
+        },
+        {
+          "text": "a",
+          "start": 27.845,
+          "end": 27.885
+        },
+        {
+          "text": "tutte",
+          "start": 27.905,
+          "end": 28.125
+        },
+        {
+          "text": "le",
+          "start": 28.165,
+          "end": 28.225
+        },
+        {
+          "text": "altre",
+          "start": 28.245,
+          "end": 28.405
+        },
+        {
+          "text": "parole,",
+          "start": 28.445,
+          "end": 28.745
+        }
+      ]
+    },
+    {
+      "start": 28.965,
+      "end": 30.305,
+      "text": "perché la somma deve fare uno.",
+      "words": [
+        {
+          "text": "perché",
+          "start": 28.965,
+          "end": 29.185
+        },
+        {
+          "text": "la",
+          "start": 29.285,
+          "end": 29.345
+        },
+        {
+          "text": "somma",
+          "start": 29.405,
+          "end": 29.665
+        },
+        {
+          "text": "deve",
+          "start": 29.705,
+          "end": 29.845
+        },
+        {
+          "text": "fare",
+          "start": 29.885,
+          "end": 30.065
+        },
+        {
+          "text": "uno.",
+          "start": 30.145,
+          "end": 30.305
+        }
+      ]
+    },
+    {
+      "start": 31.485,
+      "end": 33.946,
+      "text": "Sembra poco, per costruirci sopra un assistente.",
+      "words": [
+        {
+          "text": "Sembra",
+          "start": 31.485,
+          "end": 31.726
+        },
+        {
+          "text": "poco,",
+          "start": 31.766,
+          "end": 32.066
+        },
+        {
+          "text": "per",
+          "start": 32.326,
+          "end": 32.426
+        },
+        {
+          "text": "costruirci",
+          "start": 32.466,
+          "end": 32.926
+        },
+        {
+          "text": "sopra",
+          "start": 32.986,
+          "end": 33.186
+        },
+        {
+          "text": "un",
+          "start": 33.226,
+          "end": 33.286
+        },
+        {
+          "text": "assistente.",
+          "start": 33.306,
+          "end": 33.946
+        }
+      ]
+    },
+    {
+      "start": 34.526,
+      "end": 35.786,
+      "text": "Il trucco è la ripetizione.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 34.526,
+          "end": 34.606
+        },
+        {
+          "text": "trucco",
+          "start": 34.646,
+          "end": 34.866
+        },
+        {
+          "text": "è",
+          "start": 34.906,
+          "end": 34.946
+        },
+        {
+          "text": "la",
+          "start": 34.966,
+          "end": 35.026
+        },
+        {
+          "text": "ripetizione.",
+          "start": 35.086,
+          "end": 35.786
+        }
+      ]
+    },
+    {
+      "start": 36.166,
+      "end": 39.867,
+      "text": "Scegli un token dalla distribuzione, lo aggiungi in fondo al contesto,",
+      "words": [
+        {
+          "text": "Scegli",
+          "start": 36.166,
+          "end": 36.446
+        },
+        {
+          "text": "un",
+          "start": 36.486,
+          "end": 36.546
+        },
+        {
+          "text": "token",
+          "start": 36.626,
+          "end": 36.966
+        },
+        {
+          "text": "dalla",
+          "start": 37.086,
+          "end": 37.267
+        },
+        {
+          "text": "distribuzione,",
+          "start": 37.287,
+          "end": 37.987
+        },
+        {
+          "text": "lo",
+          "start": 38.427,
+          "end": 38.507
+        },
+        {
+          "text": "aggiungi",
+          "start": 38.547,
+          "end": 38.887
+        },
+        {
+          "text": "in",
+          "start": 38.947,
+          "end": 39.007
+        },
+        {
+          "text": "fondo",
+          "start": 39.047,
+          "end": 39.227
+        },
+        {
+          "text": "al",
+          "start": 39.247,
+          "end": 39.327
+        },
+        {
+          "text": "contesto,",
+          "start": 39.347,
+          "end": 39.867
+        }
+      ]
+    },
+    {
+      "start": 40.227,
+      "end": 41.047,
+      "text": "e chiedi di nuovo.",
+      "words": [
+        {
+          "text": "e",
+          "start": 40.227,
+          "end": 40.267
+        },
+        {
+          "text": "chiedi",
+          "start": 40.407,
+          "end": 40.667
+        },
+        {
+          "text": "di",
+          "start": 40.707,
+          "end": 40.767
+        },
+        {
+          "text": "nuovo.",
+          "start": 40.807,
+          "end": 41.047
+        }
+      ]
+    },
+    {
+      "start": 41.647,
+      "end": 43.628,
+      "text": "Un passo alla volta nasce un testo intero.",
+      "words": [
+        {
+          "text": "Un",
+          "start": 41.647,
+          "end": 41.707
+        },
+        {
+          "text": "passo",
+          "start": 41.747,
+          "end": 41.987
+        },
+        {
+          "text": "alla",
+          "start": 42.007,
+          "end": 42.147
+        },
+        {
+          "text": "volta",
+          "start": 42.187,
+          "end": 42.507
+        },
+        {
+          "text": "nasce",
+          "start": 42.747,
+          "end": 42.988
+        },
+        {
+          "text": "un",
+          "start": 43.028,
+          "end": 43.068
+        },
+        {
+          "text": "testo",
+          "start": 43.088,
+          "end": 43.288
+        },
+        {
+          "text": "intero.",
+          "start": 43.328,
+          "end": 43.628
+        }
+      ]
+    },
+    {
+      "start": 44.108,
+      "end": 48.628,
+      "text": "Si chiama generazione autoregressiva: il modello si nutre di ciò che ha appena scritto.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 44.108,
+          "end": 44.168
+        },
+        {
+          "text": "chiama",
+          "start": 44.208,
+          "end": 44.448
+        },
+        {
+          "text": "generazione",
+          "start": 44.508,
+          "end": 45.108
+        },
+        {
+          "text": "autoregressiva:",
+          "start": 45.268,
+          "end": 46.128
+        },
+        {
+          "text": "il",
+          "start": 46.528,
+          "end": 46.608
+        },
+        {
+          "text": "modello",
+          "start": 46.648,
+          "end": 46.928
+        },
+        {
+          "text": "si",
+          "start": 47.028,
+          "end": 47.128
+        },
+        {
+          "text": "nutre",
+          "start": 47.188,
+          "end": 47.508
+        },
+        {
+          "text": "di",
+          "start": 47.608,
+          "end": 47.668
+        },
+        {
+          "text": "ciò",
+          "start": 47.728,
+          "end": 47.828
+        },
+        {
+          "text": "che",
+          "start": 47.888,
+          "end": 47.968
+        },
+        {
+          "text": "ha",
+          "start": 47.968,
+          "end": 48.028
+        },
+        {
+          "text": "appena",
+          "start": 48.048,
+          "end": 48.268
+        },
+        {
+          "text": "scritto.",
+          "start": 48.288,
+          "end": 48.628
+        }
+      ]
+    },
+    {
+      "start": 49.609,
+      "end": 50.309,
+      "text": "Attenzione però.",
+      "words": [
+        {
+          "text": "Attenzione",
+          "start": 49.609,
+          "end": 50.129
+        },
+        {
+          "text": "però.",
+          "start": 50.169,
+          "end": 50.309
+        }
+      ]
+    },
+    {
+      "start": 50.989,
+      "end": 54.269,
+      "text": "Il modello è un pezzo del sistema, non il sistema.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 50.989,
+          "end": 51.069
+        },
+        {
+          "text": "modello",
+          "start": 51.109,
+          "end": 51.429
+        },
+        {
+          "text": "è",
+          "start": 51.589,
+          "end": 51.629
+        },
+        {
+          "text": "un",
+          "start": 51.689,
+          "end": 51.789
+        },
+        {
+          "text": "pezzo",
+          "start": 51.869,
+          "end": 52.229
+        },
+        {
+          "text": "del",
+          "start": 52.269,
+          "end": 52.389
+        },
+        {
+          "text": "sistema,",
+          "start": 52.429,
+          "end": 52.829
+        },
+        {
+          "text": "non",
+          "start": 53.189,
+          "end": 53.369
+        },
+        {
+          "text": "il",
+          "start": 53.589,
+          "end": 53.709
+        },
+        {
+          "text": "sistema.",
+          "start": 53.809,
+          "end": 54.269
+        }
+      ]
+    },
+    {
+      "start": 54.81,
+      "end": 59.59,
+      "text": "Intorno servono dati, valutazione, ricerca, strumenti, controlli.",
+      "words": [
+        {
+          "text": "Intorno",
+          "start": 54.81,
+          "end": 55.17
+        },
+        {
+          "text": "servono",
+          "start": 55.23,
+          "end": 55.57
+        },
+        {
+          "text": "dati,",
+          "start": 55.73,
+          "end": 56.07
+        },
+        {
+          "text": "valutazione,",
+          "start": 56.35,
+          "end": 57.09
+        },
+        {
+          "text": "ricerca,",
+          "start": 57.39,
+          "end": 57.95
+        },
+        {
+          "text": "strumenti,",
+          "start": 58.21,
+          "end": 58.79
+        },
+        {
+          "text": "controlli.",
+          "start": 59.09,
+          "end": 59.59
+        }
+      ]
+    },
+    {
+      "start": 60.09,
+      "end": 61.511,
+      "text": "Questo corso li attraversa tutti.",
+      "words": [
+        {
+          "text": "Questo",
+          "start": 60.09,
+          "end": 60.291
+        },
+        {
+          "text": "corso",
+          "start": 60.331,
+          "end": 60.611
+        },
+        {
+          "text": "li",
+          "start": 60.731,
+          "end": 60.791
+        },
+        {
+          "text": "attraversa",
+          "start": 60.831,
+          "end": 61.211
+        },
+        {
+          "text": "tutti.",
+          "start": 61.271,
+          "end": 61.511
+        }
+      ]
+    }
+  ]
+}

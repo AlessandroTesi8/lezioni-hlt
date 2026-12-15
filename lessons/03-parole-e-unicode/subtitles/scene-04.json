@@ -1,0 +1,938 @@
+{
+  "duration": 64.375,
+  "segments": [
+    {
+      "start": 1.026,
+      "end": 2.486,
+      "text": "Scendiamo ancora: i caratteri.",
+      "words": [
+        {
+          "text": "Scendiamo",
+          "start": 1.026,
+          "end": 1.346
+        },
+        {
+          "text": "ancora:",
+          "start": 1.386,
+          "end": 1.706
+        },
+        {
+          "text": "i",
+          "start": 1.826,
+          "end": 1.866
+        },
+        {
+          "text": "caratteri.",
+          "start": 1.906,
+          "end": 2.486
+        }
+      ]
+    },
+    {
+      "start": 3.346,
+      "end": 6.986,
+      "text": "Unicode dà un numero a ogni carattere di ogni scrittura,",
+      "words": [
+        {
+          "text": "Unicode",
+          "start": 3.346,
+          "end": 3.826
+        },
+        {
+          "text": "dà",
+          "start": 4.066,
+          "end": 4.126
+        },
+        {
+          "text": "un",
+          "start": 4.226,
+          "end": 4.326
+        },
+        {
+          "text": "numero",
+          "start": 4.386,
+          "end": 4.666
+        },
+        {
+          "text": "a",
+          "start": 4.726,
+          "end": 4.766
+        },
+        {
+          "text": "ogni",
+          "start": 4.966,
+          "end": 5.226
+        },
+        {
+          "text": "carattere",
+          "start": 5.286,
+          "end": 5.766
+        },
+        {
+          "text": "di",
+          "start": 5.806,
+          "end": 5.886
+        },
+        {
+          "text": "ogni",
+          "start": 6.086,
+          "end": 6.326
+        },
+        {
+          "text": "scrittura,",
+          "start": 6.406,
+          "end": 6.986
+        }
+      ]
+    },
+    {
+      "start": 7.427,
+      "end": 9.247,
+      "text": "dal cuneiforme alle emoji.",
+      "words": [
+        {
+          "text": "dal",
+          "start": 7.427,
+          "end": 7.587
+        },
+        {
+          "text": "cuneiforme",
+          "start": 7.627,
+          "end": 8.427
+        },
+        {
+          "text": "alle",
+          "start": 8.627,
+          "end": 8.827
+        },
+        {
+          "text": "emoji.",
+          "start": 8.887,
+          "end": 9.247
+        }
+      ]
+    },
+    {
+      "start": 10.147,
+      "end": 11.747,
+      "text": "Quel numero si chiama code point.",
+      "words": [
+        {
+          "text": "Quel",
+          "start": 10.147,
+          "end": 10.267
+        },
+        {
+          "text": "numero",
+          "start": 10.307,
+          "end": 10.527
+        },
+        {
+          "text": "si",
+          "start": 10.567,
+          "end": 10.627
+        },
+        {
+          "text": "chiama",
+          "start": 10.667,
+          "end": 10.867
+        },
+        {
+          "text": "code",
+          "start": 11.047,
+          "end": 11.287
+        },
+        {
+          "text": "point.",
+          "start": 11.347,
+          "end": 11.747
+        }
+      ]
+    },
+    {
+      "start": 12.427,
+      "end": 17.288,
+      "text": "Non è la forma: una a in corsivo e una a in grassetto sono glifi",
+      "words": [
+        {
+          "text": "Non",
+          "start": 12.427,
+          "end": 12.547
+        },
+        {
+          "text": "è",
+          "start": 12.587,
+          "end": 12.627
+        },
+        {
+          "text": "la",
+          "start": 12.687,
+          "end": 12.747
+        },
+        {
+          "text": "forma:",
+          "start": 12.807,
+          "end": 13.207
+        },
+        {
+          "text": "una",
+          "start": 13.727,
+          "end": 13.887
+        },
+        {
+          "text": "a",
+          "start": 14.048,
+          "end": 14.088
+        },
+        {
+          "text": "in",
+          "start": 14.248,
+          "end": 14.308
+        },
+        {
+          "text": "corsivo",
+          "start": 14.388,
+          "end": 14.888
+        },
+        {
+          "text": "e",
+          "start": 15.028,
+          "end": 15.068
+        },
+        {
+          "text": "una",
+          "start": 15.128,
+          "end": 15.288
+        },
+        {
+          "text": "a",
+          "start": 15.368,
+          "end": 15.408
+        },
+        {
+          "text": "in",
+          "start": 15.488,
+          "end": 15.548
+        },
+        {
+          "text": "grassetto",
+          "start": 15.608,
+          "end": 16.188
+        },
+        {
+          "text": "sono",
+          "start": 16.588,
+          "end": 16.768
+        },
+        {
+          "text": "glifi",
+          "start": 16.908,
+          "end": 17.288
+        }
+      ]
+    },
+    {
+      "start": 17.368,
+      "end": 19.168,
+      "text": "diversi dello stesso code point.",
+      "words": [
+        {
+          "text": "diversi",
+          "start": 17.368,
+          "end": 17.928
+        },
+        {
+          "text": "dello",
+          "start": 18.188,
+          "end": 18.368
+        },
+        {
+          "text": "stesso",
+          "start": 18.388,
+          "end": 18.648
+        },
+        {
+          "text": "code",
+          "start": 18.668,
+          "end": 18.848
+        },
+        {
+          "text": "point.",
+          "start": 18.868,
+          "end": 19.168
+        }
+      ]
+    },
+    {
+      "start": 20.208,
+      "end": 24.189,
+      "text": "Per salvarlo su disco, però, servono dei byte, e qui entra la codifica.",
+      "words": [
+        {
+          "text": "Per",
+          "start": 20.208,
+          "end": 20.348
+        },
+        {
+          "text": "salvarlo",
+          "start": 20.448,
+          "end": 20.809
+        },
+        {
+          "text": "su",
+          "start": 20.869,
+          "end": 20.949
+        },
+        {
+          "text": "disco,",
+          "start": 20.989,
+          "end": 21.269
+        },
+        {
+          "text": "però,",
+          "start": 21.309,
+          "end": 21.469
+        },
+        {
+          "text": "servono",
+          "start": 21.669,
+          "end": 21.969
+        },
+        {
+          "text": "dei",
+          "start": 22.009,
+          "end": 22.129
+        },
+        {
+          "text": "byte,",
+          "start": 22.169,
+          "end": 22.549
+        },
+        {
+          "text": "e",
+          "start": 22.949,
+          "end": 22.989
+        },
+        {
+          "text": "qui",
+          "start": 23.029,
+          "end": 23.149
+        },
+        {
+          "text": "entra",
+          "start": 23.269,
+          "end": 23.489
+        },
+        {
+          "text": "la",
+          "start": 23.569,
+          "end": 23.629
+        },
+        {
+          "text": "codifica.",
+          "start": 23.669,
+          "end": 24.189
+        }
+      ]
+    },
+    {
+      "start": 25.089,
+      "end": 29.75,
+      "text": "Si potrebbero usare quattro byte per tutti, ma i file diventerebbero quattro volte più grandi.",
+      "words": [
+        {
+          "text": "Si",
+          "start": 25.089,
+          "end": 25.149
+        },
+        {
+          "text": "potrebbero",
+          "start": 25.189,
+          "end": 25.569
+        },
+        {
+          "text": "usare",
+          "start": 25.629,
+          "end": 25.869
+        },
+        {
+          "text": "quattro",
+          "start": 25.949,
+          "end": 26.229
+        },
+        {
+          "text": "byte",
+          "start": 26.269,
+          "end": 26.529
+        },
+        {
+          "text": "per",
+          "start": 26.549,
+          "end": 26.669
+        },
+        {
+          "text": "tutti,",
+          "start": 26.729,
+          "end": 27.069
+        },
+        {
+          "text": "ma",
+          "start": 27.49,
+          "end": 27.55
+        },
+        {
+          "text": "i",
+          "start": 27.63,
+          "end": 27.67
+        },
+        {
+          "text": "file",
+          "start": 27.71,
+          "end": 27.95
+        },
+        {
+          "text": "diventerebbero",
+          "start": 27.97,
+          "end": 28.55
+        },
+        {
+          "text": "quattro",
+          "start": 28.61,
+          "end": 28.95
+        },
+        {
+          "text": "volte",
+          "start": 28.99,
+          "end": 29.23
+        },
+        {
+          "text": "più",
+          "start": 29.27,
+          "end": 29.35
+        },
+        {
+          "text": "grandi.",
+          "start": 29.41,
+          "end": 29.75
+        }
+      ]
+    },
+    {
+      "start": 30.65,
+      "end": 33.91,
+      "text": "UTF-8 è più furba: usa una lunghezza variabile.",
+      "words": [
+        {
+          "text": "UTF-8",
+          "start": 30.65,
+          "end": 31.07
+        },
+        {
+          "text": "è",
+          "start": 31.75,
+          "end": 31.79
+        },
+        {
+          "text": "più",
+          "start": 31.83,
+          "end": 31.93
+        },
+        {
+          "text": "furba:",
+          "start": 31.99,
+          "end": 32.27
+        },
+        {
+          "text": "usa",
+          "start": 32.71,
+          "end": 32.85
+        },
+        {
+          "text": "una",
+          "start": 32.91,
+          "end": 33.01
+        },
+        {
+          "text": "lunghezza",
+          "start": 33.05,
+          "end": 33.39
+        },
+        {
+          "text": "variabile.",
+          "start": 33.43,
+          "end": 33.91
+        }
+      ]
+    },
+    {
+      "start": 34.611,
+      "end": 37.611,
+      "text": "I caratteri ASCII prendono un byte, identico a prima,",
+      "words": [
+        {
+          "text": "I",
+          "start": 34.611,
+          "end": 34.651
+        },
+        {
+          "text": "caratteri",
+          "start": 34.671,
+          "end": 35.111
+        },
+        {
+          "text": "ASCII",
+          "start": 35.211,
+          "end": 35.551
+        },
+        {
+          "text": "prendono",
+          "start": 35.571,
+          "end": 35.871
+        },
+        {
+          "text": "un",
+          "start": 35.911,
+          "end": 35.971
+        },
+        {
+          "text": "byte,",
+          "start": 36.011,
+          "end": 36.391
+        },
+        {
+          "text": "identico",
+          "start": 36.791,
+          "end": 37.231
+        },
+        {
+          "text": "a",
+          "start": 37.251,
+          "end": 37.291
+        },
+        {
+          "text": "prima,",
+          "start": 37.351,
+          "end": 37.611
+        }
+      ]
+    },
+    {
+      "start": 37.651,
+      "end": 39.471,
+      "text": "quindi ogni vecchio file è già valido.",
+      "words": [
+        {
+          "text": "quindi",
+          "start": 37.651,
+          "end": 37.911
+        },
+        {
+          "text": "ogni",
+          "start": 38.131,
+          "end": 38.351
+        },
+        {
+          "text": "vecchio",
+          "start": 38.391,
+          "end": 38.631
+        },
+        {
+          "text": "file",
+          "start": 38.671,
+          "end": 38.931
+        },
+        {
+          "text": "è",
+          "start": 38.951,
+          "end": 38.991
+        },
+        {
+          "text": "già",
+          "start": 39.031,
+          "end": 39.111
+        },
+        {
+          "text": "valido.",
+          "start": 39.151,
+          "end": 39.471
+        }
+      ]
+    },
+    {
+      "start": 40.151,
+      "end": 43.292,
+      "text": "Le lettere accentate ne prendono due, gli ideogrammi tre,",
+      "words": [
+        {
+          "text": "Le",
+          "start": 40.151,
+          "end": 40.211
+        },
+        {
+          "text": "lettere",
+          "start": 40.251,
+          "end": 40.531
+        },
+        {
+          "text": "accentate",
+          "start": 40.551,
+          "end": 41.152
+        },
+        {
+          "text": "ne",
+          "start": 41.292,
+          "end": 41.352
+        },
+        {
+          "text": "prendono",
+          "start": 41.392,
+          "end": 41.712
+        },
+        {
+          "text": "due,",
+          "start": 41.772,
+          "end": 41.992
+        },
+        {
+          "text": "gli",
+          "start": 42.452,
+          "end": 42.532
+        },
+        {
+          "text": "ideogrammi",
+          "start": 42.552,
+          "end": 43.052
+        },
+        {
+          "text": "tre,",
+          "start": 43.132,
+          "end": 43.292
+        }
+      ]
+    },
+    {
+      "start": 43.772,
+      "end": 44.532,
+      "text": "le emoji quattro.",
+      "words": [
+        {
+          "text": "le",
+          "start": 43.772,
+          "end": 43.832
+        },
+        {
+          "text": "emoji",
+          "start": 43.872,
+          "end": 44.132
+        },
+        {
+          "text": "quattro.",
+          "start": 44.172,
+          "end": 44.532
+        }
+      ]
+    },
+    {
+      "start": 45.352,
+      "end": 50.113,
+      "text": "I primi bit dicono quanti byte aspettarsi, e ogni byte di continuazione comincia con la",
+      "words": [
+        {
+          "text": "I",
+          "start": 45.352,
+          "end": 45.392
+        },
+        {
+          "text": "primi",
+          "start": 45.412,
+          "end": 45.612
+        },
+        {
+          "text": "bit",
+          "start": 45.652,
+          "end": 45.832
+        },
+        {
+          "text": "dicono",
+          "start": 46.032,
+          "end": 46.312
+        },
+        {
+          "text": "quanti",
+          "start": 46.412,
+          "end": 46.772
+        },
+        {
+          "text": "byte",
+          "start": 46.832,
+          "end": 47.052
+        },
+        {
+          "text": "aspettarsi,",
+          "start": 47.092,
+          "end": 47.713
+        },
+        {
+          "text": "e",
+          "start": 48.153,
+          "end": 48.193
+        },
+        {
+          "text": "ogni",
+          "start": 48.233,
+          "end": 48.393
+        },
+        {
+          "text": "byte",
+          "start": 48.433,
+          "end": 48.713
+        },
+        {
+          "text": "di",
+          "start": 48.753,
+          "end": 48.813
+        },
+        {
+          "text": "continuazione",
+          "start": 48.853,
+          "end": 49.553
+        },
+        {
+          "text": "comincia",
+          "start": 49.593,
+          "end": 49.893
+        },
+        {
+          "text": "con",
+          "start": 49.933,
+          "end": 50.013
+        },
+        {
+          "text": "la",
+          "start": 50.053,
+          "end": 50.113
+        }
+      ]
+    },
+    {
+      "start": 50.153,
+      "end": 51.433,
+      "text": "coppia uno, zero.",
+      "words": [
+        {
+          "text": "coppia",
+          "start": 50.153,
+          "end": 50.453
+        },
+        {
+          "text": "uno,",
+          "start": 50.733,
+          "end": 50.913
+        },
+        {
+          "text": "zero.",
+          "start": 51.193,
+          "end": 51.433
+        }
+      ]
+    },
+    {
+      "start": 52.333,
+      "end": 53.853,
+      "text": "Proviamo con la enne con la tilde.",
+      "words": [
+        {
+          "text": "Proviamo",
+          "start": 52.333,
+          "end": 52.633
+        },
+        {
+          "text": "con",
+          "start": 52.693,
+          "end": 52.813
+        },
+        {
+          "text": "la",
+          "start": 52.853,
+          "end": 52.913
+        },
+        {
+          "text": "enne",
+          "start": 52.973,
+          "end": 53.193
+        },
+        {
+          "text": "con",
+          "start": 53.333,
+          "end": 53.413
+        },
+        {
+          "text": "la",
+          "start": 53.433,
+          "end": 53.513
+        },
+        {
+          "text": "tilde.",
+          "start": 53.553,
+          "end": 53.853
+        }
+      ]
+    },
+    {
+      "start": 54.634,
+      "end": 55.534,
+      "text": "È nella seconda riga.",
+      "words": [
+        {
+          "text": "È",
+          "start": 54.634,
+          "end": 54.674
+        },
+        {
+          "text": "nella",
+          "start": 54.734,
+          "end": 54.894
+        },
+        {
+          "text": "seconda",
+          "start": 54.954,
+          "end": 55.274
+        },
+        {
+          "text": "riga.",
+          "start": 55.334,
+          "end": 55.534
+        }
+      ]
+    },
+    {
+      "start": 56.114,
+      "end": 60.134,
+      "text": "Prendo i suoi bit, ne metto cinque nel primo byte e sei nel secondo,",
+      "words": [
+        {
+          "text": "Prendo",
+          "start": 56.114,
+          "end": 56.374
+        },
+        {
+          "text": "i",
+          "start": 56.414,
+          "end": 56.454
+        },
+        {
+          "text": "suoi",
+          "start": 56.494,
+          "end": 56.634
+        },
+        {
+          "text": "bit,",
+          "start": 56.674,
+          "end": 56.894
+        },
+        {
+          "text": "ne",
+          "start": 57.274,
+          "end": 57.354
+        },
+        {
+          "text": "metto",
+          "start": 57.374,
+          "end": 57.614
+        },
+        {
+          "text": "cinque",
+          "start": 57.734,
+          "end": 58.174
+        },
+        {
+          "text": "nel",
+          "start": 58.214,
+          "end": 58.334
+        },
+        {
+          "text": "primo",
+          "start": 58.374,
+          "end": 58.574
+        },
+        {
+          "text": "byte",
+          "start": 58.634,
+          "end": 59.034
+        },
+        {
+          "text": "e",
+          "start": 59.194,
+          "end": 59.234
+        },
+        {
+          "text": "sei",
+          "start": 59.314,
+          "end": 59.454
+        },
+        {
+          "text": "nel",
+          "start": 59.494,
+          "end": 59.614
+        },
+        {
+          "text": "secondo,",
+          "start": 59.674,
+          "end": 60.134
+        }
+      ]
+    },
+    {
+      "start": 60.775,
+      "end": 63.875,
+      "text": "aggiungo i prefissi, e leggo: C tre, B uno.",
+      "words": [
+        {
+          "text": "aggiungo",
+          "start": 60.775,
+          "end": 61.055
+        },
+        {
+          "text": "i",
+          "start": 61.075,
+          "end": 61.115
+        },
+        {
+          "text": "prefissi,",
+          "start": 61.115,
+          "end": 61.635
+        },
+        {
+          "text": "e",
+          "start": 62.135,
+          "end": 62.175
+        },
+        {
+          "text": "leggo:",
+          "start": 62.235,
+          "end": 62.515
+        },
+        {
+          "text": "C",
+          "start": 62.815,
+          "end": 62.855
+        },
+        {
+          "text": "tre,",
+          "start": 62.995,
+          "end": 63.135
+        },
+        {
+          "text": "B",
+          "start": 63.535,
+          "end": 63.575
+        },
+        {
+          "text": "uno.",
+          "start": 63.695,
+          "end": 63.875
+        }
+      ]
+    }
+  ]
+}

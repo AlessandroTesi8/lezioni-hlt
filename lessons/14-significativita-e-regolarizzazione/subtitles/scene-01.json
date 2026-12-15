@@ -1,0 +1,813 @@
+{
+  "duration": 56.47,
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 2.68,
+      "text": "Il sistema A batte B di quattro punti.",
+      "words": [
+        {
+          "text": "Il",
+          "start": 0.04,
+          "end": 0.12
+        },
+        {
+          "text": "sistema",
+          "start": 0.2,
+          "end": 0.58
+        },
+        {
+          "text": "A",
+          "start": 0.76,
+          "end": 0.8
+        },
+        {
+          "text": "batte",
+          "start": 1.16,
+          "end": 1.46
+        },
+        {
+          "text": "B",
+          "start": 1.54,
+          "end": 1.58
+        },
+        {
+          "text": "di",
+          "start": 1.72,
+          "end": 1.8
+        },
+        {
+          "text": "quattro",
+          "start": 1.88,
+          "end": 2.24
+        },
+        {
+          "text": "punti.",
+          "start": 2.3,
+          "end": 2.68
+        }
+      ]
+    },
+    {
+      "start": 3.441,
+      "end": 3.861,
+      "text": "Festeggi?",
+      "words": [
+        {
+          "text": "Festeggi?",
+          "start": 3.441,
+          "end": 3.861
+        }
+      ]
+    },
+    {
+      "start": 4.881,
+      "end": 6.981,
+      "text": "La differenza si chiama effect size.",
+      "words": [
+        {
+          "text": "La",
+          "start": 4.881,
+          "end": 4.941
+        },
+        {
+          "text": "differenza",
+          "start": 4.981,
+          "end": 5.381
+        },
+        {
+          "text": "si",
+          "start": 5.441,
+          "end": 5.521
+        },
+        {
+          "text": "chiama",
+          "start": 5.541,
+          "end": 5.741
+        },
+        {
+          "text": "effect",
+          "start": 6.001,
+          "end": 6.421
+        },
+        {
+          "text": "size.",
+          "start": 6.541,
+          "end": 6.981
+        }
+      ]
+    },
+    {
+      "start": 7.841,
+      "end": 9.922,
+      "text": "Ma se cambi test set, cambia anche lei:",
+      "words": [
+        {
+          "text": "Ma",
+          "start": 7.841,
+          "end": 7.901
+        },
+        {
+          "text": "se",
+          "start": 7.981,
+          "end": 8.061
+        },
+        {
+          "text": "cambi",
+          "start": 8.121,
+          "end": 8.341
+        },
+        {
+          "text": "test",
+          "start": 8.441,
+          "end": 8.661
+        },
+        {
+          "text": "set,",
+          "start": 8.762,
+          "end": 9.042
+        },
+        {
+          "text": "cambia",
+          "start": 9.182,
+          "end": 9.462
+        },
+        {
+          "text": "anche",
+          "start": 9.502,
+          "end": 9.662
+        },
+        {
+          "text": "lei:",
+          "start": 9.722,
+          "end": 9.922
+        }
+      ]
+    },
+    {
+      "start": 10.622,
+      "end": 14.242,
+      "text": "su dieci documenti può passare da più venti a meno dieci senza che i due",
+      "words": [
+        {
+          "text": "su",
+          "start": 10.622,
+          "end": 10.702
+        },
+        {
+          "text": "dieci",
+          "start": 10.782,
+          "end": 11.002
+        },
+        {
+          "text": "documenti",
+          "start": 11.022,
+          "end": 11.482
+        },
+        {
+          "text": "può",
+          "start": 11.522,
+          "end": 11.602
+        },
+        {
+          "text": "passare",
+          "start": 11.642,
+          "end": 12.002
+        },
+        {
+          "text": "da",
+          "start": 12.082,
+          "end": 12.162
+        },
+        {
+          "text": "più",
+          "start": 12.262,
+          "end": 12.362
+        },
+        {
+          "text": "venti",
+          "start": 12.462,
+          "end": 12.782
+        },
+        {
+          "text": "a",
+          "start": 12.842,
+          "end": 12.882
+        },
+        {
+          "text": "meno",
+          "start": 12.942,
+          "end": 13.142
+        },
+        {
+          "text": "dieci",
+          "start": 13.202,
+          "end": 13.522
+        },
+        {
+          "text": "senza",
+          "start": 13.622,
+          "end": 13.942
+        },
+        {
+          "text": "che",
+          "start": 14.002,
+          "end": 14.082
+        },
+        {
+          "text": "i",
+          "start": 14.082,
+          "end": 14.122
+        },
+        {
+          "text": "due",
+          "start": 14.122,
+          "end": 14.242
+        }
+      ]
+    },
+    {
+      "start": 14.282,
+      "end": 15.823,
+      "text": "sistemi siano cambiati di una virgola.",
+      "words": [
+        {
+          "text": "sistemi",
+          "start": 14.282,
+          "end": 14.623
+        },
+        {
+          "text": "siano",
+          "start": 14.683,
+          "end": 14.843
+        },
+        {
+          "text": "cambiati",
+          "start": 14.883,
+          "end": 15.223
+        },
+        {
+          "text": "di",
+          "start": 15.263,
+          "end": 15.303
+        },
+        {
+          "text": "una",
+          "start": 15.323,
+          "end": 15.423
+        },
+        {
+          "text": "virgola.",
+          "start": 15.463,
+          "end": 15.823
+        }
+      ]
+    },
+    {
+      "start": 17.143,
+      "end": 18.163,
+      "text": "Ragioniamo con una moneta.",
+      "words": [
+        {
+          "text": "Ragioniamo",
+          "start": 17.143,
+          "end": 17.543
+        },
+        {
+          "text": "con",
+          "start": 17.583,
+          "end": 17.703
+        },
+        {
+          "text": "una",
+          "start": 17.723,
+          "end": 17.843
+        },
+        {
+          "text": "moneta.",
+          "start": 17.863,
+          "end": 18.163
+        }
+      ]
+    },
+    {
+      "start": 18.943,
+      "end": 20.484,
+      "text": "Dieci lanci, nove teste.",
+      "words": [
+        {
+          "text": "Dieci",
+          "start": 18.943,
+          "end": 19.203
+        },
+        {
+          "text": "lanci,",
+          "start": 19.243,
+          "end": 19.583
+        },
+        {
+          "text": "nove",
+          "start": 19.903,
+          "end": 20.083
+        },
+        {
+          "text": "teste.",
+          "start": 20.143,
+          "end": 20.484
+        }
+      ]
+    },
+    {
+      "start": 21.264,
+      "end": 21.724,
+      "text": "È truccata?",
+      "words": [
+        {
+          "text": "È",
+          "start": 21.264,
+          "end": 21.304
+        },
+        {
+          "text": "truccata?",
+          "start": 21.344,
+          "end": 21.724
+        }
+      ]
+    },
+    {
+      "start": 22.644,
+      "end": 25.924,
+      "text": "Primo, assumi la spiegazione più noiosa: è onesta.",
+      "words": [
+        {
+          "text": "Primo,",
+          "start": 22.644,
+          "end": 23.004
+        },
+        {
+          "text": "assumi",
+          "start": 23.544,
+          "end": 23.924
+        },
+        {
+          "text": "la",
+          "start": 23.984,
+          "end": 24.044
+        },
+        {
+          "text": "spiegazione",
+          "start": 24.064,
+          "end": 24.564
+        },
+        {
+          "text": "più",
+          "start": 24.604,
+          "end": 24.684
+        },
+        {
+          "text": "noiosa:",
+          "start": 24.744,
+          "end": 25.144
+        },
+        {
+          "text": "è",
+          "start": 25.404,
+          "end": 25.444
+        },
+        {
+          "text": "onesta.",
+          "start": 25.524,
+          "end": 25.924
+        }
+      ]
+    },
+    {
+      "start": 26.285,
+      "end": 27.245,
+      "text": "È l'ipotesi nulla.",
+      "words": [
+        {
+          "text": "È",
+          "start": 26.285,
+          "end": 26.325
+        },
+        {
+          "text": "l'ipotesi",
+          "start": 26.445,
+          "end": 26.925
+        },
+        {
+          "text": "nulla.",
+          "start": 26.985,
+          "end": 27.245
+        }
+      ]
+    },
+    {
+      "start": 28.365,
+      "end": 32.726,
+      "text": "Secondo: una moneta onesta, quanto spesso fa nove o dieci teste?",
+      "words": [
+        {
+          "text": "Secondo:",
+          "start": 28.365,
+          "end": 28.725
+        },
+        {
+          "text": "una",
+          "start": 28.905,
+          "end": 29.045
+        },
+        {
+          "text": "moneta",
+          "start": 29.085,
+          "end": 29.385
+        },
+        {
+          "text": "onesta,",
+          "start": 29.465,
+          "end": 29.965
+        },
+        {
+          "text": "quanto",
+          "start": 30.305,
+          "end": 30.565
+        },
+        {
+          "text": "spesso",
+          "start": 30.605,
+          "end": 30.885
+        },
+        {
+          "text": "fa",
+          "start": 30.945,
+          "end": 31.025
+        },
+        {
+          "text": "nove",
+          "start": 31.285,
+          "end": 31.645
+        },
+        {
+          "text": "o",
+          "start": 31.925,
+          "end": 31.965
+        },
+        {
+          "text": "dieci",
+          "start": 32.046,
+          "end": 32.326
+        },
+        {
+          "text": "teste?",
+          "start": 32.366,
+          "end": 32.726
+        }
+      ]
+    },
+    {
+      "start": 33.706,
+      "end": 36.726,
+      "text": "Undici volte su milleventiquattro, circa l'uno per cento.",
+      "words": [
+        {
+          "text": "Undici",
+          "start": 33.706,
+          "end": 34.146
+        },
+        {
+          "text": "volte",
+          "start": 34.186,
+          "end": 34.466
+        },
+        {
+          "text": "su",
+          "start": 34.506,
+          "end": 34.586
+        },
+        {
+          "text": "milleventiquattro,",
+          "start": 34.646,
+          "end": 35.426
+        },
+        {
+          "text": "circa",
+          "start": 35.486,
+          "end": 35.766
+        },
+        {
+          "text": "l'uno",
+          "start": 35.986,
+          "end": 36.206
+        },
+        {
+          "text": "per",
+          "start": 36.246,
+          "end": 36.346
+        },
+        {
+          "text": "cento.",
+          "start": 36.406,
+          "end": 36.726
+        }
+      ]
+    },
+    {
+      "start": 37.386,
+      "end": 41.747,
+      "text": "Questo numero è il p-value: quanto sarebbe sorprendente il tuo risultato,",
+      "words": [
+        {
+          "text": "Questo",
+          "start": 37.386,
+          "end": 37.686
+        },
+        {
+          "text": "numero",
+          "start": 37.747,
+          "end": 38.027
+        },
+        {
+          "text": "è",
+          "start": 38.167,
+          "end": 38.207
+        },
+        {
+          "text": "il",
+          "start": 38.367,
+          "end": 38.467
+        },
+        {
+          "text": "p-value:",
+          "start": 38.667,
+          "end": 39.287
+        },
+        {
+          "text": "quanto",
+          "start": 39.707,
+          "end": 39.947
+        },
+        {
+          "text": "sarebbe",
+          "start": 39.987,
+          "end": 40.247
+        },
+        {
+          "text": "sorprendente",
+          "start": 40.307,
+          "end": 41.047
+        },
+        {
+          "text": "il",
+          "start": 41.087,
+          "end": 41.147
+        },
+        {
+          "text": "tuo",
+          "start": 41.167,
+          "end": 41.267
+        },
+        {
+          "text": "risultato,",
+          "start": 41.287,
+          "end": 41.747
+        }
+      ]
+    },
+    {
+      "start": 41.807,
+      "end": 43.507,
+      "text": "se non ci fosse niente di speciale.",
+      "words": [
+        {
+          "text": "se",
+          "start": 41.807,
+          "end": 41.867
+        },
+        {
+          "text": "non",
+          "start": 41.907,
+          "end": 42.007
+        },
+        {
+          "text": "ci",
+          "start": 42.027,
+          "end": 42.107
+        },
+        {
+          "text": "fosse",
+          "start": 42.147,
+          "end": 42.407
+        },
+        {
+          "text": "niente",
+          "start": 42.507,
+          "end": 42.867
+        },
+        {
+          "text": "di",
+          "start": 42.907,
+          "end": 42.987
+        },
+        {
+          "text": "speciale.",
+          "start": 43.047,
+          "end": 43.507
+        }
+      ]
+    },
+    {
+      "start": 44.588,
+      "end": 48.128,
+      "text": "Se è sotto una soglia decisa prima, rinunci alla spiegazione noiosa.",
+      "words": [
+        {
+          "text": "Se",
+          "start": 44.588,
+          "end": 44.628
+        },
+        {
+          "text": "è",
+          "start": 44.648,
+          "end": 44.688
+        },
+        {
+          "text": "sotto",
+          "start": 44.768,
+          "end": 45.008
+        },
+        {
+          "text": "una",
+          "start": 45.068,
+          "end": 45.188
+        },
+        {
+          "text": "soglia",
+          "start": 45.248,
+          "end": 45.488
+        },
+        {
+          "text": "decisa",
+          "start": 45.548,
+          "end": 45.828
+        },
+        {
+          "text": "prima,",
+          "start": 45.868,
+          "end": 46.108
+        },
+        {
+          "text": "rinunci",
+          "start": 46.548,
+          "end": 46.968
+        },
+        {
+          "text": "alla",
+          "start": 47.028,
+          "end": 47.148
+        },
+        {
+          "text": "spiegazione",
+          "start": 47.168,
+          "end": 47.668
+        },
+        {
+          "text": "noiosa.",
+          "start": 47.728,
+          "end": 48.128
+        }
+      ]
+    },
+    {
+      "start": 49.108,
+      "end": 50.669,
+      "text": "Con i classificatori è identico:",
+      "words": [
+        {
+          "text": "Con",
+          "start": 49.108,
+          "end": 49.228
+        },
+        {
+          "text": "i",
+          "start": 49.268,
+          "end": 49.308
+        },
+        {
+          "text": "classificatori",
+          "start": 49.348,
+          "end": 50.029
+        },
+        {
+          "text": "è",
+          "start": 50.069,
+          "end": 50.109
+        },
+        {
+          "text": "identico:",
+          "start": 50.149,
+          "end": 50.669
+        }
+      ]
+    },
+    {
+      "start": 51.269,
+      "end": 53.609,
+      "text": "l'ipotesi nulla dice che A non è meglio di B,",
+      "words": [
+        {
+          "text": "l'ipotesi",
+          "start": 51.269,
+          "end": 51.669
+        },
+        {
+          "text": "nulla",
+          "start": 51.729,
+          "end": 51.949
+        },
+        {
+          "text": "dice",
+          "start": 52.029,
+          "end": 52.249
+        },
+        {
+          "text": "che",
+          "start": 52.309,
+          "end": 52.389
+        },
+        {
+          "text": "A",
+          "start": 52.569,
+          "end": 52.609
+        },
+        {
+          "text": "non",
+          "start": 52.849,
+          "end": 52.989
+        },
+        {
+          "text": "è",
+          "start": 53.049,
+          "end": 53.089
+        },
+        {
+          "text": "meglio",
+          "start": 53.169,
+          "end": 53.409
+        },
+        {
+          "text": "di",
+          "start": 53.469,
+          "end": 53.529
+        },
+        {
+          "text": "B,",
+          "start": 53.569,
+          "end": 53.609
+        }
+      ]
+    },
+    {
+      "start": 53.989,
+      "end": 55.87,
+      "text": "e che la differenza è solo fortuna.",
+      "words": [
+        {
+          "text": "e",
+          "start": 53.989,
+          "end": 54.029
+        },
+        {
+          "text": "che",
+          "start": 54.089,
+          "end": 54.189
+        },
+        {
+          "text": "la",
+          "start": 54.249,
+          "end": 54.309
+        },
+        {
+          "text": "differenza",
+          "start": 54.349,
+          "end": 54.969
+        },
+        {
+          "text": "è",
+          "start": 55.109,
+          "end": 55.149
+        },
+        {
+          "text": "solo",
+          "start": 55.23,
+          "end": 55.43
+        },
+        {
+          "text": "fortuna.",
+          "start": 55.45,
+          "end": 55.87
+        }
+      ]
+    }
+  ]
+}
